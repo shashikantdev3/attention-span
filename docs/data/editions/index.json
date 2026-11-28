@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "date": "2026-11-28",
+   "file": "2026-11.json",
+   "count": 4,
+   "spotlight": 1,
+   "lead": "OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring the suppliers both companies use"
+  },
+  {
    "date": "2026-11-27",
    "file": "2026-11.json",
    "count": 4,
@@ -358,6 +365,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-11-27",
- "updated": "2026-11-28T14:22:46Z"
+ "latest": "2026-11-28",
+ "updated": "2026-11-28T14:23:47Z"
 }

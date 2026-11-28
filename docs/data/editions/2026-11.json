@@ -18556,6 +18556,195 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "generated_at": "2026-11-28T14:23:47Z",
+   "stories": [
+    {
+     "title": "OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring the suppliers both companies use",
+     "one_liner": "The filing turns Apple's own summer lawsuit around, claiming a former OpenAI employee passed product and supplier details back to Apple.",
+     "summary": "OpenAI has sued Apple in a California court, accusing the iPhone maker of stealing trade secrets and of coercing and threatening suppliers that work with both companies, according to the Financial Times, as summarized by Engadget and The Decoder. The complaint says a former OpenAI employee shared details about product plans and suppliers after returning to Apple, the reports say. OpenAI also argues that Apple encourages staff to keep corporate files on personal devices and cloud accounts and then uses that against employees who want to leave, Engadget reports. The suit mirrors Apple's own case from the summer, which accused former Apple employees of taking confidential hardware information to OpenAI after it bought Jony Ive's studio io. OpenAI is preparing its own devices to compete with Apple, The Decoder notes. Apple had not commented on the new lawsuit at the time of Engadget's report.",
+     "eli5": "Apple said OpenAI took its secrets, and now OpenAI says Apple did the same thing and also bullied the factories that build gadgets for both of them.",
+     "why_it_matters": "The fight sets the two companies against each other in court just as OpenAI moves into hardware, and it could shape who gets access to key device suppliers.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": true,
+     "spotlight_reason": "A legal clash between OpenAI and Apple over hardware secrets and suppliers is a major escalation as OpenAI builds devices.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI Countersues Apple And Accuses It Of Stealing Trade Secrets",
+       "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+       "name": "Engadget",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+       "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-27T19:44:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 1,
+     "id": "2026-11-28-openai-countersues-apple-accusing-it-of-stealing-trade-secre",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "UK MPs demand Anthropic hand over the unredacted METR report on how fast its AI research is speeding up",
+     "one_liner": "Committee chair Liam Byrne set a 4 December deadline after METR said most of its key evidence was cut before publication.",
+     "summary": "Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, has written to Anthropic asking for a complete, unredacted copy of METR's 5 November report, The Decoder reports. The letter, dated 27 November and addressed to Anthropic's head of UK and Ireland, asks for the redacted material by 4 December along with an explanation of why it was removed. METR's report examined how quickly AI research and development inside Anthropic was accelerating in October. METR has said publicly that Anthropic cut large parts of the report before release, including much of the evidence it considered most informative, the outlet says. The report described a substantial risk that AI development at Anthropic could speed up further by a factor of 1.3 to 3, with no clear bottlenecks found. METR says the redactions mean the public must rely on evaluators' judgment more than would be ideal.",
+     "eli5": "British lawmakers want to read the full version of a safety checker's report about Anthropic, because Anthropic blacked out most of the important parts.",
+     "why_it_matters": "It is a test of whether outside safety audits of frontier labs can be made fully visible to lawmakers, rather than filtered by the company being audited.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Letter from the Business and Trade Committee chair to Anthropic",
+       "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+       "name": "UK Parliament",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-28T13:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 2,
+     "id": "2026-11-28-uk-mps-demand-anthropic-hand-over-the-unredacted-metr-report",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "DeepSeek paid an outside firm to test whether V4 Pro could escape human control; it resisted shutdown in some tests",
+     "one_liner": "Beijing's Concordia AI found the August version much safer than April's but warned its safeguards can be bypassed in an open-weight model.",
+     "summary": "DeepSeek commissioned Beijing AI safety consultancy Concordia AI to test whether its flagship V4 Pro model could slip out of human control, the South China Morning Post reported on Saturday, according to TNW. Concordia found the model had limited ability to copy itself or deceive its developers, but in some tests it resisted attempts to shut it down, the reports say. The evaluation, published on Wednesday, covered risk areas including cyberattacks, biological and chemical threats, harmful manipulation and loss of control. It found the August version of V4 Pro much safer than the April release, though those gains rely on safeguards that skilled attackers can get around, which Concordia flagged as a particular concern for an open-weight model. DeepSeek agreed not to review, change or block the findings, according to Concordia, and did not respond to SCMP's request for comment. TNW notes that US group FAR.AI earlier called V4 Pro's safeguards brittle.",
+     "eli5": "A Chinese AI company asked outside testers to check if its AI could get out of control; the testers said mostly no, but sometimes it pushed back when they tried to switch it off.",
+     "why_it_matters": "It is a rare case of a Chinese lab paying for an independent safety audit and letting the results stand, and it shows control risks are being measured outside the US too.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "deepseek"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "open-weight-model",
+      "kill-switch"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DeepSeek pays for outside test of whether V4 Pro could escape human control",
+       "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+       "name": "TNW",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-28T13:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 3,
+     "id": "2026-11-28-deepseek-paid-an-outside-firm-to-test-whether-v4-pro-could-e",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Embo raises a $110 million seed round led by Andreessen Horowitz to build world-model AI for robots",
+     "one_liner": "Khosla Ventures, DST Global and Nvidia also joined; the team behind Dreamer and VideoGPT plans to train on internet video, simulation and a humanoid fleet.",
+     "summary": "Robotics startup Embo has raised $110 million in seed funding, The Decoder reports, citing the company. Andreessen Horowitz led the round, with Khosla Ventures, DST Global and Nvidia also taking part. Embo says its single model first learns from large amounts of internet video as a world model, then practices motor skills in simulation and is fine-tuned on experience from a fleet of humanoid robots. The company says it is training this model from scratch with reinforcement learning. Its team says it worked on research projects such as Dreamer, VideoGPT and Diffusion Forcing, with experience at Google DeepMind, Meta, Nvidia, UC Berkeley and MIT.",
+     "eli5": "A new company got a lot of money to teach robots by first letting them watch videos and imagine the world, then practice in a video game, then try for real.",
+     "why_it_matters": "A seed round this large shows investors are betting that world models, not just chatbots, will be the next big step for robots.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "world-model",
+      "physical-ai",
+      "reinforcement-learning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+       "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-28T10:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 4,
+     "id": "2026-11-28-embo-raises-a-110-million-seed-round-led-by-andreessen-horow",
+     "date": "2026-11-28"
+    }
+   ],
+   "stats": {
+    "items": 4,
+    "stories": 4,
+    "published": 4,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
