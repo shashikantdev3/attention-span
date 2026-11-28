@@ -18372,6 +18372,190 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-11-27": {
+   "date": "2026-11-27",
+   "generated_at": "2026-11-28T14:22:46Z",
+   "stories": [
+    {
+     "title": "Bloomberg finds Nvidia Blackwell systems, including a GB300 NVL72 rack, at a Shanghai data center tied to Megaspeed",
+     "one_liner": "Chinese loan filings show the top Nvidia hardware pledged as collateral at the site, though Bloomberg says it found no evidence that Megaspeed itself diverted it.",
+     "summary": "Bloomberg reports that Chinese financial filings place Nvidia Blackwell servers at a Shanghai data center known as the Yangtze River Delta Project, which has links to the Singapore cloud firm Megaspeed. According to the reporting, a company called Shanghai Shuoyao pledged a GB300 NVL72 rack, a system with 72 Blackwell Ultra chips, as collateral for a 96 million yuan loan from Shanghai Innovation Bank. A second firm, Shanghai Kezhan, disclosed a GB200 server at the site, Bloomberg says. Bloomberg traced the rack's serial number to Taiwan's Gigabyte, which declined to say who bought it or when. Shuoyao told Bloomberg it provides services to Megaspeed but called the tie ordinary commercial cooperation, and Bloomberg says it has no evidence Megaspeed directly diverted the equipment. Nvidia and Megaspeed did not respond to Bloomberg's questions, according to coverage of the report; Megaspeed has denied wrongdoing in the wider US probe. The US placed Megaspeed on a trade blacklist this month, and IBTimes notes the report lands days before a 3 December Senate Banking Committee hearing.",
+     "eli5": "Reporters found papers showing that some of Nvidia's newest, most restricted AI computers are sitting in a building in Shanghai, even though the US does not allow them to be sold to China.",
+     "why_it_matters": "Blackwell is the chip family the US has refused to let into China, so finding it at a Chinese site raises hard questions about export control enforcement just as Congress prepares to question Nvidia.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "rack-scale-architecture",
+      "ai-regulation"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "It is the first reported trace of Nvidia's newest restricted hardware inside China, arriving days before congressional hearings on Nvidia.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NVIDIA-Powered Servers Surface at China Site Ahead of Senate Export Hearing",
+       "url": "https://www.ibtimes.co.uk/nvidia-blackwell-servers-shanghai-megaspeed-links-1835285",
+       "name": "IBTimes UK",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia's Blackwell Chips Spotted at Shanghai Data Center",
+       "url": "https://en.sedaily.com/world/2026/11/28/nvidias-blackwell-chips-spotted-at-shanghai-data-center",
+       "name": "Seoul Economic Daily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-27T16:38:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 1,
+     "id": "2026-11-27-bloomberg-finds-nvidia-blackwell-systems-including-a-gb300-n",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Congress lines up three days of Nvidia questioning: Huang on 1 December, its general counsel on 2 December, a Senate hearing on 3 December",
+     "one_liner": "Lawmakers from both parties say Jensen Huang's reinstatement as CEO does not end their inquiries into his exit, his return and chip sales to China.",
+     "summary": "Jensen Huang's return as Nvidia CEO has not slowed congressional scrutiny, MS NOW reports, with sessions scheduled across three days next week. Huang is set for a closed-door transcribed interview on 1 December before three House panels: Foreign Affairs, the Select Committee on the CCP and Intelligence. Nvidia general counsel Tim Teter is due before the same panels on 2 December, and the Senate Banking Committee, chaired by Tim Scott, holds a public hearing on 3 December. The House chairmen said in a joint statement that the board's brief internal investigation and Huang's reinstatement do not erase the national security concerns, the outlet reports. Commerce Secretary Howard Lutnick has agreed to appear before the Senate panel, though no date is set, according to a department spokesperson. Democrats, including Hakeem Jeffries and Elizabeth Warren, are pressing for answers on export controls and on what input administration officials gave Nvidia's board, and Republican senator John Curtis asked who in government weighed in.",
+     "eli5": "Lawmakers in Washington have booked several meetings next week to ask Nvidia's boss and lawyer hard questions about why he left, why he came back and whether its chips reached China.",
+     "why_it_matters": "The hearings will test how much the government shaped Nvidia's leadership decision and could lead to tighter oversight of the world's most important AI chip company.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Lawmakers are lining up to investigate Nvidia and question Jensen Huang",
+       "url": "https://ms.now/news/lawmakers-lining-up-investigate-nvidia-jensen-huang",
+       "name": "MS NOW",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-27T10:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 2,
+     "id": "2026-11-27-congress-lines-up-three-days-of-nvidia-questioning-huang-on",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Japan drafts changes to its AI law that would add penalties and require advanced AI providers to defend against cyberattacks",
+     "one_liner": "A government strategy panel outlined the bill on Friday, aiming to strengthen state powers under a 2025 law seen as weak.",
+     "summary": "A Japanese government AI strategy panel on Friday outlined a draft bill to amend the country's AI law, Jiji Press reports via Nippon.com. The changes would give the state more authority and introduce penalties. The current law, enacted in May 2025, mainly promotes AI use; it lets the government investigate AI providers and offer guidance, but its powers are considered weak, according to the report. The draft would oblige providers of advanced AI services to take measures against cyberattacks, a step Jiji says appears aimed at companies such as OpenAI and Anthropic. The report links the move to a rise in cyberattacks that use AI. The government wants to finalize the bill early and send it to the Diet.",
+     "eli5": "Japan wants to give its AI rules some teeth, so companies that make powerful AI could be punished if they do not protect against hackers.",
+     "why_it_matters": "Japan has been one of the most hands-off major economies on AI rules, so adding penalties marks a notable shift toward enforcement.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Japan to Revise AI Law to Introduce Penalties",
+       "url": "https://www.nippon.com/en/articles/-/58131",
+       "name": "Nippon.com (Jiji Press)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-27T14:14:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 3,
+     "id": "2026-11-27-japan-drafts-changes-to-its-ai-law-that-would-add-penalties",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Kenya's data protection regulator says AI agents need documented human approval before paying or moving money",
+     "one_liner": "A 56-page November version of its AI guidance note adds rules for agentic AI and recommendation feeds.",
+     "summary": "Kenya's Office of the Data Protection Commissioner has published a November 2026 version of its Guidance Note on AI, PPC Land reports, three months after a July draft. The new text runs to 56 pages, up from 36 in the draft, and its scope grows from four activities to seven, including agentic AI and recommender systems. Under the guidance, an AI agent that can make a payment, transfer money, suspend an account or share personal data should not do so without documented human approval. Agent operators are also expected to set action limits, keep tamper-evident logs, provide pause and rollback controls, assess manipulation risks such as prompt injection and name an accountable person. Recommendation feeds should tell users about personalisation and offer a non-personalised option where feasible, and children should not be profiled for commercial purposes. PPC Land notes the document gives no effective date.",
+     "eli5": "Kenya's privacy office says that before an AI helper spends your money or shares your data, a real person has to say yes and write it down.",
+     "why_it_matters": "It is one of the first national regulators to set concrete rules for AI agents that act on their own, a question most countries have not yet answered.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Kenya's privacy regulator says AI agents need human approval before paying",
+       "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/",
+       "name": "PPC Land",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-27T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-28",
+     "rank": 4,
+     "id": "2026-11-27-kenya-s-data-protection-regulator-says-ai-agents-need-docume",
+     "date": "2026-11-27"
+    }
+   ],
+   "stats": {
+    "items": 4,
+    "stories": 4,
+    "published": 4,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
