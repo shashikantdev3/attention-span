@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T14:24:40Z",
+ "updated_at": "2026-11-29T01:17:39Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,90 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n3fb6fqfrk2y",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y",
+   "posted_at": "2026-11-28T17:48:27Z",
+   "text": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/...\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through generated code",
+   "links": [
+    {
+     "text": "simonwillison.net/2026/Nov/28/...",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
+   },
+   "likes": 107,
+   "reposts": 12,
+   "via": "feed",
+   "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",
+   "concepts": [
+    "llm",
+    "multimodal-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n3fan7a3is2a",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3fan7a3is2a",
+   "posted_at": "2026-11-28T17:38:50Z",
+   "text": "New video on how post-training became the center of AI progress, the most important research questions for the future of post-training, and how RSI-style dynamics are changing how I approach research.\n\nYouTube: www.youtube.com/watch?v=Ud4s... \nSlides: natolambert.com/slides/2026/...",
+   "links": [
+    {
+     "text": "www.youtube.com/watch?v=Ud4s...",
+     "url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk"
+    },
+    {
+     "text": "natolambert.com/slides/2026/...",
+     "url": "https://natolambert.com/slides/2026/cornell-post-training/talk#1"
+    }
+   ],
+   "context": null,
+   "likes": 42,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Lambert shares a talk on how post-training became the center of AI progress, the open research questions it faces, and how self-improvement style dynamics are changing the way he does research.",
+   "concepts": [
+    "rlhf",
+    "reinforcement-learning"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n3ez5vpzvd25",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3ez5vpzvd25",
+   "posted_at": "2026-11-28T15:25:01Z",
+   "text": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
+   "links": [],
+   "context": null,
+   "likes": 80,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Lambert says Neon is now good enough that he no longer feels locked into Claude for creative workflows that GPT models handled poorly.",
+   "concepts": [
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n3eurgzd4y2r",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -1984,7 +2068,7 @@
    "text": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don’t think this’ll solve all generalization, though.",
    "links": [],
    "context": null,
-   "likes": 4,
+   "likes": 22,
    "reposts": 0,
    "via": "feed",
    "meaning": "Lambert expects a few more big jumps in AI reasoning or agents that will take over areas people thought were safe because AI is uneven, though he doubts this will solve generalization in general.",
@@ -2027,8 +2111,8 @@
    "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
    "links": [],
    "context": null,
-   "likes": 93,
-   "reposts": 8,
+   "likes": 110,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick expects more cases, beyond current developments in cryptography, where AI progress in abstract fields turns out to matter for vital technologies most people did not see as connected.",
    "concepts": [],
@@ -2046,8 +2130,8 @@
    "text": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...\n\n...but it is about drowned bell towers and echoes and an ancient cataclysm and strange resonances. Just like most other RPG ideas from most other models. Odd attractor, that.",
    "links": [],
    "context": null,
-   "likes": 89,
-   "reposts": 7,
+   "likes": 98,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick says Gemini 4 Neon produced a well laid out, illustrated RPG rulebook with a new mechanic in one try, but its theme of drowned bell towers and echoes matches what most models pick, an odd shared attractor.",
    "concepts": [
@@ -2120,7 +2204,7 @@
     "title": "Three LLM inflection points in twelve months",
     "text": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities …"
    },
-   "likes": 85,
+   "likes": 86,
    "reposts": 9,
    "via": "feed",
    "meaning": "Willison shares an expanded write-up of his AI Engineer talk, arguing that large language models have gone through three key inflection points over the past twelve months.",
