@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:17:39Z",
+ "updated_at": "2026-11-29T13:22:08Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,28 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n3gfjqsx322b",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b",
+   "posted_at": "2026-11-29T04:39:03Z",
+   "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
+   "links": [],
+   "context": null,
+   "likes": 49,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Mollick says he used Astra 6.2 to check whether anti-distillation efforts are slowing Chinese open models. He finds they may be having an effect, but argues US closed models improved faster this fall, widening the gap.",
+   "concepts": [
+    "distillation",
+    "open-weight-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
    "id": "bsky-simonwillison.net-3n3fb6fqfrk2y",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,8 +2016,8 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 107,
-   "reposts": 12,
+   "likes": 138,
+   "reposts": 15,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",
    "concepts": [
@@ -2025,7 +2047,7 @@
     }
    ],
    "context": null,
-   "likes": 42,
+   "likes": 46,
    "reposts": 4,
    "via": "feed",
    "meaning": "Lambert shares a talk on how post-training became the center of AI progress, the open research questions it faces, and how self-improvement style dynamics are changing the way he does research.",
@@ -2047,8 +2069,8 @@
    "text": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
    "links": [],
    "context": null,
-   "likes": 80,
-   "reposts": 3,
+   "likes": 93,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Lambert says Neon is now good enough that he no longer feels locked into Claude for creative workflows that GPT models handled poorly.",
    "concepts": [
@@ -2103,6 +2125,49 @@
    "added": "2026-11-28"
   },
   {
+   "id": "x-2126572259896623544",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2126572259896623544",
+   "posted_at": "2026-11-28T07:01:51Z",
+   "date_only": false,
+   "text": "The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing. \n\nOverall, the average rental price per GPU for SpaceX compute is…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing. <br><br>Overall, the average rental price per GPU for SpaceX compute is…</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2126572259896623544?ref_src=twsrc%5Etfw\">November 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk on SpaceX GPU rental prices",
+   "meaning": "Musk says rental prices for large training blocks of SpaceX compute are rising, sometimes sharply, while small rentals below about 5k GPUs are getting cheaper, so the average price per GPU is going up.",
+   "concepts": [
+    "gpu"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "x-2126569877221621795",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2126569877221621795",
+   "posted_at": "2026-11-28T06:52:23Z",
+   "date_only": false,
+   "text": "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Not sure who will buy more, but Google has expressed interest in renting more compute from us</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2126569877221621795?ref_src=twsrc%5Etfw\">November 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk says Google wants to rent more SpaceX compute",
+   "meaning": "Musk says Google has expressed interest in renting more computing power from SpaceX, on top of the capacity it already rents. He gives no amount, price or timing.",
+   "concepts": [
+    "gpu",
+    "hyperscaler"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-29"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3dqyr6nnc2b",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2111,7 +2176,7 @@
    "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
    "links": [],
    "context": null,
-   "likes": 110,
+   "likes": 112,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick expects more cases, beyond current developments in cryptography, where AI progress in abstract fields turns out to matter for vital technologies most people did not see as connected.",
@@ -2130,8 +2195,8 @@
    "text": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...\n\n...but it is about drowned bell towers and echoes and an ancient cataclysm and strange resonances. Just like most other RPG ideas from most other models. Odd attractor, that.",
    "links": [],
    "context": null,
-   "likes": 98,
-   "reposts": 8,
+   "likes": 101,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick says Gemini 4 Neon produced a well laid out, illustrated RPG rulebook with a new mechanic in one try, but its theme of drowned bell towers and echoes matches what most models pick, an odd shared attractor.",
    "concepts": [
@@ -2479,7 +2544,7 @@
    "text": "Not that AI discourse has ever been great, but \"of course LLMs are good at math\" both misses that \"good at math\" is an *slight* understatement in the context of solving the Reimann Hypothesis & also ignores the fact that LLMs were not actually \"good at math\" until very recent breakthroughs.",
    "links": [],
    "context": null,
-   "likes": 289,
+   "likes": 290,
    "reposts": 23,
    "via": "feed",
    "meaning": "Mollick pushes back on people saying LLMs are naturally good at math: he says that undersells a possible Riemann Hypothesis result and ignores that models were not good at math until very recent breakthroughs.",

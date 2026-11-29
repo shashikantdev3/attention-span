@@ -18846,6 +18846,153 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-11-29": {
+   "date": "2026-11-29",
+   "generated_at": "2026-11-29T13:20:07Z",
+   "stories": [
+    {
+     "title": "Google DeepMind's chief credits self-improving AI for Gemini's recent gains, according to reports of an FT interview",
+     "one_liner": "Koray Kavukcuoglu reportedly told the Financial Times that recursive self-improvement drove the Gemini series' gains and faster releases, while keeping humans in charge.",
+     "summary": "Koray Kavukcuoglu, who took over Google DeepMind from Demis Hassabis in August, gave an interview to the Financial Times published on Sunday. According to DigitalToday's account of the interview, he said the recent jump in Gemini performance and the quicker pace of releases came from recursive self-improvement, where AI systems help improve the next AI systems. He reportedly said Google would not give up human oversight of that process. He named Neon, the mid-tier model among Google's four recent Gemini releases, as the most encouraging, saying it set daily usage records in the Gemini app and the Antigravity coding tool, without giving figures. He also played down recent senior departures, saying the lab's strategy has not changed. The FT article is paywalled, and at least one analysis notes that the self-improvement framing comes from summaries rather than a direct quote, so the exact wording is not confirmed.",
+     "eli5": "The boss of Google's main AI lab reportedly said their AI is now helping build better versions of itself, which is why new models are coming out faster.",
+     "why_it_matters": "If a frontier lab says AI is already speeding up its own development, that raises the stakes for how outsiders can check such claims and how safely the process is run.",
+     "topic": "models",
+     "type": "person",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+       "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+       "name": "Financial Times",
+       "kind": "press"
+      },
+      {
+       "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+       "url": "https://www.digitaltoday.co.kr/en/view/132141/tech-insight-geminis-recent-performance-leap-driven-by-ai-self-improvement",
+       "name": "DigitalToday",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-29T05:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-29",
+     "rank": 1,
+     "id": "2026-11-29-google-deepmind-s-chief-credits-self-improving-ai-for-gemini",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Samsung plans to show its first humanoid robot at CES in January after a demo for its board, Reuters reports",
+     "one_liner": "A person familiar with the plan says the prototype was shown to Samsung's board and focuses on full-body control and handling objects with its hands.",
+     "summary": "Samsung Electronics plans to unveil its first humanoid robot in January and show it at CES in Las Vegas, Reuters reported on Sunday, citing a person familiar with the matter. The prototype was recently demonstrated to the company's board at its robotics research site in Seoul, according to the report. The demo focused on whole-body control and on gripping and moving objects with the robot's arms and hands, which Samsung is treating as a priority for factory work. The work sits in the Robotics eXperience unit Samsung set up in July, which reports directly to co-CEO TM Roh. Reuters notes that Samsung has said it wants AI-driven factories with humanoid robots by 2030 and plans a humanoid production line in Gumi, South Korea. Samsung declined to comment.",
+     "eli5": "Samsung has built its first walking, grabbing robot that looks a bit like a person, and it reportedly wants to show it off at a big gadget show in January.",
+     "why_it_matters": "One of the world's largest electronics makers entering humanoid robots would add a major manufacturer to a race now led by Tesla, Unitree and Boston Dynamics.",
+     "topic": "industry",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Samsung Electronics gears up to debut its first humanoid robot",
+       "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+       "name": "Reuters",
+       "kind": "press"
+      },
+      {
+       "title": "Samsung Electronics plans to unveil first humanoid robot in January - Reuters",
+       "url": "https://ca.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-4984246",
+       "name": "Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-28T23:22:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-29",
+     "rank": 2,
+     "id": "2026-11-29-samsung-plans-to-show-its-first-humanoid-robot-at-ces-in-jan",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Stripe data shows Black Friday was the busiest day yet for AI shopping agents, with spending up 95% on the week before",
+     "one_liner": "Stripe figures show agent purchases on its Link wallet set a record, and a third of shoppers used one for the first time.",
+     "summary": "Ernie Tedeschi of Stripe posted figures from Stripe and its Link wallet showing that Black Friday was the busiest day so far for purchases made by AI shopping agents, The Decoder reports. Transaction volume was 36 percent above the previous record, and spending was up 95 percent on the Friday before. The number of purchases rose 71 percent and the number of users 49 percent. One in three shoppers used an AI agent for the first time, and single purchases ranged from $1 to more than $10,000. Retail made up the largest share, at twice its October average. Stripe did not give absolute amounts or a share of all online sales, and The Decoder says the real volume is probably still small.",
+     "eli5": "More people than ever let an AI helper do their Black Friday shopping for them, and some let it spend a lot of money.",
+     "why_it_matters": "It is one of the first hard data points on whether people actually trust AI agents with their money, just as banks and retailers are writing rules for them.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-29T11:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-29",
+     "rank": 3,
+     "id": "2026-11-29-stripe-data-shows-black-friday-was-the-busiest-day-yet-for-a",
+     "date": "2026-11-29"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }

@@ -603,3 +603,5 @@
 2026-11-26  https://x.com/thsottiaux/status/2125784147889393806 | Sottiaux on fixing the GPT-6.2 usage undercount (via Notebookcheck)
 2026-11-26  https://x.com/sama/status/2125638790593274259 | Altman says OpenAI is testing Private Inference (via Sulat)
 2026-11-26  https://x.com/thsottiaux/status/2125284868414394550 | Sottiaux on merging Chat and Work usage (via TechCrunch)
+2026-11-29  https://x.com/elonmusk/status/2126572259896623544 | Musk on SpaceX GPU rental prices
+2026-11-29  https://x.com/elonmusk/status/2126569877221621795 | Musk says Google wants to rent more SpaceX compute

@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "date": "2026-11-29",
+   "file": "2026-11.json",
+   "count": 3,
+   "spotlight": 0,
+   "lead": "Google DeepMind's chief credits self-improving AI for Gemini's recent gains, according to reports of an FT interview"
+  },
+  {
    "date": "2026-11-28",
    "file": "2026-11.json",
    "count": 6,
@@ -365,6 +372,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-11-28",
- "updated": "2026-11-29T01:16:45Z"
+ "latest": "2026-11-29",
+ "updated": "2026-11-29T13:20:07Z"
 }
