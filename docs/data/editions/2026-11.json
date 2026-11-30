@@ -18375,7 +18375,7 @@
   },
   "2026-11-27": {
    "date": "2026-11-27",
-   "generated_at": "2026-11-28T14:22:46Z",
+   "generated_at": "2026-11-30T05:50:52Z",
    "stories": [
     {
      "title": "Bloomberg finds Nvidia Blackwell systems, including a GB300 NVL72 rack, at a Shanghai data center tied to Megaspeed",
@@ -18467,6 +18467,94 @@
      "date": "2026-11-27"
     },
     {
+     "title": "Poland signs a five-year Palantir contract for Maven battlefield AI, worth about $300 million according to its defence minister",
+     "one_liner": "Poland's defence ministry signed a deal with Palantir for the Maven Smart System, known in Poland as Saturn, while its digital affairs ministry demands an audit.",
+     "summary": "Poland's Ministry of National Defence signed a five-year contract with Palantir on Friday for the Maven Smart System, an AI tool that helps commanders make decisions and that the Polish military calls Saturn. Defence Minister Władysław Kosiniak-Kamysz put the deal's value at about $300 million, TNW reports, citing Bloomberg. The minister called it historic and said all keys, servers and information stay with the Polish army. Zero.pl reports that the digital affairs ministry objects and wants an audit of Palantir staff access and of how the system is updated. It also reports that the Internal Security Agency says it has neither prepared nor received a security assessment of working with Palantir since December 2023, while the defence ministry says Polish services checked the software. Palantir had not commented publicly, according to TNW.",
+     "eli5": "Poland is paying a US company for AI software that helps its army make sense of battlefield information, and some officials are worried about who can see the data.",
+     "why_it_matters": "European militaries are buying US battlefield AI even as their own officials argue over whether the data and the off switch really stay at home.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "MON podpisał umowę z Palantir. Minister Obrony porównał ją do zakupu F35",
+       "url": "https://zero.pl/news/mon-podpisal-umowe-z-palantir-minister-obrony-porownal-ja-do-zakupu-f35",
+       "name": "Zero.pl",
+       "kind": "press"
+      },
+      {
+       "title": "Poland signs $300M Palantir deal for Maven AI defence software",
+       "url": "https://thenextweb.com/news/poland-palantir-ai-software-contract",
+       "name": "TNW",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-27T12:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 3,
+     "id": "2026-11-27-poland-signs-a-five-year-palantir-contract-for-maven-battlef",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Singapore says it is talking to the US to keep access to advanced AI chips after Washington tightened export rules",
+     "one_liner": "Deputy Prime Minister Gan Kim Yong says Singapore is in talks with the US over chip access and is checking that it does not become a hub for illicit chip trade.",
+     "summary": "Singapore is in talks with the US to keep access to advanced semiconductors after Washington tightened chip export rules on the country, Deputy Prime Minister Gan Kim Yong said at an event on Friday, Bloomberg reports. He said Singapore is reviewing its processes so it is not a place for illicit chip trade. AFP reports that he said the government is engaging local businesses to see how the rules affect them, and that he could not confirm reports that Nvidia had halted server shipments to Singapore, Malaysia, Thailand and Indonesia. That halt was reported by the FT a day earlier. AFP also cites Fitch analysts who expect Asia-Pacific data centre investment to slow and become more selective under the tighter US controls.",
+     "eli5": "Singapore is asking the US not to cut it off from powerful AI chips after worries that some were being sneaked into China through the region.",
+     "why_it_matters": "Southeast Asia's data centre boom depends on US chips, so the new controls put governments there under pressure to prove the chips stay where they are sold.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Singapore Talking to US to Keep AI Chip Access, Deputy PM Says",
+       "url": "https://news.bloomberglaw.com/international-trade/singapore-talking-to-us-to-keep-ai-chip-access-deputy-pm-says",
+       "name": "Bloomberg (via Bloomberg Law)",
+       "kind": "press"
+      },
+      {
+       "title": "Singapore 'engaging' with local firms over US chip restrictions",
+       "url": "https://www.koreatimes.co.kr/world/20261127/singapore-engaging-with-local-firms-over-us-chip-restrictions",
+       "name": "AFP (via The Korea Times)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-27T05:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 4,
+     "id": "2026-11-27-singapore-says-it-is-talking-to-the-us-to-keep-access-to-adv",
+     "date": "2026-11-27"
+    },
+    {
      "title": "Japan drafts changes to its AI law that would add penalties and require advanced AI providers to defend against cyberattacks",
      "one_liner": "A government strategy panel outlined the bill on Friday, aiming to strengthen state powers under a 2025 law seen as weak.",
      "summary": "A Japanese government AI strategy panel on Friday outlined a draft bill to amend the country's AI law, Jiji Press reports via Nippon.com. The changes would give the state more authority and introduce penalties. The current law, enacted in May 2025, mainly promotes AI use; it lets the government investigate AI providers and offer guidance, but its powers are considered weak, according to the report. The draft would oblige providers of advanced AI services to take measures against cyberattacks, a step Jiji says appears aimed at companies such as OpenAI and Anthropic. The report links the move to a rise in cyberattacks that use AI. The government wants to finalize the bill early and send it to the Diet.",
@@ -18501,7 +18589,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-28",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-11-27-japan-drafts-changes-to-its-ai-law-that-would-add-penalties",
      "date": "2026-11-27"
     },
@@ -18541,15 +18629,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-28",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-11-27-kenya-s-data-protection-regulator-says-ai-agents-need-docume",
      "date": "2026-11-27"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 6,
+    "stories": 6,
+    "published": 6,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
