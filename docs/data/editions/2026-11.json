@@ -19305,6 +19305,293 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "generated_at": "2026-11-30T13:16:30Z",
+   "stories": [
+    {
+     "title": "Overwhelmed cyber response firms turn away hack victims as AI-assisted attacks surge, Reuters finds",
+     "one_liner": "Most of 16 security, tech and insurance firms surveyed by Reuters reported more breaches in October, many up 30% to 100%, and some had to refuse new clients.",
+     "summary": "Incident response firms are struggling to keep up with a rise in breaches that experts link to freely available agentic AI tools, Reuters reports in an exclusive survey of 16 cyber incident response, tech and insurance companies in the US, Israel, Europe and Japan. Most said breaches rose in October, many by between 30% and 100% compared with a year earlier or the rest of 2026. Sygnia's chief executive told Reuters his firm turned away as many victim companies on a single day in late October as it had rejected from January to June. Cisco said its October incident volume was more than twice its 2026 average, and Kroll, LevelBlue and Booz Allen Hamilton reported October increases of 72%, 60% and 27% on a year earlier. Not every firm saw the same picture: Rapid7 said incidents rose 41% but severe ones held steady, while Sophos and Huntress said their October counts were flat. Most of the figures were supplied by the companies about their own workloads.",
+     "eli5": "The companies that help clean up after hackers break in are so busy right now that some are saying no to new customers, and many experts think AI tools are helping attackers work faster.",
+     "why_it_matters": "It is one of the first broad attempts to measure whether AI is changing the volume of real cyberattacks, and it suggests defenders may be running short of people to respond.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A wide survey suggests AI-assisted hacking is already straining the firms that respond to breaches.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+       "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355",
+       "name": "Reuters via Investing.com",
+       "kind": "press"
+      },
+      {
+       "title": "Overwhelmed Cyber Firms Turn Away Hack Victims as AI-Powered Attacks Surge",
+       "url": "https://www.insurancejournal.com/news/international/2026/11/30/893893.htm",
+       "name": "Insurance Journal (Reuters)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-30T06:03:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 1,
+     "id": "2026-11-30-overwhelmed-cyber-response-firms-turn-away-hack-victims-as-a",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "UK prime minister Burnham to warn MPs that fast-moving frontier AI brings huge risks",
+     "one_liner": "His office says he will tell a parliamentary committee that AI's future must be shaped by elected governments, and will push AI rules at the UK's G20 presidency.",
+     "summary": "British Prime Minister Andy Burnham is set to warn on Monday that frontier AI models are advancing much faster than anyone expected and that this brings huge risks, Reuters reports, citing his office. He is due to make the remarks at an appearance before a parliamentary committee later in the day. According to the prepared remarks, he will say AI can transform healthcare and drive growth but that its future must be shaped by elected governments serving the public. City AM reports he will repeat his plan to put AI regulation at the centre of Britain's G20 presidency next year. The warning follows a call last week from Bank of England Governor Andrew Bailey for more international testing of the most powerful models, and a National Cyber Security Centre warning that Britain should prepare for an AI-powered attack on critical infrastructure within two years.",
+     "eli5": "The leader of the UK says the newest AI is getting powerful very quickly and that governments, not just companies, should decide how it is used.",
+     "why_it_matters": "A head of government making frontier AI risk a personal theme, and tying it to the G20, could push international talks on AI rules up the agenda next year.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Burnham to highlight 'huge risks' of frontier AI",
+       "url": "https://cyprus-mail.com/2026/11/30/burnham-to-highlight-huge-risks-of-frontier-ai",
+       "name": "Cyprus Mail (Reuters)",
+       "kind": "press"
+      },
+      {
+       "title": "Burnham warns of 'huge risks' as AI advances faster than expected",
+       "url": "https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/",
+       "name": "City AM",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-30T12:09:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 2,
+     "id": "2026-11-30-uk-prime-minister-burnham-to-warn-mps-that-fast-moving-front",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Trump says Nvidia has two new chips coming that will make Blackwell obsolete, as Huang heads to Congress",
+     "one_liner": "Speaking to reporters on Sunday, Trump praised Jensen Huang and said Blackwell should not go to China, a day after a White House adviser said some chips may have reached the wrong hands.",
+     "summary": "President Donald Trump told reporters on Sunday, after returning to Washington from Florida, that Nvidia has two new chips coming fairly soon that will make its Blackwell AI chip obsolete, Anadolu Agency and Seoul Economic Daily report. He named no products and gave no dates. Trump called chief executive Jensen Huang the greatest ever in that business and said the US wants to protect its geniuses, while adding that everyone, including himself, is concerned. Asked about China, he said it should not have Blackwell. Earlier on Sunday, White House economic adviser Kevin Hassett said on CNN that a few advanced chips may have reached bad hands, possibly through data centres, and that this must be tightened up if true, AP reports. Huang faces closed-door interviews with three House committees on 1 December and a public Senate Banking Committee hearing on 3 December.",
+     "eli5": "The US president said Nvidia will soon release even better AI chips and defended its boss, just before Congress questions him about chips that may have ended up in China.",
+     "why_it_matters": "The White House is backing Huang publicly while admitting possible export control gaps, which sets the tone for this week's hearings on how restricted chips reached China.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump Says Nvidia to Unveil Two Chips That Will Make Blackwell Obsolete",
+       "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+       "name": "Seoul Economic Daily",
+       "kind": "press"
+      },
+      {
+       "title": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
+       "url": "https://aa.com.tr/en/americas/trump-says-nvidias-new-chips-could-make-its-blackwell-ai-chip-obsolete/4142417",
+       "name": "Anadolu Agency",
+       "kind": "press"
+      },
+      {
+       "title": "White House downplays security risk as the Nvidia CEO heads to Capitol Hill",
+       "url": "https://www.yahoo.com/news/politics/articles/white-house-downplays-security-risk-205817680.html",
+       "name": "AP via Yahoo News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-11-29T20:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 3,
+     "id": "2026-11-30-trump-says-nvidia-has-two-new-chips-coming-that-will-make-bl",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "OpenAI asks Delhi High Court to rule that Indian copyright law cannot reach AI training done abroad",
+     "one_liner": "In its appeal in the ANI case, OpenAI challenges the finding that Indian law applies because the news agency's content was accessed from India.",
+     "summary": "OpenAI has asked the Delhi High Court to rule that India's copyright law does not cover AI training carried out on servers outside the country, Reuters reports, as summarised by The Next Web. The filing, dated 21 November, challenges part of a July ruling in the copyright case brought by news agency ANI in 2024. That ruling found that training ChatGPT on ANI's articles was covered by a fair dealing exception for research, but also that Indian law applied because the content was accessed from India. OpenAI wants the second finding overturned, arguing that accessing content is not infringement and that the training claim concerns acts entirely outside India. ANI told Reuters it questions whether a company earning billions can rely on the fair dealing exception. The court is due to hear the appeal on 5 December.",
+     "eli5": "OpenAI is telling an Indian court that because it trained its AI on computers in other countries, India's copyright rules should not apply to that training.",
+     "why_it_matters": "If the court agrees, AI companies could train on content from a country without facing that country's copyright law, which would weaken publishers' leverage in one of ChatGPT's largest markets.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "pretraining",
+      "dataset"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI challenges Indian copyright ruling over AI training done abroad",
+       "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-30T09:49:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 4,
+     "id": "2026-11-30-openai-asks-delhi-high-court-to-rule-that-indian-copyright-l",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "AWS adds AI-native Docs, Sheets and Slides to Quick, taking aim at Microsoft 365 and Google Workspace",
+     "one_liner": "People and AI agents work in the same files, with Quick Docs in preview from December and Sheets and Slides in January.",
+     "summary": "Amazon Web Services is adding document, spreadsheet and presentation apps to its Quick workplace product, built so that people and AI agents can work in the same file, GeekWire reports ahead of the re:Invent conference. Quick can take assignments and suggest edits for people to approve, and every change records whether a person or an agent made it. Quick Sheets supports more than 500 functions and pivot tables, and files can be imported from and exported to Word, Excel and PowerPoint. Quick Docs enters preview in December, with Sheets and Slides following in January 2027, at no extra cost on existing Quick plans. AWS also announced a catalog of industry agents for seven fields including finance and legal, a voice mode, and a handoff that turns bug reports into specs for its Kiro coding agent. A Gartner analyst told GeekWire large companies are unlikely to replace Microsoft 365 or Google Workspace with Quick soon.",
+     "eli5": "Amazon is making its own versions of Word, Excel and PowerPoint where an AI helper can edit the same file as you and shows which changes it made.",
+     "why_it_matters": "It brings AWS into direct competition with Microsoft and Google for office software, betting that tools designed around agents from the start will win users.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "copilot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+       "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+       "name": "GeekWire",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-30T08:04:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 5,
+     "id": "2026-11-30-aws-adds-ai-native-docs-sheets-and-slides-to-quick-taking-ai",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Cryptographer Nadim Kobeissi says he has seen Anthropic's coming cryptanalysis result and that it is significant but not an RSA break",
+     "one_liner": "He says the result was found by prompting Claude and that Anthropic plans to publish it this week; Anthropic has not yet given details.",
+     "summary": "Applied cryptographer Nadim Kobeissi says he has obtained a copy of a cryptanalysis result that Anthropic plans to publish this week, Crypto Briefing and TokenPost report. This is new since rumours of an AI lab breakthrough led cryptographers to set up an incident review group over the weekend. Kobeissi describes the finding as highly significant and says it appears to have been discovered entirely by prompting Claude. He says it does not involve RSA, countering online rumours that RSA had been broken, and that he does not expect it to affect deployed cryptocurrencies such as Bitcoin and Ethereum. He has declined to share details before publication, and Anthropic has not yet released specifics, Crypto Briefing reports. Secondhand reports link the work to a lattice workshop at MIT, which neither Anthropic nor Kobeissi has confirmed.",
+     "eli5": "A code expert says he has seen a big new codebreaking discovery that Anthropic's AI helped make, and that it does not break the most common kind of internet lock.",
+     "why_it_matters": "If confirmed, it would be a clear case of an AI model producing a frontier result in cryptography, a field where breakthroughs affect the security of everyday systems.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target",
+       "url": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      },
+      {
+       "title": "Kobeissi Says Anthropic Cryptanalysis Result Is Real, Not an RSA Break",
+       "url": "https://www.tokenpost.com/news/technology/65113",
+       "name": "TokenPost",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-30T12:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 6,
+     "id": "2026-11-30-cryptographer-nadim-kobeissi-says-he-has-seen-anthropic-s-co",
+     "date": "2026-11-30"
+    }
+   ],
+   "stats": {
+    "items": 6,
+    "stories": 6,
+    "published": 6,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
