@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:22:08Z",
+ "updated_at": "2026-11-30T01:23:23Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,37 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n3i73xis3s2b",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
+   "posted_at": "2026-11-29T21:49:17Z",
+   "text": "Looks like the expected AI breakthrough in cryptanalysis will be announced soon. It appears there was already a secret meeting at MIT CSAIL's Lattice Frontier Workshop two weeks ago with a presentation from Anthropic. Andrew has a summary of what is known in this X thread.  x.com/AndrewCurran...",
+   "links": [
+    {
+     "text": "x.com/AndrewCurran...",
+     "url": "https://x.com/AndrewCurran_/status/2127127873802911864?a=0uODMGnUZV_vunsxai8&s=20"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://x.com/AndrewCurran_/status/2127127873802911864?a=0uODMGnUZV_vunsxai8&s=20",
+    "title": "Andrew Curran (@AndrewCurran_) on X",
+    "text": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier ..."
+   },
+   "likes": 143,
+   "reposts": 32,
+   "via": "feed",
+   "meaning": "Mollick says an expected AI breakthrough in cryptanalysis looks close to being announced, pointing to a linked thread that says Anthropic presented results at an invitation-only MIT lattice workshop on November 17th.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-11-29-cryptographers-set-up-an-incident-review-group-for-encryptio",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-11-30"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3gfjqsx322b",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2015,8 @@
    "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
    "links": [],
    "context": null,
-   "likes": 49,
-   "reposts": 3,
+   "likes": 70,
+   "reposts": 4,
    "via": "feed",
    "meaning": "Mollick says he used Astra 6.2 to check whether anti-distillation efforts are slowing Chinese open models. He finds they may be having an effect, but argues US closed models improved faster this fall, widening the gap.",
    "concepts": [
@@ -2016,8 +2047,8 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 138,
-   "reposts": 15,
+   "likes": 144,
+   "reposts": 16,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",
    "concepts": [
@@ -2047,7 +2078,7 @@
     }
    ],
    "context": null,
-   "likes": 46,
+   "likes": 49,
    "reposts": 4,
    "via": "feed",
    "meaning": "Lambert shares a talk on how post-training became the center of AI progress, the open research questions it faces, and how self-improvement style dynamics are changing the way he does research.",
@@ -2069,7 +2100,7 @@
    "text": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
    "links": [],
    "context": null,
-   "likes": 93,
+   "likes": 97,
    "reposts": 5,
    "via": "feed",
    "meaning": "Lambert says Neon is now good enough that he no longer feels locked into Claude for creative workflows that GPT models handled poorly.",
@@ -2090,7 +2121,7 @@
    "text": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don’t think this’ll solve all generalization, though.",
    "links": [],
    "context": null,
-   "likes": 22,
+   "likes": 23,
    "reposts": 0,
    "via": "feed",
    "meaning": "Lambert expects a few more big jumps in AI reasoning or agents that will take over areas people thought were safe because AI is uneven, though he doubts this will solve generalization in general.",
@@ -2176,7 +2207,7 @@
    "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
    "links": [],
    "context": null,
-   "likes": 112,
+   "likes": 116,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick expects more cases, beyond current developments in cryptography, where AI progress in abstract fields turns out to matter for vital technologies most people did not see as connected.",
@@ -2195,7 +2226,7 @@
    "text": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...\n\n...but it is about drowned bell towers and echoes and an ancient cataclysm and strange resonances. Just like most other RPG ideas from most other models. Odd attractor, that.",
    "links": [],
    "context": null,
-   "likes": 101,
+   "likes": 102,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick says Gemini 4 Neon produced a well laid out, illustrated RPG rulebook with a new mechanic in one try, but its theme of drowned bell towers and echoes matches what most models pick, an odd shared attractor.",
@@ -2269,7 +2300,7 @@
     "title": "Three LLM inflection points in twelve months",
     "text": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities …"
    },
-   "likes": 86,
+   "likes": 85,
    "reposts": 9,
    "via": "feed",
    "meaning": "Willison shares an expanded write-up of his AI Engineer talk, arguing that large language models have gone through three key inflection points over the past twelve months.",
@@ -2380,7 +2411,7 @@
     }
    ],
    "context": null,
-   "likes": 97,
+   "likes": 99,
    "reposts": 11,
    "via": "feed",
    "meaning": "Mollick reads a new Anthropic paper as showing that most AI value comes from changing how organizations and roles work, and that worker resistance is widespread. He suggests widening workers' roles and sharing AI gains could help.",
@@ -2482,7 +2513,7 @@
    "text": "Walmart seems determined not to make the same mistake with agentic commerce that it did with ecommerce. While Amazon is blocking agents, Walmart is embracing them - quite a reversal.\n\nAnd the new data from Stripe suggests agentic shopping may actually be kicking off & is suprisingly sticky.",
    "links": [],
    "context": null,
-   "likes": 113,
+   "likes": 114,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick notes that Walmart is embracing AI shopping agents while Amazon blocks them, and says new data from Stripe suggests agent-driven shopping may be taking off and that customers keep using it.",

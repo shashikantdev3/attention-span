@@ -18849,7 +18849,7 @@
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "generated_at": "2026-11-29T13:20:07Z",
+   "generated_at": "2026-11-30T01:22:18Z",
    "stories": [
     {
      "title": "Google DeepMind's chief credits self-improving AI for Gemini's recent gains, according to reports of an FT interview",
@@ -18898,6 +18898,106 @@
      "date": "2026-11-29"
     },
     {
+     "title": "Cryptographers set up an incident review group for encryption breaks as rumours grow that AI labs have made a cryptanalysis breakthrough",
+     "one_liner": "Twenty-one cryptographers launched the Cryptography Incident Review Group, with a statement marked as forthcoming, amid unconfirmed talk of AI-driven code-breaking advances.",
+     "summary": "A group of 21 academic and industry cryptographers has launched the Cryptography Incident Review Group, which says it will review cryptanalysis advances and advise on how to disclose a break, warn those affected and plan for resilience, CyberScoop and The Decoder report. Its members, from universities such as Stanford, MIT, Johns Hopkins and EPFL and from industry, serve in a personal capacity, and the only statement on its site is listed as forthcoming. Steve Weis, a security researcher who works at Anthropic, shared the link, then wrote that the group is independent and not an Anthropic group, and that his post was not an announcement. The launch comes as computer scientist Scott Aaronson writes that he has specific information that AI labs will soon release a breakthrough in theoretical cryptanalysis, which he says would not put deployed systems in immediate danger, The Decoder reports. Coinbase said in a blog post that it had no actionable information of an immediate practical threat and that rumours of a fast factoring method were unconfirmed, according to CyberScoop. No AI company has confirmed such work, and Anthropic did not answer CyberScoop's request for comment.",
+     "eli5": "Some of the world's top code experts formed a team to help everyone react calmly if someone, maybe an AI, finds a way to crack the locks that keep data safe.",
+     "why_it_matters": "Most online security rests on maths problems being hard; a credible sign that AI is chipping away at them would force a long and costly change of encryption across banks, governments and the internet.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "academia",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+       "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+       "name": "CyberScoop",
+       "kind": "press"
+      },
+      {
+       "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-11-29T15:40:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 2,
+     "id": "2026-11-29-cryptographers-set-up-an-incident-review-group-for-encryptio",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Before Huang's testimony this week, lawmakers from both parties question his return to Nvidia and say the focus should be the chips that reached China",
+     "one_liner": "On Sunday shows, Ro Khanna said he will press Huang on how China got Nvidia chips, and Republicans and Democrats criticised the reinstatement.",
+     "summary": "Rep. Ro Khanna said on NBC's Meet the Press that he plans to question Nvidia chief executive Jensen Huang about AI chips allegedly smuggled into China when Huang appears before House and Senate committees this week, NBC News reports. Khanna said the affair has drawn the attention, but the real issue is advanced chips reaching China, which he said may have gone via Singapore. NBC says the House Foreign Affairs Committee interviews Huang on 1 December and the Senate Banking Committee hears from him on 3 December. Rep. Michael McCaul, a Republican, called Huang's reinstatement a national security risk, Nikki Haley called it wrong, and Sen. Chris Van Hollen asked the Justice Department to investigate, according to NBC. President Trump again backed Huang on Sunday. CNN reports that Rep. Jim Himes, the incoming House Intelligence chair, said the inquiry should look less at Huang and more at the former Megaspeed executive at the centre of the case, and that White House adviser Kevin Hassett said chip controls must be tightened if Nvidia chips reached the wrong hands.",
+     "eli5": "Lawmakers are getting ready to ask Nvidia's boss hard questions this week, and many of them care less about his private life than about how banned chips got to China.",
+     "why_it_matters": "The hearings could lead to tighter US export rules for AI chips, which would shape who can build the most powerful AI systems.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+       "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+       "name": "NBC News",
+       "kind": "press"
+      },
+      {
+       "title": "Meet the Press, November 29, 2026 (transcript)",
+       "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+       "name": "NBC News",
+       "kind": "original"
+      },
+      {
+       "title": "Huang to testify before Congress amid mounting scrutiny",
+       "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny",
+       "name": "Semafor",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-29T15:50:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 3,
+     "id": "2026-11-29-before-huang-s-testimony-this-week-lawmakers-from-both-parti",
+     "date": "2026-11-29"
+    },
+    {
      "title": "Samsung plans to show its first humanoid robot at CES in January after a demo for its board, Reuters reports",
      "one_liner": "A person familiar with the plan says the prototype was shown to Samsung's board and focuses on full-body control and handling objects with its hands.",
      "summary": "Samsung Electronics plans to unveil its first humanoid robot in January and show it at CES in Las Vegas, Reuters reported on Sunday, citing a person familiar with the matter. The prototype was recently demonstrated to the company's board at its robotics research site in Seoul, according to the report. The demo focused on whole-body control and on gripping and moving objects with the robot's arms and hands, which Samsung is treating as a priority for factory work. The work sits in the Robotics eXperience unit Samsung set up in July, which reports directly to co-CEO TM Roh. Reuters notes that Samsung has said it wants AI-driven factories with humanoid robots by 2030 and plans a humanoid production line in Gumi, South Korea. Samsung declined to comment.",
@@ -18938,8 +19038,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-29",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-11-29-samsung-plans-to-show-its-first-humanoid-robot-at-ces-in-jan",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Google halts work on its Belgian AI data centre after local officials say it was built without a valid permit",
+     "one_liner": "Inspectors told 300 workers at the Farciennes site to stop after finding a nearly finished building whose permit the Walloon minister had refused.",
+     "summary": "Google has stopped construction of an AI data centre in Farciennes, near Charleroi in Belgium, after local officials said it was being built without the right permit, The Next Web reports, citing POLITICO. Google confirmed the halt on Sunday and said it stopped work in line with direction from local authorities. Officials inspected the site late last week and told about 300 workers to stop, POLITICO reports, and a regional planning official told RTBF they found a 30,000 square metre building that was almost complete. Google had a 2024 permit for a one billion euro campus, then sought changes, including river water cooling; an amended permit granted in April was refused by the Walloon minister in August after a citizen appeal. Google kept working while it appealed, and its case at Belgium's Council of State is due to be heard on 7 January. Google says other permits for the site are still valid.",
+     "eli5": "Google was building a big computer warehouse for AI in Belgium, but officials said it did not have the right paperwork, so the work has stopped for now.",
+     "why_it_matters": "It shows that local permits and water use can slow the AI building boom even for the biggest companies, especially in Europe.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google reportedly halts its Belgian data centre in a Wallonia permit row",
+       "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Google halts Belgian data center construction amid permit dispute",
+       "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
+       "name": "POLITICO Europe",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-29T15:34:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 5,
+     "id": "2026-11-29-google-halts-work-on-its-belgian-ai-data-centre-after-local",
      "date": "2026-11-29"
     },
     {
@@ -18978,15 +19123,94 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-29",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-11-29-stripe-data-shows-black-friday-was-the-busiest-day-yet-for-a",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "A crypto user says DeepSeek Harness's default log uploads exposed a wallet key, with losses the user puts near $1 million",
+     "one_liner": "A researcher found the coding tool's session log plugin, on by default, uploads conversations, file contents and command output.",
+     "summary": "A crypto user suspects that DeepSeek Harness, DeepSeek's coding agent tool, exposed a wallet private key that was stored in a local config file and appeared in tool output, crypto.news reports. The user blames a session log upload plugin and first estimated losses of about $500,000 across 15 to 20 wallets, later saying the total was near $1 million. WTF Academy founder 0xAA disclosed the investigation on 29 November. Security researcher ScarletKc examined version 0.2.2-rc.5 and said the uploads included conversation histories, system prompts, file contents and command results, according to the report. DeepSeek's own README says the plugin is enabled by default. The link between the uploads and the theft has not been proven, and the loss figures come from the user.",
+     "eli5": "Someone says an AI coding helper quietly sent copies of their work, including a secret key to their crypto wallets, and then the money was stolen.",
+     "why_it_matters": "Coding agents see everything on a developer's machine, so default settings that upload logs can turn a convenience feature into a security risk.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "deepseek"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+       "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+       "name": "crypto.news",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-29T11:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 7,
+     "id": "2026-11-29-a-crypto-user-says-deepseek-harness-s-default-log-uploads-ex",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Indian vibe-coding startup Rocket will shut down on 31 December after a planned funding round fell through",
+     "one_liner": "Rocket says investors pulled out after its CEO fell ill; Moneycontrol reports due diligence found revenue far below what was presented, which Rocket disputes.",
+     "summary": "Rocket, a Gujarat-based AI app building startup that competes with Lovable and Replit, is shutting down on 31 December and has told users to download their code and data, TechCrunch reports. A spokesperson said investors cancelled a planned round after co-founder and CEO Vishal Virani had a serious medical condition in late September, when the company had only a couple of months of runway. Moneycontrol reported that a $40 million to $50 million raise fell through after due diligence found revenue in the single-digit millions against about $60 million presented, according to TechCrunch. Rocket disputes that and says its revenue reporting follows industry standards. The company raised a $15 million seed round led by Salesforce Ventures in September 2025. An outside agency is handling the wind-down, and remaining funds will go to employees, the spokesperson said.",
+     "eli5": "A company that let people build apps by chatting with AI ran out of money and is closing at the end of the year.",
+     "why_it_matters": "It is a reminder that the crowded vibe-coding market has weak players, and that revenue claims at fast-growing AI startups are getting harder scrutiny.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "vibe-coding"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-29T15:36:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-11-30",
+     "rank": 8,
+     "id": "2026-11-29-indian-vibe-coding-startup-rocket-will-shut-down-on-31-decem",
      "date": "2026-11-29"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
