@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T13:17:57Z",
+ "updated_at": "2026-12-01T04:05:27Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,59 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n3krclwyj22b",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3krclwyj22b",
+   "posted_at": "2026-11-30T22:20:27Z",
+   "text": "I wrote about the biggest gap in AI right now: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros and cons. www.oneusefulthing.org/p/the-organi...",
+   "links": [
+    {
+     "text": "www.oneusefulthing.org/p/the-organi...",
+     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "title": "The Organizational AI Gap",
+    "text": "Single-player AIs in a multiplayer world"
+   },
+   "likes": 55,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Mollick argues the biggest gap in AI today is that it works mostly as a single-player tool, while organisations run on groups of people working together. His new essay weighs several ways to make AI work for teams.",
+   "concepts": [
+    "agent",
+    "copilot"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3karl4hg22k",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3karl4hg22k",
+   "posted_at": "2026-11-30T17:24:36Z",
+   "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts, but it is fun now.",
+   "links": [],
+   "context": null,
+   "likes": 124,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Mollick says AI cannot yet do interesting work on its own in many fields, but can do deeply interesting work when guided by a person with good taste and deep knowledge. He is unsure how long that phase will last.",
+   "concepts": [
+    "copilot"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-01"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n3jpsbzajz25",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -1984,8 +2037,8 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 14,
-   "reposts": 2,
+   "likes": 120,
+   "reposts": 10,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
    "concepts": [
@@ -2016,8 +2069,8 @@
     "title": "Andrew Curran (@AndrewCurran_) on X",
     "text": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier ..."
    },
-   "likes": 208,
-   "reposts": 43,
+   "likes": 221,
+   "reposts": 47,
    "via": "feed",
    "meaning": "Mollick says an expected AI breakthrough in cryptanalysis looks close to being announced, pointing to a linked thread that says Anthropic presented results at an invitation-only MIT lattice workshop on November 17th.",
    "concepts": [
@@ -2069,8 +2122,8 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 146,
-   "reposts": 16,
+   "likes": 150,
+   "reposts": 17,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",
    "concepts": [
@@ -2322,8 +2375,8 @@
     "title": "Three LLM inflection points in twelve months",
     "text": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities …"
    },
-   "likes": 85,
-   "reposts": 10,
+   "likes": 86,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Willison shares an expanded write-up of his AI Engineer talk, arguing that large language models have gone through three key inflection points over the past twelve months.",
    "concepts": [

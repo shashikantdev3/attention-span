@@ -1,11 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-01",
+   "file": "2026-12.json",
+   "count": 1,
+   "spotlight": 0,
+   "lead": "OpenAI's Altman and Brockman propose evolving limits on how smart superintelligence can get, hours after Anthropic's delay"
+  },
+  {
    "date": "2026-11-30",
    "file": "2026-11.json",
-   "count": 6,
-   "spotlight": 1,
-   "lead": "Overwhelmed cyber response firms turn away hack victims as AI-assisted attacks surge, Reuters finds"
+   "count": 8,
+   "spotlight": 2,
+   "lead": "Anthropic delays pre-training of its next model by at least six weeks and asks Congress for a speed limit on self-improving AI"
   },
   {
    "date": "2026-11-29",
@@ -379,6 +386,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-11-30",
- "updated": "2026-11-30T13:16:30Z"
+ "latest": "2026-12-01",
+ "updated": "2026-12-01T04:04:03Z"
 }

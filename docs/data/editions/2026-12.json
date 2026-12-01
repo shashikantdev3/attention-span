@@ -1,0 +1,70 @@
+{
+ "month": "2026-12",
+ "editions": {
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "generated_at": "2026-12-01T04:04:03Z",
+   "stories": [
+    {
+     "title": "OpenAI's Altman and Brockman propose evolving limits on how smart superintelligence can get, hours after Anthropic's delay",
+     "one_liner": "The post suggests capability thresholds measured with perplexity, but names no enforcement or role for government.",
+     "summary": "OpenAI published a post by Sam Altman, Greg Brockman and the company, titled \"People must remain in control of the future\", that calls for evolving limits on how smart superintelligence becomes relative to people. It says moving past each capability threshold should require showing that sufficient safeguards are in place, and it describes perplexity as OpenAI's closest approximation of a model's IQ for setting the first thresholds. The post says OpenAI paused training and evaluation of its most capable models in September at a real competitive cost, and that the company would rather never build superintelligence than build it in a way that takes control away from people. TechCrunch notes the post came a few hours after Dario Amodei's essay on delaying Anthropic's next model, but offers far fewer details. Unlike Amodei, the OpenAI leaders propose no mechanism to enforce the limits and do not mention a role for government, TechCrunch reports. It adds that the perplexity figures come from OpenAI's internal codebase, so outsiders cannot check them.",
+     "eli5": "OpenAI's leaders say there should be a ceiling on how much smarter than people AI is allowed to get, raised only when safety checks pass, but they did not say who would enforce it.",
+     "why_it_matters": "The two biggest AI labs now both say frontier progress should be paced, which raises pressure for shared rules on how that pacing is measured and enforced.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "ai-safety",
+      "agi",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "People must remain in control of the future",
+       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+       "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-11-30T21:17:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 1,
+     "id": "2026-12-01-openai-s-altman-and-brockman-propose-evolving-limits-on-how",
+     "date": "2026-12-01"
+    }
+   ],
+   "stats": {
+    "items": 1,
+    "stories": 1,
+    "published": 1,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  }
+ }
+}
