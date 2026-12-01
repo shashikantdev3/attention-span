@@ -3,8 +3,66 @@
  "editions": {
   "2026-12-01": {
    "date": "2026-12-01",
-   "generated_at": "2026-12-01T04:04:03Z",
+   "generated_at": "2026-12-01T13:22:26Z",
    "stories": [
+    {
+     "title": "Anthropic publishes its lattice cryptography results, and outside cryptographers say they pose no practical threat to post-quantum encryption",
+     "one_liner": "An internal Claude model found a quantum attack on the maths behind ML-KEM and ML-DSA that experts call far too costly to ever run on real keys.",
+     "summary": "Anthropic has published four mathematics papers on lattice cryptography, with a machine-checked Lean formalisation, in a GitHub repository whose README says the results were found by an internal research Claude model and that the formal proofs were written by AI models. The headline result is a quantum algorithm for certain structured lattice problems that sit underneath ML-KEM and ML-DSA, the post-quantum standards now replacing older encryption. The newly formed Cryptography Incident Review Group, a panel of 21 experts that was shown the work on 16 November, says the attack needs vastly more computation than the best known attacks against those standards and calls its scale galactic. Anthropic says the results have no practical consequences for today's security systems but lower its long-term confidence in structured lattices, MIT Technology Review reports. Cloudflare writes that a straightforward implementation would need at least billions of logical qubits and that the research does not affect deployed systems. Both Anthropic and the review group say the move to post-quantum cryptography should continue. This is the result that had been rumoured for days and that cryptographer Nadim Kobeissi said he had seen.",
+     "eli5": "An AI found a new trick for attacking the maths that protects tomorrow's internet, but the trick would need a computer far bigger than anything that could be built, so the locks are still safe.",
+     "why_it_matters": "It is a high-profile case of an AI model producing new, formally checked mathematics in a field where a real break would be serious, and it shows how labs and cryptographers may handle such findings in future.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "The first published AI-discovered cryptanalysis result on the post-quantum standards, after days of rumours of an encryption break.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "anthropics/formal-math: lattices",
+       "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+       "name": "Anthropic (GitHub)",
+       "kind": "original"
+      },
+      {
+       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+       "url": "https://cirg.org/statements/1/",
+       "name": "Cryptography Incident Review Group",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually",
+       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+       "name": "MIT Technology Review",
+       "kind": "press"
+      },
+      {
+       "title": "Post-quantum cryptography is still safe",
+       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+       "name": "Cloudflare",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-01T01:04:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 1,
+     "id": "2026-12-01-anthropic-publishes-its-lattice-cryptography-results-and-out",
+     "date": "2026-12-01"
+    },
     {
      "title": "OpenAI's Altman and Brockman propose evolving limits on how smart superintelligence can get, hours after Anthropic's delay",
      "one_liner": "The post suggests capability thresholds measured with perplexity, but names no enforcement or role for government.",
@@ -50,15 +108,267 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-01-openai-s-altman-and-brockman-propose-evolving-limits-on-how",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Canada says hackers apparently using AI-enabled tools got into government networks, and some public websites may go offline",
+     "one_liner": "Ottawa has not said who is behind the weeks of unauthorised activity or whether any data was taken.",
+     "summary": "The Government of Canada says it has found unauthorised activity on its networks over the past several weeks that appears to come from malicious actors using AI-enabled tools. In a statement from the Office of the Chief Information Officer, it says some public-facing web pages and services may be taken offline for a while as security patches are applied. The investigation is continuing, and people or organisations whose information was affected will be told as soon as possible, the statement says. It adds that other organisations in Canada and around the world have seen similar incidents. The Canadian Centre for Cyber Security says more attackers are using automated, AI-enabled tools that chain and repeat attack steps across many targets, leaving defenders less time to respond. Reuters notes the disclosure follows weeks of reported AI-driven breaches around the world.",
+     "eli5": "Canada's government says hackers using AI helpers sneaked into its computer systems, so it may switch off some websites while it fixes the holes.",
+     "why_it_matters": "A national government publicly linking an intrusion to AI-enabled tools shows the surge in AI-assisted attacks reaching core state systems.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity",
+       "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+       "name": "Government of Canada",
+       "kind": "original"
+      },
+      {
+       "title": "Canada detects unauthorized AI cyber intrusion across government networks",
+       "url": "https://www.cp24.com/news/canada/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/",
+       "name": "Reuters via CP24",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T02:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 3,
+     "id": "2026-12-01-canada-says-hackers-apparently-using-ai-enabled-tools-got-in",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Nvidia and four partners plan more than 200,000 AI chips for data centres in Israel by 2030",
+     "one_liner": "Crusoe, Highrise AI, Nebius and SDS AI will deploy Blackwell and Rubin GPUs in phases; no financial terms were given.",
+     "summary": "Nvidia said on Monday that more than 200,000 of its AI chips will go into data centres in Israel over the next four years, the Times of Israel reports. Four companies, Crusoe, Highrise AI, Nebius and SDS AI, bought the chips along with networking gear and software and plan to bring them online in phases through 2030. SDS AI plans to add 30,240 Rubin processors in 2027 and expects to have 100,000 GPUs installed by 2029. Crusoe and Nebius each say they will deploy tens of thousands of chips, and Nebius says it has more than 200 megawatts of contracted capacity in the country. No financial details were disclosed. The plan lines up with Israel's national target of about 300,000 GPUs, the paper says.",
+     "eli5": "Nvidia and some cloud companies are going to fill Israeli data centres with a huge number of AI chips over the next few years.",
+     "why_it_matters": "It is one of the larger national AI compute buildouts announced outside the US, coming as Nvidia faces scrutiny in Washington over where its chips end up.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+       "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+       "name": "The Times of Israel",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-30T19:03:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 4,
+     "id": "2026-12-01-nvidia-and-four-partners-plan-more-than-200-000-ai-chips-for",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS shows Project C2, which pairs language models with the Lean prover to hunt hard bugs, and Kiro Crews for teams of coding agents",
+     "one_liner": "AWS says C2 found flaws across 22 popular open-source projects; it is in early access.",
+     "summary": "At an evening developer keynote at re:Invent, AWS unveiled Project Code Confidence, or Project C2, which combines large language models with mathematical verification tools such as the Lean theorem prover to find bugs that other AI tools miss, SiliconANGLE reports. AWS says it tested C2 on 22 popular open-source projects and found flaws including nine in a widely used Rust profiling library and a bug in a payments key-value store that could charge customers twice. C2 writes tests for suspected bugs, rates their severity and suggests fixes; it is in early access, and AWS plans to run it on services such as Aurora, DynamoDB and Elastic Block Store. AWS also introduced Kiro Crews, a shared workspace where coding agents work in crews and turn corrections into reusable skills, for jobs like reviewing every pull request. A revamped Amplify app platform, which AWS says supports Claude Code, Cursor and Kiro, was also announced.",
+     "eli5": "Amazon built a tool that uses AI plus strict maths checking to find sneaky bugs in software, and a shared room where teams of AI coding helpers can work together.",
+     "why_it_matters": "Pairing AI with formal proof tools is a growing answer to the worry that AI-written code hides subtle bugs.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+       "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T03:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 5,
+     "id": "2026-12-01-aws-shows-project-c2-which-pairs-language-models-with-the-le",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Valve cancels February's Steam Next Fest as a flood of new games swamps its review queue",
+     "one_liner": "Valve does not name AI, but outlets tie the surge to AI-made games after October's demo-heavy festival.",
+     "summary": "Valve has cancelled the Steam Next Fest planned for February 2027, saying a recent substantial increase in games, demos and other content, together with a wave of new Steam Direct developer sign-ups, has caused significant delays in its review process. Valve says it will not reschedule the event and aims to have fixes ready for the June 2027 Next Fest. It says it is hiring more staff, exploring new tools and planning changes to how games are shown to players. Valve's announcement does not mention generative AI, PC Gamer and Kotaku note. Kotaku says AI was the obvious subtext and cites GameDiscoverCo data showing a 2.7x rise in games added to Steam in November compared with a year earlier.",
+     "eli5": "So many new games, many reportedly made quickly with AI, are pouring onto Steam that Valve has cancelled one of its big demo festivals to sort things out.",
+     "why_it_matters": "It is a concrete case of cheap AI-assisted creation overwhelming a major platform's human review.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "An update on February 2027 Next Fest",
+       "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392",
+       "name": "Valve (Steamworks)",
+       "kind": "original"
+      },
+      {
+       "title": "Valve Is So Overwhelmed Right Now It's Canceling The February 2027 Steam Next Fest",
+       "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+       "name": "Kotaku",
+       "kind": "press"
+      },
+      {
+       "title": "Valve cancels Steam Next Fest planned for February because of a substantial increase in games on the platform",
+       "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+       "name": "PC Gamer",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-11-30T21:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 6,
+     "id": "2026-12-01-valve-cancels-february-s-steam-next-fest-as-a-flood-of-new-g",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Kernel, which runs cloud browsers for AI agents, raises $60 million at a $600 million valuation",
+     "one_liner": "Lightspeed led the Series B, about a year after Kernel's $22 million early rounds.",
+     "summary": "Kernel, a San Francisco startup that runs cloud-based web browsers for AI agents, has raised $60 million in a Series B round led by Lightspeed Venture Partners, the company told Semafor. The round values Kernel at $600 million. It comes about a year after the company raised $22 million across its seed and Series A rounds. Kernel has partnerships with Visa and Stripe for payments made by agents, Semafor reports. A Lightspeed partner said the market is still in its early innings, and Semafor notes that agent purchases remain a tiny share of online shopping and that some big retailers have limited them.",
+     "eli5": "A company that gives AI helpers their own web browsers to shop and click around online just got a lot of money from investors.",
+     "why_it_matters": "Investors are betting on the plumbing that lets AI agents use the ordinary web.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "computer-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI browser startup Kernel raises $60M",
+       "url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m",
+       "name": "Semafor",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 7,
+     "id": "2026-12-01-kernel-which-runs-cloud-browsers-for-ai-agents-raises-60-mil",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AI rollup startup Aries Global gets $500 million in non-dilutive financing from General Catalyst to buy software firms",
+     "one_liner": "The UK company buys established B2B software businesses and plans to hold them, adding AI to grow revenue.",
+     "summary": "Aries Global, a UK startup that buys established software companies and uses AI to improve their products and profits, has raised $500 million in non-dilutive financing from General Catalyst's Customer Value Fund, TechCrunch reports. Instead of paying for sales and marketing as the fund usually does, the money pays for acquisitions in return for a share of the acquired businesses' income. Co-founder Michael Mitterlehner says Aries has bought more than 10 companies serving the public sector, finance and healthcare, mostly with $15 million to $20 million in annual recurring revenue, and is in talks over one with $250 million. He says Aries embeds forward-deployed engineers to add AI and aims to grow revenue rather than cut costs. Unlike many rollups, it plans to keep the businesses indefinitely.",
+     "eli5": "A company is using a big pot of investor money to buy older software firms and make them better with AI.",
+     "why_it_matters": "AI rollups are becoming a major way investors try to turn AI into profits at existing businesses.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T08:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 8,
+     "id": "2026-12-01-ai-rollup-startup-aries-global-gets-500-million-in-non-dilut",
      "date": "2026-12-01"
     }
    ],
    "stats": {
-    "items": 1,
-    "stories": 1,
-    "published": 1,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T04:05:27Z",
+ "updated_at": "2026-12-01T13:23:05Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,27 @@
  ],
  "posts": [
   {
+   "id": "x-2127538548119339339",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "posted_at": "2026-11-30T23:01:32Z",
+   "date_only": false,
+   "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making…</p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2127538548119339339?ref_src=twsrc%5Etfw\">November 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "Anthropic statement on its lattice cryptography papers (linked by MIT Technology Review and The Decoder)",
+   "meaning": "Anthropic says it has released a set of theoretical papers on lattice cryptography, the kind of encryption built on maths problems thought to resist even quantum computers, as part of its work on evaluating its models.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-01-anthropic-publishes-its-lattice-cryptography-results-and-out",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-01"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3krclwyj22b",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1994,8 +2015,8 @@
     "title": "The Organizational AI Gap",
     "text": "Single-player AIs in a multiplayer world"
    },
-   "likes": 55,
-   "reposts": 9,
+   "likes": 87,
+   "reposts": 12,
    "via": "feed",
    "meaning": "Mollick argues the biggest gap in AI today is that it works mostly as a single-player tool, while organisations run on groups of people working together. His new essay weighs several ways to make AI work for teams.",
    "concepts": [
@@ -2016,8 +2037,8 @@
    "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts, but it is fun now.",
    "links": [],
    "context": null,
-   "likes": 124,
-   "reposts": 9,
+   "likes": 140,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Mollick says AI cannot yet do interesting work on its own in many fields, but can do deeply interesting work when guided by a person with good taste and deep knowledge. He is unsure how long that phase will last.",
    "concepts": [
@@ -2037,7 +2058,7 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 120,
+   "likes": 130,
    "reposts": 10,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
@@ -2069,7 +2090,7 @@
     "title": "Andrew Curran (@AndrewCurran_) on X",
     "text": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier ..."
    },
-   "likes": 221,
+   "likes": 223,
    "reposts": 47,
    "via": "feed",
    "meaning": "Mollick says an expected AI breakthrough in cryptanalysis looks close to being announced, pointing to a linked thread that says Anthropic presented results at an invitation-only MIT lattice workshop on November 17th.",
@@ -2090,7 +2111,7 @@
    "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
    "links": [],
    "context": null,
-   "likes": 75,
+   "likes": 76,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick says he used Astra 6.2 to check whether anti-distillation efforts are slowing Chinese open models. He finds they may be having an effect, but argues US closed models improved faster this fall, widening the gap.",
@@ -2175,7 +2196,7 @@
    "text": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
    "links": [],
    "context": null,
-   "likes": 319,
+   "likes": 320,
    "reposts": 7,
    "via": "feed",
    "meaning": "Lambert says Neon is now good enough that he no longer feels locked into Claude for creative workflows that GPT models handled poorly.",

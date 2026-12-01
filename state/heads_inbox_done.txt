@@ -605,3 +605,4 @@
 2026-11-26  https://x.com/thsottiaux/status/2125284868414394550 | Sottiaux on merging Chat and Work usage (via TechCrunch)
 2026-11-29  https://x.com/elonmusk/status/2126572259896623544 | Musk on SpaceX GPU rental prices
 2026-11-29  https://x.com/elonmusk/status/2126569877221621795 | Musk says Google wants to rent more SpaceX compute
+2026-12-01  https://x.com/AnthropicAI/status/2127538548119339339 | Anthropic statement on its lattice cryptography papers (linked by MIT Technology Review and The Decoder)
