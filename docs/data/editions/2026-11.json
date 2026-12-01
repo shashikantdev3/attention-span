@@ -19308,8 +19308,63 @@
   },
   "2026-11-30": {
    "date": "2026-11-30",
-   "generated_at": "2026-11-30T13:16:30Z",
+   "generated_at": "2026-12-01T04:04:02Z",
    "stories": [
+    {
+     "title": "Anthropic delays pre-training of its next model by at least six weeks and asks Congress for a speed limit on self-improving AI",
+     "one_liner": "Dario Amodei says the hold runs from November to January, is not tied to any incident, and could be extended.",
+     "summary": "In an essay titled \"We Must Pace the Frontier, Part 2\", Anthropic chief executive Dario Amodei says the company has pushed back pre-training of its next model by at least six weeks, from November to January, to improve the security of model weights and the quality of alignment work. He writes that no safety or security incident caused the delay and that it will be extended if Anthropic is not satisfied with its progress by January. Anthropic is moving more than 100 additional technical staff onto alignment, security, monitoring and safeguards, and the essay says over 18,000 internal security issues have been found and fixed. The company will also wait 14 days after training a new frontier model before using it for capability research, and it says it has paused the general release of new frontier models until its misuse classifiers improve. Amodei proposes that legislation set a waiting period of perhaps 60 to 90 days before a more capable model is used to build the next one, alongside risk assessments, audits and capability thresholds. TechCrunch quotes critics who say both waiting periods are too short and that Anthropic's lobbying does not match its essays.",
+     "eli5": "Anthropic says it will wait at least six more weeks before starting to train its next big AI, so it can lock things down better, and it wants a law that makes every lab slow down in a similar way.",
+     "why_it_matters": "A leading lab is voluntarily slowing its own frontier work and putting concrete numbers on what a legal speed limit for AI that improves AI could look like.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [
+      "dario-amodei"
+     ],
+     "concepts": [
+      "ai-safety",
+      "pretraining",
+      "ai-regulation"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A frontier lab delaying its next model on safety grounds and proposing a legal waiting period is a major moment for AI policy.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "We Must Pace the Frontier, Part 2",
+       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+       "name": "Dario Amodei",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic announces six-week delay for latest frontier model to address security",
+       "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+       "name": "CyberScoop",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-11-30T15:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 1,
+     "id": "2026-11-30-anthropic-delays-pre-training-of-its-next-model-by-at-least",
+     "date": "2026-11-30"
+    },
     {
      "title": "Overwhelmed cyber response firms turn away hack victims as AI-assisted attacks surge, Reuters finds",
      "one_liner": "Most of 16 security, tech and insurance firms surveyed by Reuters reported more breaches in October, many up 30% to 100%, and some had to refuse new clients.",
@@ -19352,8 +19407,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-11-30-overwhelmed-cyber-response-firms-turn-away-hack-victims-as-a",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Nvidia expands its export-control programme and makes overseas neoclouds track chips, as Huang heads to Congress",
+     "one_liner": "Non-US cloud providers must use Nvidia's Fleet Intelligence tool, and the company is adding compliance and security chiefs.",
+     "summary": "Nvidia on Monday widened its national security and export-control programmes to curb the smuggling and diversion of its AI chips, CNBC reports. Cloud providers outside the US will have to use Nvidia's Fleet Intelligence software to track and verify chip identity, a tool Nvidia says already runs on at least 100,000 data centre GPUs. The company is also adding a chief compliance officer, a chief security officer and a vice president for global intelligence and national security. Two people told CNBC that Nvidia wants more visibility into neocloud customers and assurances that its chips will not sit in restricted data centres or be used remotely by restricted firms. The move comes a day before Jensen Huang's closed-door briefing with three House committees, ahead of a public Senate Banking Committee appearance on Thursday. Nvidia did not respond to CNBC's request for comment.",
+     "eli5": "Nvidia is making cloud companies abroad run its tracking software so it can check where its AI chips end up, right before its boss answers questions from Congress.",
+     "why_it_matters": "It is Nvidia's biggest step yet to show it can police where its chips go, at a moment when lawmakers are asking how advanced chips reached China.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+       "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-11-30T15:57:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-01",
+     "rank": 3,
+     "id": "2026-11-30-nvidia-expands-its-export-control-programme-and-makes-overse",
      "date": "2026-11-30"
     },
     {
@@ -19399,7 +19494,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-11-30-uk-prime-minister-burnham-to-warn-mps-that-fast-moving-front",
      "date": "2026-11-30"
     },
@@ -19451,7 +19546,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-11-30-trump-says-nvidia-has-two-new-chips-coming-that-will-make-bl",
      "date": "2026-11-30"
     },
@@ -19491,7 +19586,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-11-30-openai-asks-delhi-high-court-to-rule-that-indian-copyright-l",
      "date": "2026-11-30"
     },
@@ -19531,7 +19626,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-11-30-aws-adds-ai-native-docs-sheets-and-slides-to-quick-taking-ai",
      "date": "2026-11-30"
     },
@@ -19577,15 +19672,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-11-30",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-11-30-cryptographer-nadim-kobeissi-says-he-has-seen-anthropic-s-co",
      "date": "2026-11-30"
     }
    ],
    "stats": {
-    "items": 6,
-    "stories": 6,
-    "published": 6,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
