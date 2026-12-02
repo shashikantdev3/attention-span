@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:18:45Z",
+ "updated_at": "2026-12-02T13:22:38Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,32 @@
  ],
  "posts": [
   {
+   "id": "bsky-marcorus.bsky.social-3n3omlvolga2u",
+   "person": "marco-russo",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/marcorus.bsky.social/post/3n3omlvolga2u",
+   "posted_at": "2026-12-02T11:06:49Z",
+   "text": "Blank dates in a semantic model force the creation of a blank row in the Date table. With new calendar time intelligence, you can better control this dummy date. Learn how to use it in this article + video: \nhttps://www.sqlbi.com/articles/handling-blank-dates-in-dax/?aff=bsky\n\n#dax #powerbi",
+   "links": [
+    {
+     "text": "https://www.sqlbi.com/articles/handling-blank-dates-in-dax/?aff=bsky",
+     "url": "https://www.sqlbi.com/articles/handling-blank-dates-in-dax/?aff=bsky"
+    }
+   ],
+   "context": null,
+   "likes": 0,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Russo explains that blank dates in a semantic model force a blank row into the Date table, and shares an SQLBI article and video on using the new calendar time intelligence in DAX to control that placeholder date.",
+   "concepts": [
+    "semantic-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-02"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3n55l5uds25",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2010,8 @@
    "text": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind.",
    "links": [],
    "context": null,
-   "likes": 51,
-   "reposts": 6,
+   "likes": 65,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that, just as research from before modern statistical methods now looks flawed, work done before 2026 will soon look dated once it is re-examined with AI, and he asks people to judge it kindly.",
    "concepts": [],
@@ -2034,7 +2060,7 @@
     "title": "The Organizational AI Gap",
     "text": "Single-player AIs in a multiplayer world"
    },
-   "likes": 95,
+   "likes": 97,
    "reposts": 14,
    "via": "feed",
    "meaning": "Mollick argues the biggest gap in AI today is that it works mostly as a single-player tool, while organisations run on groups of people working together. His new essay weighs several ways to make AI work for teams.",
@@ -2077,7 +2103,7 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 135,
+   "likes": 137,
    "reposts": 10,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
@@ -2162,7 +2188,7 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 150,
+   "likes": 151,
    "reposts": 17,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",

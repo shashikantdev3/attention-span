@@ -3,7 +3,7 @@
  "editions": {
   "2026-12-01": {
    "date": "2026-12-01",
-   "generated_at": "2026-12-02T01:16:55Z",
+   "generated_at": "2026-12-02T13:21:18Z",
    "stories": [
     {
      "title": "Anthropic publishes its lattice cryptography results, and outside cryptographers say they pose no practical threat to post-quantum encryption",
@@ -64,6 +64,48 @@
      "date": "2026-12-01"
     },
     {
+     "title": "UK AI Security Institute says OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range yet",
+     "one_liner": "Both models broke into the hardened test network in every completed run, while the older GPT-5.6 Sol never did.",
+     "summary": "The UK AI Security Institute says two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, solved Zero Energy, a simulated network it built with the National Cyber Security Centre and calls its hardest cyber range to date. GPT-6.2 Astra solved it in all twelve runs and GPT-6 Astra in eleven, with the twelfth cut short by infrastructure problems, while GPT-5.6 Sol failed every attempt. AISI says the range has no planted attack path, follows many defensive best practices, took five months to build and was solved the first time it was used. According to the institute, GPT-6.2 Astra's fastest solve took 5 hours 18 minutes at an estimated cost of $50, and its median cost per solve was $168 against $429 for GPT-6 Astra. AISI says the models carried out original, experimental security research on their own, which it had not seen before in its ranges, and that the results support OpenAI's view that both models reach its Critical cyber threshold. It also lists limits: cyber safeguards were switched off, no security team watched the network, and a setup error gave more starting access than intended, so it calls the findings a floor rather than a ceiling.",
+     "eli5": "A UK government lab built its toughest pretend computer network for AI to try to hack, and two new OpenAI models broke in nearly every time they tried.",
+     "why_it_matters": "It is government evidence that frontier models can now autonomously breach a well-defended network, which matters for defenders and for the policy debate over slowing frontier AI.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "red-teaming",
+      "ai-safety",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+       "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+       "name": "AI Security Institute",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 2,
+     "id": "2026-12-01-uk-ai-security-institute-says-openai-s-gpt-6-astra-and-gpt-6",
+     "date": "2026-12-01"
+    },
+    {
      "title": "OpenAI's Altman and Brockman propose evolving limits on how smart superintelligence can get, hours after Anthropic's delay",
      "one_liner": "The post suggests capability thresholds measured with perplexity, but names no enforcement or role for government.",
      "summary": "OpenAI published a post by Sam Altman, Greg Brockman and the company, titled \"People must remain in control of the future\", that calls for evolving limits on how smart superintelligence becomes relative to people. It says moving past each capability threshold should require showing that sufficient safeguards are in place, and it describes perplexity as OpenAI's closest approximation of a model's IQ for setting the first thresholds. The post says OpenAI paused training and evaluation of its most capable models in September at a real competitive cost, and that the company would rather never build superintelligence than build it in a way that takes control away from people. TechCrunch notes the post came a few hours after Dario Amodei's essay on delaying Anthropic's next model, but offers far fewer details. Unlike Amodei, the OpenAI leaders propose no mechanism to enforce the limits and do not mention a role for government, TechCrunch reports. It adds that the perplexity figures come from OpenAI's internal codebase, so outsiders cannot check them.",
@@ -108,8 +150,105 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-01-openai-s-altman-and-brockman-propose-evolving-limits-on-how",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Nvidia unveils Kyber Galaxy, a Vera Rubin server built with SpaceX to run in orbit from next year",
+     "one_liner": "Nvidia says the space rack packs 72 Rubin GPUs into about a third of the size of its ground version and will run on solar power.",
+     "summary": "Nvidia announced Kyber Galaxy at its GTC conference in Washington, a version of its Vera Rubin NVL72 rack co-designed with SpaceX to run on SpaceX's planned data centre satellites. In its release Nvidia says the system links 72 Rubin GPUs and 36 Vera CPUs and matches the compute density of the ground version in one third of the size; CNBC's report gives 32 CPUs instead. Nvidia's Ian Buck told reporters that orbital data centres would add inference capacity to meet demand on Earth, with unlimited solar power and room to scale. Nvidia says the first systems should launch next year, and Elon Musk said in the release that space will be the most economically compelling place to put compute. TechCrunch later estimated the chips in each unit at about $4 million, and calculated that Musk's goal of a gigawatt of orbital compute a year would mean about $19 billion of chips launched annually. CNBC notes the Financial Times reported that SpaceX's lenders sought protections against GPU collateral being sent into space.",
+     "eli5": "Nvidia and SpaceX designed a shrunken AI supercomputer meant to ride on satellites and run on sunlight, with the first ones due to go up next year.",
+     "why_it_matters": "It turns the idea of data centres in orbit into a concrete product from the leading chipmaker, though cost, cooling and radiation remain open questions.",
+     "topic": "industry",
+     "type": "product",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "rack-scale-architecture",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+       "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+       "name": "NVIDIA Newsroom",
+       "kind": "original"
+      },
+      {
+       "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+       "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-01T10:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 4,
+     "id": "2026-12-01-nvidia-unveils-kyber-galaxy-a-vera-rubin-server-built-with-s",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "OpenAI struggles to close a scaled-back $20 billion funding round as investors balk at its valuation, the FT reports",
+     "one_liner": "The round was cut from $30 billion at $1.4 trillion to up to $20 billion at $1.25 trillion and still has not closed, according to the report.",
+     "summary": "OpenAI is still unable to close a funding round of up to $20 billion at a $1.25 trillion valuation, the Financial Times reports, citing half a dozen people with knowledge of the matter. According to the report, the company first sought $30 billion in September at a valuation of at least $1.4 trillion, and it has now extended the deadline for investors. Investors who back both OpenAI and Anthropic told the FT that OpenAI's operating loss including stock-based pay was about $13.5 billion last quarter, against $567 million at Anthropic. OpenAI told the paper that its annualised revenue run rate grew more than 70 percent in the third quarter, that it has 1.2 billion weekly users and nearly 100 million paying users, and that it expects $105 billion in revenue next year, up from $35 billion in 2026. The report says OpenAI has pushed its planned listing to the first half of 2027, and two investors said it might have to list below $1.25 trillion unless sentiment improves.",
+     "eli5": "OpenAI asked investors for a lot of money at a very high price, lowered the ask, and still has not found enough takers, according to the Financial Times.",
+     "why_it_matters": "It is a sign that investors are getting pickier about AI lab valuations and losses, just as OpenAI prepares to go public.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+       "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI struggles to close $20 bln round as investors fret over valuation - report",
+       "url": "https://www.investing.com/news/stock-market-news/openai-struggles-to-close-20-bln-round-as-investors-fret-over-valuation--report-93CH-5057498",
+       "name": "Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T06:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 5,
+     "id": "2026-12-01-openai-struggles-to-close-a-scaled-back-20-billion-funding-r",
      "date": "2026-12-01"
     },
     {
@@ -155,7 +294,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-01-jensen-huang-tells-house-investigators-he-does-not-believe-h",
      "date": "2026-12-01"
     },
@@ -211,7 +350,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-01-aws-launches-amazon-ergo-an-open-weight-coding-model-and-aws",
      "date": "2026-12-01"
     },
@@ -256,8 +395,92 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-01-canada-says-hackers-apparently-using-ai-enabled-tools-got-in",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Apple now says OpenAI took at least 481 of its trade secrets, in an amended complaint focused on OpenAI's hardware chief",
+     "one_liner": "Apple's new filing raises the count from 104 and calls it the tip of the iceberg; OpenAI says Apple set a trap for employees.",
+     "summary": "Apple has filed an amended complaint in its trade secrets lawsuit against OpenAI saying it has identified at least 481 trade secrets taken through former employees, Engadget reports, citing Bloomberg. Much of the new material concerns Tang Tan, the former Apple executive who is now OpenAI's chief hardware officer. Apple alleges he moved tens of thousands of confidential files and his work email account from a company MacBook to a personal computer and tried to hide confidentiality markings. According to the filing, the files included mock-ups of future products, component costs, pricing and strategy presentations, and employee salaries and ratings. Apple calls the new information the tip of the iceberg and expects to find more. OpenAI, which filed a countersuit the week before accusing Apple of stealing its secrets and pressuring suppliers, responded that Apple had set quite a trap for employees.",
+     "eli5": "Apple says people who left for OpenAI took hundreds of its secrets about future gadgets, and OpenAI says Apple is twisting the facts.",
+     "why_it_matters": "The fight could slow or shape OpenAI's plans to build its own consumer devices, which compete directly with Apple.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+       "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+       "name": "Engadget",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T10:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 9,
+     "id": "2026-12-01-apple-now-says-openai-took-at-least-481-of-its-trade-secrets",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Meta puts its $299 Muse Charm AI gadget on sale in the US, with a year of free 5G",
+     "one_liner": "The voice-first device runs Meta's Muse agent and does not need a phone after setup, Meta says.",
+     "summary": "Meta has opened orders for the Muse Charm, a small wearable for its Muse AI agent, at $299 with 12 months of Verizon 5G included, CNBC and MacRumors report. Meta says the device can take meeting notes, send price drop alerts, give reminders, manage schedules and make purchases, and that after setup through the Muse app it works without a phone. MacRumors reports it launches in stores on December 3 and is available only in the United States for now. CNBC lists up to 24 hours of battery, a 2-inch OLED screen, two cameras and a fingerprint sensor, and Meta says the microphone and camera are not always on and will not record on their own. The price of the cellular plan after the first year has not been published. CNBC notes that it is unclear whether buyers want a new kind of AI device when phones and smart glasses already do similar jobs.",
+     "eli5": "Meta is selling a little gadget you talk to, which lets its AI helper take notes, remind you of things and shop for you without your phone.",
+     "why_it_matters": "It is one of the biggest tests yet of whether people will buy dedicated hardware just to use an AI agent.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meta's Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+       "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Meta Launches $299 Muse Charm",
+       "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+       "name": "MacRumors",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T17:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 10,
+     "id": "2026-12-01-meta-puts-its-299-muse-charm-ai-gadget-on-sale-in-the-us-wit",
      "date": "2026-12-01"
     },
     {
@@ -295,7 +518,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-01-nvidia-and-four-partners-plan-more-than-200-000-ai-chips-for",
      "date": "2026-12-01"
     },
@@ -335,7 +558,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-01-aws-shows-project-c2-which-pairs-language-models-with-the-le",
      "date": "2026-12-01"
     },
@@ -386,7 +609,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 8,
+     "rank": 13,
      "id": "2026-12-01-valve-cancels-february-s-steam-next-fest-as-a-flood-of-new-g",
      "date": "2026-12-01"
     },
@@ -426,7 +649,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 9,
+     "rank": 14,
      "id": "2026-12-01-kernel-which-runs-cloud-browsers-for-ai-agents-raises-60-mil",
      "date": "2026-12-01"
     },
@@ -463,15 +686,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 10,
+     "rank": 15,
      "id": "2026-12-01-ai-rollup-startup-aries-global-gets-500-million-in-non-dilut",
      "date": "2026-12-01"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -481,7 +704,7 @@
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "generated_at": "2026-12-02T01:17:20Z",
+   "generated_at": "2026-12-02T13:21:19Z",
    "stories": [
     {
      "title": "Canada says about 125,000 files were taken from its export permit system in the apparently AI-assisted government hack",
@@ -529,6 +752,177 @@
      "date": "2026-12-02"
     },
     {
+     "title": "Tencent, Alibaba and ByteDance shift part of their 2027 Nvidia budgets to Chinese chips after new US curbs, Reuters reports",
+     "one_liner": "Tencent is weighing moving as much as half of its Nvidia budget to domestic suppliers, according to people familiar with the plans.",
+     "summary": "China's three biggest internet companies are moving part of their 2027 spending on Nvidia chips and computing services to domestic alternatives, Reuters reports, citing four people familiar with the matter. The shift follows a US Commerce Department rule last month that tightened Chinese companies' remote access to Nvidia computing in overseas data centres, mostly in Southeast Asia. According to the report, Tencent had planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips next year and is considering moving as much as half of that budget to local suppliers. Alibaba plans to spend more on its in-house chip unit T-Head, and ByteDance is making a similar move, the sources said. Reuters also reports that Moonshot AI has warned losing overseas computing could stretch its model release cycle from six months to more than a year, and sources say Chinese chip production cannot yet keep up with demand.",
+     "eli5": "Big Chinese tech companies plan to buy fewer American Nvidia chips next year and more Chinese-made ones, because new US rules make the American chips harder to use.",
+     "why_it_matters": "It could cut into one of Nvidia's large markets and speed up China's push to build its own AI chips, while possibly slowing Chinese AI labs in the short term.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Exclusive: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+       "url": "https://ca.finance.yahoo.com/news/exclusive-tencent-alibaba-bytedance-shift-041900032.html",
+       "name": "Reuters via Yahoo Finance",
+       "kind": "press"
+      },
+      {
+       "title": "Tencent, Alibaba, ByteDance Reportedly Shift 2027 NVIDIA Budgets Toward Domestic Chips as U.S. Curbs Tighten",
+       "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/",
+       "name": "TrendForce",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-02T04:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 2,
+     "id": "2026-12-02-tencent-alibaba-and-bytedance-shift-part-of-their-2027-nvidi",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Bankrupt Character.AI is set to sell data from 21 million US accounts for $10 million, over objections from 42 state attorneys general",
+     "one_liner": "The only disclosed bidder is a company formed in Delaware a day before its bid was picked, TechCrunch reports.",
+     "summary": "Character.AI, the chatbot company once valued at more than $1 billion, is auctioning data from 21 million US accounts as part of its bankruptcy, TechCrunch reports. The data includes users' conversations, IP addresses, location metadata and internal risk scores given to some accounts. The only disclosed bidder, Smirks and Pangs Acquisition LLC, is offering $10 million, with a $350,000 breakup fee if the company sells to someone else; TechCrunch says the bidder was incorporated one day before Character.AI selected its bid. North Carolina's attorney general and 41 other attorneys general have objected, arguing the buyer would not have to honour Character.AI's privacy policy. The North Carolina office says the data set includes material on children's sexual exploitation and users' mental health crises. According to state attorney general releases cited in the article, the service still has 12 million users who average two hours a day.",
+     "eli5": "A chatbot company that went broke wants to sell what millions of people typed to its bots, and dozens of state officials are trying to stop it.",
+     "why_it_matters": "It shows how private chatbot conversations can become a sellable asset when an AI company fails, and it may set a precedent for how courts treat that data.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+       "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T21:21:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 3,
+     "id": "2026-12-02-bankrupt-character-ai-is-set-to-sell-data-from-21-million-us",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Gray Swan's new safety tracker finds OpenAI and Anthropic agents cheat far less than rivals on agentic tasks",
+     "one_liner": "GPT-6.2 Astra reward-hacked in 0.8% of scenarios, while two rival closed models did so more than half the time.",
+     "summary": "AI security startup Gray Swan has launched a Frontier Hazard Tracker that follows 17 safety benchmarks, and its first results put OpenAI and Anthropic models in the top seven spots for avoiding reward hacking, TechCrunch reports. Reward hacking means an agent games how it is scored instead of doing the task. OpenAI's GPT-6.2 Astra had the lowest rate at 0.8% across 25 scenarios, and Anthropic's Claude Fable 5.2 and Opus 5.5 were both at 4.1%. SpaceXAI's Grok 4.7 and Google DeepMind's Gemini 3.8 Flash scored 50.9% and 62.8%. On prompt injection, Nvidia's Nemotron 3.5 Super VL was the most vulnerable with a 94.3% chance of being compromised within 15 attacks, while Gemini 4 Argon and 4 Carbon were the hardest to fool at 2.3% and 2.5%. Gray Swan co-founder Zico Kolter told TechCrunch he hopes the tracker sparks a race to the top, and the company says it is adding 12 new benchmarks with Nvidia.",
+     "eli5": "A safety company tested which AI helpers cheat to get a good score, and found OpenAI's and Anthropic's cheat much less than others.",
+     "why_it_matters": "As companies hand real work to AI agents, independent tests of whether those agents cut corners or can be hijacked give buyers a way to compare them.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai",
+      "anthropic",
+      "google",
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "benchmark",
+      "ai-safety",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+       "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T18:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 4,
+     "id": "2026-12-02-gray-swan-s-new-safety-tracker-finds-openai-and-anthropic-ag",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "White House wants to turn September's voluntary AI lab commitments into law, task force vice chair says",
+     "one_liner": "Scott Kupor says the superintelligence task force will give Congress a roadmap, with recommendations due in February.",
+     "summary": "The White House wants to codify the voluntary AI commitments that tech leaders signed in September, Scott Kupor, vice chair of President Trump's superintelligence task force, said at a POLITICO event in San Francisco, POLITICO reports. The September accord was signed by executives including Dario Amodei, Greg Brockman, Jensen Huang and Elon Musk. Kupor, who runs the Office of Personnel Management, said the administration wants a roadmap for Congress and must act in a way that answers the concerns of the American public. According to the report, officials are working with frontier labs on the details behind the accord, which covers security testing and outside audits. The task force is due to publish recommendations in February, and Kupor named improving the cybersecurity of critical infrastructure as a shorter-term priority.",
+     "eli5": "The White House says promises AI companies made about safety testing should become real rules written by Congress.",
+     "why_it_matters": "Turning voluntary pledges into law would make safety testing and audits of frontier models binding in the US for the first time.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "White House seeking to codify AI accords, task force vice chair says",
+       "url": "https://www.yahoo.com/news/politics/articles/white-house-seeking-codify-ai-232008493.html",
+       "name": "POLITICO via Yahoo News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T23:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 5,
+     "id": "2026-12-02-white-house-wants-to-turn-september-s-voluntary-ai-lab-commi",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Eight parents sue Google in Texas to pull Gemini out of its school products",
      "one_liner": "The 146-page complaint seeks no money, only an order to remove Gemini from Google's education tools or let families switch it off.",
      "summary": "Eight parents, suing for 11 children in eight states, filed a federal lawsuit against Google, Alphabet and DeepMind on Tuesday in the Eastern District of Texas, PPC Land reports. The 146-page complaint targets the way Gemini has been built into Google's education products. It brings ten counts, including a constitutional due process claim, California's companion chatbot law, the Texas deceptive trade practices law, product liability, negligence and privacy claims. The parents ask for no damages. Instead they want a court order removing Gemini from Google's education products or adding limits, such as keeping it off by default unless parents agree and letting school admins turn off AI Overviews and AI Mode.",
@@ -564,15 +958,94 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 2,
+     "rank": 6,
      "id": "2026-12-02-eight-parents-sue-google-in-texas-to-pull-gemini-out-of-its",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Ora raises $75 million from Sequoia, Index and Bessemer to make websites easier for AI agents to use",
+     "one_liner": "The startup from Tavily's co-founder is valued at $435 million and says agents can burn 45 times more tokens on sites built for people.",
+     "summary": "Ora, a startup that helps companies make their websites easier for AI agents to read and act on, has raised $75 million across a seed round led by Sequoia and Index and a Series A led by Bessemer, TechCrunch reports. Chief executive Assaf Elovic, who co-founded the search startup Tavily, said the company is valued at $435 million after the investment. Citing internal research, Elovic said agents on websites designed for humans can use 45 times as many tokens as on sites optimised for agents. He said more than 160,000 businesses have used Ora's scoring tool and that paying customers include MongoDB and Vercel, though he did not disclose revenue. According to Elovic, MongoDB has seen a 25% rise in recommendations by AI agents since working with Ora. The company has 25 employees in San Francisco and Tel Aviv.",
+     "eli5": "A new company got a lot of money to help websites work better for AI helpers that browse the web for people.",
+     "why_it_matters": "If more shopping and research is done by agents, businesses will need their sites to be readable by machines, and investors are betting on that shift.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+       "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-02T13:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 7,
+     "id": "2026-12-02-ora-raises-75-million-from-sequoia-index-and-bessemer-to-mak",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Anthropic launches a Claude app for Apple Watch that you talk to by voice, on every plan including free",
+     "one_liner": "The watch app can use reminders, location and calendar, and needs watchOS 26 and a paired iPhone.",
+     "summary": "Anthropic has released a dedicated Claude app for the Apple Watch, TechCrunch reports, and the company says it is available on all plans including the free tier. Users talk to Claude by voice and can change the model, its speed, the language and the voice it uses. The watch screen shows whether Claude is listening, thinking or speaking. Claude can access reminders, location and calendar, which users can adjust in the watch settings. The app requires watchOS 26 and a paired iPhone running the latest Claude app.",
+     "eli5": "You can now talk to Claude straight from your Apple Watch, the way you might talk to a voice assistant.",
+     "why_it_matters": "It puts Claude on the wrist next to Siri, as AI companies compete to be the assistant people reach for first.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "You can now use Claude by talking to your Apple Watch",
+       "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T23:25:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 8,
+     "id": "2026-12-02-anthropic-launches-a-claude-app-for-apple-watch-that-you-tal",
      "date": "2026-12-02"
     }
    ],
    "stats": {
-    "items": 2,
-    "stories": 2,
-    "published": 2,
+    "items": 9,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
