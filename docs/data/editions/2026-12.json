@@ -3,7 +3,7 @@
  "editions": {
   "2026-12-01": {
    "date": "2026-12-01",
-   "generated_at": "2026-12-01T13:22:26Z",
+   "generated_at": "2026-12-02T01:16:55Z",
    "stories": [
     {
      "title": "Anthropic publishes its lattice cryptography results, and outside cryptographers say they pose no practical threat to post-quantum encryption",
@@ -113,6 +113,109 @@
      "date": "2026-12-01"
     },
     {
+     "title": "Jensen Huang tells House investigators he does not believe he gave Nvidia secrets to the Megaspeed executive, in a closed-door interview that ran past eight hours",
+     "one_liner": "Huang's prepared statement admits personal mistakes but says Nvidia followed export and security laws; Democrats say he was not as forthcoming as they wanted.",
+     "summary": "Nvidia chief executive Jensen Huang sat for a transcribed, closed-door interview under oath with the House Foreign Affairs Committee and the House China Select Committee on Tuesday, NBC News and CBS News report. In a prepared opening statement, Huang said he does not believe he ever gave sensitive or confidential Nvidia information to the Megaspeed executive at the centre of the inquiry, and that he did not believe she was a Chinese intelligence asset. He admitted serious mistakes in his personal life and said Nvidia has complied with all export control and national security laws and has not sold restricted chips to customers it believed were diverting them to China. NBC reports the session stretched beyond eight hours. House Democratic leader Hakeem Jeffries said afterwards that Huang had not been as forthcoming as Democrats would have liked, while Foreign Affairs chair Brian Mast warned of repercussions if Huang was not truthful. Nvidia's general counsel is due before the same committees on Wednesday, and Huang faces a public Senate Banking Committee hearing on Thursday.",
+     "eli5": "The boss of the biggest AI chip company answered lawmakers' questions in private for more than eight hours about whether he shared secrets with someone US agencies suspect of spying, and he said he did not.",
+     "why_it_matters": "The answers Huang gives this week could shape how Congress polices Nvidia's chip sales and export controls on the hardware that powers AI.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jensen Huang says he doesn't believe he compromised national security",
+       "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+       "name": "NBC News",
+       "kind": "press"
+      },
+      {
+       "title": "Jensen Huang testifies to House, Schumer wins Senate leadership battle, Congress passes permitting bill: live updates",
+       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+       "name": "CBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T10:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 3,
+     "id": "2026-12-01-jensen-huang-tells-house-investigators-he-does-not-believe-h",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS launches Amazon Ergo, an open-weight coding model, and AWS Greenlight agent guardrails at re:Invent, with OpenAI's GPT-6 Cyber coming to Bedrock",
+     "one_liner": "Matt Garman's keynote also showed Trainium3SR for faster inference, new Bedrock spending limits and Trainium4 for 2027.",
+     "summary": "AWS chief executive Matt Garman used the main re:Invent keynote on Tuesday to pitch AWS as the foundation for AI agents. Amazon says its new Amazon Ergo is a fast, low-cost open-weight model for software engineering and agent work that runs at over 400 output tokens per second on Bedrock, served on Trainium3, and is available in Kiro. Amazon's Peter DeSantis said on stage that Ergo is not quite as powerful as current closed models, ITPro reports. Amazon also announced Trainium3SR, which pairs Trainium3 with a new SRAM-based chip to make inference faster and more power efficient, and says Trainium4 is beating its performance goals ahead of a 2027 launch. AWS Greenlight, in preview, turns rules written in plain language into fixed rules that agents must follow, and a Bedrock gateway lets companies set dollar spending limits per user or role. Sam Altman joined Garman on stage, and Amazon says OpenAI's GPT-6 Cyber model is coming to Bedrock with up to $25 million in AWS credits for eligible customers.",
+     "eli5": "Amazon showed off its own new AI model for writing code, faster chips, and safety rails that stop AI helpers from breaking company rules.",
+     "why_it_matters": "The biggest cloud provider is now selling its own open model, its own chips and agent controls together, competing more directly with Nvidia and the big model labs.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other",
+      "openai"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "open-weight-model",
+      "agent",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+       "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+       "name": "Amazon",
+       "kind": "original"
+      },
+      {
+       "title": "AWS re:Invent 2026: All the news, updates, and announcements from the day-one keynote",
+       "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+       "name": "ITPro",
+       "kind": "press"
+      },
+      {
+       "title": "'We're building the foundation for the agentic era': AWS CEO Matt Garman explains how your business can cope with a technology AI landscape 'changing faster than we've ever seen before'",
+       "url": "https://www.techradar.com/pro/were-building-the-foundation-for-the-agentic-era-aws-ceo-matt-garman-explains-how-your-business-can-cope-with-a-technology-ai-landscape-changing-faster-than-weve-ever-seen-before",
+       "name": "TechRadar",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-01T16:38:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 4,
+     "id": "2026-12-01-aws-launches-amazon-ergo-an-open-weight-coding-model-and-aws",
+     "date": "2026-12-01"
+    },
+    {
      "title": "Canada says hackers apparently using AI-enabled tools got into government networks, and some public websites may go offline",
      "one_liner": "Ottawa has not said who is behind the weeks of unauthorised activity or whether any data was taken.",
      "summary": "The Government of Canada says it has found unauthorised activity on its networks over the past several weeks that appears to come from malicious actors using AI-enabled tools. In a statement from the Office of the Chief Information Officer, it says some public-facing web pages and services may be taken offline for a while as security patches are applied. The investigation is continuing, and people or organisations whose information was affected will be told as soon as possible, the statement says. It adds that other organisations in Canada and around the world have seen similar incidents. The Canadian Centre for Cyber Security says more attackers are using automated, AI-enabled tools that chain and repeat attack steps across many targets, leaving defenders less time to respond. Reuters notes the disclosure follows weeks of reported AI-driven breaches around the world.",
@@ -153,7 +256,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-01-canada-says-hackers-apparently-using-ai-enabled-tools-got-in",
      "date": "2026-12-01"
     },
@@ -192,7 +295,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-01-nvidia-and-four-partners-plan-more-than-200-000-ai-chips-for",
      "date": "2026-12-01"
     },
@@ -232,7 +335,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-01-aws-shows-project-c2-which-pairs-language-models-with-the-le",
      "date": "2026-12-01"
     },
@@ -283,7 +386,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-01-valve-cancels-february-s-steam-next-fest-as-a-flood-of-new-g",
      "date": "2026-12-01"
     },
@@ -323,7 +426,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-01-kernel-which-runs-cloud-browsers-for-ai-agents-raises-60-mil",
      "date": "2026-12-01"
     },
@@ -360,15 +463,116 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-01",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-01-ai-rollup-startup-aries-global-gets-500-million-in-non-dilut",
      "date": "2026-12-01"
     }
    ],
    "stats": {
-    "items": 8,
-    "stories": 8,
-    "published": 8,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "generated_at": "2026-12-02T01:17:20Z",
+   "stories": [
+    {
+     "title": "Canada says about 125,000 files were taken from its export permit system in the apparently AI-assisted government hack",
+     "one_liner": "About 4,600 people and organisations were affected, and Prime Minister Carney warns that such threats will grow with AI.",
+     "summary": "Canada's foreign affairs minister Anita Anand says roughly 125,000 documents were compromised through a Global Affairs Canada export permit system, adding detail to the breach Ottawa disclosed a day earlier. About 4,600 people and organisations were affected and have been contacted directly, CTV News and the Associated Press report. Anand said the ministry found the breach on 25 November, shut the system down and restored it on Saturday, and that the activity appeared to involve attackers using AI-enabled tools. Prime Minister Mark Carney confirmed some data had been compromised and said threats like this will only increase as AI develops. Defence minister David McGuinty said a few departments were affected, including National Defence, and that several sites such as a military recruitment page were taken offline; he would not say whether Canadians' personal data was taken. Authorities have not named the attackers, and Anand said she would raise a joint response with NATO foreign ministers on Wednesday.",
+     "eli5": "Hackers who seem to have used AI tools took about 125,000 files from a Canadian government system that handles permits for exporting goods.",
+     "why_it_matters": "It is one of the first times a government has confirmed a large data theft that it links to attackers using AI tools, raising pressure on allies to respond together.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+       "url": "https://krcgtv.com/news/nation-world/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+       "name": "Associated Press via KRCG",
+       "kind": "press"
+      },
+      {
+       "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
+       "name": "CTV News via BNN Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T22:02:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 1,
+     "id": "2026-12-02-canada-says-about-125-000-files-were-taken-from-its-export-p",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Eight parents sue Google in Texas to pull Gemini out of its school products",
+     "one_liner": "The 146-page complaint seeks no money, only an order to remove Gemini from Google's education tools or let families switch it off.",
+     "summary": "Eight parents, suing for 11 children in eight states, filed a federal lawsuit against Google, Alphabet and DeepMind on Tuesday in the Eastern District of Texas, PPC Land reports. The 146-page complaint targets the way Gemini has been built into Google's education products. It brings ten counts, including a constitutional due process claim, California's companion chatbot law, the Texas deceptive trade practices law, product liability, negligence and privacy claims. The parents ask for no damages. Instead they want a court order removing Gemini from Google's education products or adding limits, such as keeping it off by default unless parents agree and letting school admins turn off AI Overviews and AI Mode.",
+     "eli5": "A group of parents went to court to make Google take its Gemini chatbot out of the laptops and apps kids use at school, or at least let families turn it off.",
+     "why_it_matters": "If the court agrees, it could set limits on how AI is built into school software that millions of children use every day.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Eight parents sue Google to pull Gemini from school Chromebooks",
+       "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/",
+       "name": "PPC Land",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T19:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-02",
+     "rank": 2,
+     "id": "2026-12-02-eight-parents-sue-google-in-texas-to-pull-gemini-out-of-its",
+     "date": "2026-12-02"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
