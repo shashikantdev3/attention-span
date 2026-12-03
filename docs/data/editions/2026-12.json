@@ -3,7 +3,7 @@
  "editions": {
   "2026-12-01": {
    "date": "2026-12-01",
-   "generated_at": "2026-12-02T13:21:18Z",
+   "generated_at": "2026-12-03T09:25:36Z",
    "stories": [
     {
      "title": "Anthropic publishes its lattice cryptography results, and outside cryptographers say they pose no practical threat to post-quantum encryption",
@@ -689,12 +689,58 @@
      "rank": 15,
      "id": "2026-12-01-ai-rollup-startup-aries-global-gets-500-million-in-non-dilut",
      "date": "2026-12-01"
+    },
+    {
+     "title": "Persistent Systems launches a forward deployed engineering programme with Microsoft to build AI agents inside client companies",
+     "one_liner": "Senior Persistent engineers will sit with customers to build multi-agent systems on Azure, Foundry, Copilot Studio and GitHub.",
+     "summary": "Indian IT services firm Persistent Systems has launched a forward deployed engineering programme built on Microsoft's AI platforms, the company said in a press release. Under it, senior Persistent engineers are embedded inside client organisations to work with Microsoft Azure, Microsoft Foundry, Microsoft Copilot Studio and GitHub. Planned work includes multi-agent systems for HR, finance, supply chain, customer service and software development, with banking, healthcare, manufacturing and hi-tech as target industries. Persistent also says it will build reference architectures and evaluation frameworks to measure how agents perform, how reliable and safe they are, and their business impact. Analytics India Magazine reports that Persistent did not disclose the investment, first customers, timelines or how many engineers are involved. Microsoft's president for India and South Asia is quoted backing the programme.",
+     "eli5": "Instead of just selling AI tools, Persistent will send its engineers to work inside customer companies and build AI helpers there using Microsoft's software.",
+     "why_it_matters": "It is one more sign that getting AI agents into real use now depends on engineers embedded with customers, a model IT services firms and Microsoft are racing to scale.",
+     "topic": "microsoft",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
+       "url": "https://www.persistent.com/media/press-releases/persistent-launches-fde-program-integrated-with-microsoft-foundry/",
+       "name": "Persistent Systems",
+       "kind": "original"
+      },
+      {
+       "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
+       "url": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
+       "name": "Analytics India Magazine",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-01T10:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 16,
+     "id": "2026-12-01-persistent-systems-launches-a-forward-deployed-engineering-p",
+     "date": "2026-12-01"
     }
    ],
    "stats": {
-    "items": 15,
-    "stories": 15,
-    "published": 15,
+    "items": 16,
+    "stories": 16,
+    "published": 16,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -1220,8 +1266,64 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "generated_at": "2026-12-03T01:19:29Z",
+   "generated_at": "2026-12-03T09:25:36Z",
    "stories": [
+    {
+     "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning",
+     "one_liner": "The rare joint statement backs new US guidance, which says AI companies disclosed discoveries that affect the security of some encryption in use today.",
+     "summary": "Eight of the biggest tech and AI companies issued a joint statement late on Wednesday saying they strongly support US government guidance to move to the NIST post-quantum cryptography standards and to speed up that migration as soon as possible. The statement, published on OpenAI's site, says the companies are working to help organisations and governments make the change across the internet. It followed a joint statement from the NSA, CISA and the Office of the National Cyber Director which, Fortune and Al Jazeera report, said AI companies had disclosed discoveries that affect the security of some cryptography in use, while not assessing an immediate and widespread threat. Al Jazeera reports that the NSA separately told operators of national security systems to accelerate their move to post-quantum encryption immediately. Cloudflare chief Matthew Prince wrote that it is urgent to move encrypted systems to post-quantum standards and, asked by Fortune what is at risk, pointed to anything using RSA or elliptic curve cryptography. This comes two days after Anthropic published its lattice cryptography results, which it said posed no practical threat; what is new is the coordinated government and industry call to act now.",
+     "eli5": "The biggest tech companies and the US government are telling everyone to switch to newer, stronger locks for their data soon, because AI is getting better at picking the old ones.",
+     "why_it_matters": "When rival tech giants and US security agencies issue the same urgent message, it signals that AI driven code breaking is now treated as a real security deadline, not a distant worry.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "google",
+      "microsoft",
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Eight rival tech giants and three US security agencies jointly call for an urgent encryption upgrade, citing discoveries by AI companies.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Joint statement on transition to post-quantum cryptography",
+       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption 'as soon as possible' in rare joint statement",
+       "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+       "name": "Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Tech giants urge shift to post-quantum encryption after US gov't warning",
+       "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+       "name": "Al Jazeera",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-03T07:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 1,
+     "id": "2026-12-03-amazon-anthropic-apple-cloudflare-google-microsoft-openai-an",
+     "date": "2026-12-03"
+    },
     {
      "title": "Bernie Sanders calls AI a national emergency on the Senate floor and says he will push a bill to pause advanced AI and ban superintelligence",
      "one_liner": "He argued Congress is letting a technology that experts say could threaten humanity spread without basic safeguards.",
@@ -1265,7 +1367,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-03-bernie-sanders-calls-ai-a-national-emergency-on-the-senate-f",
      "date": "2026-12-03"
     },
@@ -1305,7 +1407,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
      "date": "2026-12-03"
     },
@@ -1351,15 +1453,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
      "date": "2026-12-03"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 4,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
