@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T13:22:38Z",
+ "updated_at": "2026-12-03T01:19:55Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,27 @@
  ],
  "posts": [
   {
+   "id": "bsky-natolambert.bsky.social-3n3oxm2p6qa2a",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3oxm2p6qa2a",
+   "posted_at": "2026-12-02T14:23:46Z",
+   "text": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon.",
+   "links": [],
+   "context": null,
+   "likes": 74,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Lambert argues that if Amazon's open-weight Ergo model holds up in hands-on tests and further post-training, it could mark a turning point for US open-weight models against Chinese ones. He hopes a larger Inkling 2 follows soon.",
+   "concepts": [
+    "open-weight-model"
+   ],
+   "story": "2026-12-01-aws-launches-amazon-ergo-an-open-weight-coding-model-and-aws",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-03"
+  },
+  {
    "id": "bsky-marcorus.bsky.social-3n3omlvolga2u",
    "person": "marco-russo",
    "platform": "bluesky",
@@ -1989,7 +2010,7 @@
     }
    ],
    "context": null,
-   "likes": 0,
+   "likes": 1,
    "reposts": 0,
    "via": "feed",
    "meaning": "Russo explains that blank dates in a semantic model force a blank row into the Date table, and shares an SQLBI article and video on using the new calendar time intelligence in DAX to control that placeholder date.",
@@ -2010,7 +2031,7 @@
    "text": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind.",
    "links": [],
    "context": null,
-   "likes": 65,
+   "likes": 74,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that, just as research from before modern statistical methods now looks flawed, work done before 2026 will soon look dated once it is re-examined with AI, and he asks people to judge it kindly.",

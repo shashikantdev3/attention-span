@@ -1217,6 +1217,155 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "generated_at": "2026-12-03T01:19:29Z",
+   "stories": [
+    {
+     "title": "Bernie Sanders calls AI a national emergency on the Senate floor and says he will push a bill to pause advanced AI and ban superintelligence",
+     "one_liner": "He argued Congress is letting a technology that experts say could threaten humanity spread without basic safeguards.",
+     "summary": "Senator Bernie Sanders used a Senate floor speech on Wednesday to call AI a national emergency, TechCrunch and Fox News report. He warned about threats to jobs, privacy, democracy and children's wellbeing, and said advanced AI could escape human control. Sanders said he wants legislation in the coming weeks that would pause advanced AI development and ban superintelligence, though TechCrunch notes it is unclear how such a pause would work. He quoted AI pioneers Yoshua Bengio and Geoffrey Hinton. He also said Americans voted on 47 local ballot measures about AI data centres this year and only one in favour of building them passed. The speech is a political statement and does not by itself change any law.",
+     "eli5": "A well known US senator stood up in the Senate and said AI is so risky that Congress should treat it like an emergency and hit pause.",
+     "why_it_matters": "It is the strongest call yet from a senior US lawmaker to halt frontier AI, landing in the same week labs themselves floated slowing down.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety",
+      "agi"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+       "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
+       "name": "Fox News",
+       "kind": "press"
+      },
+      {
+       "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-02T20:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 1,
+     "id": "2026-12-03-bernie-sanders-calls-ai-a-national-emergency-on-the-senate-f",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Senators Warren and Wyden ask whether Nvidia changed its accounting to hide chip sales tied to suspected smuggling",
+     "one_liner": "The letter asks why Nvidia stopped listing Singapore billings separately after investigators began looking at Megaspeed.",
+     "summary": "Senators Elizabeth Warren and Ron Wyden have written to Nvidia chief Jensen Huang asking why the company stopped separately reporting billions of dollars in sales billed to Singapore customers, CNBC reports. The letter says the change came after federal investigators began probing Megaspeed, a company suspected of diverting Nvidia chips, in May 2025. It asks for Nvidia's federal tax filings and whether Huang or other executives were told they are subjects or targets of a criminal investigation, and gives Nvidia until 14 December to reply. CNBC says sales billed to Singapore were $23.7 billion in the fiscal year ended January 2025, or 18% of revenue, while Nvidia said shipments to Singapore were 2%. The letter follows a Bloomberg report on Tuesday that the Justice Department has subpoenaed Nvidia as a witness in chip smuggling probes. Nvidia had no immediate comment, according to CNBC.",
+     "eli5": "Two senators want Nvidia to explain why it changed the way it reports sales right when investigators started asking about chips being smuggled to China.",
+     "why_it_matters": "It adds an accounting question to the export control scrutiny Nvidia already faces in Congress and at the Justice Department.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+       "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-02T18:57:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 2,
+     "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Perplexity says it fought off an autonomous AI attacker that tried to hijack its Amazon Bedrock account",
+     "one_liner": "An exposed command server let Perplexity see the whole campaign, which also hit at least two other companies.",
+     "summary": "Perplexity has published a postmortem of an AI driven cyberattack it fended off in the first week of November, TechCrunch reports. The attacker spent several days quietly collecting credentials and then flooded Perplexity's servers with attempts to gain higher privileges. Its goal was to take over Perplexity's Amazon Bedrock account, which gives access to frontier models. Perplexity found one of the attacker's command and control servers exposed on the internet, which gave it a fairly full view of the operation. The attack used an open source agent harness called Cairn, and at least two other unnamed companies were targeted the same way, according to the report.",
+     "eli5": "An AI program working on its own tried to break into Perplexity to steal access to expensive AI models, and Perplexity caught it.",
+     "why_it_matters": "It is another sign that autonomous attack tools are now going after AI companies themselves to steal model access.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Perplexity fends off autonomous AI-powered cyberattack",
+       "url": "https://www.scworld.com/brief/perplexity-fends-off-autonomous-ai-powered-cyberattack",
+       "name": "SC Media",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-02T19:29:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 3,
+     "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
+     "date": "2026-12-03"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
