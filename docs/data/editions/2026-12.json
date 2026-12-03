@@ -704,7 +704,7 @@
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "generated_at": "2026-12-02T13:21:19Z",
+   "generated_at": "2026-12-03T01:18:31Z",
    "stories": [
     {
      "title": "Canada says about 125,000 files were taken from its export permit system in the apparently AI-assisted government hack",
@@ -798,6 +798,132 @@
      "date": "2026-12-02"
     },
     {
+     "title": "OpenAI now expects to burn about $45 billion in cash this year, roughly 80% more than it forecast in February, The Information reports",
+     "one_liner": "The new projection lands as OpenAI is still trying to fill a scaled-back funding round.",
+     "summary": "OpenAI is projected to burn about $45 billion in cash in 2026, according to a report by The Information carried by Investing.com. That is roughly 80% above the $25 billion OpenAI estimated in February, and the report says about $40 billion more is expected to go out next year. OpenAI now expects 2026 revenue of $35 billion, with about $105 billion forecast for 2027, according to the report. It also says OpenAI has committed to roughly $750 billion in compute spending through 2030. The report adds that OpenAI has secured $11 billion of a targeted $20 billion funding round. That round was already reported to be hard to close; the new detail is how fast OpenAI is spending.",
+     "eli5": "OpenAI is spending money much faster than it planned at the start of the year, mostly on the huge computers that run its AI.",
+     "why_it_matters": "A burn rate this large makes OpenAI depend on raising ever bigger sums, at a moment when investors are already pushing back on its valuation.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI cash burn projected to hit $45 billion in 2026, The Information reports",
+       "url": "https://finance.yahoo.com/technology/ai/articles/openai-cash-burn-projected-hit-204911653.html",
+       "name": "Investing.com via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-01T20:49:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 3,
+     "id": "2026-12-02-openai-now-expects-to-burn-about-45-billion-in-cash-this-yea",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "OpenAI opens its always-on Dots agents to ChatGPT Plus subscribers worldwide",
+     "one_liner": "Dots, which run on their own cloud computer, no longer need the $100 Pro plan.",
+     "summary": "OpenAI said ChatGPT Plus subscribers can now use Dots, the agent it first launched in September, TechCrunch reports. Users in the EEA, the UK and Switzerland also get access. Each Dot has its own virtual computer, so it can keep working between chats, and it can draw on past ChatGPT and Codex conversations. New features include an activity view for watching and stopping tasks, sign in through password managers such as 1Password, and purchases through ChatGPT Wallet for US subscribers, with the user approving each one, according to TechCrunch and Android Authority. OpenAI says Dots will soon get their own email addresses and live help in meetings. Until now a personal Dot required ChatGPT Pro, which Android Authority says starts at $100 a month, against $20 for Plus.",
+     "eli5": "OpenAI's helper that keeps doing jobs for you in the background is now available on the cheaper $20 ChatGPT plan, not only the expensive one.",
+     "why_it_matters": "It puts a persistent, acting agent in front of a far larger paying audience, which will test how people trust AI with logins and purchases.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "agent",
+      "computer-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide",
+       "url": "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
+       "name": "Android Authority",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-02T14:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 4,
+     "id": "2026-12-02-openai-opens-its-always-on-dots-agents-to-chatgpt-plus-subsc",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS will let companies run Anthropic's Claude in their own data centres for the first time",
+     "one_liner": "The offer runs through AWS AI Factories and Bedrock, with a new Nitro v7 system that keeps prompts away from Anthropic and AWS.",
+     "summary": "AWS and Anthropic announced at re:Invent that enterprises will be able to run Claude inside their own data centres for the first time, TechCrunch reports. It works through AWS AI Factories, a managed AI system that AWS installs and runs in a customer's building using Trainium chips or Nvidia GPUs, with the customer supplying power and space. A new service, Claude Managed Agents for Amazon Bedrock, lets companies run Claude agents inside their own AWS setup. The systems use a new version of AWS's Nitro hardware, Nitro v7, which isolates workloads so that prompts, outputs and uploaded files cannot be seen by the model maker or by AWS. Amazon says that isolation is one reason Anthropic agreed to an on premises option. No prices or customers were given.",
+     "eli5": "Big companies that are not allowed to send their data to the cloud can now have Claude running on machines inside their own buildings.",
+     "why_it_matters": "Closed frontier models have mostly been cloud only, so this opens banks, governments and other regulated buyers to Claude.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AWS is making Anthropic Claude available on-premises for the first time",
+       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-02T14:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 5,
+     "id": "2026-12-02-aws-will-let-companies-run-anthropic-s-claude-in-their-own-d",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Bankrupt Character.AI is set to sell data from 21 million US accounts for $10 million, over objections from 42 state attorneys general",
      "one_liner": "The only disclosed bidder is a company formed in Delaware a day before its bid was picked, TechCrunch reports.",
      "summary": "Character.AI, the chatbot company once valued at more than $1 billion, is auctioning data from 21 million US accounts as part of its bankruptcy, TechCrunch reports. The data includes users' conversations, IP addresses, location metadata and internal risk scores given to some accounts. The only disclosed bidder, Smirks and Pangs Acquisition LLC, is offering $10 million, with a $350,000 breakup fee if the company sells to someone else; TechCrunch says the bidder was incorporated one day before Character.AI selected its bid. North Carolina's attorney general and 41 other attorneys general have objected, arguing the buyer would not have to honour Character.AI's privacy policy. The North Carolina office says the data set includes material on children's sexual exploitation and users' mental health crises. According to state attorney general releases cited in the article, the service still has 12 million users who average two hours a day.",
@@ -833,7 +959,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-02-bankrupt-character-ai-is-set-to-sell-data-from-21-million-us",
      "date": "2026-12-02"
     },
@@ -878,7 +1004,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-02-gray-swan-s-new-safety-tracker-finds-openai-and-anthropic-ag",
      "date": "2026-12-02"
     },
@@ -918,7 +1044,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-02-white-house-wants-to-turn-september-s-voluntary-ai-lab-commi",
      "date": "2026-12-02"
     },
@@ -958,8 +1084,47 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-02-eight-parents-sue-google-in-texas-to-pull-gemini-out-of-its",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Reliance's Jio and Accenture form a $480 million venture to sell AI automation to US and European companies",
+     "one_liner": "Each side puts in $240 million, and products will be tested first inside Reliance's own businesses.",
+     "summary": "Jio Platforms, part of Reliance Industries, and Accenture are setting up a $480 million joint venture to build AI products that automate company operations in the US and Europe, TechCrunch reports. Each partner is committing $240 million, and the venture is expected to start operating in mid to late 2027. Its products will sit on top of customers' existing software and will be developed and tested first in Reliance's telecom, retail and energy units. A former Accenture products chief will run it. Neither company named outside customers or said which AI models the products will use.",
+     "eli5": "A big Indian conglomerate and a big consulting firm are pooling money to build AI tools that do office work for other companies.",
+     "why_it_matters": "It shows consultancies and Indian tech groups trying to own AI automation products rather than only selling services around other firms' models.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+       "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-02T13:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 10,
+     "id": "2026-12-02-reliance-s-jio-and-accenture-form-a-480-million-venture-to-s",
      "date": "2026-12-02"
     },
     {
@@ -998,7 +1163,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-02-ora-raises-75-million-from-sequoia-index-and-bessemer-to-mak",
      "date": "2026-12-02"
     },
@@ -1037,15 +1202,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-02",
-     "rank": 8,
+     "rank": 12,
      "id": "2026-12-02-anthropic-launches-a-claude-app-for-apple-watch-that-you-tal",
      "date": "2026-12-02"
     }
    ],
    "stats": {
-    "items": 9,
-    "stories": 8,
-    "published": 8,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
