@@ -3,7 +3,7 @@
   {
    "date": "2026-12-03",
    "file": "2026-12.json",
-   "count": 4,
+   "count": 8,
    "spotlight": 1,
    "lead": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning"
   },
@@ -401,5 +401,5 @@
   }
  ],
  "latest": "2026-12-03",
- "updated": "2026-12-03T09:25:36Z"
+ "updated": "2026-12-03T12:13:54Z"
 }

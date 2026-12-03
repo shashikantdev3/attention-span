@@ -1266,7 +1266,7 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "generated_at": "2026-12-03T09:25:36Z",
+   "generated_at": "2026-12-03T12:13:54Z",
    "stories": [
     {
      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning",
@@ -1372,6 +1372,140 @@
      "date": "2026-12-03"
     },
     {
+     "title": "Jensen Huang tells senators in written testimony he did not believe Megaspeed was diverting Nvidia chips to China, ahead of his public hearing",
+     "one_liner": "House members say his story has shifted since Tuesday, and NBC reports he described a $25 million ballroom donation request.",
+     "summary": "In written testimony to the Senate Banking Committee, filed before his public hearing on Thursday, Nvidia chief Jensen Huang said he did not believe Megaspeed, a Singapore based cloud firm, was diverting chips to China, CNBC reports. He wrote that Nvidia has not sold restricted chips to any customer it believed was or would be diverting them, and said he wants to get to the bottom of media reports about Megaspeed. He also said he never gave sensitive information to the Megaspeed executive at the centre of the affair, and did not believe she was a spy; NBC notes that is firmer wording than on Tuesday. House Foreign Affairs chair Brian Mast said Huang had adjusted his statement again, and ranking member Gregory Meeks said Huang admitted under oath that some chips were diverted. NBC also reports Huang said someone he believed was a White House official asked for a $25 million contribution to President Trump's ballroom project before the administration approved Nvidia's H200 sales to China. Commerce Secretary Howard Lutnick has agreed to testify on 17 December, according to NBC.",
+     "eli5": "Nvidia's boss is being questioned by Congress about whether his company's chips were secretly sent to China, and his written answers are being picked apart.",
+     "why_it_matters": "The hearings could shape how tightly the US polices AI chip exports, and they put the world's most valuable chip company's leadership under oath.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Jensen Huang is set to testify again as the Nvidia saga snowballs",
+       "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+       "name": "NBC News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T03:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 3,
+     "id": "2026-12-03-jensen-huang-tells-senators-in-written-testimony-he-did-not",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Jeff Dean's new startup Discovery Loop raises a $1.2 billion seed round",
+     "one_liner": "Radical Ventures and Khosla Ventures led the round, with Alphabet and more than 200 angels including Hinton and LeCun.",
+     "summary": "Discovery Loop, the startup former Google chief scientist Jeff Dean co-founded after leaving Google in August, has raised a $1.2 billion seed round, TechCrunch reports. Radical Ventures and Khosla Ventures led it, joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet, plus more than 200 angel investors including Geoffrey Hinton, Yann LeCun and Vint Cerf. The other co-founders are Sanjay Ghemawat, Quoc Le and Oriol Vinyals. The company is a public benefit corporation with 43 staff, hired after 400 interviews, and Dean says the team built its own version control, file system, cluster scheduling and coding harness. Dean claims the team is at least ten times as productive per person as elsewhere. TechCrunch says it has started sharing early results with a few companies but has not said what it will sell.",
+     "eli5": "One of Google's most famous engineers started a new AI company, and investors handed it more than a billion dollars at the very start.",
+     "why_it_matters": "It is among the largest seed rounds ever and shows how much money now follows top AI researchers who leave big labs.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "google"
+     ],
+     "people": [
+      "geoffrey-hinton",
+      "yann-lecun"
+     ],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-02T21:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 4,
+     "id": "2026-12-03-jeff-dean-s-new-startup-discovery-loop-raises-a-1-2-billion",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate, cutting voice response time to 0.39 seconds",
+     "one_liner": "The new voice models are more than three times faster than Gemini 3.8 Live, and translation covers more than 70 languages.",
+     "summary": "Google has released Gemini 4 Live, a voice model it says cuts time to first audio by more than three times compared with Gemini 3.8 Live, to 0.39 seconds from over a second. Google says it scores 79.6% on the Tau Voice v2 benchmark with high thinking, up from 65.1%. Gemini 4 Live Translate nearly halves the wait before a live translation starts, from over three seconds to under two, across more than 70 languages. Developers get more than 2,000 preset voices in AI Studio and the Live API, and custom voice replication for some projects with verbal consent checks. Gemini 4 Live is in the Gemini app, Gemini Live, Search Live and Antigravity, while Live Translate is in the Google Translate app and Google Meet. Every audio stream carries a SynthID watermark, Google says.",
+     "eli5": "Talking to Google's AI now feels more like a normal conversation, because it answers almost instantly and can translate speech in more than 70 languages.",
+     "why_it_matters": "Faster voice responses are key to AI assistants that people talk to all day, an area where Google, OpenAI and others are racing.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google launches Gemini 4 Live, Live Translate with support for over 70 languages",
+       "url": "https://www.tribuneindia.com/news/ai-models/google-launches-gemini-4-live-live-translate-with-support-for-over-70-languages",
+       "name": "The Tribune (ANI)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T02:17:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 5,
+     "id": "2026-12-03-google-launches-gemini-4-live-and-gemini-4-live-translate-cu",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Senators Warren and Wyden ask whether Nvidia changed its accounting to hide chip sales tied to suspected smuggling",
      "one_liner": "The letter asks why Nvidia stopped listing Singapore billings separately after investigators began looking at Megaspeed.",
      "summary": "Senators Elizabeth Warren and Ron Wyden have written to Nvidia chief Jensen Huang asking why the company stopped separately reporting billions of dollars in sales billed to Singapore customers, CNBC reports. The letter says the change came after federal investigators began probing Megaspeed, a company suspected of diverting Nvidia chips, in May 2025. It asks for Nvidia's federal tax filings and whether Huang or other executives were told they are subjects or targets of a criminal investigation, and gives Nvidia until 14 December to reply. CNBC says sales billed to Singapore were $23.7 billion in the fiscal year ended January 2025, or 18% of revenue, while Nvidia said shipments to Singapore were 2%. The letter follows a Bloomberg report on Tuesday that the Justice Department has subpoenaed Nvidia as a witness in chip smuggling probes. Nvidia had no immediate comment, according to CNBC.",
@@ -1407,7 +1541,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
      "date": "2026-12-03"
     },
@@ -1453,15 +1587,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "ClientEarth files a UN human rights complaint against OpenAI over its climate emissions",
+     "one_liner": "The groups say OpenAI's emissions to 2030 could top the yearly total of Norway and Ireland combined.",
+     "summary": "Environmental law group ClientEarth, together with the nonprofit Leitmotiv, has filed a complaint against OpenAI with the UN Human Rights Council, Bloomberg reports. They argue that OpenAI's failure to curb its climate footprint contributes to severe human rights harms, and claim its emissions from 2026 to 2030 are expected to exceed the combined annual output of Norway and Ireland. The complaint asks the council's experts to spell out OpenAI's climate responsibilities and what it must disclose, IT Pro reports, and ClientEarth says OpenAI has not published a full plan to cut emissions. The likely next step is a letter of allegation from UN experts, and ClientEarth says any guidance would not be legally binding. An OpenAI spokesperson said the company works with partners who prioritise clean energy.",
+     "eli5": "An environmental legal group asked the United Nations to say that OpenAI's huge energy use harms people's rights because of climate change.",
+     "why_it_matters": "It opens a new front against AI's energy use, using human rights bodies rather than courts or regulators.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI Faces Human Rights Complaint Over Climate Emissions",
+       "url": "https://ca.finance.yahoo.com/news/openai-faces-human-rights-complaint-000100826.html",
+       "name": "Bloomberg via Yahoo Finance",
+       "kind": "press"
+      },
+      {
+       "title": "Lawyers challenge OpenAI with complaint to the UN Human Rights Council",
+       "url": "https://www.itpro.com/business/policy-legislation/lawyers-challenge-openai-with-complaint-to-the-un-human-rights-council",
+       "name": "IT Pro",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T00:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 8,
+     "id": "2026-12-03-clientearth-files-a-un-human-rights-complaint-against-openai",
      "date": "2026-12-03"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
