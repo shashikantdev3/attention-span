@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:19:55Z",
+ "updated_at": "2026-12-03T13:18:28Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,91 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n3qnyvlccs26",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
+   "posted_at": "2026-12-03T06:37:19Z",
+   "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)",
+   "links": [],
+   "context": null,
+   "likes": 58,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Mollick argues the AI cyber situation has gone more smoothly than feared: Anthropic's alarm over Mythos pushed governments to act, closed model cyber work reduced risk, and the cryptography warning came before any harm.",
+   "concepts": [
+    "ai-safety",
+    "red-teaming"
+   ],
+   "story": "2026-12-03-amazon-anthropic-apple-cloudflare-google-microsoft-openai-an",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3ql7ztn2k2p",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p",
+   "posted_at": "2026-12-03T05:47:37Z",
+   "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
+   "links": [],
+   "context": null,
+   "likes": 108,
+   "reposts": 26,
+   "via": "feed",
+   "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-03-amazon-anthropic-apple-cloudflare-google-microsoft-openai-an",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "x-2128310795385840058",
+   "platform": "x",
+   "url": "https://x.com/theo/status/2128310795385840058",
+   "posted_at": "2026-12-03T02:10:10Z",
+   "date_only": false,
+   "text": "Non-grok models are no longer included in Cursor (aka Grok Build) subscriptions. This means that OpenAI, Claude, and Gemini models require paying for credit to use.\n\nHard to recommend when you can get more usage on better models using other tools https://t.co/zXRyTDYfLU",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Non-grok models are no longer included in Cursor (aka Grok Build) subscriptions. This means that OpenAI, Claude, and Gemini models require paying for credit to use.<br><br>Hard to recommend when you can get more usage on better models using other tools <a href=\"https://t.co/zXRyTDYfLU\">https://t.co/zXRyTDYfLU</a> <a href=\"https://t.co/xXIsK1yCQB\">pic.twitter.com/xXIsK1yCQB</a></p>&mdash; Theo - t3.gg (@theo) <a href=\"https://x.com/theo/status/2128310795385840058?ref_src=twsrc%5Etfw\">December 3, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "theo-browne",
+   "note": "Theo on Grok Build pricing for non-Grok models",
+   "meaning": "Theo Browne points out that Grok Build subscriptions no longer include non-Grok models, so OpenAI, Claude and Gemini models need paid credits, and he argues other tools give more usage on better models.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": "2026-12-03-openai-and-spacex-reach-a-deal-that-keeps-openai-models-incl",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "x-2128275305320399293",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "posted_at": "2026-12-02T23:49:08Z",
+   "date_only": false,
+   "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to <a href=\"https://x.com/build?ref_src=twsrc%5Etfw\">@Build</a> (formerly Cursor).<br><br>Together, we&#39;ve made important technical progress that will allow us to keep our models available in a tool…</p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2128275305320399293?ref_src=twsrc%5Etfw\">December 2, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "OpenAI announces deal with SpaceX keeping its models in Grok Build",
+   "meaning": "OpenAI says it reached a new agreement with SpaceX that brings its models, including Astra, to Grok Build, the tool formerly called Cursor, after what it calls important technical progress.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": "2026-12-03-openai-and-spacex-reach-a-deal-that-keeps-openai-models-incl",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-03"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n3oxm2p6qa2a",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -1984,7 +2069,7 @@
    "text": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon.",
    "links": [],
    "context": null,
-   "likes": 74,
+   "likes": 80,
    "reposts": 3,
    "via": "feed",
    "meaning": "Lambert argues that if Amazon's open-weight Ergo model holds up in hands-on tests and further post-training, it could mark a turning point for US open-weight models against Chinese ones. He hopes a larger Inkling 2 follows soon.",
@@ -2031,7 +2116,7 @@
    "text": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind.",
    "links": [],
    "context": null,
-   "likes": 74,
+   "likes": 75,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that, just as research from before modern statistical methods now looks flawed, work done before 2026 will soon look dated once it is re-examined with AI, and he asks people to judge it kindly.",
@@ -2103,7 +2188,7 @@
    "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts, but it is fun now.",
    "links": [],
    "context": null,
-   "likes": 144,
+   "likes": 145,
    "reposts": 14,
    "via": "feed",
    "meaning": "Mollick says AI cannot yet do interesting work on its own in many fields, but can do deeply interesting work when guided by a person with good taste and deep knowledge. He is unsure how long that phase will last.",
@@ -2209,7 +2294,7 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 151,
+   "likes": 152,
    "reposts": 17,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",

@@ -1266,7 +1266,7 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "generated_at": "2026-12-03T12:13:54Z",
+   "generated_at": "2026-12-03T13:17:37Z",
    "stories": [
     {
      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning",
@@ -1372,6 +1372,53 @@
      "date": "2026-12-03"
     },
     {
+     "title": "Nvidia A800 chips helped train the AI of the Chinese satellite firm the US sanctioned for aiding Iran, CNBC reports",
+     "one_liner": "Documents from a private intelligence firm link old Nvidia chips to a satellite imaging model, hours before Jensen Huang's Senate hearing.",
+     "summary": "CNBC reports that Chang Guang Satellite Technology, a Chinese company the US State Department sanctioned in May, trained its image analysis model CGEarthEye on 16 Nvidia A800 chips. The company's own researchers described that setup in a 2025 paper, and the private intelligence firm Tesari passed the documents to CNBC. The State Department says Chang Guang gathered satellite images of US and allied military sites for Iran. CNBC also connects the chips to a satellite that Iran's Revolutionary Guard bought after it reached orbit. Nvidia told CNBC the A800 is four generations old, has not been sold since 2023, and reached Chinese customers in line with US export rules, and it is not known when Chang Guang got its chips. China's foreign ministry has called earlier reports of the Iran link untrue. The report landed hours before Jensen Huang's public Senate hearing on export controls.",
+     "eli5": "A reporter found papers showing that an older Nvidia chip helped teach a Chinese satellite company's AI to read photos from space, and that company is accused of helping Iran spy on US bases.",
+     "why_it_matters": "It gives senators a concrete case of US chips feeding military use abroad on the very day they question Nvidia's chief about export controls.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia's chips helped train a Chinese satellite's AI. Then Iran used it to attack the U.S.",
+       "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia A800 chips trained the AI of a Chinese satellite firm the US sanctioned for helping Iran target US forces",
+       "url": "https://stockanalysis.com/news/nvidia-chips-trained-chinese-satellite-ai-iran/",
+       "name": "Stock Analysis",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 3,
+     "id": "2026-12-03-nvidia-a800-chips-helped-train-the-ai-of-the-chinese-satelli",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Jensen Huang tells senators in written testimony he did not believe Megaspeed was diverting Nvidia chips to China, ahead of his public hearing",
      "one_liner": "House members say his story has shifted since Tuesday, and NBC reports he described a $25 million ballroom donation request.",
      "summary": "In written testimony to the Senate Banking Committee, filed before his public hearing on Thursday, Nvidia chief Jensen Huang said he did not believe Megaspeed, a Singapore based cloud firm, was diverting chips to China, CNBC reports. He wrote that Nvidia has not sold restricted chips to any customer it believed was or would be diverting them, and said he wants to get to the bottom of media reports about Megaspeed. He also said he never gave sensitive information to the Megaspeed executive at the centre of the affair, and did not believe she was a spy; NBC notes that is firmer wording than on Tuesday. House Foreign Affairs chair Brian Mast said Huang had adjusted his statement again, and ranking member Gregory Meeks said Huang admitted under oath that some chips were diverted. NBC also reports Huang said someone he believed was a White House official asked for a $25 million contribution to President Trump's ballroom project before the administration approved Nvidia's H200 sales to China. Commerce Secretary Howard Lutnick has agreed to testify on 17 December, according to NBC.",
@@ -1413,7 +1460,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-03-jensen-huang-tells-senators-in-written-testimony-he-did-not",
      "date": "2026-12-03"
     },
@@ -1456,8 +1503,49 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-03-jeff-dean-s-new-startup-discovery-loop-raises-a-1-2-billion",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "OpenAI and SpaceX reach a deal that keeps OpenAI models, including Astra, in Grok Build, the coding tool formerly called Cursor",
+     "one_liner": "OpenAI drops its threat to pull its models after SpaceX bought Cursor, but Grok Build plans still charge extra for them.",
+     "summary": "OpenAI said on X late on Wednesday that it has a new agreement with SpaceX that brings its models, including its most capable model Astra, to Grok Build, the new name for the Cursor coding tool, The New Stack reports. In August OpenAI had said it would cut Cursor off after SpaceX bought it for $60 billion, pointing to earlier contract violations by Musk's companies, and a November 12 cutoff date was later put on hold. OpenAI said the two sides made technical progress that lets its models stay in the tool, but neither company has explained the terms. Grok Build said it now supports the whole GPT-6 family. Since an October pricing change, Grok Build subscriptions mainly cover SpaceX's own Grok models, so developers who pick OpenAI, Anthropic or Google models pay separately at API rates, and one developer called the deal a nothingburger for that reason.",
+     "eli5": "OpenAI had threatened to stop letting a popular coding app use its AI after Elon Musk's SpaceX bought the app, and now the two have made peace so the models stay.",
+     "why_it_matters": "It ends a three month standoff between two rival AI groups over a widely used coding tool, though developers there still pay extra to use OpenAI models.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "distillation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI and SpaceX make peace, but Grok Build subscribers still pay extra for GPT models",
+       "url": "https://thenewstack.io/openai-spacex-grok-build/",
+       "name": "The New Stack",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-03T10:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 6,
+     "id": "2026-12-03-openai-and-spacex-reach-a-deal-that-keeps-openai-models-incl",
      "date": "2026-12-03"
     },
     {
@@ -1501,7 +1589,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-03-google-launches-gemini-4-live-and-gemini-4-live-translate-cu",
      "date": "2026-12-03"
     },
@@ -1541,8 +1629,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "India's Soket AI raises a $27 million seed round led by the IndiaAI Mission and releases open weights for its 26 billion parameter EKA-1 model",
+     "one_liner": "The Bengaluru startup is one of 12 groups picked by the government to build Indian foundation models.",
+     "summary": "Bengaluru based Soket AI says it has raised $27 million in a seed round led by the IndiaAI Mission under India's IT ministry, with Bajaj Finance's Finserv Intelligence, Pennant Technologies, Finvolve and India Accelerator also taking part. Alongside the money it released an open weights version of EKA-1, a 26 billion parameter model that the government first announced on November 3. The company describes EKA-1 as an open, sparse hybrid model built from scratch to handle more than 100 languages, including Indian languages and programming languages. Soket says it is aimed at sectors such as banking, cybersecurity, defence and legal services. The startup is one of 12 organisations chosen by the IndiaAI Mission to build foundation models in the country.",
+     "eli5": "A young Indian company got $27 million, mostly from the Indian government, and shared its big home grown AI model so anyone can download and use it.",
+     "why_it_matters": "It is a test of whether India's state backed push for its own AI models can produce something developers actually use.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Soket AI raises $27M seed round to build frontier AI from India",
+       "url": "https://evertiq.com/news/2026-12-03-soket-ai-raises-27m-seed-round-to-build-frontier-ai-from-india",
+       "name": "Evertiq",
+       "kind": "press"
+      },
+      {
+       "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+       "url": "https://aninews.in/news/business/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai20261203150554",
+       "name": "ANI",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T09:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-03",
+     "rank": 9,
+     "id": "2026-12-03-india-s-soket-ai-raises-a-27-million-seed-round-led-by-the-i",
      "date": "2026-12-03"
     },
     {
@@ -1587,7 +1722,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
      "date": "2026-12-03"
     },
@@ -1632,15 +1767,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-03-clientearth-files-a-un-human-rights-complaint-against-openai",
      "date": "2026-12-03"
     }
    ],
    "stats": {
-    "items": 8,
-    "stories": 8,
-    "published": 8,
+    "items": 11,
+    "stories": 11,
+    "published": 11,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
