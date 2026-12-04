@@ -1266,7 +1266,7 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "generated_at": "2026-12-03T13:17:37Z",
+   "generated_at": "2026-12-04T01:19:17Z",
    "stories": [
     {
      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning",
@@ -1325,6 +1325,53 @@
      "date": "2026-12-03"
     },
     {
+     "title": "Jensen Huang faces nearly four hours of hostile questions from senators of both parties at his first public hearing on Nvidia chip smuggling",
+     "one_liner": "He conceded some Nvidia chips end up in China inside other computers, and the committee voted to subpoena Commerce Secretary Lutnick if he skips his 17 December hearing.",
+     "summary": "Nvidia chief Jensen Huang testified in public before the Senate Banking Committee on Thursday, and CBS and CNBC describe the session as brutal, with Republicans and Democrats both pressing him. Huang said Nvidia chips are sometimes built into computers that end up in China and blamed leaks on a very complicated supply chain, while repeating that he did not believe Megaspeed was diverting chips. Much of the hearing dealt with his past relationship with the former Megaspeed executive; CBS reports he told senators he did not report it to the federal government because his lawyers said he did not need to. Chairman Tim Scott called chip sales to China a colossal mistake, CNBC reports, and senators raised possible subpoenas for Nvidia's board. Huang said Nvidia will create a chief compliance officer role and a global national security team. By voice vote the committee authorised a subpoena for Commerce Secretary Howard Lutnick if he does not appear on 17 December.",
+     "eli5": "Nvidia's boss sat in front of angry senators from both parties who think his company's chips slipped into China, and they made clear the questioning is not over.",
+     "why_it_matters": "The hearing turns the chip smuggling affair into a lasting congressional inquiry that could tighten export rules and pressure the board of the world's most valuable chip company.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "The head of the most important AI chip company was questioned under oath in public about chips reaching China, with both parties signalling more to come.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+       "name": "CBS News",
+       "kind": "press"
+      },
+      {
+       "title": "'You sold out your country': Six takeaways from the Nvidia CEO's Senate hearing",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T15:28:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 2,
+     "id": "2026-12-03-jensen-huang-faces-nearly-four-hours-of-hostile-questions-fr",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Bernie Sanders calls AI a national emergency on the Senate floor and says he will push a bill to pause advanced AI and ban superintelligence",
      "one_liner": "He argued Congress is letting a technology that experts say could threaten humanity spread without basic safeguards.",
      "summary": "Senator Bernie Sanders used a Senate floor speech on Wednesday to call AI a national emergency, TechCrunch and Fox News report. He warned about threats to jobs, privacy, democracy and children's wellbeing, and said advanced AI could escape human control. Sanders said he wants legislation in the coming weeks that would pause advanced AI development and ban superintelligence, though TechCrunch notes it is unclear how such a pause would work. He quoted AI pioneers Yoshua Bengio and Geoffrey Hinton. He also said Americans voted on 47 local ballot measures about AI data centres this year and only one in favour of building them passed. The speech is a political statement and does not by itself change any law.",
@@ -1367,7 +1414,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-03-bernie-sanders-calls-ai-a-national-emergency-on-the-senate-f",
      "date": "2026-12-03"
     },
@@ -1414,7 +1461,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-03-nvidia-a800-chips-helped-train-the-ai-of-the-chinese-satelli",
      "date": "2026-12-03"
     },
@@ -1460,7 +1507,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-03-jensen-huang-tells-senators-in-written-testimony-he-did-not",
      "date": "2026-12-03"
     },
@@ -1503,7 +1550,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-03-jeff-dean-s-new-startup-discovery-loop-raises-a-1-2-billion",
      "date": "2026-12-03"
     },
@@ -1544,7 +1591,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-03-openai-and-spacex-reach-a-deal-that-keeps-openai-models-incl",
      "date": "2026-12-03"
     },
@@ -1589,7 +1636,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-03-google-launches-gemini-4-live-and-gemini-4-live-translate-cu",
      "date": "2026-12-03"
     },
@@ -1629,7 +1676,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
      "date": "2026-12-03"
     },
@@ -1676,7 +1723,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-03-india-s-soket-ai-raises-a-27-million-seed-round-led-by-the-i",
      "date": "2026-12-03"
     },
@@ -1722,7 +1769,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
      "date": "2026-12-03"
     },
@@ -1767,15 +1814,61 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-03-clientearth-files-a-un-human-rights-complaint-against-openai",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Baseten raises $3 billion in two tranches valuing the AI inference company at up to $30 billion, Bloomberg reports",
+     "one_liner": "The round more than doubles its June valuation of $13 billion, and the company says it wants to own its own data centre capacity.",
+     "summary": "Baseten, a San Francisco company that runs AI models for customers after they are trained, has raised $3 billion, Bloomberg reported on Thursday, according to PYMNTS and Investing.com. The money came in two tranches, one at a $26 billion valuation and one at $30 billion, up from $13 billion in a June round. Sands Capital and Altimeter co-led, with Nvidia and Sound Ventures taking part, and the company has now raised more than $5 billion in total. Baseten says its annualised run rate revenue has tripled since June but would not give exact figures. Chief executive Tuhin Srivastava said the company wants to build the next AWS for inference and plans to buy its own data centre capacity.",
+     "eli5": "Baseten rents out the computers that answer questions from AI models, and investors just gave it a huge pile of money because demand for that keeps growing.",
+     "why_it_matters": "Money is flowing to companies that serve AI models, not only those that train them, as running models becomes the bigger and steadier business.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI Inference Startup Baseten Raises $3 Billion",
+       "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+       "name": "PYMNTS",
+       "kind": "press"
+      },
+      {
+       "title": "Baseten raises $3 billion at $30 billion valuation to scale AI inference - Bloomberg",
+       "url": "https://www.investing.com/news/stock-market-news/baseten-raises-3-billion-at-30-billion-valuation-to-scale-ai-inference--bloomberg-93CH-5065096",
+       "name": "Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T16:50:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 13,
+     "id": "2026-12-03-baseten-raises-3-billion-in-two-tranches-valuing-the-ai-infe",
      "date": "2026-12-03"
     }
    ],
    "stats": {
-    "items": 11,
-    "stories": 11,
-    "published": 11,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
