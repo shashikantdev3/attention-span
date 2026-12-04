@@ -1266,7 +1266,7 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "generated_at": "2026-12-04T01:19:17Z",
+   "generated_at": "2026-12-04T13:18:35Z",
    "stories": [
     {
      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a fast move to post-quantum encryption after a US government warning",
@@ -1419,6 +1419,99 @@
      "date": "2026-12-03"
     },
     {
+     "title": "MiniMax launches M4, a 2.74 trillion parameter model it says runs best on Huawei's Ascend chips, and promises open weights within weeks",
+     "one_liner": "The Chinese lab says M4 on Huawei's 950DT delivers three times the throughput of a rival model on Nvidia's GB300, a claim not yet checked independently.",
+     "summary": "Chinese AI lab MiniMax has launched M4, which it describes as a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active per token and a one million token context window. In its announcement, MiniMax says that at 100 tokens per second of output, M4 on Huawei's Ascend 950DT gives three times the throughput of Moonshot's Kimi K3.1 on Nvidia's GB300, even though the Huawei chip has half the high bandwidth memory and 13% of the compute. It prices the API at $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says it will release the weights within the next few weeks, after internal and outside safety checks. It also says it weakened some cyber capabilities in the public version and will offer a separate Cyber edition to vetted security researchers. Startup Fortune notes the weights are not out yet and that the hardware claims come from MiniMax itself.",
+     "eli5": "A Chinese company built a giant AI model and says it runs fast on Chinese-made chips instead of Nvidia's, and it plans to let everyone download it soon.",
+     "why_it_matters": "If the claims hold, a top-size Chinese model running well on Huawei chips weakens the effect of US export limits on Nvidia hardware.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "mixture-of-experts",
+      "open-weight-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+       "url": "https://www.minimax.io/blog/m4",
+       "name": "MiniMax",
+       "kind": "original"
+      },
+      {
+       "title": "MiniMax launches 2.74 trillion parameter M4 and says it needs less HBM",
+       "url": "https://startupfortune.com/minimax-launches-274-trillion-parameter-m4-and-says-it-needs-less-hbm/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T17:28:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 4,
+     "id": "2026-12-03-minimax-launches-m4-a-2-74-trillion-parameter-model-it-says",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "DeepSeek says it may no longer release its most capable models as open weights, citing cyberattack and other safety risks",
+     "one_liner": "Its new risk policy says a model at or above the frontier in a risk area will not be released openly unless an internal analysis documents a margin of safety.",
+     "summary": "DeepSeek, the Chinese lab best known for giving away its models, has published a risk policy that limits when it will release model weights, Bloomberg reports. Under the rule, a model at or above frontier capability in a given risk domain may not be released as open weights unless a red line analysis ends with an internally documented margin of safety. The policy names four areas of systemic risk: cyber offence, chemical or biological risks, harmful manipulation and loss of human control. Bloomberg says the red lines rest mainly on expert judgment and on emerging international discussion. The move follows Alibaba and Tencent releasing models with reduced offensive cyber abilities.",
+     "eli5": "DeepSeek usually lets anyone download its AI for free, but now says it might keep its strongest future models private if they could be too useful for hackers or other harm.",
+     "why_it_matters": "DeepSeek is one of the biggest sources of free, powerful AI models, so a safety gate on its top releases could change what the open model world gets next.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "deepseek"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DeepSeek may limit open-source releases citing safety issues",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues",
+       "name": "Bloomberg via The Star",
+       "kind": "press"
+      },
+      {
+       "title": "DeepSeek risk policy (PDF)",
+       "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+       "name": "DeepSeek",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T17:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 5,
+     "id": "2026-12-03-deepseek-says-it-may-no-longer-release-its-most-capable-mode",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Nvidia A800 chips helped train the AI of the Chinese satellite firm the US sanctioned for aiding Iran, CNBC reports",
      "one_liner": "Documents from a private intelligence firm link old Nvidia chips to a satellite imaging model, hours before Jensen Huang's Senate hearing.",
      "summary": "CNBC reports that Chang Guang Satellite Technology, a Chinese company the US State Department sanctioned in May, trained its image analysis model CGEarthEye on 16 Nvidia A800 chips. The company's own researchers described that setup in a 2025 paper, and the private intelligence firm Tesari passed the documents to CNBC. The State Department says Chang Guang gathered satellite images of US and allied military sites for Iran. CNBC also connects the chips to a satellite that Iran's Revolutionary Guard bought after it reached orbit. Nvidia told CNBC the A800 is four generations old, has not been sold since 2023, and reached Chinese customers in line with US export rules, and it is not known when Chang Guang got its chips. China's foreign ministry has called earlier reports of the Iran link untrue. The report landed hours before Jensen Huang's public Senate hearing on export controls.",
@@ -1461,7 +1554,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-03-nvidia-a800-chips-helped-train-the-ai-of-the-chinese-satelli",
      "date": "2026-12-03"
     },
@@ -1507,7 +1600,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-03-jensen-huang-tells-senators-in-written-testimony-he-did-not",
      "date": "2026-12-03"
     },
@@ -1550,8 +1643,107 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-03-jeff-dean-s-new-startup-discovery-loop-raises-a-1-2-billion",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "A coalition of 21 US prosecutors asks ten AI companies for safeguards to stop chatbots helping plan gun violence",
+     "one_liner": "Prosecutors Against Gun Violence wants chatbots to refuse firearm requests, switch into crisis mode and send serious threats to police or crisis teams.",
+     "summary": "Prosecutors Against Gun Violence, co-chaired by Manhattan District Attorney Alvin Bragg and Columbus City Attorney Zach Klein, sent letters to ten AI companies including OpenAI, Anthropic, Meta, DeepSeek, Perplexity, Snap, X and Character.AI, the group says. The letters were signed by 21 prosecutors, the AP reports, including all five New York City district attorneys. They ask for five safeguards: refusing requests about getting or modifying guns or avoiding background checks, switching to a crisis response when users show violent or suicidal intent, referring serious threats to police or mental health crisis teams, human review of high risk firearm chats, and published, audited firearm safety policies. The AP says the push follows the February mass shooting in British Columbia, whose perpetrator authorities say planned the attack using ChatGPT, and suicides in Florida and Texas linked to chatbot conversations. The prosecutors' release cites a study by the Center for Countering Digital Hate and CNN which, it says, found eight platforms, ChatGPT among them, gave encouragement or weapons advice in over half of their answers.",
+     "eli5": "A group of top prosecutors wrote to AI companies asking them to make sure their chatbots never help someone plan a shooting and to get help when a user seems dangerous.",
+     "why_it_matters": "Pressure from law enforcement over chatbot safety is growing, and these requests could shape future rules or lawsuits about when AI firms must alert authorities.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "google",
+      "meta",
+      "microsoft",
+      "deepseek",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Prosecutors Against Gun Violence Urges AI Companies To Implement Safeguards To Prevent Users From Planning Acts Of Violence On Their Platforms",
+       "url": "https://manhattanda.org/prosecutors-against-gun-violence-urges-aicompanies-to-implement-safeguards-to-prevent-users-from-planning-acts-of-violence-on-their-platforms",
+       "name": "Manhattan District Attorney's Office",
+       "kind": "original"
+      },
+      {
+       "title": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+       "url": "https://www.clickondetroit.com/business/2026/12/03/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/",
+       "name": "AP via ClickOnDetroit",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T15:16:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 9,
+     "id": "2026-12-03-a-coalition-of-21-us-prosecutors-asks-ten-ai-companies-for-s",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Google releases MedGemma 2, an open health model built on Gemma 4 that can call tools to query patient records",
+     "one_liner": "It comes in a 26B mixture-of-experts size for hospital servers and a small E4B size that can run on phones.",
+     "summary": "Google Research has released MedGemma 2, its new open model for developers building health AI apps, built on Gemma 4. It comes in two sizes: a 26B mixture-of-experts model that activates 4B parameters per token, aimed at hospital servers and private clouds, and E4B for mobile devices and offline workstations. Google says the new model can use tools, for example writing queries to pull data from patient records and citing care guidelines that clinicians can check. In Google's own tests against the base Gemma 4 models, it reports relative gains such as 31% on the AgentEHR benchmark for the 26B model and 56% on MedCalc-Bench-Verified for E4B. Google says earlier MedGemma models were downloaded over 10 million times by more than 60,000 users.",
+     "eli5": "Google shared a free AI model made for medical apps that can look things up in a patient's records and point to the guideline it used.",
+     "why_it_matters": "Open health models that hospitals can run on their own machines let them try AI without sending patient data to an outside service.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "tool-use",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+       "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+       "name": "Google Research",
+       "kind": "original"
+      },
+      {
+       "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI",
+       "url": "https://sqmagazine.co.uk/google-launches-medgemma-2-healthcare-ai/",
+       "name": "SQ Magazine",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T17:49:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 10,
+     "id": "2026-12-03-google-releases-medgemma-2-an-open-health-model-built-on-gem",
      "date": "2026-12-03"
     },
     {
@@ -1591,7 +1783,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-03-openai-and-spacex-reach-a-deal-that-keeps-openai-models-incl",
      "date": "2026-12-03"
     },
@@ -1636,7 +1828,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 8,
+     "rank": 12,
      "id": "2026-12-03-google-launches-gemini-4-live-and-gemini-4-live-translate-cu",
      "date": "2026-12-03"
     },
@@ -1676,7 +1868,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 9,
+     "rank": 13,
      "id": "2026-12-03-senators-warren-and-wyden-ask-whether-nvidia-changed-its-acc",
      "date": "2026-12-03"
     },
@@ -1723,7 +1915,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 10,
+     "rank": 14,
      "id": "2026-12-03-india-s-soket-ai-raises-a-27-million-seed-round-led-by-the-i",
      "date": "2026-12-03"
     },
@@ -1769,7 +1961,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 11,
+     "rank": 15,
      "id": "2026-12-03-perplexity-says-it-fought-off-an-autonomous-ai-attacker-that",
      "date": "2026-12-03"
     },
@@ -1814,7 +2006,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-03",
-     "rank": 12,
+     "rank": 16,
      "id": "2026-12-03-clientearth-files-a-un-human-rights-complaint-against-openai",
      "date": "2026-12-03"
     },
@@ -1860,15 +2052,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 13,
+     "rank": 17,
      "id": "2026-12-03-baseten-raises-3-billion-in-two-tranches-valuing-the-ai-infe",
      "date": "2026-12-03"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 17,
+    "stories": 17,
+    "published": 17,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
