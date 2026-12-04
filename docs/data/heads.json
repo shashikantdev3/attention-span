@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T13:18:28Z",
+ "updated_at": "2026-12-04T01:19:42Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,27 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n3rquhaaqs25",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25",
+   "posted_at": "2026-12-03T17:01:10Z",
+   "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
+   "links": [],
+   "context": null,
+   "likes": 146,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
+   "concepts": [
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-04"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3qnyvlccs26",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2005,8 @@
    "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)",
    "links": [],
    "context": null,
-   "likes": 58,
-   "reposts": 2,
+   "likes": 79,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Mollick argues the AI cyber situation has gone more smoothly than feared: Anthropic's alarm over Mythos pushed governments to act, closed model cyber work reduced risk, and the cryptography warning came before any harm.",
    "concepts": [
@@ -2006,8 +2027,8 @@
    "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
    "links": [],
    "context": null,
-   "likes": 108,
-   "reposts": 26,
+   "likes": 134,
+   "reposts": 30,
    "via": "feed",
    "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
    "concepts": [
@@ -2069,7 +2090,7 @@
    "text": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon.",
    "links": [],
    "context": null,
-   "likes": 80,
+   "likes": 82,
    "reposts": 3,
    "via": "feed",
    "meaning": "Lambert argues that if Amazon's open-weight Ergo model holds up in hands-on tests and further post-training, it could mark a turning point for US open-weight models against Chinese ones. He hopes a larger Inkling 2 follows soon.",
@@ -2209,7 +2230,7 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 137,
+   "likes": 138,
    "reposts": 10,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
@@ -2262,7 +2283,7 @@
    "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
    "links": [],
    "context": null,
-   "likes": 76,
+   "likes": 75,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick says he used Astra 6.2 to check whether anti-distillation efforts are slowing Chinese open models. He finds they may be having an effect, but argues US closed models improved faster this fall, widening the gap.",

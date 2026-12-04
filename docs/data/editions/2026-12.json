@@ -1875,6 +1875,154 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "generated_at": "2026-12-04T01:19:25Z",
+   "stories": [
+    {
+     "title": "Senator Warren says Jensen Huang lied to Congress and she will discuss a Justice Department referral with colleagues",
+     "one_liner": "After Thursday's hearing the top Democrat on the Senate Banking Committee called it a felony, though the Justice Department has said it is not investigating Nvidia.",
+     "summary": "Senator Elizabeth Warren, the ranking Democrat on the Senate Banking Committee, said after Thursday's hearing that Nvidia chief Jensen Huang demonstrably lied to Congress in sworn testimony about chip smuggling to China, TechCrunch reports. She told an MS NOW reporter that this is a felony and that she would talk with colleagues about referring him to the Justice Department. TechCrunch notes it is unclear which statements she meant and whether the committee would back a referral, and that the department has said it is not investigating Nvidia. Warren argues Huang knew of smuggling efforts while Nvidia publicly denied diversion. Senator Ruben Gallego also suggested prosecution could follow if Huang knew of alleged ties before a recent New York Times report, according to TechCrunch. Warren is expected to lead the committee when Democrats take control in January.",
+     "eli5": "One senator thinks Nvidia's boss did not tell Congress the truth and wants prosecutors to look at it, which would be a much more serious step than a hearing.",
+     "why_it_matters": "A criminal referral would raise the stakes for Nvidia's leadership, and Warren may chair the committee overseeing the inquiry from January.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T00:14:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 1,
+     "id": "2026-12-04-senator-warren-says-jensen-huang-lied-to-congress-and-she-wi",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Cognition, maker of the Devin coding agent, raises more than $3 billion at a $78 billion valuation, its third round this year",
+     "one_liner": "It says its revenue run rate grew from nearly $900 million in September to over $1.4 billion, and a fifth of Devin sessions now involve security work.",
+     "summary": "Cognition says it has raised more than $3 billion at a $78 billion valuation, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It is the company's third raise of 2026, after rounds at about $26 billion in May and $48 billion in September, TNW reports. In its own post, Cognition says its revenue run rate rose from nearly $900 million in September to over $1.4 billion and that daily merged Devin pull requests are up 95%. It says about 20% of Devin sessions now involve security work and it launched Devin Bots and Devin Security 2.0. SiliconANGLE reports the money will go to Devin Bots, security hiring and possibly acquisitions. TNW works out the valuation at about 56 times run rate revenue.",
+     "eli5": "A company that makes an AI helper which writes software got billions more from investors, who now value it at almost triple what they did in May.",
+     "why_it_matters": "AI coding is one of the few areas where revenue is growing fast enough to back huge valuations, and Cognition is pushing into security work as well.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cognition at $78B: Building and Securing the World's Software",
+       "url": "https://cognition.com/blog/cognition-at-78b",
+       "name": "Cognition",
+       "kind": "original"
+      },
+      {
+       "title": "Cognition raises over $3B at a $78B valuation, its third round this year",
+       "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+       "name": "TNW",
+       "kind": "press"
+      },
+      {
+       "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+       "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-03T18:34:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 2,
+     "id": "2026-12-04-cognition-maker-of-the-devin-coding-agent-raises-more-than-3",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "GPU rental prices are holding steady despite the Nvidia turmoil, though token usage growth is slowing, TechCrunch finds",
+     "one_liner": "Ornn's index puts an Nvidia B200 at $8.92 an hour, up from $6.38 three months ago.",
+     "summary": "TechCrunch looked at what it calls the most important early warning sign for the AI build out, the price of renting GPUs, and found it has not turned down. Indexes from Ornn, SemiAnalysis and SiliconData show spot prices fairly steady, with Ornn's B200 hourly rate at $8.92, up from $6.38 three months earlier, and S&P's new Platts index at $8.24. Ornn says there was a one time dip after the US ban on remote access to chips, and SiliconData says it sees no evidence of a demand impact. On the other side, OpenRouter and Ramp, which try to measure AI spending, report slowing growth in token use. The piece also notes Nvidia has committed up to $118 billion to back data centre customers.",
+     "eli5": "If people stopped wanting AI computers, the price to rent one would fall first, and so far it has not.",
+     "why_it_matters": "Rental prices are a quick read on whether AI demand is real, and they matter more now that chip export rules and the Nvidia scandal are shaking the market.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The most important indicator in AI hasn't turned red yet",
+       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-03T19:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 3,
+     "id": "2026-12-04-gpu-rental-prices-are-holding-steady-despite-the-nvidia-turm",
+     "date": "2026-12-04"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
