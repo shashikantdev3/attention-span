@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T01:19:42Z",
+ "updated_at": "2026-12-04T13:19:53Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,56 @@
  ],
  "posts": [
   {
+   "id": "bsky-jeffdean.bsky.social-3n3tbnv3sqk2y",
+   "person": "jeff-dean",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/jeffdean.bsky.social/post/3n3tbnv3sqk2y",
+   "posted_at": "2026-12-04T07:34:23Z",
+   "text": "I'm delighted to announce that Discovery Loop has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.  We've hired an amazing team and are making great progress.\n\nDetails in blog post: \n\nwww.discoveryloop.com/blog/our-see...",
+   "links": [
+    {
+     "text": "www.discoveryloop.com/blog/our-see...",
+     "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+    "title": "Our Seed Round — Discovery Loop",
+    "text": "Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering."
+   },
+   "likes": 61,
+   "reposts": 6,
+   "via": "feed",
+   "meaning": "Jeff Dean announces that his startup Discovery Loop has raised a $1.2B seed round to speed up science and engineering, and says it has hired a strong team and is making progress.",
+   "concepts": [],
+   "story": "2026-12-03-jeff-dean-s-new-startup-discovery-loop-raises-a-1-2-billion",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3spraf5rc2z",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z",
+   "posted_at": "2026-12-04T02:14:08Z",
+   "text": "Marion Tinsley, checkers\n\"Psyho\" Dębiak, heuristic programming.\nLee Sedol, Go\nRuslan Ponomariov, chess\n\nAll are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
+   "links": [],
+   "context": null,
+   "likes": 22,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Mollick calls people like Lee Sedol and Marion Tinsley \"John Henrys\": the last humans to beat the best AI at a task. He notes you cannot know you are one at the time, and expects more soon.",
+   "concepts": [
+    "agi"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-04"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n3rquhaaqs25",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2034,8 @@
    "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
    "links": [],
    "context": null,
-   "likes": 146,
-   "reposts": 0,
+   "likes": 167,
+   "reposts": 1,
    "via": "feed",
    "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
    "concepts": [
@@ -2005,7 +2055,7 @@
    "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)",
    "links": [],
    "context": null,
-   "likes": 79,
+   "likes": 80,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick argues the AI cyber situation has gone more smoothly than feared: Anthropic's alarm over Mythos pushed governments to act, closed model cyber work reduced risk, and the cryptography warning came before any harm.",
@@ -2027,8 +2077,8 @@
    "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
    "links": [],
    "context": null,
-   "likes": 134,
-   "reposts": 30,
+   "likes": 135,
+   "reposts": 31,
    "via": "feed",
    "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
    "concepts": [
@@ -2090,7 +2140,7 @@
    "text": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon.",
    "links": [],
    "context": null,
-   "likes": 82,
+   "likes": 84,
    "reposts": 3,
    "via": "feed",
    "meaning": "Lambert argues that if Amazon's open-weight Ergo model holds up in hands-on tests and further post-training, it could mark a turning point for US open-weight models against Chinese ones. He hopes a larger Inkling 2 follows soon.",
@@ -2187,7 +2237,7 @@
     "title": "The Organizational AI Gap",
     "text": "Single-player AIs in a multiplayer world"
    },
-   "likes": 97,
+   "likes": 98,
    "reposts": 14,
    "via": "feed",
    "meaning": "Mollick argues the biggest gap in AI today is that it works mostly as a single-player tool, while organisations run on groups of people working together. His new essay weighs several ways to make AI work for teams.",
@@ -2209,7 +2259,7 @@
    "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts, but it is fun now.",
    "links": [],
    "context": null,
-   "likes": 145,
+   "likes": 147,
    "reposts": 14,
    "via": "feed",
    "meaning": "Mollick says AI cannot yet do interesting work on its own in many fields, but can do deeply interesting work when guided by a person with good taste and deep knowledge. He is unsure how long that phase will last.",
@@ -2230,8 +2280,8 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 138,
-   "reposts": 10,
+   "likes": 139,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
    "concepts": [

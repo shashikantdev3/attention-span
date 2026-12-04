@@ -2070,8 +2070,53 @@
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "generated_at": "2026-12-04T01:19:25Z",
+   "generated_at": "2026-12-04T13:19:19Z",
    "stories": [
+    {
+     "title": "OpenAI is falling short of its internal fourth quarter revenue target as growth stalls after GPT-6.2, the Wall Street Journal reports",
+     "one_liner": "The paper says OpenAI ended November at about $50 billion in annualized revenue, roughly where it was two months earlier and about 20% below its goal.",
+     "summary": "OpenAI's revenue is trailing a goal it set for the last quarter of the year, the Wall Street Journal reported, citing people familiar with the matter. According to the report, OpenAI ended November with about $50 billion in annualized revenue, close to its level two months earlier and about 20% below the company's internal quarterly target. The Journal ties much of the slowdown to a lukewarm reception for GPT-6.2, with consumers and businesses not raising their spending as fast as expected. Bloomberg, relaying the report, says an OpenAI representative declined to comment and that SoftBank shares fell as much as 10% in Tokyo. Bloomberg also notes OpenAI is trying to raise $20 billion at a $1.25 trillion valuation, down from an earlier aim of $30 billion or more. The news comes days after The Information reported OpenAI expects to burn about $45 billion in cash this year; what is new here is that revenue growth itself has flattened.",
+     "eli5": "OpenAI hoped to be earning a lot more money by the end of the year, but a newspaper says its sales have stopped growing for two months and it will probably miss that goal.",
+     "why_it_matters": "OpenAI's huge spending plans and its fundraising rest on fast revenue growth, so a stall worries investors in OpenAI and in the companies tied to it, like SoftBank.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "llm"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A reported stall in OpenAI's revenue is a major signal for the whole AI investment boom and moved markets in Asia.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+       "url": "https://ca.finance.yahoo.com/news/openai-falling-behind-internal-revenue-041201719.html",
+       "name": "Bloomberg via Yahoo Finance",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+       "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html",
+       "name": "Investing.com via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T03:09:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-04",
+     "rank": 1,
+     "id": "2026-12-04-openai-is-falling-short-of-its-internal-fourth-quarter-reven",
+     "date": "2026-12-04"
+    },
     {
      "title": "Senator Warren says Jensen Huang lied to Congress and she will discuss a Justice Department referral with colleagues",
      "one_liner": "After Thursday's hearing the top Democrat on the Senate Banking Committee called it a felony, though the Justice Department has said it is not investigating Nvidia.",
@@ -2108,7 +2153,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-04-senator-warren-says-jensen-huang-lied-to-congress-and-she-wi",
      "date": "2026-12-04"
     },
@@ -2160,7 +2205,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-04-cognition-maker-of-the-devin-coding-agent-raises-more-than-3",
      "date": "2026-12-04"
     },
@@ -2200,15 +2245,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-04-gpu-rental-prices-are-holding-steady-despite-the-nvidia-turm",
      "date": "2026-12-04"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 4,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
