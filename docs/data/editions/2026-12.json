@@ -2070,7 +2070,7 @@
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "generated_at": "2026-12-04T13:19:19Z",
+   "generated_at": "2026-12-05T01:24:17Z",
    "stories": [
     {
      "title": "OpenAI is falling short of its internal fourth quarter revenue target as growth stalls after GPT-6.2, the Wall Street Journal reports",
@@ -2158,6 +2158,52 @@
      "date": "2026-12-04"
     },
     {
+     "title": "DoorDash says attackers used automated AI tools to break into its systems and take names, phone numbers and delivery addresses",
+     "one_liner": "The delivery company is notifying users after a breach it blames on AI-driven attackers who probed its systems for about a month.",
+     "summary": "DoorDash has started notifying users of a data breach and says the attackers used automated AI tools to find and exploit a vulnerability in its systems, BleepingComputer reports. According to the company, the attackers probed its systems between October 22 and November 25, 2026, and it discovered the activity in November, cut off their access and patched the affected systems. The exposed data is mostly contact information such as names, email addresses, phone numbers, delivery addresses and drop-off locations. For a small group of delivery drivers, it may also include delivery counts, the date of their first delivery and some referral bonus amounts. DoorDash says passwords, full bank account details, payment card data and drivers' government ID numbers were not exposed. It has not said how many people were affected, and it says it has no evidence the data has been misused but warns users to watch for targeted phishing. Engadget notes the company says it already uses AI to find and fix vulnerabilities and is expanding that work.",
+     "eli5": "Hackers used AI helpers to keep poking at DoorDash's computers until they found a weak spot, and they got people's contact details but not their passwords or card numbers.",
+     "why_it_matters": "It is one of the first big consumer companies to say outright that AI tools drove an attack on it, adding to a run of breaches that security chiefs link to automated attackers.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      },
+      {
+       "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+       "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+       "name": "Engadget",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T01:08:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 3,
+     "id": "2026-12-04-doordash-says-attackers-used-automated-ai-tools-to-break-int",
+     "date": "2026-12-04"
+    },
+    {
      "title": "Cognition, maker of the Devin coding agent, raises more than $3 billion at a $78 billion valuation, its third round this year",
      "one_liner": "It says its revenue run rate grew from nearly $900 million in September to over $1.4 billion, and a fifth of Devin sessions now involve security work.",
      "summary": "Cognition says it has raised more than $3 billion at a $78 billion valuation, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It is the company's third raise of 2026, after rounds at about $26 billion in May and $48 billion in September, TNW reports. In its own post, Cognition says its revenue run rate rose from nearly $900 million in September to over $1.4 billion and that daily merged Devin pull requests are up 95%. It says about 20% of Devin sessions now involve security work and it launched Devin Bots and Devin Security 2.0. SiliconANGLE reports the money will go to Devin Bots, security hiring and possibly acquisitions. TNW works out the valuation at about 56 times run rate revenue.",
@@ -2205,8 +2251,138 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-04-cognition-maker-of-the-devin-coding-agent-raises-more-than-3",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Ten Dumfries House Principles for AI, drawn up after King Charles's private summit, are published with input from the big labs",
+     "one_liner": "The Ditchley Foundation released ten values and limits for AI that people from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon helped shape.",
+     "summary": "The Ditchley Foundation has published ten principles for building and using AI, called the Dumfries House Principles, The Next Web reports. They grew out of a private AI summit King Charles held at the Dumfries House estate in Scotland in September, where he urged AI leaders to keep the technology under human control. Ditchley then worked on the text in confidential talks, and says contributors included people from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon, along with figures from government, universities and charities. The principles describe AI as an engine of human progress but say it must serve people and the environment, that caution at the frontier is common sense, and that humans must stay accountable where the stakes are highest. Others say AI should be safe, honest and transparent by design and that its benefits and burdens should be shared fairly. Ditchley stresses that this is not regulation but a set of values against which companies and governments can judge their own choices. The King hosted a reception at Buckingham Palace for those who worked on the text.",
+     "eli5": "After the King invited AI bosses for a chat, a group wrote down ten simple promises about using AI carefully, and people from the big AI companies helped write them.",
+     "why_it_matters": "It is a rare text that staff from most of the leading Western labs had a hand in, though it binds no one and its weight will depend on whether companies point to it.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "google",
+      "nvidia",
+      "openai",
+      "anthropic",
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "King Charles's AI summit produces 10 principles",
+       "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T13:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 5,
+     "id": "2026-12-04-ten-dumfries-house-principles-for-ai-drawn-up-after-king-cha",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OECD warns that a repricing of AI investment could hit the world economy, as its buffers wear thin",
+     "one_liner": "The OECD raised its growth forecasts slightly but named disappointing AI returns and mounting AI debt as a risk that could amplify a market fall.",
+     "summary": "The OECD's new Economic Outlook says the buffers that have cushioned the world economy this year are wearing thin, CNBC reports. It slightly raised its forecasts, expecting global growth of 3.2% this year and 3.3% in both 2027 and 2028, and credited AI investment as one of the things that helped the economy absorb the Middle East energy shock. Among the main risks, it lists a repricing of financial markets if the expected returns on AI investment do not arrive. It adds that rising AI-related debt and complex financing arrangements could make any market correction worse. In simulations combining high energy prices with a further fall in share prices and higher risk premiums, global growth would be around 0.7 percentage points lower in 2027. The report landed on a day of falling tech shares, which CNBC links to Jensen Huang's testimony and the Wall Street Journal report on OpenAI's revenue.",
+     "eli5": "A big group of rich countries checked on the world's money and said things are okay for now, but if the huge bets on AI do not pay off, it could hurt a lot.",
+     "why_it_matters": "An official body of the world's large economies now treats an AI investment bust as a named risk to global growth, not just a market worry.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "World economy's buffers thin as OECD warns of AI sell-off",
+       "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T13:57:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 6,
+     "id": "2026-12-04-oecd-warns-that-a-repricing-of-ai-investment-could-hit-the-w",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Salesforce releases SOV-Omni-1-Mini, an open-weight voice model built on Gemma 4 that turns spoken requests into actions",
+     "one_liner": "The 31.4 billion parameter model listens, reasons and calls tools in one step, and Salesforce says it leads open-weight models on several voice benchmarks.",
+     "summary": "Salesforce has released SOV-Omni-1-Mini, an open-weight model under the Apache 2.0 license that pairs a speech encoder with Google's Gemma 4 31B language model. Instead of turning speech into text and then interpreting it in separate steps, the model handles listening, reasoning and tool use together, SiliconANGLE reports. Salesforce aims it at two uses: acting on spoken requests, such as updating a customer record by voice, and live spoken conversations, such as a billing dispute on the phone. In its announcement, Salesforce says it passes 59.69% of conversations on Scale AI's Audio MultiChallenge, first among open-weight models and fifth overall. It reports 97.0% on Big Bench Audio and 44.9% of scenarios resolved on the tau-Voice 2.0 benchmark, the latter first among open-weight models but twelfth overall. The release follows SOV-Transcribe-1, an open-weight speech recognition model Salesforce put out last month.",
+     "eli5": "Salesforce shared a free AI that you can talk to, and it can both understand what you say and go do the task, like updating a customer's file.",
+     "why_it_matters": "Enterprise voice agents are a fast-growing market, and an open model that companies can run themselves gives them an alternative to closed voice APIs.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other",
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "multimodal-model",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "SOV-Omni-1-Mini",
+       "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+       "name": "Salesforce (Hugging Face blog)",
+       "kind": "original"
+      },
+      {
+       "title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+       "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-03T18:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 7,
+     "id": "2026-12-04-salesforce-releases-sov-omni-1-mini-an-open-weight-voice-mod",
      "date": "2026-12-04"
     },
     {
@@ -2245,15 +2421,170 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 4,
+     "rank": 8,
      "id": "2026-12-04-gpu-rental-prices-are-holding-steady-despite-the-nvidia-turm",
      "date": "2026-12-04"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "generated_at": "2026-12-05T01:24:17Z",
+   "stories": [
+    {
+     "title": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships",
+     "one_liner": "In an SEC notice after a day when its shares fell nearly 8%, Nvidia said its past assurances on internal controls should no longer be relied upon while board probes continue.",
+     "summary": "Nvidia told the Securities and Exchange Commission on Friday that it needs more time to file its quarterly 10-Q report and intends to file within the extension period. In the notice, signed by chief financial officer Colette Kress, Nvidia says it found material weaknesses in its internal control over financial reporting and that on December 3 it decided the control conclusions in its 2026 annual report, and PwC's report on them, should no longer be relied upon. It says senior management failed to set an appropriate tone at the top and failed to report their relationships, according to coverage of the filing. Nvidia says the weaknesses did not cause a misstatement of its past financial statements. According to the coverage, the board's investigation into Jensen Huang's conduct is still going on, and Nvidia disclosed for the first time a second probe into a former top executive, with both looking at possible export control violations. The company also says it is re-examining certain shipments of controlled products in Taiwan. Nvidia shares closed down nearly 8% after Semafor reported earlier in the day that the filing would be late.",
+     "eli5": "Nvidia told the market watchdog its homework is late and admitted that some of its own checks on how the company is run did not work, because bosses did not report things they should have.",
+     "why_it_matters": "A material weakness finding at the world's most important AI chipmaker turns the Huang scandal from a governance story into a question about the reliability of its controls, just as Congress widens its inquiry.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Nvidia formally admitting failed internal controls and an ongoing probe of its CEO is a major moment for the company at the centre of the AI build-out.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NVIDIA Corp Form 12b-25 (NT 10-Q)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+       "name": "SEC EDGAR",
+       "kind": "original"
+      },
+      {
+       "title": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-admitted-financial-controls-222416843.html",
+       "name": "The Motley Fool (Yahoo Finance)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T21:45:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 1,
+     "id": "2026-12-05-nvidia-delays-its-quarterly-filing-and-admits-material-weakn",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "TSMC adds another $100 billion to its Arizona chipmaking build-out as it breaks ground on a fifth fab",
+     "one_liner": "At a ceremony with President Trump and the bosses of Apple, AMD, Broadcom and Qualcomm, TSMC lifted its Arizona total to $265 billion.",
+     "summary": "TSMC announced an additional $100 billion investment in Arizona at Friday's groundbreaking for its fifth chip factory in Phoenix, CNBC reports, bringing its total planned investment there to $265 billion. The company's own release says it also unveiled a South Campus, giving it a 2,000-acre footprint across two campuses, and expects the project to support more than 18,000 on-site jobs and over 20,000 indirect jobs. Chief executive C.C. Wei called it the largest foreign direct investment in US history, and President Trump described it as the largest industrial investment in American history. Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon spoke at the event, while Nvidia's Jensen Huang was notably absent, CNBC says. TSMC first picked Phoenix in 2020 with a $12 billion plan.",
+     "eli5": "The company that makes the most advanced computer chips is spending another huge pile of money to build more chip factories in the American desert, because everyone wants AI chips.",
+     "why_it_matters": "Most cutting-edge AI chips are still made in Taiwan, so a bigger Arizona campus is central to US plans to make more of them at home.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+       "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "TSMC Celebrates Continued U.S. Expansion",
+       "url": "https://pr.tsmc.com/english/news/3358",
+       "name": "TSMC",
+       "kind": "original"
+      },
+      {
+       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-04T19:08:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 2,
+     "id": "2026-12-05-tsmc-adds-another-100-billion-to-its-arizona-chipmaking-buil",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Apollo Research says OpenAI is giving its embedded safety evaluators far less access than promised, and OpenAI calls that a mischaracterization",
+     "one_liner": "Apollo's head of research says OpenAI limited its review to one part of one model's training, raising doubts about OpenAI's pilot for outside evaluators.",
+     "summary": "Apollo Research, one of the independent groups OpenAI picked to test its models from inside the lab, says OpenAI is not living up to the access it promised, TechCrunch reports. Apollo's head of research posted that OpenAI has interpreted the full scope of the assessment as one part of one model's training, and Apollo's own announcement says the terms fell short of its principles for credible embedded evaluations. OpenAI research chief Mark Chen called the statement a mischaracterization of the initial access OpenAI intended to give. When OpenAI announced the pilot, it said it would give evaluators selected public and unreleased models, training checkpoints, relevant training data and evaluation results. The nonprofit Nightingale wrote that the access is less than OpenAI promised. Transluce, another participant, said its own pilot is not comparable to employee-level access. METR and Goodfire also sent evaluators into OpenAI under the programme.",
+     "eli5": "OpenAI invited outside safety checkers inside to look at its AI, but one of them says it was only allowed to look at a tiny piece, and OpenAI says that is not fair.",
+     "why_it_matters": "Embedded outside evaluation is one of the main ways labs say they will prove their models are safe, so a public dispute over access weakens that promise.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "alignment",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T21:02:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 3,
+     "id": "2026-12-05-apollo-research-says-openai-is-giving-its-embedded-safety-ev",
+     "date": "2026-12-05"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

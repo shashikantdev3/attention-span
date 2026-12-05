@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T13:19:53Z",
+ "updated_at": "2026-12-05T01:25:01Z",
  "window_days": 7,
  "groups": [
   {
@@ -1994,8 +1994,8 @@
     "title": "Our Seed Round — Discovery Loop",
     "text": "Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering."
    },
-   "likes": 61,
-   "reposts": 6,
+   "likes": 128,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Jeff Dean announces that his startup Discovery Loop has raised a $1.2B seed round to speed up science and engineering, and says it has hired a strong team and is making progress.",
    "concepts": [],
@@ -2013,7 +2013,7 @@
    "text": "Marion Tinsley, checkers\n\"Psyho\" Dębiak, heuristic programming.\nLee Sedol, Go\nRuslan Ponomariov, chess\n\nAll are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
    "links": [],
    "context": null,
-   "likes": 22,
+   "likes": 30,
    "reposts": 3,
    "via": "feed",
    "meaning": "Mollick calls people like Lee Sedol and Marion Tinsley \"John Henrys\": the last humans to beat the best AI at a task. He notes you cannot know you are one at the time, and expects more soon.",
@@ -2034,7 +2034,7 @@
    "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
    "links": [],
    "context": null,
-   "likes": 167,
+   "likes": 171,
    "reposts": 1,
    "via": "feed",
    "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
@@ -2055,7 +2055,7 @@
    "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)",
    "links": [],
    "context": null,
-   "likes": 80,
+   "likes": 81,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick argues the AI cyber situation has gone more smoothly than feared: Anthropic's alarm over Mythos pushed governments to act, closed model cyber work reduced risk, and the cryptography warning came before any harm.",
@@ -2077,7 +2077,7 @@
    "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
    "links": [],
    "context": null,
-   "likes": 135,
+   "likes": 136,
    "reposts": 31,
    "via": "feed",
    "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
@@ -2237,7 +2237,7 @@
     "title": "The Organizational AI Gap",
     "text": "Single-player AIs in a multiplayer world"
    },
-   "likes": 98,
+   "likes": 100,
    "reposts": 14,
    "via": "feed",
    "meaning": "Mollick argues the biggest gap in AI today is that it works mostly as a single-player tool, while organisations run on groups of people working together. His new essay weighs several ways to make AI work for teams.",
@@ -2365,7 +2365,7 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
    },
-   "likes": 152,
+   "likes": 153,
    "reposts": 17,
    "via": "feed",
    "meaning": "Willison argues that frontier text models now make better illustrations by writing code than dedicated image models do, and says this closed what he saw as Anthropic's gap in image generation.",
