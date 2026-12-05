@@ -3,8 +3,8 @@
   {
    "date": "2026-12-05",
    "file": "2026-12.json",
-   "count": 3,
-   "spotlight": 1,
+   "count": 12,
+   "spotlight": 2,
    "lead": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships"
   },
   {
@@ -415,5 +415,5 @@
   }
  ],
  "latest": "2026-12-05",
- "updated": "2026-12-05T01:24:17Z"
+ "updated": "2026-12-05T13:23:40Z"
 }

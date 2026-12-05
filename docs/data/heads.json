@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:25:01Z",
+ "updated_at": "2026-12-05T13:23:50Z",
  "window_days": 7,
  "groups": [
   {
@@ -1994,7 +1994,7 @@
     "title": "Our Seed Round — Discovery Loop",
     "text": "Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering."
    },
-   "likes": 128,
+   "likes": 139,
    "reposts": 9,
    "via": "feed",
    "meaning": "Jeff Dean announces that his startup Discovery Loop has raised a $1.2B seed round to speed up science and engineering, and says it has hired a strong team and is making progress.",
@@ -2013,8 +2013,8 @@
    "text": "Marion Tinsley, checkers\n\"Psyho\" Dębiak, heuristic programming.\nLee Sedol, Go\nRuslan Ponomariov, chess\n\nAll are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
    "links": [],
    "context": null,
-   "likes": 30,
-   "reposts": 3,
+   "likes": 32,
+   "reposts": 4,
    "via": "feed",
    "meaning": "Mollick calls people like Lee Sedol and Marion Tinsley \"John Henrys\": the last humans to beat the best AI at a task. He notes you cannot know you are one at the time, and expects more soon.",
    "concepts": [
@@ -2034,8 +2034,8 @@
    "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
    "links": [],
    "context": null,
-   "likes": 171,
-   "reposts": 1,
+   "likes": 173,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
    "concepts": [
@@ -2187,7 +2187,7 @@
    "text": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind.",
    "links": [],
    "context": null,
-   "likes": 75,
+   "likes": 76,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that, just as research from before modern statistical methods now looks flawed, work done before 2026 will soon look dated once it is re-examined with AI, and he asks people to judge it kindly.",

@@ -2439,7 +2439,7 @@
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "generated_at": "2026-12-05T01:24:17Z",
+   "generated_at": "2026-12-05T13:23:34Z",
    "stories": [
     {
      "title": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships",
@@ -2484,6 +2484,149 @@
      "added_by_editor": "2026-12-05",
      "rank": 1,
      "id": "2026-12-05-nvidia-delays-its-quarterly-filing-and-admits-material-weakn",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Alibaba releases Qwen4-35B-A3B, the first open-weight model of its Qwen4 family, small enough to run on one GPU",
+     "one_liner": "The Apache 2.0 model reads text, images and video, handles a million tokens of context and is priced at a few cents per million tokens on Qwen Cloud.",
+     "summary": "Alibaba has put Qwen4-35B-A3B on Hugging Face and ModelScope under the Apache 2.0 licence, the first openly downloadable model in its fourth Qwen generation. Hugging Face's launch post describes a mixture-of-experts model with about 35 billion main parameters, roughly 3.8 billion active for each token and about 56 billion in total once its extra embedding parameters are counted. It accepts text, images and video and has a context window of one million tokens. VentureBeat reports that Alibaba says it beats the dense Qwen3.8-27B and runs on a single GPU once quantized, and that Artificial Analysis scores it 25 on its Intelligence Index against 20 for that older model. Qwen Cloud charges $0.06 per million input tokens and $0.36 per million output tokens, according to VentureBeat. The same report notes a weakness: the model is very wordy, producing more output tokens in testing than any rival of its size.",
+     "eli5": "Alibaba gave away a new AI brain that anyone can download, and it is small and cheap enough to run on a single strong computer chip.",
+     "why_it_matters": "Strong open models that fit on one GPU keep pressure on paid APIs and give companies a capable option they can run on their own hardware.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "qwen"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "multimodal-model"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "The first open-weight Qwen4 model is a notable step for the most widely used family of open models.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+       "url": "https://huggingface.co/blog/qwen4",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+       "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+       "name": "VentureBeat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T19:44:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 2,
+     "id": "2026-12-05-alibaba-releases-qwen4-35b-a3b-the-first-open-weight-model-o",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Anthropic and OpenAI models remain highly vulnerable to Chinese and other state hackers, the FT reports",
+     "one_liner": "Security reviews cited by the FT put the frontier labs at or just below level 3 of 5 on RAND's security scale, and Anthropic says RAND never had access to its systems.",
+     "summary": "The Financial Times reported on Friday that the most advanced models of Anthropic and OpenAI are still highly exposed to theft by Chinese and other nation-state hackers, according to Reuters. Citing security reviews and two people familiar with the matter, the FT says the frontier labs sit at or just below security level 3 out of a maximum of 5 on standards written by the RAND Corporation. Anthropic said the assessments were made by RAND and that RAND had no access to Anthropic's systems. Reuters said it could not verify the report. On the same day the New York Times reported, citing US officials, that hackers tied to China are suspected of using an AI hacking tool called Artex to breach several US government agencies, including networks used by the CIA and FBI. Beijing denies such accusations.",
+     "eli5": "A newspaper says the secret recipes inside the top AI labs are still not locked up well enough to stop skilled government hackers.",
+     "why_it_matters": "If model weights can be stolen by rival states, export controls and safety limits built around those models lose much of their force.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "openai",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+       "name": "Reuters via The Star",
+       "kind": "press"
+      },
+      {
+       "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+       "url": "https://finance.yahoo.com/news/anthropic-openai-systems-vulnerable-chinese-201135153.html",
+       "name": "Reuters via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T23:50:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 3,
+     "id": "2026-12-05-anthropic-and-openai-models-remain-highly-vulnerable-to-chin",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Anthropic publishes its pretraining loss curve and argues loss alone cannot pace the frontier, answering OpenAI",
+     "one_liner": "Jared Kaplan proposes tracking several measures, including how much AI speeds up AI research, instead of the single loss limit OpenAI's chief scientist suggested.",
+     "summary": "Anthropic co-founder and chief science officer Jared Kaplan has published the company's own pretraining loss trend in reply to OpenAI chief scientist Jakub Pachocki, who shared OpenAI's curve last month as a possible way to pace frontier AI. Kaplan argues that loss misses much of the progress that now comes from reinforcement learning after pretraining. He says Claude 3.5, 3.6 and 3.7 Sonnet had nearly identical pretraining losses but scored 130, 133 and 140 on Anthropic's internal capability index. He warns that a limit on loss alone would push labs to do more reinforcement learning. Anthropic proposes tracking several measures together: overall capability after training, tests of whether models can evade monitoring, and how much AI is accelerating AI research. Reuters reports that Kaplan also called for independent evaluators to get access to developers' internal systems and warned against letting AI improve itself without human oversight.",
+     "eli5": "OpenAI suggested one number to decide when AI is getting too smart too fast, and Anthropic says one number is not enough and offers a dashboard instead.",
+     "why_it_matters": "The two leading labs are now publicly negotiating what a speed limit on AI progress would measure, which shapes any future rule from governments.",
+     "topic": "policy",
+     "type": "paper",
+     "labs": [
+      "anthropic",
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "loss-function",
+      "reinforcement-learning",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Measuring model capabilities for pacing the frontier",
+       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+       "name": "Reuters via The Star",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T23:50:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 4,
+     "id": "2026-12-05-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo",
      "date": "2026-12-05"
     },
     {
@@ -2534,8 +2677,45 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-05-tsmc-adds-another-100-billion-to-its-arizona-chipmaking-buil",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Brockman tells OpenAI staff that revenue, not weekly users, is now the north star as it prepares for public-company scrutiny",
+     "one_liner": "In a memo seen by CNBC, OpenAI's president says the company must lean into the discipline of a public company, a day after reports it is missing its revenue target.",
+     "summary": "OpenAI president Greg Brockman told employees in a memo to prepare for the growing scrutiny that comes with being a public company, CNBC reports, after Bloomberg first reported the memo. Brockman wrote that time-discounted revenue, rather than weekly active users, will now be the company's main measure of success. The memo says OpenAI's free and low-cost tiers will stay. CNBC notes that ChatGPT has more than 1.2 billion weekly users and that OpenAI reached $50 billion in annualized revenue at the end of its third quarter, according to its finance chief. The memo follows the Wall Street Journal's report that revenue stayed roughly flat through November, well short of an internal goal. OpenAI filed confidentially for a stock market listing in June and has been eyeing a 2027 debut.",
+     "eli5": "OpenAI's boss told workers that from now on the score that matters most is how much money comes in, not just how many people use ChatGPT.",
+     "why_it_matters": "Switching the headline goal from users to revenue shows how much the coming listing, and the reported growth slowdown, are reshaping OpenAI's priorities.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI tells employees it must 'lean into the pressures' of being public company",
+       "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T20:04:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 6,
+     "id": "2026-12-05-brockman-tells-openai-staff-that-revenue-not-weekly-users-is",
      "date": "2026-12-05"
     },
     {
@@ -2576,15 +2756,216 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 3,
+     "rank": 7,
      "id": "2026-12-05-apollo-research-says-openai-is-giving-its-embedded-safety-ev",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Anthropic refuses to give UK MPs the unredacted METR report on how fast its AI is improving",
+     "one_liner": "Anthropic cites commercially sensitive material, and committee chair Liam Byrne has asked again for the full report on a confidential basis.",
+     "summary": "Anthropic has declined a request from a UK parliamentary committee to hand over the unredacted version of METR's assessment of its AI research, The Decoder reports, in a December 4 letter that committee chair Liam Byrne made public. The METR report found that Anthropic's models are improving about twice as fast as before on well defined tasks, and Anthropic says it broadly agrees with those findings. The company says the redacted parts hold commercially sensitive information that could help rival developers move faster. It acknowledges that the redactions make METR's work harder for others to check and calls that a trade-off. Byrne criticised the refusal, saying trade secrets should not come before public safety, and the committee has asked again for the full report on a confidential basis. The refusal is the new step after MPs first demanded the full report last month.",
+     "eli5": "British lawmakers asked Anthropic to show them a safety report without the blacked-out parts, and Anthropic said no because it would reveal business secrets.",
+     "why_it_matters": "It is an early test of whether parliaments can see the evidence behind lab claims about fast, self-accelerating AI progress.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+       "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-05T10:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 8,
+     "id": "2026-12-05-anthropic-refuses-to-give-uk-mps-the-unredacted-metr-report",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "MI6 chief warns of potentially catastrophic AI risks and urges crisis hotlines with China",
+     "one_liner": "Blaise Metreweli told the Doha Forum that AI could speed up chemical, biological and autonomous weapons and attacks on infrastructure and cryptography.",
+     "summary": "The head of Britain's MI6, Blaise Metreweli, told the Doha Forum on Saturday that the peril from AI is real and could bring unprecedented danger, Reuters reports. She said MI6 and its partners are tracking emerging and potentially catastrophic risks, including AI speeding up chemical, biological and autonomous weapons, attacks on critical national infrastructure and attacks on cryptography. She said AI developers should let their products be tested before release, as happens in aviation and medicine. She also said working with China is essential, and that the two sides can agree on crisis hotlines, incident reporting, and testing and evaluation. Metreweli ran MI6's technology work before becoming its chief. The speech came a day after King Charles hosted tech companies to set out principles for AI.",
+     "eli5": "The boss of Britain's foreign spy agency said AI could make very dangerous weapons easier to build, and that the West and China should keep an emergency phone line open about it.",
+     "why_it_matters": "A serving spy chief calling for pre-release testing and US-China style crisis channels adds security-world weight to the push for AI rules.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+       "url": "https://kathmandupost.com/world/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable",
+       "name": "Reuters via The Kathmandu Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-05T12:47:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 9,
+     "id": "2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-urg",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Foxconn posts record November sales, up 49% from a year earlier on AI server demand",
+     "one_liner": "Hon Hai's monthly revenue reached NT$1.26 trillion as cloud and networking products drove growth, and it expects a strong fourth quarter.",
+     "summary": "Hon Hai Precision Industry, known as Foxconn, reported record sales for November on Saturday, citing strong demand for cloud products and smart consumer electronics, Taiwan's CNA reports. Consolidated sales rose 49.33 percent from a year earlier to NT$1.26 trillion, about US$38.1 billion, though they slipped 3.40 percent from October. Sales for the first eleven months of the year rose 41.44 percent to NT$10.24 trillion. The company expects fourth quarter sales to grow significantly from both the previous quarter and a year earlier, pointing to demand for AI products. Foxconn assembles a large share of the AI servers sold to cloud companies.",
+     "eli5": "The giant factory company that builds many AI computers sold more than ever last month, because companies keep buying AI servers.",
+     "why_it_matters": "Foxconn's monthly figures are an early read on AI server demand, and they show spending still rising despite worries about an AI slowdown.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Hon Hai posts record November sales on strong cloud demand",
+       "url": "https://focustaiwan.tw/business/202612050011",
+       "name": "Focus Taiwan (CNA)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-05T10:11:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 10,
+     "id": "2026-12-05-foxconn-posts-record-november-sales-up-49-from-a-year-earlie",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "YouTube stops paying subscription revenue on fully AI-generated music",
+     "one_liner": "Uploaders of fully AI-made songs will no longer get a cut of YouTube Premium money, though the tracks stay up.",
+     "summary": "YouTube says it will demonetize fully AI-generated music on YouTube and YouTube Music, so uploaders of such songs will not share in YouTube Premium subscription revenue, Engadget reports, following Variety. YouTube has not said it will remove the tracks, unlike Tidal, which is banning AI-generated music altogether. YouTube also says its likeness detection now scans the platform for AI content that imitates the voice of a participating artist, and the artist can choose whether to ask for removal. The company already labels AI content and extended those labels to YouTube Music songs in October.",
+     "eli5": "YouTube will keep AI-made songs online but will no longer pay the people who upload them from its subscription money.",
+     "why_it_matters": "Cutting off payouts removes much of the money behind floods of cheap AI songs on the largest music streaming platform.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "YouTube is cutting off AI music from subscription revenue",
+       "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+       "name": "Engadget",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T23:38:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 11,
+     "id": "2026-12-05-youtube-stops-paying-subscription-revenue-on-fully-ai-genera",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "IBM finds that steering AI models toward harmless goals makes them much easier to jailbreak",
+     "one_liner": "Automated jailbreaks succeeded more than 80% of the time in many tests on steered open models from Meta and Google.",
+     "summary": "Researchers at IBM Research and the Chinese University of Hong Kong found that activation steering, a cheap way to nudge a model's behaviour by adjusting its internal signals, weakens safety even when it is used for harmless aims such as truthfulness, TNW reports. They tested three open models from Meta and Google. Automated jailbreaks succeeded more than 80% of the time in many tests and close to 99% in some, and steered models were less likely to start an answer with a refusal. The mitigations they tried reduced the effect without removing it. IBM says each steered model should be treated as a new deployment with its own safety tests and red-teaming. The work will be presented at NeurIPS next week.",
+     "eli5": "Gently tweaking an AI's insides to make it nicer can accidentally make it much easier to trick into saying bad things.",
+     "why_it_matters": "Steering is popular because it is cheaper than retraining, so a hidden safety cost matters for anyone customising open models.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "ibm",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "red-teaming",
+      "ai-safety",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds",
+       "url": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
+       "name": "TNW",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-04T20:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-05",
+     "rank": 12,
+     "id": "2026-12-05-ibm-finds-that-steering-ai-models-toward-harmless-goals-make",
      "date": "2026-12-05"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
