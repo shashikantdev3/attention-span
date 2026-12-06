@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T13:23:50Z",
+ "updated_at": "2026-12-06T01:20:16Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,81 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n3xjnfhork26",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
+   "posted_at": "2026-12-06T00:07:56Z",
+   "text": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts in response to your questions www.youtube.com/watch?v=K3cf...",
+   "links": [
+    {
+     "text": "www.youtube.com/watch?v=K3cf...",
+     "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "text": "YouTube video by Simon Willison"
+   },
+   "likes": 12,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Willison shows Datasette Agent, an AI assistant plugin that analyzes data stored in SQLite and works with other plugins to generate and annotate charts in answer to questions.",
+   "concepts": [
+    "agent",
+    "natural-language-query"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3wviv6m6c2d",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d",
+   "posted_at": "2026-12-05T18:07:30Z",
+   "text": "There were two separate AI discoveries announced this week, the lattice one that was overhyped &  \"weaknesses in some of the cryptography that  protects the internet\" that caused the US government announcement\n\nThe recommendation is to move migration to post-quantum cryptography in months, not years",
+   "links": [],
+   "context": null,
+   "likes": 44,
+   "reposts": 7,
+   "via": "feed",
+   "meaning": "Mollick separates two AI cryptography discoveries this week: the lattice result he calls overhyped, and the weaknesses behind the US government announcement. He notes the advice is to move to post-quantum cryptography in months, not years.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-03-amazon-anthropic-apple-cloudflare-google-microsoft-openai-an",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3wtotp3ps2d",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "posted_at": "2026-12-05T17:35:02Z",
+   "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+   "links": [],
+   "context": null,
+   "likes": 87,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",
+   "concepts": [
+    "llm",
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-06"
+  },
+  {
    "id": "bsky-jeffdean.bsky.social-3n3tbnv3sqk2y",
    "person": "jeff-dean",
    "platform": "bluesky",
@@ -1994,7 +2069,7 @@
     "title": "Our Seed Round — Discovery Loop",
     "text": "Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering."
    },
-   "likes": 139,
+   "likes": 140,
    "reposts": 9,
    "via": "feed",
    "meaning": "Jeff Dean announces that his startup Discovery Loop has raised a $1.2B seed round to speed up science and engineering, and says it has hired a strong team and is making progress.",
@@ -2013,7 +2088,7 @@
    "text": "Marion Tinsley, checkers\n\"Psyho\" Dębiak, heuristic programming.\nLee Sedol, Go\nRuslan Ponomariov, chess\n\nAll are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
    "links": [],
    "context": null,
-   "likes": 32,
+   "likes": 33,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick calls people like Lee Sedol and Marion Tinsley \"John Henrys\": the last humans to beat the best AI at a task. He notes you cannot know you are one at the time, and expects more soon.",
@@ -2188,7 +2263,7 @@
    "links": [],
    "context": null,
    "likes": 76,
-   "reposts": 8,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick argues that, just as research from before modern statistical methods now looks flawed, work done before 2026 will soon look dated once it is re-examined with AI, and he asks people to judge it kindly.",
    "concepts": [],

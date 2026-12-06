@@ -2070,7 +2070,7 @@
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "generated_at": "2026-12-05T01:24:17Z",
+   "generated_at": "2026-12-06T01:18:56Z",
    "stories": [
     {
      "title": "OpenAI is falling short of its internal fourth quarter revenue target as growth stalls after GPT-6.2, the Wall Street Journal reports",
@@ -2158,6 +2158,64 @@
      "date": "2026-12-04"
     },
     {
+     "title": "Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, and Mozilla also moves away from the curve after the NSA warning",
+     "one_liner": "Google set a hard browser deadline for a widely used elliptic curve, turning last week's government warning about AI-found cryptography weaknesses into a concrete change for the web.",
+     "summary": "Google's Chrome security team says that from March 15, 2027, Chrome intends to stop trusting certificate authority keys that use ECDSA P-256, and will show a full-page warning on sites whose certificates chain to such a key. Google says it has contacted every certificate authority with affected keys and tells site owners to get a replacement certificate from an authority that does not use a P-256 key, ideally one that meets the CNSA 1.0 standard. Mozilla says it is speeding up its post-quantum plans, will prefer the stronger P-384 curve over X25519 and P-256 where hybrid post-quantum key exchange is not available, and is weighing interim steps to move the Web PKI away from P-256, but it has not set a date. The Register reports Mozilla pointed to a substantial advance in classical cryptanalysis, and The Record notes rumors of a break are circulating while officials say there is no immediate widespread threat. What is new since the joint industry statement two days earlier is a fixed cutoff that certificate authorities and site owners must now meet within about three months.",
+     "eli5": "Web browsers check a digital ID card for each website. Chrome says one popular kind of lock used on those ID cards may no longer be strong enough, so in March it will start showing a big warning for sites that still use it.",
+     "why_it_matters": "It is the first concrete action by a major browser after US agencies said AI-driven discoveries affect some cryptography, and it forces a fast change across a large share of web certificates.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "google",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Keeping HTTPS Connections Safe in Chrome",
+       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Accelerating our post-quantum transition",
+       "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+       "name": "Mozilla",
+       "kind": "original"
+      },
+      {
+       "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+       "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+       "name": "The Register",
+       "kind": "press"
+      },
+      {
+       "title": "Chrome to ditch widely used cryptography as rumors of break circulate",
+       "url": "https://therecord.media/cryptography-google-chrome-security",
+       "name": "The Record",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-04T17:02:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-06",
+     "rank": 3,
+     "id": "2026-12-04-chrome-will-stop-trusting-p-256-certificate-authority-keys-f",
+     "date": "2026-12-04"
+    },
+    {
      "title": "DoorDash says attackers used automated AI tools to break into its systems and take names, phone numbers and delivery addresses",
      "one_liner": "The delivery company is notifying users after a breach it blames on AI-driven attackers who probed its systems for about a month.",
      "summary": "DoorDash has started notifying users of a data breach and says the attackers used automated AI tools to find and exploit a vulnerability in its systems, BleepingComputer reports. According to the company, the attackers probed its systems between October 22 and November 25, 2026, and it discovered the activity in November, cut off their access and patched the affected systems. The exposed data is mostly contact information such as names, email addresses, phone numbers, delivery addresses and drop-off locations. For a small group of delivery drivers, it may also include delivery counts, the date of their first delivery and some referral bonus amounts. DoorDash says passwords, full bank account details, payment card data and drivers' government ID numbers were not exposed. It has not said how many people were affected, and it says it has no evidence the data has been misused but warns users to watch for targeted phishing. Engadget notes the company says it already uses AI to find and fix vulnerabilities and is expanding that work.",
@@ -2199,8 +2257,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-04-doordash-says-attackers-used-automated-ai-tools-to-break-int",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Appeals court revives Raw Story and AlterNet's lawsuit claiming OpenAI stripped author and copyright details from articles used to train ChatGPT",
+     "one_liner": "A split Second Circuit panel said the news sites plausibly alleged that OpenAI's text extraction made unauthorized copies, overturning a 2024 dismissal.",
+     "summary": "A divided US Court of Appeals for the Second Circuit on Friday revived a lawsuit by Raw Story Media and AlterNet Media against OpenAI, Bloomberg Law reports. The outlets claim OpenAI removed copyright management information, such as author names and copyright notices, from their articles when building ChatGPT's training data, which US copyright law forbids when done knowing it will help infringement. The court said the outlets plausibly alleged that OpenAI's text extraction process amounted to unauthorized copying. Raw Story, writing about its own case, says the court vacated the earlier dismissal and sent the case back to federal court in Manhattan with directions to let the outlets amend their complaint. Raw Story also notes the decision is not a final ruling on the merits. A district judge had thrown out the suit in November 2024.",
+     "eli5": "Two news websites say OpenAI copied their stories to teach ChatGPT and took the writers' names off first. A lower court said they could not sue, but a higher court now says they can try.",
+     "why_it_matters": "It reopens a legal route against AI training that does not depend on winning the larger fair use fight, and other publishers could use it.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI's Win Overturned in News Outlets' Copyright Appeal",
+       "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+       "name": "Bloomberg Law",
+       "kind": "press"
+      },
+      {
+       "title": "Raw Story scores major legal victory in copyright battle with OpenAI",
+       "url": "https://www.rawstory.com/open-ai-raw-story/",
+       "name": "Raw Story",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-04T16:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-06",
+     "rank": 5,
+     "id": "2026-12-04-appeals-court-revives-raw-story-and-alternet-s-lawsuit-claim",
      "date": "2026-12-04"
     },
     {
@@ -2251,7 +2355,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-04-cognition-maker-of-the-devin-coding-agent-raises-more-than-3",
      "date": "2026-12-04"
     },
@@ -2296,7 +2400,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-04-ten-dumfries-house-principles-for-ai-drawn-up-after-king-cha",
      "date": "2026-12-04"
     },
@@ -2333,7 +2437,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-04-oecd-warns-that-a-repricing-of-ai-investment-could-hit-the-w",
      "date": "2026-12-04"
     },
@@ -2381,7 +2485,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-04-salesforce-releases-sov-omni-1-mini-an-open-weight-voice-mod",
      "date": "2026-12-04"
     },
@@ -2421,15 +2525,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-04",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-04-gpu-rental-prices-are-holding-steady-despite-the-nvidia-turm",
      "date": "2026-12-04"
     }
    ],
    "stats": {
-    "items": 8,
-    "stories": 8,
-    "published": 8,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -2439,7 +2543,7 @@
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "generated_at": "2026-12-05T13:23:34Z",
+   "generated_at": "2026-12-06T01:18:56Z",
    "stories": [
     {
      "title": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships",
@@ -2534,6 +2638,53 @@
      "date": "2026-12-05"
     },
     {
+     "title": "US officials suspect China-linked hackers used an AI hacking tool called Artex to breach networks used by the CIA and FBI, the New York Times reports",
+     "one_liner": "The tool can automate attacks and hit many organizations in quick succession, according to the report, which China's embassy rejected.",
+     "summary": "Hackers linked to China are suspected of using an advanced AI hacking tool in previously reported breaches at several US agencies, including sensitive networks used by the CIA and FBI, the New York Times reported on Friday, citing US officials. Reuters, which summarized the Times report, says the tool is called Artex and can automate cyberattacks and target multiple organizations in rapid succession. The intrusions at the CIA and FBI were first reported late last month, and Reuters says it could not independently verify the findings. China's embassy in Washington said China opposes and cracks down on hacking and is even more opposed to spreading disinformation. The White House did not respond, while CISA and the FBI declined to comment, Reuters reports.",
+     "eli5": "American officials think hackers working for China used a computer program that runs attacks by itself to break into systems used by the CIA and FBI. China says that is not true.",
+     "why_it_matters": "If confirmed, it would be one of the clearest cases of state hackers using AI automation to break into top government systems.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports (Reuters)",
+       "url": "https://lufkindailynews.com/news_reuters/business/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/article_293c0695-1c8b-51c1-ad31-4aa2cac1736a.html",
+       "name": "Reuters",
+       "kind": "press"
+      },
+      {
+       "title": "A powerful AI tool may have helped China-linked hackers breach major U.S. agencies",
+       "url": "https://www.yahoo.com/news/us/articles/powerful-ai-tool-may-helped-221833725.html",
+       "name": "Syracuse.com via Yahoo",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-04T22:18:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-06",
+     "rank": 3,
+     "id": "2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-hacking",
+     "date": "2026-12-05"
+    },
+    {
      "title": "Anthropic and OpenAI models remain highly vulnerable to Chinese and other state hackers, the FT reports",
      "one_liner": "Security reviews cited by the FT put the frontier labs at or just below level 3 of 5 on RAND's security scale, and Anthropic says RAND never had access to its systems.",
      "summary": "The Financial Times reported on Friday that the most advanced models of Anthropic and OpenAI are still highly exposed to theft by Chinese and other nation-state hackers, according to Reuters. Citing security reviews and two people familiar with the matter, the FT says the frontier labs sit at or just below security level 3 out of a maximum of 5 on standards written by the RAND Corporation. Anthropic said the assessments were made by RAND and that RAND had no access to Anthropic's systems. Reuters said it could not verify the report. On the same day the New York Times reported, citing US officials, that hackers tied to China are suspected of using an AI hacking tool called Artex to breach several US government agencies, including networks used by the CIA and FBI. Beijing denies such accusations.",
@@ -2577,7 +2728,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-05-anthropic-and-openai-models-remain-highly-vulnerable-to-chin",
      "date": "2026-12-05"
     },
@@ -2625,7 +2776,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-05-anthropic-publishes-its-pretraining-loss-curve-and-argues-lo",
      "date": "2026-12-05"
     },
@@ -2677,7 +2828,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-05-tsmc-adds-another-100-billion-to-its-arizona-chipmaking-buil",
      "date": "2026-12-05"
     },
@@ -2714,7 +2865,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-05-brockman-tells-openai-staff-that-revenue-not-weekly-users-is",
      "date": "2026-12-05"
     },
@@ -2756,7 +2907,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-05-apollo-research-says-openai-is-giving-its-embedded-safety-ev",
      "date": "2026-12-05"
     },
@@ -2797,7 +2948,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-05-anthropic-refuses-to-give-uk-mps-the-unredacted-metr-report",
      "date": "2026-12-05"
     },
@@ -2837,7 +2988,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-05-mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-urg",
      "date": "2026-12-05"
     },
@@ -2876,7 +3027,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-05-foxconn-posts-record-november-sales-up-49-from-a-year-earlie",
      "date": "2026-12-05"
     },
@@ -2915,7 +3066,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-05-youtube-stops-paying-subscription-revenue-on-fully-ai-genera",
      "date": "2026-12-05"
     },
@@ -2957,15 +3108,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-05",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-05-ibm-finds-that-steering-ai-models-toward-harmless-goals-make",
      "date": "2026-12-05"
     }
    ],
    "stats": {
-    "items": 12,
-    "stories": 12,
-    "published": 12,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

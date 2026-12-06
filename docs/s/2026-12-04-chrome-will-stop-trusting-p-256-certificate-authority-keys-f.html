@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, and Mozilla also moves away from the curve after the NSA warning | Attention Span</title>
+<meta name="description" content="Google set a hard browser deadline for a widely used elliptic curve, turning last week&#x27;s government warning about AI-found cryptography weaknesses into a concrete change for the web.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-04-chrome-will-stop-trusting-p-256-certificate-authority-keys-f.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, and Mozilla also moves away from the curve after the NSA warning">
+<meta property="og:description" content="Google set a hard browser deadline for a widely used elliptic curve, turning last week&#x27;s government warning about AI-found cryptography weaknesses into a concrete change for the web.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-04-chrome-will-stop-trusting-p-256-certificate-authority-keys-f.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, and Mozilla also moves away fr", "description": "Google set a hard browser deadline for a widely used elliptic curve, turning last week's government warning about AI-found cryptography weaknesses into a concrete change for the web.", "datePublished": "2026-12-04T17:02:00Z", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-04-chrome-will-stop-trusting-p-256-certificate-authority-keys-f.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://blog.google/security/keeping-https-connections-safe-in-chrome/", "https://blog.mozilla.org/en/mozilla/post-quantum-transition/", "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707", "https://therecord.media/cryptography-google-chrome-security"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-04.html">Friday, 4 December 2026</a>, Products,
+4 sources</p>
+<h1>Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, and Mozilla also moves away from the curve after the NSA warning</h1>
+<p class="one-liner">Google set a hard browser deadline for a widely used elliptic curve, turning last week&#x27;s government warning about AI-found cryptography weaknesses into a concrete change for the web.</p>
+<p>Google&#x27;s Chrome security team says that from March 15, 2027, Chrome intends to stop trusting certificate authority keys that use ECDSA P-256, and will show a full-page warning on sites whose certificates chain to such a key. Google says it has contacted every certificate authority with affected keys and tells site owners to get a replacement certificate from an authority that does not use a P-256 key, ideally one that meets the CNSA 1.0 standard. Mozilla says it is speeding up its post-quantum plans, will prefer the stronger P-384 curve over X25519 and P-256 where hybrid post-quantum key exchange is not available, and is weighing interim steps to move the Web PKI away from P-256, but it has not set a date. The Register reports Mozilla pointed to a substantial advance in classical cryptanalysis, and The Record notes rumors of a break are circulating while officials say there is no immediate widespread threat. What is new since the joint industry statement two days earlier is a fixed cutoff that certificate authorities and site owners must now meet within about three months.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Web browsers check a digital ID card for each website. Chrome says one popular kind of lock used on those ID cards may no longer be strong enough, so in March it will start showing a big warning for sites that still use it.</p></div>
+<div class="why"><h4>Why it matters</h4><p>It is the first concrete action by a major browser after US agencies said AI-driven discoveries affect some cryptography, and it forces a fast change across a large share of web certificates.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" rel="noopener">Google: Keeping HTTPS Connections Safe in Chrome</a> <span class="kind">original</span></li><li><a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/" rel="noopener">Mozilla: Accelerating our post-quantum transition</a> <span class="kind">original</span></li><li><a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707" rel="noopener">The Register: Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness</a> <span class="kind">press</span></li><li><a href="https://therecord.media/cryptography-google-chrome-security" rel="noopener">The Record: Chrome to ditch widely used cryptography as rumors of break circulate</a> <span class="kind">press</span></li></ol></div>
+<div class="tags"><span class="chip">Google and DeepMind</span><span class="chip">Others</span><a class="chip concept" href="../c/ai-safety.html">AI safety</a></div>
+<p class="asof">Written from the sources above and checked by a second AI model; every number was matched against the sources.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-04/2026-12-04-chrome-will-stop-trusting-p-256-certificate-authority-keys-f">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

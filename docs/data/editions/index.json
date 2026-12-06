@@ -3,14 +3,14 @@
   {
    "date": "2026-12-05",
    "file": "2026-12.json",
-   "count": 12,
+   "count": 13,
    "spotlight": 2,
    "lead": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships"
   },
   {
    "date": "2026-12-04",
    "file": "2026-12.json",
-   "count": 8,
+   "count": 10,
    "spotlight": 1,
    "lead": "OpenAI is falling short of its internal fourth quarter revenue target as growth stalls after GPT-6.2, the Wall Street Journal reports"
   },
@@ -415,5 +415,5 @@
   }
  ],
  "latest": "2026-12-05",
- "updated": "2026-12-05T13:23:40Z"
+ "updated": "2026-12-06T01:18:56Z"
 }
