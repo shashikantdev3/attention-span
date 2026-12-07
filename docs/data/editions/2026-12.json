@@ -2543,7 +2543,7 @@
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "generated_at": "2026-12-06T01:18:56Z",
+   "generated_at": "2026-12-07T01:20:48Z",
    "stories": [
     {
      "title": "Nvidia delays its quarterly filing and admits material weaknesses in its financial controls, saying senior management failed to report relationships",
@@ -3111,12 +3111,318 @@
      "rank": 13,
      "id": "2026-12-05-ibm-finds-that-steering-ai-models-toward-harmless-goals-make",
      "date": "2026-12-05"
+    },
+    {
+     "title": "Bitcoin drops below $41,000, about half its early November level, on fears that AI is weakening encryption",
+     "one_liner": "The slide followed the NSA warning that AI models had found weaknesses in some cryptography, CNBC reports.",
+     "summary": "Bitcoin fell as low as about $40,907 early on Saturday according to Coin Metrics, its lowest level since January 2024, CNBC reports. That is roughly a 50% fall from November 4, according to the report. CNBC ties the sell-off to this week's US National Security Agency warning that organizations should upgrade their encryption because frontier AI models have shown they can solve some previously unsolved math problems. Cloudflare chief executive Matthew Prince said the warning makes moving encrypted systems to post-quantum methods urgent. The article notes that bitcoin's decentralized governance makes a network upgrade slow, and that Standard Chartered cut its 2027 bitcoin forecast in half to $100,000. Strategy, the company that holds bitcoin as a leveraged bet, is down 50% in a month, CNBC says.",
+     "eli5": "Bitcoin is protected by math puzzles. When the US spy agency said AI may be getting good at cracking some of that math, many people sold their bitcoin and the price fell a lot.",
+     "why_it_matters": "It is the clearest sign yet that worries about AI breaking cryptography are moving real money, not just security plans.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-05T15:23:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 14,
+     "id": "2026-12-05-bitcoin-drops-below-41-000-about-half-its-early-november-lev",
+     "date": "2026-12-05"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "generated_at": "2026-12-07T01:20:48Z",
+   "stories": [
+    {
+     "title": "OpenAI and Anthropic confirm their unreleased models found weaknesses in some of the cryptography that protects the internet",
+     "one_liner": "In a joint statement the two labs say the flaws are in the underlying math, are not an immediate public threat, and are why they will finish moving to post-quantum encryption in the first half of 2027.",
+     "summary": "OpenAI and Anthropic published a joint statement on Saturday saying their researchers, while testing unreleased models, separately found weaknesses in some of the cryptography used to secure the internet. The companies say the weaknesses lie in the underlying mathematics and have always existed, that they do not affect NIST's post-quantum standards, and that they are not an immediate threat to the public. Both reported the findings to the US government, which referred to them in its December 2 warning urging a faster move to post-quantum cryptography. The labs say they have restricted access to the results, tightened security around their most capable models and will not publish their methods or when the flaws were found. They are bringing their own post-quantum migration forward to the first half of 2027, with critical systems finishing earlier, and are adding safeguards so their models cannot help build new attacks on widely used cryptography. The statement says the findings are unrelated to Anthropic's recent lattice cryptography papers, and it does not name the affected algorithms.",
+     "eli5": "The secret codes that keep websites and payments safe rely on hard math problems. OpenAI and Anthropic say their newest AIs found cracks in some of that math, so they told the government and are hurrying to switch to newer, safer codes.",
+     "why_it_matters": "It confirms that AI labs, not just government agencies, are behind this week's encryption warnings, and it puts a hard deadline on the move to post-quantum security.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "red-teaming"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Two leading labs confirm their models found real weaknesses in internet cryptography, the source of the week's NSA warning and market sell-off.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
+       "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+       "name": "Gizmodo",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-05T19:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 1,
+     "id": "2026-12-06-openai-and-anthropic-confirm-their-unreleased-models-found-w",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Moore Threads says it has delivered 20,000 of its MTT S5000 GPUs for a single Chinese AI training cluster",
+     "one_liner": "The Beijing chipmaker calls it its largest single-cluster delivery so far, though it did not name the customer.",
+     "summary": "Chinese GPU maker Moore Threads said on Sunday that it has completed delivery of 20,000 MTT S5000 GPUs for one large AI computing cluster, IT Home reports. The cards were sold through equipment makers and distributors, and the end customer, who led the build, reports the cluster is installed and powered on, the company says. The cluster is meant mainly for training large models, with support for inference. Moore Threads calls it its largest single-cluster batch to date. The customer, location and deal value were not disclosed, and the company cautions that further orders are not guaranteed, according to AI Chat Daily's account of the filing.",
+     "eli5": "A Chinese company that makes AI chips says it shipped 20,000 of them to one customer, who plugged them all together into one big computer for training AI.",
+     "why_it_matters": "With Nvidia's China sales under heavy scrutiny, large clusters built on home-grown Chinese GPUs show how fast local alternatives are scaling.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Moore Threads delivers 20,000 full-function GPUs, cluster powered on for large model training (in Chinese)",
+       "url": "https://www.ithome.com/1/037/721.htm",
+       "name": "IT Home",
+       "kind": "press"
+      },
+      {
+       "title": "Moore Threads delivers 20,000 MTT S5000 GPUs for a single Chinese AI cluster",
+       "url": "https://aichatdaily.com/ai-business/moore-threads-delivers-20-000-mtt-s5000-gpus",
+       "name": "AI Chat Daily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-06T09:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 2,
+     "id": "2026-12-06-moore-threads-says-it-has-delivered-20-000-of-its-mtt-s5000",
+     "date": "2026-12-06"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "generated_at": "2026-12-07T01:20:48Z",
+   "stories": [
+    {
+     "title": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports",
+     "one_liner": "The proposed rules have been shared with AI companies, but it is unclear whether they will become binding or who would enforce them.",
+     "summary": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research at AI companies, Reuters reported on Sunday, citing two people familiar with the matter, in an account summarized by The Block. Options include requiring government security clearances for industry staff doing sensitive cryptography work, limiting commercial AI from finding weaknesses in encryption algorithms, and giving the NSA a first look at significant AI code-breaking findings. The agency has shared the proposals with AI companies, according to the report. Reuters says Google, OpenAI and Anthropic have already paused this kind of work at the NSA's request, with one source saying Anthropic has been on hold since October and Google since November. Reuters could not determine whether the measures will become formal requirements, how they would be enforced or which agency would police them. The NSA and the three companies did not respond to requests for comment.",
+     "eli5": "The US spy agency is worried AI could crack secret codes, so it may make AI companies get security permission before doing that kind of research and show the agency their results first.",
+     "why_it_matters": "It would be an unusual step toward government control over a field of civilian AI research, right after the labs confirmed their models found real cryptography weaknesses.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "google",
+      "openai",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A possible government gate on AI code-breaking research, with the three leading US labs already paused.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+       "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+       "name": "The Block",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-06T21:53:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 1,
+     "id": "2026-12-07-the-nsa-is-weighing-security-clearances-and-a-first-look-at",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Attorney General Todd Blanche says the Justice Department has no evidence Nvidia broke criminal law, though export probes continue",
+     "one_liner": "Speaking on Sunday TV shows, Blanche called Nvidia a good corporate citizen days after Senator Warren said Jensen Huang lied to Congress.",
+     "summary": "US Attorney General Todd Blanche said on several Sunday news shows that, as far as he knows, Nvidia and its chief executive Jensen Huang have not broken US criminal law, CNBC and TechCrunch report. He said the Justice Department has multiple investigations into how companies may be getting restricted servers into China, and that Nvidia is cooperating. Blanche described Nvidia as a good corporate citizen and said anyone found to have committed a crime would be charged. He also cautioned against assuming that the Megaspeed executive at the center of the smuggling story is a Chinese spy, saying he does not know that she is. His comments follow a week in which Huang faced hostile questioning in Congress and Senator Elizabeth Warren said he lied and should be prosecuted.",
+     "eli5": "The top US law officer says he has not seen proof that Nvidia did anything illegal, but investigators are still checking how its chips ended up in China.",
+     "why_it_matters": "It lowers the near-term risk of criminal charges against Nvidia, even as the company deals with a delayed filing and congressional pressure.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+       "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-06T20:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 2,
+     "id": "2026-12-07-attorney-general-todd-blanche-says-the-justice-department-ha",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching a $100 million valuation",
+     "one_liner": "Users have until early March to export their apps, and the company points them to Replit.",
+     "summary": "Anything, a San Francisco startup that let people build apps by describing them to an AI, is shutting down its app builder, TechCrunch reports, citing an email to users and a notice on its site. The editor will be disabled on December 11 and hosting ends on January 4, 2027, when apps go offline. Users can export or migrate their code, databases and assets until March 4, after which the data is deleted, and the company recommends moving to Replit. Anything says it is taking the company in a new direction and will no longer be an AI app builder. It raised $11 million at a $100 million valuation in 2025 and claims 1.5 million builders, but TechCrunch says it is unclear why it is closing, and the founders and investors did not respond.",
+     "eli5": "A company that let you make phone apps just by chatting with an AI is closing that service, so people who made apps there need to move them somewhere else soon.",
+     "why_it_matters": "It is a sign of a shakeout among vibe-coding startups as bigger players crowd the market.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "vibe-coding",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-06T21:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 3,
+     "id": "2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a",
+     "date": "2026-12-07"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

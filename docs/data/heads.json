@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T01:20:16Z",
+ "updated_at": "2026-12-07T01:21:50Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,46 @@
  ],
  "posts": [
   {
+   "id": "bsky-natolambert.bsky.social-3n3zyfxafnl2m",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m",
+   "posted_at": "2026-12-06T23:37:31Z",
+   "text": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstream of leaks, tightens internal comms, and grows up",
+   "links": [],
+   "context": null,
+   "likes": 14,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Lambert says he is surprised Anthropic has not had many leaks, given its open culture and many hires who are not true believers, and predicts it will face a few years of leak-driven turmoil before tightening internal communication.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n3zr3ti6rk2l",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l",
+   "posted_at": "2026-12-06T21:26:36Z",
+   "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
+   "links": [],
+   "context": null,
+   "likes": 52,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick argues that the small graphical simulations and visualizations now built into ChatGPT, Claude and Gemini answers deserve more attention, since such inline illustrations were a long-time teaching dream that is now simply a standard chatbot feature.",
+   "concepts": [
+    "chatbot"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-07"
+  },
+  {
    "id": "bsky-simonwillison.net-3n3xjnfhork26",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,8 +2034,8 @@
     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 12,
-   "reposts": 1,
+   "likes": 33,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Willison shows Datasette Agent, an AI assistant plugin that analyzes data stored in SQLite and works with other plugins to generate and annotate charts in answer to questions.",
    "concepts": [
@@ -2016,7 +2056,7 @@
    "text": "There were two separate AI discoveries announced this week, the lattice one that was overhyped &  \"weaknesses in some of the cryptography that  protects the internet\" that caused the US government announcement\n\nThe recommendation is to move migration to post-quantum cryptography in months, not years",
    "links": [],
    "context": null,
-   "likes": 44,
+   "likes": 57,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick separates two AI cryptography discoveries this week: the lattice result he calls overhyped, and the weaknesses behind the US government announcement. He notes the advice is to move to post-quantum cryptography in months, not years.",
@@ -2037,8 +2077,8 @@
    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
    "links": [],
    "context": null,
-   "likes": 87,
-   "reposts": 2,
+   "likes": 112,
+   "reposts": 3,
    "via": "feed",
    "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",
    "concepts": [
@@ -2069,7 +2109,7 @@
     "title": "Our Seed Round — Discovery Loop",
     "text": "Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering."
    },
-   "likes": 140,
+   "likes": 141,
    "reposts": 9,
    "via": "feed",
    "meaning": "Jeff Dean announces that his startup Discovery Loop has raised a $1.2B seed round to speed up science and engineering, and says it has hired a strong team and is making progress.",
@@ -2109,7 +2149,7 @@
    "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
    "links": [],
    "context": null,
-   "likes": 173,
+   "likes": 174,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
@@ -2152,7 +2192,7 @@
    "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
    "links": [],
    "context": null,
-   "likes": 136,
+   "likes": 137,
    "reposts": 31,
    "via": "feed",
    "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
@@ -2355,7 +2395,7 @@
    "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs.",
    "links": [],
    "context": null,
-   "likes": 139,
+   "likes": 140,
    "reposts": 11,
    "via": "feed",
    "meaning": "Lambert argues that DeepMind catching up to Anthropic's Claude Opus 5.5 with Gemini Neon shows building frontier models is not magic, and that the belief Anthropic has an unassailable lead is groupthink. He says the LLM story is still early.",
