@@ -3287,7 +3287,7 @@
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "generated_at": "2026-12-07T01:20:48Z",
+   "generated_at": "2026-12-07T13:24:02Z",
    "stories": [
     {
      "title": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports",
@@ -3333,6 +3333,96 @@
      "date": "2026-12-07"
     },
     {
+     "title": "Dario Amodei says the US should not pause AI on its own and would back a global, verifiable pause only if China joins",
+     "one_liner": "Anthropic's chief executive puts the odds of such a pause at very low and argues a slower global pace is the realistic goal.",
+     "summary": "Anthropic chief executive Dario Amodei said in posts on X late on Sunday that neither Anthropic nor the US AI industry should pause frontier development unilaterally, Reuters reports. He said that if there were a truly global and verifiable pause that included China, it should happen, but that the chances of China joining are very low, though he added that people should try. As a more realistic path he described a global slowdown, with democracies using regulation, chip export controls and crackdowns on distillation to hold China back, which he said could buy at least an extra year or two for safety and alignment work. In a later post he said the next few months would be an intense time for AI legislation and that he would be very involved in pushing for strong guardrails. Investing.com reports that Anthropic shares fell around 3% in premarket trading on Monday after the posts. The comments follow Anthropic's own slowdown steps last week, including a 14 day wait before using a new model to help build its successor.",
+     "eli5": "The boss of Anthropic says America should not stop building powerful AI alone, but he would support everyone stopping together, China included, even though he thinks that is unlikely.",
+     "why_it_matters": "It sets out where one of the leading labs draws the line in the growing pause debate, just as Congress weighs AI bills and the NSA weighs limits on AI research.",
+     "topic": "policy",
+     "type": "person",
+     "labs": [
+      "anthropic",
+      "government"
+     ],
+     "people": [
+      "dario-amodei"
+     ],
+     "concepts": [
+      "ai-safety",
+      "ai-regulation",
+      "distillation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic CEO says US should only pause AI development if China does too",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329",
+       "name": "Reuters via Investing.com",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
+       "name": "Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T04:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 2,
+     "id": "2026-12-07-dario-amodei-says-the-us-should-not-pause-ai-on-its-own-and",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "OpenAI's chief scientist Jakub Pachocki says the industry must establish a stopping point for how capable AI is allowed to get",
+     "one_liner": "In an interview with MIT Technology Review he warns of an AI arms race and calls the limit a hard coordination problem, especially between countries.",
+     "summary": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that he is more worried about the future than before and fears an arms race on AI that could produce systems people cannot control. He said the field must establish a stopping point, a limit on how capable future models should be allowed to become, and called agreeing on one a hard coordination problem for the industry and, above all, between countries. He is especially concerned about recursive self-improvement and said breakthroughs there could come over the next months. What is new is this call for a capability ceiling; two weeks earlier he had proposed perplexity, an internal OpenAI measure, as a shared yardstick for comparing labs' progress. The article notes that Anthropic shared its own perplexity scores on December 4, while its cofounder Jared Kaplan listed drawbacks of the measure.",
+     "eli5": "A top scientist at OpenAI says AI companies and countries need to agree on a line that AI should not be allowed to go past, before it gets too powerful to control.",
+     "why_it_matters": "It is a senior OpenAI leader openly backing a cap on capability, which adds weight to the pause and slowdown proposals now coming from several labs.",
+     "topic": "policy",
+     "type": "person",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI's chief scientist: \"We must establish a stopping point\"",
+       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+       "name": "MIT Technology Review",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 3,
+     "id": "2026-12-07-openai-s-chief-scientist-jakub-pachocki-says-the-industry-mu",
+     "date": "2026-12-07"
+    },
+    {
      "title": "Attorney General Todd Blanche says the Justice Department has no evidence Nvidia broke criminal law, though export probes continue",
      "one_liner": "Speaking on Sunday TV shows, Blanche called Nvidia a good corporate citizen days after Senator Warren said Jensen Huang lied to Congress.",
      "summary": "US Attorney General Todd Blanche said on several Sunday news shows that, as far as he knows, Nvidia and its chief executive Jensen Huang have not broken US criminal law, CNBC and TechCrunch report. He said the Justice Department has multiple investigations into how companies may be getting restricted servers into China, and that Nvidia is cooperating. Blanche described Nvidia as a good corporate citizen and said anyone found to have committed a crime would be charged. He also cautioned against assuming that the Megaspeed executive at the center of the smuggling story is a Chinese spy, saying he does not know that she is. His comments follow a week in which Huang faced hostile questioning in Congress and Senator Elizabeth Warren said he lied and should be prosecuted.",
@@ -3374,7 +3464,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-12-07-attorney-general-todd-blanche-says-the-justice-department-ha",
      "date": "2026-12-07"
     },
@@ -3414,15 +3504,52 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Encryption startup QIZ Security raises $19 million as fears grow that AI will break older cryptography",
+     "one_liner": "The Israeli company maps how organizations use encryption and helps them move to newer standards, and says demand has surged in the past few days.",
+     "summary": "QIZ Security, founded in Israel last summer, has raised a $19 million Series A led by Team8, with existing investors Bessemer Venture Partners and Merlin Ventures taking part, TechCrunch reports. The round brings its total funding to $36 million after a $17 million seed round in July. Its service takes stock of the encryption an organization uses, tests it for weak spots and plans a move to federally recommended standards, including a list of cryptographic components it calls a Cryptographic Bill of Materials. The company says it has about 30 staff and will use the money to expand sales into more regions and grow the team. TechCrunch links the raise to last week's NSA alert urging national security systems to adopt post-quantum cryptography immediately, and QIZ says inbound demand has surged in recent days.",
+     "eli5": "A young company that checks whether a business's secret codes are strong enough got $19 million, because people are worried AI could crack the old codes.",
+     "why_it_matters": "It shows money moving quickly toward encryption upgrades after the labs and the NSA raised alarms about AI and cryptography.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T13:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-07",
+     "rank": 6,
+     "id": "2026-12-07-encryption-startup-qiz-security-raises-19-million-as-fears-g",
      "date": "2026-12-07"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 6,
+    "stories": 6,
+    "published": 6,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

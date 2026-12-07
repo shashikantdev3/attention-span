@@ -3,7 +3,7 @@
   {
    "date": "2026-12-07",
    "file": "2026-12.json",
-   "count": 3,
+   "count": 6,
    "spotlight": 1,
    "lead": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports"
   },
@@ -429,5 +429,5 @@
   }
  ],
  "latest": "2026-12-07",
- "updated": "2026-12-07T01:20:48Z"
+ "updated": "2026-12-07T13:24:02Z"
 }
