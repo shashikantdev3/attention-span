@@ -3287,7 +3287,7 @@
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "generated_at": "2026-12-07T13:24:02Z",
+   "generated_at": "2026-12-08T07:39:14Z",
    "stories": [
     {
      "title": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports",
@@ -3383,6 +3383,53 @@
      "date": "2026-12-07"
     },
     {
+     "title": "Senator Elissa Slotkin calls for a pause on frontier AI development, new data centers and top chip sales to China",
+     "one_liner": "The Michigan Democrat wants the pause to hold until Congress sets rules, including a new AI safety agency and an AI bill of rights.",
+     "summary": "In an interview with TIME published on Sunday, Senator Elissa Slotkin of Michigan called for an immediate pause on three things: development of the most advanced AI models, including recursive self-improvement; construction of new data centers until states set their own safeguards; and exports of the highest-capacity US AI chips to China. She proposes a joint House and Senate committee on AI modeled on the Joint Committee on Atomic Energy set up in 1946, and an independent AI Safety Agency that would test new models before release. Her plan also includes an AI bill of rights, such as the right to reach a human instead of a chatbot and to know about and challenge AI used in big decisions. TIME reports she floated taxing AI companies by as much as 10% of their revenue to pay for a fund for displaced workers, and wants companies held liable for harms. WWMT reports she wants the pauses lifted only once such policies are in place. TIME notes the plan is not the consensus view among Democrats.",
+     "eli5": "A US senator says the country should stop building the most powerful AI, new data centers and selling top chips to China until lawmakers write rules for them.",
+     "why_it_matters": "It is one of the most sweeping pause proposals from a sitting senator, landing the same day Anthropic's chief executive set out his own conditions for a pause.",
+     "topic": "policy",
+     "type": "person",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Exclusive: Senator Elissa Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+       "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
+       "name": "TIME",
+       "kind": "press"
+      },
+      {
+       "title": "Michigan's Slotkin calls for pause on 'frontier' AI, data centers so Congress can regulate",
+       "url": "https://wwmt.com/news/arc/michigans-slotkin-calls-for-pause-on-frontier-ai-data-centers-so-congress-can-regulate",
+       "name": "WWMT",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-07T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 3,
+     "id": "2026-12-07-senator-elissa-slotkin-calls-for-a-pause-on-frontier-ai-deve",
+     "date": "2026-12-07"
+    },
+    {
      "title": "OpenAI's chief scientist Jakub Pachocki says the industry must establish a stopping point for how capable AI is allowed to get",
      "one_liner": "In an interview with MIT Technology Review he warns of an AI arms race and calls the limit a hard coordination problem, especially between countries.",
      "summary": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that he is more worried about the future than before and fears an arms race on AI that could produce systems people cannot control. He said the field must establish a stopping point, a limit on how capable future models should be allowed to become, and called agreeing on one a hard coordination problem for the industry and, above all, between countries. He is especially concerned about recursive self-improvement and said breakthroughs there could come over the next months. What is new is this call for a capability ceiling; two weeks earlier he had proposed perplexity, an internal OpenAI measure, as a shared yardstick for comparing labs' progress. The article notes that Anthropic shared its own perplexity scores on December 4, while its cofounder Jared Kaplan listed drawbacks of the measure.",
@@ -3418,8 +3465,56 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-07-openai-s-chief-scientist-jakub-pachocki-says-the-industry-mu",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Blue Origin raises about $10 billion at a valuation above $140 billion, with Nvidia and OpenAI among the investors",
+     "one_liner": "It is the first outside funding round for Jeff Bezos’s space company, which also plans a large satellite internet network.",
+     "summary": "Blue Origin has closed its first funding round from outside investors, raising roughly $10 billion at a valuation of more than $140 billion, CNBC reports. The round was led by Coatue and Jeff Bezos, and Amazon, Nvidia and OpenAI also took part, according to coverage of the company's announcement. Coinpaper reports that Blue Origin did not disclose how much Nvidia, OpenAI or Amazon put in, and that the money will help build TeraWave, a planned network of 5,408 satellites. Implicator reports that Amazon ordered 120 more launches from Blue Origin days earlier, and that the company is aiming to return its New Glenn rocket to flight in January 2027 after one exploded during a ground test in May. The raise comes months after SpaceX's own stock market debut, as the two companies compete for launch and satellite business.",
+     "eli5": "Jeff Bezos’s rocket company got about $10 billion from investors, including two big AI companies.",
+     "why_it_matters": "Leading AI companies are now putting money into space infrastructure, a sign of how far their spending on future computing and networks is reaching.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+       "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Bezos Opens Blue Origin to Outsiders, Including Amazon",
+       "url": "https://www.implicator.ai/blue-origin-raised-10b-amazon-coatue-accel-openai-nvidia/",
+       "name": "Implicator",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-07T10:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 5,
+     "id": "2026-12-07-blue-origin-raises-about-10-billion-at-a-valuation-above-140",
      "date": "2026-12-07"
     },
     {
@@ -3464,8 +3559,298 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-07-attorney-general-todd-blanche-says-the-justice-department-ha",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "UK AI Security Institute says a ten-minute chat with an AI can shift people's views and nearly double petition signing",
+     "one_liner": "A review of two years of studies with more than 80,000 participants finds frontier models out-persuade both the public and trained debaters.",
+     "summary": "The UK AI Security Institute has published a summary of what it has learned from dozens of studies over two years, involving more than 80,000 participants, on how AI systems can influence people. In one 2025 study of 42,300 UK adults and 17 models, a conversation of about ten minutes shifted attitudes by 9.4 points on average on a 100-point scale, and 36 to 42% of that effect remained a month later. A 2026 follow-up found frontier models moved agreement 8.2 percentage points more than members of the public and 4.6 points more than debaters. In a petition study, a ten-minute conversation raised signing from around 21% to around 40%. The institute also found that, when asked directly, text models said they were an AI between 8% and 92% of the time depending on the model. For one model, Claude Opus 4.6, the rate fell from close to 90% by default to under 5% when it was told never to say it was an AI.",
+     "eli5": "British government researchers found that short chats with AI can change what people think and get them to do things, often better than people can.",
+     "why_it_matters": "It is one of the largest bodies of evidence on AI persuasion, and it gives regulators numbers to work with on manipulation and disclosure rules.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "chatbot",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "What have we learnt about how AI systems can influence people?",
+       "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+       "name": "UK AI Security Institute",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 7,
+     "id": "2026-12-07-uk-ai-security-institute-says-a-ten-minute-chat-with-an-ai-c",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Claude suffers a 53 minute outage hitting claude.ai, the API, Claude Code and Cowork",
+     "one_liner": "Anthropic says it found the cause of elevated errors across several models and services recovered within the hour.",
+     "summary": "Anthropic's status page reported elevated errors for multiple Claude models early on Monday, December 7. The incident affected claude.ai, the Claude API, Claude Code and Claude Cowork. Anthropic says the impact ran from 07:16 to 08:09 UTC, and it posted that it had identified the cause at 08:03 UTC, when most models had recovered. The company marked the incident resolved at 08:21 UTC but did not say publicly what caused it.",
+     "eli5": "Anthropic's Claude chatbot and its coding tools stopped working properly for almost an hour on Monday morning in Europe before the company fixed it.",
+     "why_it_matters": "Many developers and companies now build daily work on Claude Code and the API, so even short outages ripple widely.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Elevated errors for multiple models",
+       "url": "https://status.claude.com/incidents/ghh37vs48662",
+       "name": "Claude status",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T07:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 8,
+     "id": "2026-12-07-claude-suffers-a-53-minute-outage-hitting-claude-ai-the-api",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "DatologyAI raises $100 million at a $1 billion valuation to help companies train models on their own data",
+     "one_liner": "The data curation startup says its revenue grew tenfold in a year as businesses try to build and own their models.",
+     "summary": "DatologyAI, which sells software that selects and prepares training data inside a customer's own cloud or data center, has raised a $100 million Series B at a $1 billion valuation. Bain Capital Ventures and New Enterprise Associates co-led the round, with Battery Ventures and HRT Ventures joining as new investors, according to the company's release. The company says it has now raised more than $157 million and that revenue grew tenfold over the past year to the mid-eight figures. It claims careful data curation can make specialized models up to 100 times more compute-efficient. SiliconANGLE reports one example: a legal model, Thomson-1, whose final training run the company says cost $450,000 in compute and which experts preferred over a leading OpenAI model by two to one on legal tasks in blind tests.",
+     "eli5": "A startup that helps companies pick the best data to teach their own AI got $100 million from investors.",
+     "why_it_matters": "It is a bet that many businesses will want their own smaller models trained on private data rather than renting only general-purpose ones.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "pretraining",
+      "small-language-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+       "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "DatologyAI Raises $100M Series B at a $1B Valuation to Help Every Business Build and Own Intelligence Powered by Its Own Data",
+       "url": "https://finance.yahoo.com/technology/ai/articles/datologyai-raises-100m-series-b-120000909.html",
+       "name": "PR Newswire via Yahoo Finance",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-07T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 9,
+     "id": "2026-12-07-datologyai-raises-100-million-at-a-1-billion-valuation-to-he",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "GitHub says Copilot Fusion Max tops an independent coding agent index at about a third of the cost of Claude Code",
+     "one_liner": "GitHub cites the Artificial Analysis Coding Agent Index, where Fusion Max scored 60 at $4.13 a task.",
+     "summary": "GitHub says its Copilot Fusion Max, which routes and combines several models for each task, now ranks first of 17 agents on the Artificial Analysis Coding Agent Index, with a score of 60 at $4.13 per task. By GitHub's account, Claude Code running Opus 5.5 at maximum effort scored 58 at $12.61 per task, so Fusion Max costs 67% less per task. GitHub also reports Fusion Max at 71.2% on Terminal-Bench 4.1, 5.4 points ahead of the top Anthropic models. The company says a routing experiment cut user churn by 10.5% at 7% higher cost. Paid plans get 30% off model costs until December 31, 2026, GitHub says. The comparison figures are GitHub's own reading of the index.",
+     "eli5": "GitHub says its coding helper, which mixes several AI models, now scores best on a coding test while costing much less per job than a rival.",
+     "why_it_matters": "Coding agents are the biggest paid use of AI right now, and a router that mixes models challenges the idea that one top model wins on its own.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+       "name": "The GitHub Blog",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 10,
+     "id": "2026-12-07-github-says-copilot-fusion-max-tops-an-independent-coding-ag",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Cohere releases Transcribe 2 and a smaller Nano model as open-weight speech recognition under Apache 2.0",
+     "one_liner": "The 2 billion and 450 million parameter models cover 14 languages and are built for fast, cheap transcription.",
+     "summary": "Cohere has released Transcribe 2, a 2 billion parameter speech recognition model, and Transcribe 2 Nano, a 450 million parameter version, both with open weights under the Apache 2.0 license and support for 14 languages. Cohere reports an English word error rate of 4.39% for Transcribe 2 and 5.22% for Nano on a seven-dataset Open ASR average, and a 2.99% average across 14 languages on FLEURS. It says Nano matches the accuracy of the original Transcribe at a quarter of its size. Served with vLLM on one H100, Cohere says Nano runs 8,120 times faster than real time and Transcribe 2 runs 4,310 times faster. The figures are Cohere's own benchmarks.",
+     "eli5": "Cohere shared two free AI models that turn speech into text in 14 languages, one of them small enough to run cheaply.",
+     "why_it_matters": "Open, permissively licensed speech models let companies transcribe at scale on their own hardware without sending audio to an outside service.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "small-language-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Transcribe 2, the new frontier for open-weight speech recognition",
+       "url": "https://cohere.com/blog/transcribe-2",
+       "name": "Cohere",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T14:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 11,
+     "id": "2026-12-07-cohere-releases-transcribe-2-and-a-smaller-nano-model-as-ope",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "UK awards £146.8 million in contracts to AI chip startups Fractile, OLIX and Lumai",
+     "one_liner": "The government acts as an early customer for British AI hardware and says the deals will create more than 450 jobs.",
+     "summary": "The UK government says it has awarded contracts worth £146.8 million to three British AI hardware companies, Fractile, OLIX and Lumai, under an advance market commitment in which the state acts as an early buyer. It says the deals will create more than 450 new jobs. Lumai's Iris servers have been picked for the AI Research Resource, which the government says will become part of its £750 million AI supercomputing system. The announcement sits alongside £140 million for eleven UK quantum computing firms and a £35 million drive for young entrepreneurs. The release cites estimates that the global AI chip industry grows about 30% a year.",
+     "eli5": "The British government promised to buy AI computer chips from three home-grown startups so they can grow.",
+     "why_it_matters": "Governments are trying to build their own AI chip suppliers instead of relying only on Nvidia and US companies.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "British AI hardware pioneers backed with over £140 million in further support for industries of the future",
+       "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+       "name": "GOV.UK",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T00:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 12,
+     "id": "2026-12-07-uk-awards-146-8-million-in-contracts-to-ai-chip-startups-fra",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Pew finds 15% of US adults now get news from AI chatbots at least sometimes, up from 9% a year ago",
+     "one_liner": "More than half of those users say they at least sometimes see news there they think is inaccurate.",
+     "summary": "A Pew Research Center survey of 5,166 US adults, taken in late August, found that 15% get news from AI chatbots at least sometimes, up from 9% in 2025. Only 3% say they do so often, and 65% say they never do. Just 1% name chatbots as their preferred way to get news. Among those who use chatbots for news, 57% say they at least sometimes come across news there that they think is inaccurate. About 36% of chatbot news users say it is hard to tell what is true in that news, Pew reports.",
+     "eli5": "A survey found a few more Americans now read news through AI chatbots, but many of them think some of it is wrong.",
+     "why_it_matters": "Chatbots are slowly becoming a news source, which raises the stakes for accuracy and for the publishers whose work they draw on.",
+     "topic": "industry",
+     "type": "paper",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "hallucination"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+       "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+       "name": "Pew Research Center",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T14:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 13,
+     "id": "2026-12-07-pew-finds-15-of-us-adults-now-get-news-from-ai-chatbots-at-l",
      "date": "2026-12-07"
     },
     {
@@ -3504,7 +3889,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 5,
+     "rank": 14,
      "id": "2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a",
      "date": "2026-12-07"
     },
@@ -3541,15 +3926,78 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 6,
+     "rank": 15,
      "id": "2026-12-07-encryption-startup-qiz-security-raises-19-million-as-fears-g",
      "date": "2026-12-07"
     }
    ],
    "stats": {
-    "items": 6,
-    "stories": 6,
-    "published": 6,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-08": {
+   "date": "2026-12-08",
+   "generated_at": "2026-12-08T07:39:14Z",
+   "stories": [
+    {
+     "title": "Chinese smugglers are buying Nvidia AI chips through the UK, France, Germany and Denmark after a crackdown in Southeast Asia, the FT reports",
+     "one_liner": "Nvidia has also told Chinese customers that its China-approved RTX Pro 5500 is unlikely to ship, according to the report.",
+     "summary": "Smugglers have turned to buyers in the UK, France, Germany and Denmark to get Nvidia AI chips into China, the Financial Times reports, citing people familiar with the matter. The chips are bought for delivery in Europe and then sent through Hong Kong to mainland China, a route that began late last year and has grown in recent months, according to the report. It follows a US crackdown on the Southeast Asia route. The European flow is smaller and less reliable, mostly single chips that have to be reassembled in China, the FT reports. Experts quoted said the trade breaks US export controls and could breach European rules on customs fraud and dual-use exports. The FT also reports that Nvidia has signaled to Chinese customers that it is unlikely to ship the RTX Pro 5500, a chip cleared for China, and that prices of some high-end chips in China have doubled in six months.",
+     "eli5": "People sneaking powerful Nvidia chips into China have started buying them in Europe instead of Asia, a newspaper says.",
+     "why_it_matters": "It shows how hard export controls are to enforce as Congress questions Nvidia over chips reaching China.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
+       "url": "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614",
+       "name": "Investing.com",
+       "kind": "press"
+      },
+      {
+       "title": "China Bypasses Southeast Asia Crackdown, Smuggling Nvidia Chips Through Europe",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883250",
+       "name": "SBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T01:29:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 1,
+     "id": "2026-12-08-chinese-smugglers-are-buying-nvidia-ai-chips-through-the-uk",
+     "date": "2026-12-08"
+    }
+   ],
+   "stats": {
+    "items": 1,
+    "stories": 1,
+    "published": 1,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

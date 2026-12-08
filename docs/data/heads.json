@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T13:25:10Z",
+ "updated_at": "2026-12-08T07:40:48Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,97 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n44pih4qfs2h",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
+   "posted_at": "2026-12-08T01:35:51Z",
+   "text": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...",
+   "links": [
+    {
+     "text": "www.youtube.com/watch?v=Ssea...",
+     "url": "https://www.youtube.com/watch?v=Sseapp4W3yk"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=Sseapp4W3yk",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
+    "text": "YouTube video by Simon Willison"
+   },
+   "likes": 15,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Willison shares a video on this year's changes to his LLM command line tool, including showing reasoning tokens, working with any OpenAI-compatible endpoint and tighter links to Datasette.",
+   "concepts": [
+    "llm",
+    "reasoning-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n44oachdgk25",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
+   "posted_at": "2026-12-08T01:13:24Z",
+   "text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app",
+   "links": [
+    {
+     "text": "the-drowned-city.netlify.app",
+     "url": "https://the-drowned-city.netlify.app/"
+    }
+   ],
+   "context": null,
+   "likes": 53,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick has long asked AIs to write a shader of a drowned neogothic city as an informal benchmark, and now shows a gallery of 86 models' attempts as a visual way to compare AI progress.",
+   "concepts": [
+    "benchmark",
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n44dtqfbzb25",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25",
+   "posted_at": "2026-12-07T22:07:24Z",
+   "text": "I’ve long believed that so much of the LLM race comes down to intense competition of the labs, especially between their leadership. Today, these human factors driving progress are all but swept under the rug as discussion of RSI comes to the forefront.\n\nbuff.ly/QmUGgv8",
+   "links": [
+    {
+     "text": "buff.ly/QmUGgv8",
+     "url": "https://buff.ly/QmUGgv8"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors",
+    "title": "RSI's Human Factors",
+    "text": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
+   },
+   "likes": 15,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Lambert argues the AI race is driven largely by competition between the labs and their leaders, and that this human factor is being overlooked now that talk of recursive self-improvement dominates.",
+   "concepts": [
+    "ai-safety",
+    "agi"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-08"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n42dqkrltc2d",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2075,8 @@
    "text": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?",
    "links": [],
    "context": null,
-   "likes": 88,
-   "reposts": 9,
+   "likes": 112,
+   "reposts": 12,
    "via": "feed",
    "meaning": "Mollick argues that science's institutions and ways of thinking were built around what human minds can and cannot do, and asks how we would design science from scratch now that both human and artificial intelligence exist.",
    "concepts": [],
@@ -2003,7 +2094,7 @@
    "text": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstream of leaks, tightens internal comms, and grows up",
    "links": [],
    "context": null,
-   "likes": 39,
+   "likes": 45,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert says he is surprised Anthropic has not had many leaks, given its open culture and many hires who are not true believers, and predicts it will face a few years of leak-driven turmoil before tightening internal communication.",
@@ -2022,8 +2113,8 @@
    "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
    "links": [],
    "context": null,
-   "likes": 82,
-   "reposts": 6,
+   "likes": 92,
+   "reposts": 7,
    "via": "feed",
    "meaning": "Mollick argues that the small graphical simulations and visualizations now built into ChatGPT, Claude and Gemini answers deserve more attention, since such inline illustrations were a long-time teaching dream that is now simply a standard chatbot feature.",
    "concepts": [
@@ -2053,7 +2144,7 @@
     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 34,
+   "likes": 35,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison shows Datasette Agent, an AI assistant plugin that analyzes data stored in SQLite and works with other plugins to generate and annotate charts in answer to questions.",
@@ -2096,8 +2187,8 @@
    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
    "links": [],
    "context": null,
-   "likes": 113,
-   "reposts": 3,
+   "likes": 129,
+   "reposts": 6,
    "via": "feed",
    "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",
    "concepts": [
@@ -2168,7 +2259,7 @@
    "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.",
    "links": [],
    "context": null,
-   "likes": 174,
+   "likes": 176,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick points out how new working AI agents are: he says they have existed for only about a year, and that Moltbook and Gas Town both appeared in 2026.",
@@ -2189,7 +2280,7 @@
    "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)",
    "links": [],
    "context": null,
-   "likes": 81,
+   "likes": 83,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick argues the AI cyber situation has gone more smoothly than feared: Anthropic's alarm over Mythos pushed governments to act, closed model cyber work reduced risk, and the cryptography warning came before any harm.",
@@ -2211,7 +2302,7 @@
    "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
    "links": [],
    "context": null,
-   "likes": 137,
+   "likes": 138,
    "reposts": 31,
    "via": "feed",
    "meaning": "Sharing a post by Cloudflare's chief executive, Mollick says the rumored AI breakthrough in cryptanalysis appears to be real.",
