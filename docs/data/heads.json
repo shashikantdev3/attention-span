@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:40:48Z",
+ "updated_at": "2026-12-08T13:25:52Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,34 @@
  ],
  "posts": [
   {
+   "id": "bsky-natolambert.bsky.social-3n45wgksyrx2j",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n45wgksyrx2j",
+   "posted_at": "2026-12-08T13:12:43Z",
+   "text": "I've been working on a lecture this fall for intro to AI or intro to RL courses, to build on the more theoretical material on RL and explain how it translates to the more complex systems training frontier LLMs with RL. \n\nRecorded lecture coming soon.\nSlides: rlhfbook.com/teach/rl-sys...",
+   "links": [
+    {
+     "text": "rlhfbook.com/teach/rl-sys...",
+     "url": "https://rlhfbook.com/teach/rl-systems-2026/#1"
+    }
+   ],
+   "context": null,
+   "likes": 8,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Lambert shares slides for a new lecture meant for intro AI or RL courses, explaining how basic reinforcement learning theory carries over to the larger systems used to train frontier language models with RL. A recording is coming.",
+   "concepts": [
+    "reinforcement-learning",
+    "rlhf",
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-08"
+  },
+  {
    "id": "bsky-simonwillison.net-3n44pih4qfs2h",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,7 +2022,7 @@
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 15,
+   "likes": 21,
    "reposts": 1,
    "via": "feed",
    "meaning": "Willison shares a video on this year's changes to his LLM command line tool, including showing reasoning tokens, working with any OpenAI-compatible endpoint and tighter links to Datasette.",
@@ -2021,7 +2049,7 @@
     }
    ],
    "context": null,
-   "likes": 53,
+   "likes": 62,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick has long asked AIs to write a shader of a drowned neogothic city as an informal benchmark, and now shows a gallery of 86 models' attempts as a visual way to compare AI progress.",
@@ -2053,7 +2081,7 @@
     "title": "RSI's Human Factors",
     "text": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
    },
-   "likes": 15,
+   "likes": 17,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert argues the AI race is driven largely by competition between the labs and their leaders, and that this human factor is being overlooked now that talk of recursive self-improvement dominates.",
@@ -2187,7 +2215,7 @@
    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
    "links": [],
    "context": null,
-   "likes": 129,
+   "likes": 130,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",

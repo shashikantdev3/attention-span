@@ -3944,8 +3944,56 @@
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "generated_at": "2026-12-08T07:39:14Z",
+   "generated_at": "2026-12-08T13:24:36Z",
    "stories": [
+    {
+     "title": "Microsoft's Brad Smith says AI is slipping beyond our control and asks Congress for a safety law that lets the government halt dangerous model releases",
+     "one_liner": "Microsoft's president wants federal AI safety legislation passed in the first half of 2027, including pre-release government testing of advanced models.",
+     "summary": "Microsoft president and vice chair Brad Smith published a blog post on Tuesday asking Congress to pass AI safety legislation in the first half of 2027, CNBC reports. Smith wrote that AI is slipping beyond our control, pointing to rogue AI agents, a surge in cyberattacks and rising data breaches and outages. According to CNBC, he wants explicit legal authority for the government to halt and delay the release of a model judged too dangerous. ABC7 reports that he also wants government evaluations of advanced models before public release, legal limits on the most dangerous capabilities, and suggested moving some of the riskiest research into government laboratories. CNBC says his plan also covers preventing misuse, preparing society to respond to AI incidents, stronger international cooperation, and know-your-customer rules for cloud providers, as banks have. Smith argued that AI companies cannot regulate themselves while competing for customers.",
+     "eli5": "One of the biggest tech companies is asking the US government to make rules so it can stop a too-dangerous AI from being released, like a safety inspector for very powerful AI.",
+     "why_it_matters": "It is rare for a company at the center of the AI business to ask for a government power to block model releases, and it adds a major industry voice to this week's calls to slow or pace frontier AI.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A leading AI company formally asks Congress for power to halt dangerous model releases.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+       "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Microsoft president warns AI is 'slipping beyond our control'",
+       "url": "https://abc7news.com/story/microsoft-president-warns-ai-is-slipping-beyond-control/20131410/",
+       "name": "ABC7 San Francisco",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 1,
+     "id": "2026-12-08-microsoft-s-brad-smith-says-ai-is-slipping-beyond-our-contro",
+     "date": "2026-12-08"
+    },
     {
      "title": "Chinese smugglers are buying Nvidia AI chips through the UK, France, Germany and Denmark after a crackdown in Southeast Asia, the FT reports",
      "one_liner": "Nvidia has also told Chinese customers that its China-approved RTX Pro 5500 is unlikely to ship, according to the report.",
@@ -3989,15 +4037,141 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-08-chinese-smugglers-are-buying-nvidia-ai-chips-through-the-uk",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "The New York Times sues SpaceX's AI unit, saying Grok was trained on millions of its articles and recites them verbatim",
+     "one_liner": "The Times is seeking billions of dollars in damages from SpaceXSI, the SpaceX unit that runs Grok.",
+     "summary": "The New York Times sued SpaceX Super Intelligence, the SpaceX unit known as SpaceXSI that runs the Grok chatbot, in federal court in San Francisco on Monday, Investing.com reports. The Times says SpaceXSI copied millions of its articles to train Grok and is seeking billions of dollars in damages. The complaint says Grok recites Times content verbatim and that SpaceXSI promotes Grok as a news source that pulls readers away from the paper. Investing.com says this appears to be the first such complaint from a US news outlet against SpaceXSI over AI training. The Times already has a similar case running against OpenAI and Microsoft, where OpenAI denies the claims. A Times spokesman said the paper objects to what it calls SpaceXSI's unlicensed and unlawful use of its content, StockAnalysis reports.",
+     "eli5": "A big newspaper says Elon Musk's AI company fed its stories to a chatbot without paying, and now wants a lot of money for it.",
+     "why_it_matters": "It opens a new front in the copyright fight over AI training, now aimed at the AI arm of SpaceX, one of the most valuable companies in the market.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NYT sues SpaceXSI over Grok, seeks billions for alleged copyright infringement",
+       "url": "https://www.investing.com/news/stock-market-news/nyt-sues-spacexsi-over-grok-seeks-billions-for-alleged-copyright-infringement-5072658",
+       "name": "Investing.com",
+       "kind": "press"
+      },
+      {
+       "title": "New York Times sues SpaceX's AI unit, saying Grok was built on millions of its articles",
+       "url": "https://stockanalysis.com/news/nyt-sues-spacexsi-grok-copyright/",
+       "name": "StockAnalysis",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T02:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 3,
+     "id": "2026-12-08-the-new-york-times-sues-spacex-s-ai-unit-saying-grok-was-tra",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Nvidia shares fall another 6.5% after CBS reports a confidential 2020 deal with Beijing and a shareholder sues the board over Huang's return",
+     "one_liner": "The two-day slide takes Nvidia to about 46% below its October peak, Decrypt reports.",
+     "summary": "Nvidia shares fell 6.46% to $129.84 on Monday afternoon, extending Friday's 7.8% drop, Decrypt reports in an article carried by Yahoo Finance. A CBS News investigation published Monday says Nvidia had a confidential 2020 agreement with Beijing tied to its $6.9 billion Mellanox purchase, which Chinese regulators approved on seven conditions, two of them kept secret. Separately, a shareholder filed a derivative complaint in Delaware's Court of Chancery alleging the directors breached their duties by reinstating Jensen Huang as CEO before an investigation was complete. Huang was reinstated on November 23, eleven days after resigning. Nvidia has also disclosed material weaknesses in its internal controls and faces an extended filing deadline on Wednesday, and Huang is due at a classified House Intelligence Committee hearing on Thursday, according to the report. Nvidia says it has always complied with export rules.",
+     "eli5": "Nvidia's stock dropped again because a TV network reported a secret old deal with China and an investor sued the company's board.",
+     "why_it_matters": "The world's key AI chip supplier is under pressure on several fronts at once, from Congress and the courts to its own accounting, days before its CEO testifies.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang's Return",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html",
+       "name": "Decrypt via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-07T19:02:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 4,
+     "id": "2026-12-08-nvidia-shares-fall-another-6-5-after-cbs-reports-a-confident",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Inco AI raises a $45 million seed round to make AI inference faster and cheaper using AI agents",
+     "one_liner": "The six-month-old startup runs customers' models on its own servers and says it serves about 4 trillion tokens a day.",
+     "summary": "Inco AI, a Palo Alto startup founded about six months ago by MIT alumni Lucas Liebenwein and Zhijian Liu, has raised $45 million in a seed round led by B Capital, E14 and Tectonic, TechCrunch reports. The company runs customers' AI workloads on its own servers and uses AI agents to tune them so they run faster and cost less. It builds on DFlash, a free open-source framework from Liu's lab at UC San Diego that speeds up speculative decoding. Inco says it currently serves about 4 trillion tokens a day, and Liebenwein said its revenue run rate has nearly doubled every month since August, without giving revenue or customer numbers. Enterprises and AI-native companies make up 70% to 80% of its token volume, the company says.",
+     "eli5": "A new company uses AI helpers to make other AI programs run quicker and cheaper, and investors just gave it $45 million.",
+     "why_it_matters": "As usage grows, the cost of serving each token is becoming the main battleground, and startups are now using agents to squeeze that cost down.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "speculative-decoding",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+       "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-08T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-08",
+     "rank": 5,
+     "id": "2026-12-08-inco-ai-raises-a-45-million-seed-round-to-make-ai-inference",
      "date": "2026-12-08"
     }
    ],
    "stats": {
-    "items": 1,
-    "stories": 1,
-    "published": 1,
+    "items": 5,
+    "stories": 5,
+    "published": 5,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
