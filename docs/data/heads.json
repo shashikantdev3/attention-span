@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:17:18Z",
+ "updated_at": "2026-12-09T13:22:22Z",
  "window_days": 7,
  "groups": [
   {
@@ -1994,8 +1994,8 @@
     "title": "Pre-Obsoleted Report 1",
     "text": ""
    },
-   "likes": 93,
-   "reposts": 9,
+   "likes": 111,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Mollick says his lab spent six months building scaffolding to help AI make games, only for AI models to improve enough that the scaffolding was no longer needed. The lab is releasing the tools anyway as its first Pre-Obsoleted Report.",
    "concepts": [
@@ -2026,7 +2026,7 @@
     "title": "GitHub - natolambert/colloquium: A markdown native slides tool for academics building with agents.",
     "text": "A markdown native slides tool for academics building with agents. - natolambert/colloquium"
    },
-   "likes": 32,
+   "likes": 33,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert advises people using agents to make slides not to tie themselves to one model's ecosystem and to build on existing markdown slide software instead of vibe coding from scratch. He shares his own open-source tool for academics.",
@@ -2053,7 +2053,7 @@
     }
    ],
    "context": null,
-   "likes": 25,
+   "likes": 29,
    "reposts": 4,
    "via": "feed",
    "meaning": "Lambert shares slides for a new lecture meant for intro AI or RL courses, explaining how basic reinforcement learning theory carries over to the larger systems used to train frontier language models with RL. A recording is coming.",
@@ -2086,7 +2086,7 @@
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 34,
+   "likes": 36,
    "reposts": 1,
    "via": "feed",
    "meaning": "Willison shares a video on this year's changes to his LLM command line tool, including showing reasoning tokens, working with any OpenAI-compatible endpoint and tighter links to Datasette.",
@@ -2113,7 +2113,7 @@
     }
    ],
    "context": null,
-   "likes": 66,
+   "likes": 67,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick has long asked AIs to write a shader of a drowned neogothic city as an informal benchmark, and now shows a gallery of 86 models' attempts as a visual way to compare AI progress.",

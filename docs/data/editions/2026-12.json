@@ -4274,8 +4274,63 @@
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "generated_at": "2026-12-09T01:16:16Z",
+   "generated_at": "2026-12-09T13:21:19Z",
    "stories": [
+    {
+     "title": "The CIA is sharing secret intelligence about China's AI push with top US AI companies, the Washington Post reports",
+     "one_liner": "Officials told the Post a new CIA unit briefs leading AI labs on China's progress and on which US technologies Chinese spies target, a break with long-standing practice.",
+     "summary": "The Washington Post reports that the CIA has begun sharing some top-secret intelligence and analysis with leading American AI companies, citing one current and two former US officials. According to the report, the agency set up a new internal unit to brief the firms on China's AI strategy, including where Beijing is moving ahead or falling behind and which US technologies Chinese intelligence services are trying to obtain. Fox News, summarizing the Post, says officials named OpenAI, Anthropic, Google, Meta and Elon Musk's AI company as recipients, while the Telegraph says the Post could not confirm exactly which firms were involved. The companies declined to comment or did not respond, and officials said Congress had been told about the arrangement. The reports note that US intelligence agencies have for decades avoided handing foreign economic intelligence to private companies for commercial advantage. What exactly is being shared, and in how much detail, remains unclear.",
+     "eli5": "America's spy agency is reportedly telling the biggest AI companies secret things it has learned about China's AI work, something it usually refuses to do for private businesses.",
+     "why_it_matters": "If confirmed, it ties the frontier AI labs much more closely to the US intelligence community and treats the AI race with China as a national security matter rather than ordinary commercial competition.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "openai",
+      "anthropic",
+      "google",
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A reported break with decades of US practice that puts frontier AI labs inside the intelligence community's China effort.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+       "name": "The Washington Post",
+       "kind": "press"
+      },
+      {
+       "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
+       "url": "https://www.yahoo.com/news/politics/articles/cia-reportedly-sharing-top-secret-025309967.html",
+       "name": "Fox News (via Yahoo News)",
+       "kind": "press"
+      },
+      {
+       "title": "CIA shares top-secret intelligence with leading AI companies",
+       "url": "https://www.yahoo.com/news/politics/articles/cia-shares-top-secret-intelligence-095957412.html",
+       "name": "The Telegraph (via Yahoo News)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T02:53:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 1,
+     "id": "2026-12-09-the-cia-is-sharing-secret-intelligence-about-china-s-ai-push",
+     "date": "2026-12-09"
+    },
     {
      "title": "Anthropic bars Claude from helping find new ways to break widely used cryptography",
      "one_liner": "The usage policy change follows Anthropic and OpenAI saying their unreleased models found weaknesses in some internet encryption.",
@@ -4318,8 +4373,159 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-09-anthropic-bars-claude-from-helping-find-new-ways-to-break-wi",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "OpenAI and Searchlight Cyber say AI helped find a critical Windows web server flaw that let attackers take over Exchange without signing in",
+     "one_liner": "Microsoft patched the bug, nicknamed NemesIIS, which a researcher found with OpenAI's Daybreak models; OpenAI used Codex to build stopgap defenses while the fix was made.",
+     "summary": "Searchlight Cyber says its researcher Adam Kues spent a month reviewing Microsoft's IIS web server with help from OpenAI's Daybreak models and found a pre-authentication remote code execution flaw it calls NemesIIS. The firm says the bug is purely logic-based, can be triggered with a single HTTP request, and affects IIS with ASP.NET Framework on every current Windows Server version from 2012 to 2025. OpenAI says the flaw sits in software shared by Exchange Server and SharePoint Server: on the Exchange server it tested, code could be run without signing in, while SharePoint needed an account allowed to edit site content. The two companies reported it jointly to Microsoft on December 2 and notified CISA, and Microsoft has released a fix under CVE-2026-142748. OpenAI says it used Codex to design and test temporary protections in its lab while the patch was built, and Searchlight says mitigations were shared with Cloudflare and Akamai. Searchlight is holding back its full technical write-up for now because the bug is easy to exploit.",
+     "eli5": "An AI helped a security researcher find a hidden back door in a very common Microsoft server program, and the companies got Microsoft to lock it before bad actors could use it.",
+     "why_it_matters": "It is a concrete case of AI models finding a serious, widely exposed bug and also helping defenders respond faster, the two sides of AI in security that labs and governments are arguing about this month.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Scaling a coordinated response to critical vulnerabilities",
+       "url": "https://openai.com/index/vulnerability-response-with-ai/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+       "url": "https://www.slcyber.io/research/nemesiis",
+       "name": "Searchlight Cyber",
+       "kind": "original"
+      },
+      {
+       "title": "Microsoft patches critical .NET flaw found by Searchlight Cyber with OpenAI's help",
+       "url": "https://cryptobriefing.com/microsoft-patches-critical-net-vulnerability-ai/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-08T22:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 3,
+     "id": "2026-12-09-openai-and-searchlight-cyber-say-ai-helped-find-a-critical-w",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "A Toronto PhD student says Claude found a bright dwarf planet candidate in NASA telescope data in under five hours",
+     "one_liner": "Asked to hunt for Planet Nine, Claude instead wrote its own search code and flagged an object estimated at 700 to 900 km across, one an MIT team had also just catalogued.",
+     "summary": "Anthropic said in a blog post that Claude was used to find a potential dwarf planet hidden in public telescope data. Nolan Koblischke, a University of Toronto PhD student who studies galaxies, told Reuters he asked Claude Fable 5.2 last month to find the long-sought Planet Nine. It did not, but he says that in just under five hours it found a bright new candidate in images from NASA's TESS telescope taken in 2019, 2022 and 2023, writing its own shift-and-stack search software from scratch. Koblischke estimates the object is 700 to 900 kilometers across, about a third as wide as Pluto, and says other astronomers helped him confirm it in older images from other telescopes. An MIT team's preprint posted in November had already listed the same object as TESS TNO-2, and Koblischke has joined that paper as a co-author. Scientific American notes the size estimate depends on how reflective the object is, which is unknown, and that the MIT preprint has not been peer reviewed.",
+     "eli5": "A student asked an AI to look for a missing planet in old space photos; it didn't find that one, but it spotted a big icy world far past Pluto that may be a new dwarf planet.",
+     "why_it_matters": "It shows a general purpose AI model doing a full research task on its own, from writing analysis code to flagging a real object, in a field outside the user's own specialty.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude helped find dwarf planet candidate, Anthropic says",
+       "url": "https://sg.news.yahoo.com/claude-helped-dwarf-planet-candidate-040849017.html",
+       "name": "Reuters (via Yahoo News)",
+       "kind": "press"
+      },
+      {
+       "title": "AI helps reveal a new dwarf planet in the solar system",
+       "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+       "name": "Scientific American",
+       "kind": "press"
+      },
+      {
+       "title": "A new dwarf planet hidden in public data",
+       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-09T06:16:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 4,
+     "id": "2026-12-09-a-toronto-phd-student-says-claude-found-a-bright-dwarf-plane",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Samsung agrees to buy data center cooling maker Modexus for about $14.5 billion",
+     "one_liner": "The all-cash deal at $267.35 a share would make the former Modine a Samsung subsidiary and anchor Samsung's push into cooling for data centers.",
+     "summary": "Samsung Electronics has signed a definitive agreement to buy Modexus Solutions, the Wisconsin cooling company formerly known as Modine, for $267.35 per share in cash, an equity value of about $14.5 billion, the companies announced. Both boards approved the deal unanimously, and Samsung says it will pay with cash on hand, with no financing condition. The deal still needs approval from two-thirds of Modexus shareholders, US antitrust clearance and a CFIUS review, and is expected to close in mid-2027. Modexus will run as a standalone Samsung subsidiary under its current management and keep its Southeast Wisconsin headquarters. The companies point to fast growth in the data center cooling market, which Samsung wants to make a core business.",
+     "eli5": "Samsung is paying a huge amount to buy a company that makes the giant cooling systems that stop data center computers, including AI servers, from overheating.",
+     "why_it_matters": "Cooling has become a bottleneck for AI data centers, and this would be one of the largest bets yet by a chip and electronics giant on the physical infrastructure around AI.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+       "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+       "name": "Modexus Solutions and Samsung (PR Newswire)",
+       "kind": "original"
+      },
+      {
+       "title": "Modexus Solutions and Samsung Announce Definitive Agreement (investor release)",
+       "url": "https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx",
+       "name": "Modexus Solutions",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T22:56:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 5,
+     "id": "2026-12-09-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for",
      "date": "2026-12-09"
     },
     {
@@ -4364,8 +4570,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 2,
+     "rank": 6,
      "id": "2026-12-09-google-releases-nano-banana-3-an-image-model-that-can-split",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Meta releases Muse Ember 1.1, a cheaper small model that it says beats Claude Haiku 5.5 on agent coding tasks",
+     "one_liner": "Meta cut token prices by 30%, dropped its long-context surcharge and made the model free until December 15.",
+     "summary": "Meta has released Muse Ember 1.1, an update to its smallest Muse model, meant to carry out steps handed to it by a larger planning model in agent workflows. Meta says it scores 40.8 on the Artificial Analysis Intelligence Index at a cost of $0.077 per task, against 34.2 at $0.116 for Muse Ember 1.0. On Terminal-Bench 4.1-AA, Meta reports 54.0 for the new model and 33.3 for Claude Haiku 5.5. Meta says long contexts now add much less to the cost of each new token, so it is cutting input and output prices by 30%, cutting cached input prices by 50% and removing the long-context premium. The model is free through December 15, then costs $0.07 per million input tokens and $0.35 per million output tokens. It is available in Muse Code and the Meta Model API, and through partners including Google Cloud, Cloudflare, Oracle, OpenRouter and Vercel.",
+     "eli5": "Meta made its small, cheap AI helper smarter and even cheaper, so other AIs can hand it lots of little jobs without running up a big bill.",
+     "why_it_matters": "Price and efficiency at the low end decide how affordable multi-agent systems are to run, and Meta is competing hard on that layer.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "small-language-model",
+      "agent",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+       "url": "https://research.meta.ai/blog/muse-ember-1-1",
+       "name": "Meta",
+       "kind": "original"
+      },
+      {
+       "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+       "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T23:54:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 7,
+     "id": "2026-12-09-meta-releases-muse-ember-1-1-a-cheaper-small-model-that-it-s",
      "date": "2026-12-09"
     },
     {
@@ -4404,15 +4657,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 3,
+     "rank": 8,
      "id": "2026-12-09-concept-raises-18-million-from-andreessen-horowitz-for-an-ai",
      "date": "2026-12-09"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 8,
+    "stories": 8,
+    "published": 8,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
