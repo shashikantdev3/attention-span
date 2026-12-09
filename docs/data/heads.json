@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T13:25:52Z",
+ "updated_at": "2026-12-09T01:17:18Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,70 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n46bdfvy522a",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a",
+   "posted_at": "2026-12-08T16:27:49Z",
+   "text": "🚨New paper from our lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & work.\n\nOur first Pre-Obsoleted Report of promising research lapped by AI: gail.wharton.upenn.edu/research-and...",
+   "links": [
+    {
+     "text": "gail.wharton.upenn.edu/research-and...",
+     "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/",
+    "title": "Pre-Obsoleted Report 1",
+    "text": ""
+   },
+   "likes": 93,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Mollick says his lab spent six months building scaffolding to help AI make games, only for AI models to improve enough that the scaffolding was no longer needed. The lab is releasing the tools anyway as its first Pre-Obsoleted Report.",
+   "concepts": [
+    "agent",
+    "tool-use"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n464p7hy2a2k",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n464p7hy2a2k",
+   "posted_at": "2026-12-08T15:04:56Z",
+   "text": "If you're experimenting with using agents to make slides, a few pieces of advice:\n1. Don't lock yourself into one model's ecosystem (e.g. just claude artifacts)\n2. Use/fork existing software for markdown based slides, no need to vibe code from scratch\ntry my tool: github.com/natolambert/...",
+   "links": [
+    {
+     "text": "github.com/natolambert/...",
+     "url": "https://github.com/natolambert/colloquium"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://github.com/natolambert/colloquium",
+    "title": "GitHub - natolambert/colloquium: A markdown native slides tool for academics building with agents.",
+    "text": "A markdown native slides tool for academics building with agents. - natolambert/colloquium"
+   },
+   "likes": 32,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Lambert advises people using agents to make slides not to tie themselves to one model's ecosystem and to build on existing markdown slide software instead of vibe coding from scratch. He shares his own open-source tool for academics.",
+   "concepts": [
+    "agent",
+    "vibe-coding"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-09"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n45wgksyrx2j",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -1989,8 +2053,8 @@
     }
    ],
    "context": null,
-   "likes": 8,
-   "reposts": 0,
+   "likes": 25,
+   "reposts": 4,
    "via": "feed",
    "meaning": "Lambert shares slides for a new lecture meant for intro AI or RL courses, explaining how basic reinforcement learning theory carries over to the larger systems used to train frontier language models with RL. A recording is coming.",
    "concepts": [
@@ -2022,7 +2086,7 @@
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 21,
+   "likes": 34,
    "reposts": 1,
    "via": "feed",
    "meaning": "Willison shares a video on this year's changes to his LLM command line tool, including showing reasoning tokens, working with any OpenAI-compatible endpoint and tighter links to Datasette.",
@@ -2049,7 +2113,7 @@
     }
    ],
    "context": null,
-   "likes": 62,
+   "likes": 66,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick has long asked AIs to write a shader of a drowned neogothic city as an informal benchmark, and now shows a gallery of 86 models' attempts as a visual way to compare AI progress.",
@@ -2081,7 +2145,7 @@
     "title": "RSI's Human Factors",
     "text": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
    },
-   "likes": 17,
+   "likes": 21,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert argues the AI race is driven largely by competition between the labs and their leaders, and that this human factor is being overlooked now that talk of recursive self-improvement dominates.",
@@ -2103,7 +2167,7 @@
    "text": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?",
    "links": [],
    "context": null,
-   "likes": 112,
+   "likes": 114,
    "reposts": 12,
    "via": "feed",
    "meaning": "Mollick argues that science's institutions and ways of thinking were built around what human minds can and cannot do, and asks how we would design science from scratch now that both human and artificial intelligence exist.",
@@ -2122,7 +2186,7 @@
    "text": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstream of leaks, tightens internal comms, and grows up",
    "links": [],
    "context": null,
-   "likes": 45,
+   "likes": 46,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert says he is surprised Anthropic has not had many leaks, given its open culture and many hires who are not true believers, and predicts it will face a few years of leak-driven turmoil before tightening internal communication.",
@@ -2141,7 +2205,7 @@
    "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
    "links": [],
    "context": null,
-   "likes": 92,
+   "likes": 94,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick argues that the small graphical simulations and visualizations now built into ChatGPT, Claude and Gemini answers deserve more attention, since such inline illustrations were a long-time teaching dream that is now simply a standard chatbot feature.",
@@ -2172,7 +2236,7 @@
     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 35,
+   "likes": 36,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison shows Datasette Agent, an AI assistant plugin that analyzes data stored in SQLite and works with other plugins to generate and annotate charts in answer to questions.",
@@ -2194,7 +2258,7 @@
    "text": "There were two separate AI discoveries announced this week, the lattice one that was overhyped &  \"weaknesses in some of the cryptography that  protects the internet\" that caused the US government announcement\n\nThe recommendation is to move migration to post-quantum cryptography in months, not years",
    "links": [],
    "context": null,
-   "likes": 58,
+   "likes": 59,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick separates two AI cryptography discoveries this week: the lattice result he calls overhyped, and the weaknesses behind the US government announcement. He notes the advice is to move to post-quantum cryptography in months, not years.",
@@ -2215,7 +2279,7 @@
    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
    "links": [],
    "context": null,
-   "likes": 130,
+   "likes": 132,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",

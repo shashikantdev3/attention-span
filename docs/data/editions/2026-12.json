@@ -3944,7 +3944,7 @@
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "generated_at": "2026-12-08T13:24:36Z",
+   "generated_at": "2026-12-09T01:16:16Z",
    "stories": [
     {
      "title": "Microsoft's Brad Smith says AI is slipping beyond our control and asks Congress for a safety law that lets the government halt dangerous model releases",
@@ -3995,6 +3995,53 @@
      "date": "2026-12-08"
     },
     {
+     "title": "US prosecutors charge a Chinese executive with helping divert Nvidia servers meant for Megaspeed to China",
+     "one_liner": "A superseding indictment in New York says the executive financed and coordinated server orders that were meant for China despite export controls.",
+     "summary": "Federal prosecutors in the Southern District of New York unsealed a superseding indictment on Tuesday that adds a Chinese electronics executive to an existing case over Nvidia-equipped servers, CBS News and TechCrunch report. Prosecutors allege he helped finance server purchases for Megaspeed, a Singapore-based data center company, and coordinated shipments so the hardware could reach China in breach of US export controls. Two defendants from the earlier case, filed in March over more than $2.5 billion of diverted Nvidia technology, are named alongside him, and each faces counts of conspiring to violate the Export Control Reform Act, to smuggle goods and to defraud the United States. The indictment describes a false end user in Southeast Asia, brokers and a front company in Japan used to order more than 1,000 servers, some with Blackwell chips, CBS reports. It does not charge anyone at Nvidia or Megaspeed; Nvidia says it is cooperating with the government and Megaspeed has denied wrongdoing. CBS reports the new defendant is currently a fugitive.",
+     "eli5": "US prosecutors say a businessman helped sneak very expensive Nvidia AI computers to China by pretending they were going somewhere else.",
+     "why_it_matters": "It is the first case to put Megaspeed at the center of alleged chip diversion, adding legal pressure on Nvidia during a week of export-control scrutiny.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China",
+       "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+       "name": "CBS News",
+       "kind": "press"
+      },
+      {
+       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T17:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 2,
+     "id": "2026-12-08-us-prosecutors-charge-a-chinese-executive-with-helping-diver",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Chinese smugglers are buying Nvidia AI chips through the UK, France, Germany and Denmark after a crackdown in Southeast Asia, the FT reports",
      "one_liner": "Nvidia has also told Chinese customers that its China-approved RTX Pro 5500 is unlikely to ship, according to the report.",
      "summary": "Smugglers have turned to buyers in the UK, France, Germany and Denmark to get Nvidia AI chips into China, the Financial Times reports, citing people familiar with the matter. The chips are bought for delivery in Europe and then sent through Hong Kong to mainland China, a route that began late last year and has grown in recent months, according to the report. It follows a US crackdown on the Southeast Asia route. The European flow is smaller and less reliable, mostly single chips that have to be reassembled in China, the FT reports. Experts quoted said the trade breaks US export controls and could breach European rules on customs fraud and dual-use exports. The FT also reports that Nvidia has signaled to Chinese customers that it is unlikely to ship the RTX Pro 5500, a chip cleared for China, and that prices of some high-end chips in China have doubled in six months.",
@@ -4037,8 +4084,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-08-chinese-smugglers-are-buying-nvidia-ai-chips-through-the-uk",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Anthropic mathematician Levent Alpöge claims Claude helped him prove the abc conjecture and other famous number theory problems",
+     "one_liner": "He has posted only formal statements of the results, with the proofs left out, so none of the claims can be checked yet.",
+     "summary": "Levent Alpöge, a mathematician who works at Anthropic, posted on X on Monday evening that he and an unnamed colleague have proofs of a long list of open problems in number theory, including the abc conjecture, effective versions of Roth's and Mordell's theorems and Vojta's conjecture, Scientific American and ForkLog report. He says the work relied heavily on his internal access to Claude, and it comes less than three weeks after he announced a proof of the Riemann hypothesis on November 20. So far he has released only Lean files that state each result precisely, without the proofs, and says the full work will be out soon. MIT mathematician Andrew Sutherland told Scientific American the results should be treated as unverified claims until proofs appear, while adding that several would rank among the year's top results if they hold. Another number theorist said the post reveals very little. Anthropic has not commented, according to the reports.",
+     "eli5": "A math researcher at an AI company says the company's AI helped him solve some of the hardest puzzles in math, but he has not shown his work yet.",
+     "why_it_matters": "If the proofs hold up it would be a landmark for AI-assisted mathematics, but for now it is a set of unverified claims that experts are waiting to check.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic researcher claims to have toppled several of math's most famous problems",
+       "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/",
+       "name": "Scientific American",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic Mathematician Claims New Breakthrough with Claude",
+       "url": "https://forklog.com/en/anthropic-mathematician-claims-new-breakthrough-with-claude/",
+       "name": "ForkLog",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T02:25:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 4,
+     "id": "2026-12-08-anthropic-mathematician-levent-alp-ge-claims-claude-helped-h",
      "date": "2026-12-08"
     },
     {
@@ -4083,7 +4176,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-08-the-new-york-times-sues-spacex-s-ai-unit-saying-grok-was-tra",
      "date": "2026-12-08"
     },
@@ -4122,7 +4215,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-08-nvidia-shares-fall-another-6-5-after-cbs-reports-a-confident",
      "date": "2026-12-08"
     },
@@ -4163,15 +4256,163 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-08-inco-ai-raises-a-45-million-seed-round-to-make-ai-inference",
      "date": "2026-12-08"
     }
    ],
    "stats": {
-    "items": 5,
-    "stories": 5,
-    "published": 5,
+    "items": 7,
+    "stories": 7,
+    "published": 7,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-09": {
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T01:16:16Z",
+   "stories": [
+    {
+     "title": "Anthropic bars Claude from helping find new ways to break widely used cryptography",
+     "one_liner": "The usage policy change follows Anthropic and OpenAI saying their unreleased models found weaknesses in some internet encryption.",
+     "summary": "Anthropic said on Tuesday it has expanded its cyber safeguards so its Claude models will not help develop new or improved methods for breaking cryptography used in real-world systems, CNBC and AFP report. The rules cover research into attacks on standard algorithms, their post-quantum replacements and secure protocol design, as well as attempts to solve the math problems that underpin them. CNBC reports the safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Ordinary security work such as adding encryption to products, fixing outdated cipher suites and finding software bugs is still allowed, and Anthropic estimates the change affects a tiny fraction of chats, AFP reports. The move comes days after Anthropic and OpenAI said in a joint statement that their models had separately found weaknesses in some cryptography and had reported them to the US government. Anthropic told AFP it did not receive a request from the NSA to impose the ban.",
+     "eli5": "Anthropic told its AI not to help anyone figure out new ways to crack the secret codes that keep the internet safe.",
+     "why_it_matters": "It is one of the first times a lab has fenced off a whole area of math research from its models because the models became too good at it.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A frontier lab is restricting its own models from a field of research after they showed they could weaken real encryption.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+       "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic prohibits use of Claude to break encryption",
+       "url": "https://www.france24.com/en/live-news/20261208-anthropic-prohibits-use-of-claude-to-break-encryption",
+       "name": "France 24 (AFP)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T18:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 1,
+     "id": "2026-12-09-anthropic-bars-claude-from-helping-find-new-ways-to-break-wi",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Google releases Nano Banana 3, an image model that can split pictures into editable layers",
+     "one_liner": "It adds tap-to-select object edits, transparent backgrounds and SVG output, and is rolling out across Gemini, Search, Workspace and the API.",
+     "summary": "Google has released Nano Banana 3, which it calls its most precise image generation and editing model so far. Users can tap, doodle or describe an object to edit just that part of a picture, and the model can split a flat image into background, objects and text, filling in what was hidden behind each piece. It can also make images with transparent backgrounds, recolor objects to exact hex codes, change fonts in pictures and, through the API and Google Flow, produce SVG files with editable text. Google says the model is grounded in Gemini's knowledge and web search to draw real subjects more accurately, and every image carries a SynthID watermark and C2PA Content Credentials. It is rolling out globally in the Gemini app, Search and Gemini Notebook, with paid access in Workspace apps, Flow, Antigravity, the Gemini API and AI Studio. SiliconANGLE reports API pricing is unchanged from the previous version.",
+     "eli5": "Google's picture-making AI can now pull a photo apart into separate pieces so you can change just one thing without messing up the rest.",
+     "why_it_matters": "Layer and object level control moves AI image tools closer to the way designers already work in professional editing software.",
+     "topic": "products",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nano Banana 3 brings precise creative control to your images",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google's Nano Banana 3 image model launches with more precise editing tools",
+       "url": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-08T23:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 2,
+     "id": "2026-12-09-google-releases-nano-banana-3-an-image-model-that-can-split",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Concept raises $18 million from Andreessen Horowitz for an AI agent meant to work like a new hire",
+     "one_liner": "Its agent, Operator, goes through a full onboarding process at each company before taking on work.",
+     "summary": "Concept, which calls itself an applied AI research company, came out of stealth on Tuesday with $18 million in seed funding led by Andreessen Horowitz, TechCrunch reports. Its product, Operator, is an AI agent designed to stand in for a human worker and is onboarded much like a new employee. The agent is already used at some early-stage startups, most notably the robotics data company Mecka. Abstract, Definition and Conviction also joined the round, along with angel money from Ramp's co-founders. The company is led by co-founder and CEO TK Kong.",
+     "eli5": "A new startup got $18 million to build an AI worker that learns how a company works, the same way a new employee would.",
+     "why_it_matters": "Investors keep betting that agents will be sold as coworkers that learn a team's habits, not just as tools.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+       "url": "https://finance.yahoo.com/technology/ai/articles/concept-raises-18m-teach-ai-203213440.html",
+       "name": "TechCrunch via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-08T20:32:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-09",
+     "rank": 3,
+     "id": "2026-12-09-concept-raises-18-million-from-andreessen-horowitz-for-an-ai",
+     "date": "2026-12-09"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
