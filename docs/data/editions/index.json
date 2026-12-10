@@ -1,23 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "file": "2026-12.json",
+   "count": 6,
+   "spotlight": 1,
+   "lead": "Nvidia says the SEC, Justice Department and Commerce are investigating it, including matters tied to Megaspeed, and cuts Jensen Huang's salary to $1"
+  },
+  {
    "date": "2026-12-09",
    "file": "2026-12.json",
-   "count": 8,
-   "spotlight": 2,
+   "count": 13,
+   "spotlight": 3,
    "lead": "The CIA is sharing secret intelligence about China's AI push with top US AI companies, the Washington Post reports"
   },
   {
    "date": "2026-12-08",
    "file": "2026-12.json",
-   "count": 7,
+   "count": 9,
    "spotlight": 1,
    "lead": "Microsoft's Brad Smith says AI is slipping beyond our control and asks Congress for a safety law that lets the government halt dangerous model releases"
   },
   {
    "date": "2026-12-07",
    "file": "2026-12.json",
-   "count": 15,
+   "count": 16,
    "spotlight": 1,
    "lead": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports"
   },
@@ -442,6 +449,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-09",
- "updated": "2026-12-09T13:21:19Z"
+ "latest": "2026-12-10",
+ "updated": "2026-12-10T01:22:16Z"
 }

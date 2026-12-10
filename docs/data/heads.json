@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:22:22Z",
+ "updated_at": "2026-12-10T01:22:26Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,109 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n4bolfv4jk24",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+   "posted_at": "2026-12-10T01:02:55Z",
+   "text": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom HTML+JS dashboards\n\nMy video also introduces a new datasette-llama-server plugin, to install and run local models \n\nyoutu.be/_cUd4W6HMXI",
+   "links": [
+    {
+     "text": "youtu.be/_cUd4W6HMXI",
+     "url": "https://youtu.be/_cUd4W6HMXI"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://youtu.be/_cUd4W6HMXI",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "text": "YouTube video by Simon Willison"
+   },
+   "likes": 6,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",
+   "concepts": [
+    "open-weight-model",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4bcingo722v",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
+   "posted_at": "2026-12-09T21:26:37Z",
+   "text": "New data from OpenAI on energy & water use for a sample of actual queries.\n\nSurprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query. Efficiency gains. cdn.openai.com/pdf/inferenc...",
+   "links": [
+    {
+     "text": "cdn.openai.com/pdf/inferenc...",
+     "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+    }
+   ],
+   "context": null,
+   "likes": 107,
+   "reposts": 20,
+   "via": "feed",
+   "meaning": "Mollick points to new OpenAI data on energy and water per query, noting the median query uses 0.33 Wh, about where LLMs were two years ago despite far more inference per query, which he reads as efficiency gains.",
+   "concepts": [
+    "inference"
+   ],
+   "story": "2026-12-10-openai-says-a-typical-chatgpt-query-uses-0-33-watt-hours-of",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4atkv7ukq23",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4atkv7ukq23",
+   "posted_at": "2026-12-09T16:59:27Z",
+   "text": "Love to see 3/5 of the trending open models in our Interconnects dashboard being from US labs. Hasn't been like this since the llama days :)\ndashboard.interconnects.ai",
+   "links": [
+    {
+     "text": "dashboard.interconnects.ai",
+     "url": "https://dashboard.interconnects.ai/"
+    }
+   ],
+   "context": null,
+   "likes": 31,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Lambert notes that 3 of the 5 trending open models on the Interconnects dashboard now come from US labs, which he says has not happened since the Llama days.",
+   "concepts": [
+    "open-weight-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4an2wot422g",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
+   "posted_at": "2026-12-09T15:03:09Z",
+   "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
+   "links": [],
+   "context": null,
+   "likes": 92,
+   "reposts": 10,
+   "via": "feed",
+   "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-10"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n46bdfvy522a",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1994,8 +2097,8 @@
     "title": "Pre-Obsoleted Report 1",
     "text": ""
    },
-   "likes": 111,
-   "reposts": 11,
+   "likes": 113,
+   "reposts": 13,
    "via": "feed",
    "meaning": "Mollick says his lab spent six months building scaffolding to help AI make games, only for AI models to improve enough that the scaffolding was no longer needed. The lab is releasing the tools anyway as its first Pre-Obsoleted Report.",
    "concepts": [
@@ -2026,7 +2129,7 @@
     "title": "GitHub - natolambert/colloquium: A markdown native slides tool for academics building with agents.",
     "text": "A markdown native slides tool for academics building with agents. - natolambert/colloquium"
    },
-   "likes": 33,
+   "likes": 34,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert advises people using agents to make slides not to tie themselves to one model's ecosystem and to build on existing markdown slide software instead of vibe coding from scratch. He shares his own open-source tool for academics.",
@@ -2053,8 +2156,8 @@
     }
    ],
    "context": null,
-   "likes": 29,
-   "reposts": 4,
+   "likes": 31,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Lambert shares slides for a new lecture meant for intro AI or RL courses, explaining how basic reinforcement learning theory carries over to the larger systems used to train frontier language models with RL. A recording is coming.",
    "concepts": [
@@ -2145,7 +2248,7 @@
     "title": "RSI's Human Factors",
     "text": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
    },
-   "likes": 21,
+   "likes": 23,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert argues the AI race is driven largely by competition between the labs and their leaders, and that this human factor is being overlooked now that talk of recursive self-improvement dominates.",
@@ -2279,7 +2382,7 @@
    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
    "links": [],
    "context": null,
-   "likes": 132,
+   "likes": 133,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick warns that OpenRouter endpoints labelled GPT-4 and GPT-3.5 actually route to GPT-4.1 mini and 4o, so research replicating older papers on those models is no longer possible.",

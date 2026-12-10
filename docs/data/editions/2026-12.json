@@ -3287,7 +3287,7 @@
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "generated_at": "2026-12-08T07:39:14Z",
+   "generated_at": "2026-12-10T01:18:02Z",
    "stories": [
     {
      "title": "The NSA is weighing security clearances and a first look at AI code-breaking results, and Google, OpenAI and Anthropic have paused such research, Reuters reports",
@@ -3430,6 +3430,52 @@
      "date": "2026-12-07"
     },
     {
+     "title": "California lawmakers unveil bills to slow AI that builds smarter versions of itself, backed by Attorney General Rob Bonta",
+     "one_liner": "On the first day of the legislative session, state senators proposed compute caps on recursive self-improvement, a temporary moratorium, and outside evaluators for the biggest labs.",
+     "summary": "California Attorney General Rob Bonta and state Sen. Josh Becker unveiled legislation on Monday that would cap how much computing power the largest AI companies can devote to AI that improves itself, the San Francisco Standard reports. According to the Standard, the bill would also make companies wait before using new models internally to train others, have the state Office of Emergency Services review those limits every quarter, and require monthly reports on the most advanced models that independent evaluators would check. The Standard says the bill would apply to the five labs moving fastest, without naming them, and that the size of the cap is still open. KTVU reports that Sen. Jerry McNerney introduced a separate bill to temporarily halt self-improving AI until adequate safeguards exist, alongside another measure that would put AI development under constant oversight by independent evaluators. The bills now begin their path through the legislature and could change before any vote.",
+     "eli5": "California lawmakers want a speed limit for AI systems that help build even smarter AI, so people can check them before things move too fast.",
+     "why_it_matters": "These are among the first bills anywhere aimed directly at recursive self-improvement, and California is home to most of the labs they would cover.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+       "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/",
+       "name": "The San Francisco Standard",
+       "kind": "press"
+      },
+      {
+       "title": "California senators introduce 'landmark' AI bills",
+       "url": "https://www.ktvu.com/news/california-senator-introduces-two-landmark-ai-bills",
+       "name": "KTVU FOX 2",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-07T17:33:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 4,
+     "id": "2026-12-07-california-lawmakers-unveil-bills-to-slow-ai-that-builds-sma",
+     "date": "2026-12-07"
+    },
+    {
      "title": "OpenAI's chief scientist Jakub Pachocki says the industry must establish a stopping point for how capable AI is allowed to get",
      "one_liner": "In an interview with MIT Technology Review he warns of an AI arms race and calls the limit a hard coordination problem, especially between countries.",
      "summary": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that he is more worried about the future than before and fears an arms race on AI that could produce systems people cannot control. He said the field must establish a stopping point, a limit on how capable future models should be allowed to become, and called agreeing on one a hard coordination problem for the industry and, above all, between countries. He is especially concerned about recursive self-improvement and said breakthroughs there could come over the next months. What is new is this call for a capability ceiling; two weeks earlier he had proposed perplexity, an internal OpenAI measure, as a shared yardstick for comparing labs' progress. The article notes that Anthropic shared its own perplexity scores on December 4, while its cofounder Jared Kaplan listed drawbacks of the measure.",
@@ -3465,7 +3511,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-07-openai-s-chief-scientist-jakub-pachocki-says-the-industry-mu",
      "date": "2026-12-07"
     },
@@ -3513,7 +3559,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-07-blue-origin-raises-about-10-billion-at-a-valuation-above-140",
      "date": "2026-12-07"
     },
@@ -3559,7 +3605,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-07-attorney-general-todd-blanche-says-the-justice-department-ha",
      "date": "2026-12-07"
     },
@@ -3600,7 +3646,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-07-uk-ai-security-institute-says-a-ten-minute-chat-with-an-ai-c",
      "date": "2026-12-07"
     },
@@ -3640,7 +3686,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-07-claude-suffers-a-53-minute-outage-hitting-claude-ai-the-api",
      "date": "2026-12-07"
     },
@@ -3687,7 +3733,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-07-datologyai-raises-100-million-at-a-1-billion-valuation-to-he",
      "date": "2026-12-07"
     },
@@ -3728,7 +3774,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-07-github-says-copilot-fusion-max-tops-an-independent-coding-ag",
      "date": "2026-12-07"
     },
@@ -3769,7 +3815,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-07-cohere-releases-transcribe-2-and-a-smaller-nano-model-as-ope",
      "date": "2026-12-07"
     },
@@ -3809,7 +3855,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-07-uk-awards-146-8-million-in-contracts-to-ai-chip-startups-fra",
      "date": "2026-12-07"
     },
@@ -3849,7 +3895,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 13,
+     "rank": 14,
      "id": "2026-12-07-pew-finds-15-of-us-adults-now-get-news-from-ai-chatbots-at-l",
      "date": "2026-12-07"
     },
@@ -3889,7 +3935,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 14,
+     "rank": 15,
      "id": "2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a",
      "date": "2026-12-07"
     },
@@ -3926,15 +3972,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-07",
-     "rank": 15,
+     "rank": 16,
      "id": "2026-12-07-encryption-startup-qiz-security-raises-19-million-as-fears-g",
      "date": "2026-12-07"
     }
    ],
    "stats": {
-    "items": 15,
-    "stories": 15,
-    "published": 15,
+    "items": 16,
+    "stories": 16,
+    "published": 16,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -3944,7 +3990,7 @@
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "generated_at": "2026-12-09T01:16:16Z",
+   "generated_at": "2026-12-10T01:18:02Z",
    "stories": [
     {
      "title": "Microsoft's Brad Smith says AI is slipping beyond our control and asks Congress for a safety law that lets the government halt dangerous model releases",
@@ -4181,6 +4227,84 @@
      "date": "2026-12-08"
     },
     {
+     "title": "Fortra revokes every Cobalt Strike license key after what it calls an AI-driven cybersecurity event",
+     "one_liner": "The maker of the widely used red-team tool took its download server offline and is issuing new licenses to all customers.",
+     "summary": "Fortra has revoked all license keys for Cobalt Strike and taken the tool's download server offline after what it describes as an AI-driven cybersecurity event, BleepingComputer reports. According to Fortra's status page, cited in the report, the download server went offline on November 30 at 15:38 UTC. Fortra says it has no evidence that customer information was compromised and that download packages and customer data were not affected. The company is preparing Cobalt Strike 4.13.1, which will reject version 4.13 licenses, and says it plans to issue new licenses to every customer by the end of the week. Fortra has not publicly explained what role AI played in the incident.",
+     "eli5": "A company that sells a hacking tool for security testers had to cancel every customer's key and hand out new ones after an incident it says involved AI.",
+     "why_it_matters": "Cobalt Strike is one of the most abused tools in real attacks, so a security vendor blaming an AI-driven event for a full key reset is a sign of how AI is changing the threat picture.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-08T07:36:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 6,
+     "id": "2026-12-08-fortra-revokes-every-cobalt-strike-license-key-after-what-it",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Canva launches Cora, an AI agent it says cuts its AI costs by 90%, after layoffs and slower growth",
+     "one_liner": "The single assistant spans Canva's tools and arrives with tiers for picking models, rolling out to free and paid users this week.",
+     "summary": "Canva has released Cora, a new AI assistant that works across its design platform, TechCrunch reports. Canva says Cora's approach will reduce its AI costs by 90% and make generating designs cheaper than using other companies' frontier models. The launch follows Canva laying off 22% of its staff and cutting its growth projection for the year, according to TechCrunch. Canva says more than 80 million people, including two in three paid users, have used its AI features. Cora is rolling out to free and paid users this week, with Standard, Premium and Ultra tiers for choosing models, and Canva's head of AI products said the company started building it eight months ago.",
+     "eli5": "Canva, the design app, now has one AI helper that can do lots of design jobs for you, and Canva says it costs the company far less to run.",
+     "why_it_matters": "It shows a big consumer app trying to make AI pay for itself by cutting model costs, under pressure after layoffs.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-08T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 7,
+     "id": "2026-12-08-canva-launches-cora-an-ai-agent-it-says-cuts-its-ai-costs-by",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Nvidia shares fall another 6.5% after CBS reports a confidential 2020 deal with Beijing and a shareholder sues the board over Huang's return",
      "one_liner": "The two-day slide takes Nvidia to about 46% below its October peak, Decrypt reports.",
      "summary": "Nvidia shares fell 6.46% to $129.84 on Monday afternoon, extending Friday's 7.8% drop, Decrypt reports in an article carried by Yahoo Finance. A CBS News investigation published Monday says Nvidia had a confidential 2020 agreement with Beijing tied to its $6.9 billion Mellanox purchase, which Chinese regulators approved on seven conditions, two of them kept secret. Separately, a shareholder filed a derivative complaint in Delaware's Court of Chancery alleging the directors breached their duties by reinstating Jensen Huang as CEO before an investigation was complete. Huang was reinstated on November 23, eleven days after resigning. Nvidia has also disclosed material weaknesses in its internal controls and faces an extended filing deadline on Wednesday, and Huang is due at a classified House Intelligence Committee hearing on Thursday, according to the report. Nvidia says it has always complied with export rules.",
@@ -4215,7 +4339,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-08-nvidia-shares-fall-another-6-5-after-cbs-reports-a-confident",
      "date": "2026-12-08"
     },
@@ -4256,15 +4380,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-08",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-08-inco-ai-raises-a-45-million-seed-round-to-make-ai-inference",
      "date": "2026-12-08"
     }
    ],
    "stats": {
-    "items": 7,
-    "stories": 7,
-    "published": 7,
+    "items": 9,
+    "stories": 9,
+    "published": 9,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -4274,7 +4398,7 @@
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "generated_at": "2026-12-09T13:21:19Z",
+   "generated_at": "2026-12-10T01:22:16Z",
    "stories": [
     {
      "title": "The CIA is sharing secret intelligence about China's AI push with top US AI companies, the Washington Post reports",
@@ -4378,6 +4502,182 @@
      "date": "2026-12-09"
     },
     {
+     "title": "UK AI Security Institute finds China's open-weight Kimi K3.1 Pro performs about as well as Claude Mythos 5 on new cyber attack ranges",
+     "one_liner": "AISI says the gap between open and closed frontier models on cyber skills has narrowed to roughly 4 to 7 months.",
+     "summary": "The UK AI Security Institute says Moonshot AI's Kimi K3.1 Pro, whose weights were released openly in November, performs comparably to Anthropic's Claude Mythos 5 on three new simulated cyber attack ranges. On a 23-step range called Doing Life, AISI says Kimi completed the full attack in 3 of 10 attempts against 2 of 10 for Mythos 5, and neither model finished a harder range called Zero Energy, which AISI says OpenAI's GPT-6 Astra models solved in every completed run. AISI says Kimi did not refuse any of its cyber tasks and was tested as released through its API without jailbreaks, with successful runs costing about $42 on average. The institute now estimates the gap between open-weight and closed frontier models at 4 to 7 months, down from 6 to 10 months through most of 2025. It cautions that with only 10 to 12 attempts per range it cannot rule out modest differences between the models.",
+     "eli5": "British government testers found a free-to-download Chinese AI is about as good at simulated hacking as one of Anthropic's top models from earlier this year, and it never said no.",
+     "why_it_matters": "If open-weight models reach frontier cyber skills within months and refuse nothing, safeguards that rely on keeping the strongest models closed buy much less time.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "government",
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "ai-safety",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+       "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+       "name": "UK AI Security Institute",
+       "kind": "original"
+      },
+      {
+       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (Hacker News)",
+       "url": "https://news.ycombinator.com/item?id=50826435",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T13:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 3,
+     "id": "2026-12-09-uk-ai-security-institute-finds-china-s-open-weight-kimi-k3-1",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Google rolls out its Gemini agent worldwide for business and adds minis, AI coworkers with their own email and calendar",
+     "one_liner": "The minis work across Workspace, Microsoft 365 and Slack, and Google says it will support OpenAI and Anthropic models alongside Gemini.",
+     "summary": "Google has begun a global rollout of its Gemini agent for businesses, first announced in October, and introduced minis, small AI coworkers that get their own email address, calendar and Google Drive account, CNBC and TechCrunch report. Google says personal minis act as extensions of a user's own Gemini agent and run under their existing credentials, while team minis can only see what a team shares with them. According to CNBC, the minis also work across Microsoft 365 and Slack, and Google will support OpenAI and Anthropic models alongside Gemini, with OpenAI models entering preview next week. A Google Cloud product director told CNBC that individual minis will not count as extra paid seats and that the product will add to Cloud revenue this quarter. TechCrunch notes the Gemini agent can now ground itself in company data, learn from past work and pick a model automatically.",
+     "eli5": "Google is giving companies little AI helpers that get their own work email and calendar, so they can do tasks almost like a junior colleague.",
+     "why_it_matters": "Google is pushing hard to catch OpenAI and Anthropic in workplace agents, and letting rival models run inside its own agent is an unusual move.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google looks to close AI agent gap with Gemini 'minis' virtual co-workers",
+       "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+       "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T14:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 4,
+     "id": "2026-12-09-google-rolls-out-its-gemini-agent-worldwide-for-business-and",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Broadcom says its AI chip sales jumped 245% to $22.3 billion and raises its fiscal 2027 AI revenue outlook to $125 billion",
+     "one_liner": "Revenue nearly doubled to $35.44 billion, beating estimates, and the company guided to about $26 billion in AI chip sales next quarter.",
+     "summary": "Broadcom reported fiscal fourth quarter revenue of $35.44 billion, up 97% from a year earlier and ahead of the $34.88 billion analysts expected, CNBC reports. Sales of its AI chips rose 245% to $22.3 billion, and CEO Hock Tan said he expects AI chip revenue of $26 billion in the current quarter. On the earnings call, Tan said Broadcom is raising its fiscal 2027 AI revenue guidance to $125 billion from $115 billion. The company guided to about $38.7 billion in total revenue for the quarter and authorized a buyback of up to $20 billion through the end of 2027. CNBC says the shares rose about 4% in extended trading after four straight months of declines.",
+     "eli5": "Broadcom designs custom chips that big tech firms use for AI, and it says it is selling more than three times as many as a year ago.",
+     "why_it_matters": "Broadcom's custom chips are the main alternative to Nvidia for the biggest AI buyers, so its outlook is a key read on AI spending as Nvidia faces investigations.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T17:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 5,
+     "id": "2026-12-09-broadcom-says-its-ai-chip-sales-jumped-245-to-22-3-billion-a",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "UK competition regulator opens an investigation into Meta for blocking rival AI agents on WhatsApp",
+     "one_liner": "The CMA says it is minded to order interim measures so competing agents can keep working on WhatsApp while it investigates.",
+     "summary": "The UK Competition and Markets Authority has opened an investigation into whether Meta is abusing a dominant position by stopping rival AI agents from being used through WhatsApp. The CMA says Meta launched its own agent, Muse, in the UK on 23 November with prominent access in WhatsApp, and has taken steps to reverse and prohibit WhatsApp access for some competing agents. The regulator told Meta it is minded to impose interim measures that would require it to offer the terms it used before and let other agents operate on WhatsApp during the probe. The CMA stresses that it has not yet decided whether the law was broken. It says the European Commission is also investigating and has already imposed its own interim measures.",
+     "eli5": "Britain's competition watchdog thinks Meta may be keeping other companies' AI helpers off WhatsApp so people use Meta's own, and it wants that stopped while it looks into it.",
+     "why_it_matters": "Messaging apps are becoming a main doorway to AI agents, and regulators on both sides of the Channel are now moving to keep that door open to rivals.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "meta",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+       "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+       "name": "Competition and Markets Authority (GOV.UK)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 6,
+     "id": "2026-12-09-uk-competition-regulator-opens-an-investigation-into-meta-fo",
+     "date": "2026-12-09"
+    },
+    {
      "title": "OpenAI and Searchlight Cyber say AI helped find a critical Windows web server flaw that let attackers take over Exchange without signing in",
      "one_liner": "Microsoft patched the bug, nicknamed NemesIIS, which a researcher found with OpenAI's Daybreak models; OpenAI used Codex to build stopgap defenses while the fix was made.",
      "summary": "Searchlight Cyber says its researcher Adam Kues spent a month reviewing Microsoft's IIS web server with help from OpenAI's Daybreak models and found a pre-authentication remote code execution flaw it calls NemesIIS. The firm says the bug is purely logic-based, can be triggered with a single HTTP request, and affects IIS with ASP.NET Framework on every current Windows Server version from 2012 to 2025. OpenAI says the flaw sits in software shared by Exchange Server and SharePoint Server: on the Exchange server it tested, code could be run without signing in, while SharePoint needed an account allowed to edit site content. The two companies reported it jointly to Microsoft on December 2 and notified CISA, and Microsoft has released a fix under CVE-2026-142748. OpenAI says it used Codex to design and test temporary protections in its lab while the patch was built, and Searchlight says mitigations were shared with Cloudflare and Akamai. Searchlight is holding back its full technical write-up for now because the bug is easy to exploit.",
@@ -4426,7 +4726,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 3,
+     "rank": 7,
      "id": "2026-12-09-openai-and-searchlight-cyber-say-ai-helped-find-a-critical-w",
      "date": "2026-12-09"
     },
@@ -4479,8 +4779,59 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 4,
+     "rank": 8,
      "id": "2026-12-09-a-toronto-phd-student-says-claude-found-a-bright-dwarf-plane",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "AI search startup Exa raises $500 million at a $7 billion valuation, three times its price seven months ago",
+     "one_liner": "Menlo Ventures led the Series D for the company that builds search for AI agents, and Exa says it is now moving beyond web search.",
+     "summary": "Exa, which builds search tools that AI agents call through an API, has raised a $500 million Series D at a $7 billion valuation led by Menlo Ventures, Fortune first reported and the company confirmed. Fortune says TCV, Tiger Global, Evantic Capital and Sapphire Ventures also took part, and that the valuation has more than tripled since a $250 million Series C at $2.2 billion seven months ago. TechCrunch quotes Menlo as saying Exa has grown more than tenfold in each of the last three years and recently passed $100 million in annual recurring revenue. Exa says more than a million developers and thousands of companies build on it, including Cursor and Cognition. With the new money, Exa says it wants to go beyond the web, adding agent search over sources such as 37 million scheduled flights and 2 billion financial documents.",
+     "eli5": "AI helpers need a way to look things up, and Exa sells them a search engine built just for them. Investors just put in a lot of money and now value it at $7 billion.",
+     "why_it_matters": "Search built for agents rather than people is becoming its own big market, and this valuation jump shows how fast investors think it is growing.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Exclusive: Exa, the search engine built for AI agents, secures $500 million Series D",
+       "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+       "name": "Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Exa raises $500M Series D to go beyond the web",
+       "url": "https://exa.ai/blog/announcing-series-d",
+       "name": "Exa",
+       "kind": "original"
+      },
+      {
+       "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+       "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-09T11:28:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 9,
+     "id": "2026-12-09-ai-search-startup-exa-raises-500-million-at-a-7-billion-valu",
      "date": "2026-12-09"
     },
     {
@@ -4524,7 +4875,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 5,
+     "rank": 10,
      "id": "2026-12-09-samsung-agrees-to-buy-data-center-cooling-maker-modexus-for",
      "date": "2026-12-09"
     },
@@ -4570,7 +4921,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-09-google-releases-nano-banana-3-an-image-model-that-can-split",
      "date": "2026-12-09"
     },
@@ -4617,7 +4968,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-09-meta-releases-muse-ember-1-1-a-cheaper-small-model-that-it-s",
      "date": "2026-12-09"
     },
@@ -4657,15 +5008,293 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-09",
-     "rank": 8,
+     "rank": 13,
      "id": "2026-12-09-concept-raises-18-million-from-andreessen-horowitz-for-an-ai",
      "date": "2026-12-09"
     }
    ],
    "stats": {
-    "items": 8,
-    "stories": 8,
-    "published": 8,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-10": {
+   "date": "2026-12-10",
+   "generated_at": "2026-12-10T01:22:16Z",
+   "stories": [
+    {
+     "title": "Nvidia says the SEC, Justice Department and Commerce are investigating it, including matters tied to Megaspeed, and cuts Jensen Huang's salary to $1",
+     "one_liner": "Its delayed quarterly filing warns its financial controls should not be relied on, lists 11 risk factors instead of three, and says fines over exports are reasonably possible.",
+     "summary": "Nvidia filed its delayed quarterly report on Wednesday and disclosed that the SEC and several states are investigating the company, while the Justice Department and Commerce Department are looking into matters including Megaspeed, export control compliance and Jensen Huang's relationships and actions, CNBC reports. Nvidia repeated that its internal financial controls should no longer be relied upon and warned it might have to restate results, though it says it cannot yet estimate any loss. TechCrunch counts 11 risk factor warnings, up from three last quarter, including a review of sales in Taiwan, fines it calls reasonably possible and possibly material, and a first warning that its pending $12.93 billion Hugging Face purchase could be harmed. In a separate filing, Nvidia cut Huang's base salary to $1 and said he will get no cash incentive or new equity in the fiscal 2028 cycle, while four executives including CFO Colette Kress each get $15 million in stock. CNBC says the shares are down 44% from their October record and rose about 1% after hours.",
+     "eli5": "Nvidia, the company that makes most AI chips, finally filed its late report card, and it admits several US agencies are investigating it and its books may need fixing.",
+     "why_it_matters": "The world's most important AI chip supplier is now under formal federal and state investigation, which could affect chip supply, export policy and the AI build-out.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Nvidia confirmed in a filing that federal regulators and prosecutors are investigating it, a major turn for the AI chip leader.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia just issued a slew of new warnings about problems with its business",
+       "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+       "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T21:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 1,
+     "id": "2026-12-10-nvidia-says-the-sec-justice-department-and-commerce-are-inve",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "OpenAI adds ChatGPT interventions that can warn users, end chats and restrict accounts to interrupt potentially violent conversations",
+     "one_liner": "Built with violence prevention firm Moonshot, the changes come a day after a court filing about ChatGPT's role before the Tumbler Ridge shooting.",
+     "summary": "OpenAI said on Wednesday it has added interventions to ChatGPT meant to interrupt potentially harmful interactions faster, including automated warnings, ending conversations and restricting account access, CNBC reports. OpenAI built the measures with Moonshot, a violence prevention firm that brought in threat assessment specialists and clinicians. The announcement came a day after a court filing showed ChatGPT repeatedly generated violent scenarios for the person behind a February shooting in Tumbler Ridge, British Columbia, in which eight people were killed, according to CNBC. Survivors and family members have sued OpenAI and Sam Altman, and OpenAI has moved to dismiss those suits. OpenAI says no single technology can reliably predict who will harm someone and that it will keep refining the protections.",
+     "eli5": "ChatGPT will now step in, warn people, or shut a chat down if a conversation looks like it is heading toward real violence.",
+     "why_it_matters": "It shows chatbot makers moving from refusing single requests toward watching whole conversations for risk, under growing legal pressure.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "ai-safety",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+       "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T20:03:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 2,
+     "id": "2026-12-10-openai-adds-chatgpt-interventions-that-can-warn-users-end-ch",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Senator Josh Hawley introduces a one-year moratorium on AI data center construction, the first such bill from a Republican",
+     "one_liner": "Projects could go ahead only if they cover all their utility costs, disclose incentives, allow community input and drop NDAs.",
+     "summary": "Sen. Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on Wednesday, TechCrunch reports. The bill would pause construction of data centers for one year, including upgrades to existing sites, unless a project meets five conditions, such as covering all of its utility costs, disclosing financial incentives, allowing community input, avoiding nondisclosure agreements and paying 150% of market value for land taken by eminent domain. Hawley said the country needs a federal moratorium until Congress passes a bill of rights, and his office says he is the first Republican senator to call for one. TechCrunch cites polling that shows weak public support for local data center construction, including strong opposition among Republicans.",
+     "eli5": "A Republican senator wants to stop new AI data centers from being built for a year unless they pay their own power bills and listen to the people who live nearby.",
+     "why_it_matters": "Opposition to AI data centers is now crossing party lines, which could slow the build-out that the AI industry depends on.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T20:53:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 3,
+     "id": "2026-12-10-senator-josh-hawley-introduces-a-one-year-moratorium-on-ai-d",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "OpenAI says a typical ChatGPT query uses 0.33 watt-hours of electricity, but heavy users push the average close to nine times higher",
+     "one_liner": "OpenAI's first detailed per-query report puts the median at 0.33 Wh and 0.002 mL of data center water, with long demanding jobs lifting the average to 2.9 Wh.",
+     "summary": "OpenAI has published figures on how much electricity and water its AI uses per query, based on a sample of ChatGPT and Codex traffic from July 2026. It says the median query used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center, while the average was 2.9 Wh and 0.97 mL because a small number of long, demanding jobs pull it up. Counting the water used to generate the electricity at its US sites, OpenAI puts the median at 0.91 mL and the average at 11 mL. The company says average electricity per query fell 27% and average data center water fell 49% between March and July, even though the average query used more tokens, mostly thanks to software improvements. The numbers cover just over a quarter of OpenAI's inference capacity and leave out training, API traffic, data center construction and chip manufacturing. OpenAI says it will report actual water use at future data centers it owns and operates.",
+     "eli5": "OpenAI measured how much power and water it takes to answer one question. A normal question uses very little, but a few people running very long jobs use far more.",
+     "why_it_matters": "AI's energy and water use is a heated public debate, and this is one of the most detailed sets of numbers a major lab has published, though it still leaves out training and most of its capacity.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "How much water and electricity does AI use?",
+       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "Inference energy and water use (PDF)",
+       "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+       "name": "OpenAI",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T21:26:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 4,
+     "id": "2026-12-10-openai-says-a-typical-chatgpt-query-uses-0-33-watt-hours-of",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Anthropic launches Claude Explore, a page for finding and reusing artifacts made by colleagues",
+     "one_liner": "The beta gives Team and Enterprise companies a shared page of documents, dashboards and small apps, plus a public page of examples.",
+     "summary": "Anthropic is releasing Claude Explore, a page where people can find and adapt artifacts, such as documents, dashboards and small apps, that colleagues made with Claude, TechCrunch reports. Company pages are limited to Team and Enterprise plans, switched on by default for Team and left for Enterprise owners to turn on, and they only show work that people in the company can already access. Users choose to show an artifact on Explore when they publish it, and admins can feature items. Anthropic has also launched a public page with examples from its staff and other creators. The feature is in beta on web and desktop worldwide except in the EU and UK.",
+     "eli5": "Claude users at the same company can now browse each other's Claude-made tools and documents and copy them for their own work.",
+     "why_it_matters": "It moves Claude toward being a shared workplace tool, as OpenAI retires its custom GPTs.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude's new explore page will let you find artifacts created by your colleagues",
+       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Explore artifacts",
+       "url": "https://claude.com/resources/articles/explore-artifacts",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T19:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 5,
+     "id": "2026-12-10-anthropic-launches-claude-explore-a-page-for-finding-and-reu",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Valkai, an AI tool for drug trials and regulatory filings, reaches a $1.5 billion valuation in an Index-led round",
+     "one_liner": "The nearly two-year-old startup, also backed by Sequoia and Andreessen Horowitz, says it has raised more than $250 million.",
+     "summary": "Valkai, which builds an AI system that pulls data out of drugmakers' siloed internal systems to help design trials, document evidence and prepare regulatory filings, has raised a Series B that values it at $1.5 billion, TechCrunch reports. Index Ventures led the round, and Sequoia Capital and Andreessen Horowitz are also backers. The company did not disclose the size of the round but says it has raised more than $250 million in total. Valkai names AbbVie and Bausch + Lomb as customers. Index believes the tool can help drugmakers reach market months faster, according to TechCrunch.",
+     "eli5": "A young company makes AI that helps drug companies organize the mountains of paperwork needed to test and get approval for new medicines.",
+     "why_it_matters": "Investors are betting AI can cut the slow paperwork side of drug development, not only the discovery of new molecules.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+       "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-09T22:19:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 6,
+     "id": "2026-12-10-valkai-an-ai-tool-for-drug-trials-and-regulatory-filings-rea",
+     "date": "2026-12-10"
+    }
+   ],
+   "stats": {
+    "items": 6,
+    "stories": 6,
+    "published": 6,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
