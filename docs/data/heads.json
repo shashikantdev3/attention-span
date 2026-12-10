@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:22:26Z",
+ "updated_at": "2026-12-10T13:21:23Z",
  "window_days": 7,
  "groups": [
   {
@@ -1994,8 +1994,8 @@
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 6,
-   "reposts": 0,
+   "likes": 43,
+   "reposts": 3,
    "via": "feed",
    "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",
    "concepts": [
@@ -2021,8 +2021,8 @@
     }
    ],
    "context": null,
-   "likes": 107,
-   "reposts": 20,
+   "likes": 162,
+   "reposts": 31,
    "via": "feed",
    "meaning": "Mollick points to new OpenAI data on energy and water per query, noting the median query uses 0.33 Wh, about where LLMs were two years ago despite far more inference per query, which he reads as efficiency gains.",
    "concepts": [
@@ -2047,8 +2047,8 @@
     }
    ],
    "context": null,
-   "likes": 31,
-   "reposts": 1,
+   "likes": 43,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Lambert notes that 3 of the 5 trending open models on the Interconnects dashboard now come from US labs, which he says has not happened since the Llama days.",
    "concepts": [
@@ -2068,8 +2068,8 @@
    "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
    "links": [],
    "context": null,
-   "likes": 92,
-   "reposts": 10,
+   "likes": 94,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
    "concepts": [],
@@ -2097,7 +2097,7 @@
     "title": "Pre-Obsoleted Report 1",
     "text": ""
    },
-   "likes": 113,
+   "likes": 114,
    "reposts": 13,
    "via": "feed",
    "meaning": "Mollick says his lab spent six months building scaffolding to help AI make games, only for AI models to improve enough that the scaffolding was no longer needed. The lab is releasing the tools anyway as its first Pre-Obsoleted Report.",
@@ -2129,7 +2129,7 @@
     "title": "GitHub - natolambert/colloquium: A markdown native slides tool for academics building with agents.",
     "text": "A markdown native slides tool for academics building with agents. - natolambert/colloquium"
    },
-   "likes": 34,
+   "likes": 37,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert advises people using agents to make slides not to tie themselves to one model's ecosystem and to build on existing markdown slide software instead of vibe coding from scratch. He shares his own open-source tool for academics.",
@@ -2156,7 +2156,7 @@
     }
    ],
    "context": null,
-   "likes": 31,
+   "likes": 32,
    "reposts": 5,
    "via": "feed",
    "meaning": "Lambert shares slides for a new lecture meant for intro AI or RL courses, explaining how basic reinforcement learning theory carries over to the larger systems used to train frontier language models with RL. A recording is coming.",
@@ -2216,7 +2216,7 @@
     }
    ],
    "context": null,
-   "likes": 67,
+   "likes": 68,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick has long asked AIs to write a shader of a drowned neogothic city as an informal benchmark, and now shows a gallery of 86 models' attempts as a visual way to compare AI progress.",
@@ -2308,7 +2308,7 @@
    "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
    "links": [],
    "context": null,
-   "likes": 94,
+   "likes": 95,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick argues that the small graphical simulations and visualizations now built into ChatGPT, Claude and Gemini answers deserve more attention, since such inline illustrations were a long-time teaching dream that is now simply a standard chatbot feature.",

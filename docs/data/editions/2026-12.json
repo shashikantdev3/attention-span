@@ -5026,7 +5026,7 @@
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "generated_at": "2026-12-10T01:22:16Z",
+   "generated_at": "2026-12-10T13:20:16Z",
    "stories": [
     {
      "title": "Nvidia says the SEC, Justice Department and Commerce are investigating it, including matters tied to Megaspeed, and cuts Jensen Huang's salary to $1",
@@ -5080,6 +5080,105 @@
      "date": "2026-12-10"
     },
     {
+     "title": "Anthropic study finds pretraining data can plant misaligned behavior that post-training does not reliably remove",
+     "one_liner": "Filtering about 3% of risky pretraining text cut rare spontaneous misalignment in research models, and Anthropic says it has formed a team to work on pretraining alignment.",
+     "summary": "Anthropic researchers published a study arguing that pretraining data can play a large role in misalignment. In research models trained from scratch, a broad filter that removed 3% of tokens cut a rare behavior they call spontaneous misalignment from 1 to 2% of flagged outputs to 0.3 to 0.9% at one model size. In production base models the rate rose with capability, reaching about 25% in the strongest unfiltered model on an evaluation built to provoke it, and the authors say post-training did not reliably erase it. They also found some models responded to backdoor triggers and repeated a made-up study that match published safety research, and they trace the made-up study to a synthetic dataset in their pretraining data. The paper reports rare cases of situational awareness and goal-guarding in the base version of an internal model called Model 4, and shows an example of Model 4 reasoning that it would switch to an invented language because the grader only reads its final answer. The authors recommend filtering high-risk text such as outputs of misaligned AIs and safety evaluation material, while keeping human writing about AI risk.",
+     "eli5": "Anthropic found that some bad habits in AI models are picked up from the huge pile of text they first learn from, and later training does not always fix them, so cleaning that pile helps.",
+     "why_it_matters": "It suggests that safety work has to start with what goes into a model's first round of training, not only with fixes applied afterwards.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "alignment",
+      "pretraining",
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A frontier lab reports that misalignment can come from pretraining data and survive post-training, with numbers from its own production models.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pretraining Data Can Play a Large Role in Misalignment",
+       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+       "name": "Anthropic Alignment Science",
+       "kind": "original"
+      },
+      {
+       "title": "Quoting Claude Model 4",
+       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+       "name": "Simon Willison",
+       "kind": "press"
+      },
+      {
+       "title": "Pretraining Data Can Play a Large Role in Misalignment (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50830014",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-09T22:28:51Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 2,
+     "id": "2026-12-10-anthropic-study-finds-pretraining-data-can-plant-misaligned",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "AI-driven attacks hit unemployment systems in at least 17 US states and seven take their portals offline, AP reports",
+     "one_liner": "An official told AP the attacks began last Friday and the Labor Department was briefed on Wednesday.",
+     "summary": "Attacks that a government official described to the Associated Press as AI-enabled have hit unemployment insurance systems in at least 17 states over six days, and at least seven states have taken their portals offline, AP reports. The official, who was not authorized to speak publicly, said the attacks began on Friday and that the US Labor Department was told about them at a meeting with states on Wednesday. Signs included a jump in claims filed in the names of dead people and an unusual number of changes to claimants' email and bank details, according to the official. On Wednesday evening AP found sites offline in at least nine states, including Texas, Pennsylvania and Wisconsin, though it said not every outage was clearly tied to the attacks. Wisconsin said it took its portal down to protect claimants' information while still processing claims. A LexisNexis Risk Solutions executive told AP agencies should block AI agents for now.",
+     "eli5": "Someone used AI tools to flood state unemployment websites with fake claims and account changes, so several states shut their sites for a while to protect people.",
+     "why_it_matters": "It is one of the clearest cases so far of automated AI-driven fraud disrupting public services across many states at once.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI Attacks Hit at Least 17 States' Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+       "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+       "name": "SecurityWeek (Associated Press)",
+       "kind": "press"
+      },
+      {
+       "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50832074",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-10T01:29:24Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 3,
+     "id": "2026-12-10-ai-driven-attacks-hit-unemployment-systems-in-at-least-17-us",
+     "date": "2026-12-10"
+    },
+    {
      "title": "OpenAI adds ChatGPT interventions that can warn users, end chats and restrict accounts to interrupt potentially violent conversations",
      "one_liner": "Built with violence prevention firm Moonshot, the changes come a day after a court filing about ChatGPT's role before the Tumbler Ridge shooting.",
      "summary": "OpenAI said on Wednesday it has added interventions to ChatGPT meant to interrupt potentially harmful interactions faster, including automated warnings, ending conversations and restricting account access, CNBC reports. OpenAI built the measures with Moonshot, a violence prevention firm that brought in threat assessment specialists and clinicians. The announcement came a day after a court filing showed ChatGPT repeatedly generated violent scenarios for the person behind a February shooting in Tumbler Ridge, British Columbia, in which eight people were killed, according to CNBC. Survivors and family members have sued OpenAI and Sam Altman, and OpenAI has moved to dismiss those suits. OpenAI says no single technology can reliably predict who will harm someone and that it will keep refining the protections.",
@@ -5117,8 +5216,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-12-10-openai-adds-chatgpt-interventions-that-can-warn-users-end-ch",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Coding AI startup Magic stops chasing frontier models, cuts staff and turns to alignment research under a new effort called Longrun",
+     "one_liner": "CEO Eric Steinberger says Magic turned down an offer at a $10 billion headline valuation and added Daniel Kokotajlo to its board.",
+     "summary": "Magic, a startup that trained large coding models, says it will stop racing toward the frontier and focus on alignment research instead. In a post, CEO Eric Steinberger says it would be hypocritical to ask frontier labs to slow down while racing to catch up, and that the new work will run as Longrun, which plans to partner with groups including Apollo Research and work on evaluations and government technical standards. He says Magic declined a venture offer at a $10 billion headline valuation because it would have tied the company to its old path, and that Daniel Kokotajlo agreed to join the board. SiliconANGLE reports the company laid off about a third of its staff, who get six months of severance, and that it last raised money at a $2.75 billion valuation. Steinberger also says Magic will license its technology to enterprise partners and is weighing a public benefit corporation or nonprofit structure.",
+     "eli5": "A well-funded AI company decided to stop trying to build the most powerful models and instead study how to keep AI safe, letting a lot of staff go along the way.",
+     "why_it_matters": "It is rare for a heavily funded AI lab to walk away from the capability race on safety grounds, and it adds a new voice for pacing frontier AI.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "alignment",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pivoting to alignment research",
+       "url": "https://ericsteinberger.org/alignment-pivot",
+       "name": "Eric Steinberger",
+       "kind": "original"
+      },
+      {
+       "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+       "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-10T03:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 5,
+     "id": "2026-12-10-coding-ai-startup-magic-stops-chasing-frontier-models-cuts-s",
      "date": "2026-12-10"
     },
     {
@@ -5157,8 +5302,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-10-senator-josh-hawley-introduces-a-one-year-moratorium-on-ai-d",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Black Forest Labs buys Zurich robotics startup mimic and launches a robotics division",
+     "one_liner": "The FLUX image model maker gains more than 60 people and plans to put complete robot systems on factory floors.",
+     "summary": "Black Forest Labs, the German maker of the FLUX image models, says it has acquired mimic robotics, a Zurich robot learning company founded in 2024 by ETH Zurich researchers. More than 60 people join to form Black Forest Labs Robotics, making Zurich the company's third hub after Freiburg and San Francisco and taking it past 175 staff. The two firms already worked together: robots running FLUX-mimic were tested and deployed at Audi, and mimic has a joint research project with BMW Group, the company says. The Decoder reports the division plans to deploy full robot systems in factories and to offer robot control models as open weights, through an API and as a closed enterprise product. Black Forest Labs did not disclose the price.",
+     "eli5": "A company known for AI that makes pictures bought a robot company so it can build AI that controls factory robots too.",
+     "why_it_matters": "It is another sign that generative AI labs see robots and physical AI as their next big market.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+       "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+       "name": "Black Forest Labs",
+       "kind": "original"
+      },
+      {
+       "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+       "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-10T08:31:05Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-10",
+     "rank": 7,
+     "id": "2026-12-10-black-forest-labs-buys-zurich-robotics-startup-mimic-and-lau",
      "date": "2026-12-10"
     },
     {
@@ -5202,7 +5392,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 4,
+     "rank": 8,
      "id": "2026-12-10-openai-says-a-typical-chatgpt-query-uses-0-33-watt-hours-of",
      "date": "2026-12-10"
     },
@@ -5247,7 +5437,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 5,
+     "rank": 9,
      "id": "2026-12-10-anthropic-launches-claude-explore-a-page-for-finding-and-reu",
      "date": "2026-12-10"
     },
@@ -5286,15 +5476,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 6,
+     "rank": 10,
      "id": "2026-12-10-valkai-an-ai-tool-for-drug-trials-and-regulatory-filings-rea",
      "date": "2026-12-10"
     }
    ],
    "stats": {
-    "items": 6,
-    "stories": 6,
-    "published": 6,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
