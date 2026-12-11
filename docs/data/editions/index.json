@@ -1,9 +1,16 @@
 {
  "editions": [
   {
+   "date": "2026-12-11",
+   "file": "2026-12.json",
+   "count": 1,
+   "spotlight": 1,
+   "lead": "Jensen Huang tells House intelligence panel that Nvidia chips were diverted to China and says Nvidia will keep ownership of systems it supplies abroad"
+  },
+  {
    "date": "2026-12-10",
    "file": "2026-12.json",
-   "count": 10,
+   "count": 15,
    "spotlight": 2,
    "lead": "Nvidia says the SEC, Justice Department and Commerce are investigating it, including matters tied to Megaspeed, and cuts Jensen Huang's salary to $1"
   },
@@ -449,6 +456,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-10",
- "updated": "2026-12-10T13:20:16Z"
+ "latest": "2026-12-11",
+ "updated": "2026-12-11T01:20:32Z"
 }

@@ -5026,7 +5026,7 @@
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "generated_at": "2026-12-10T13:20:16Z",
+   "generated_at": "2026-12-11T01:20:31Z",
    "stories": [
     {
      "title": "Nvidia says the SEC, Justice Department and Commerce are investigating it, including matters tied to Megaspeed, and cuts Jensen Huang's salary to $1",
@@ -5179,6 +5179,244 @@
      "date": "2026-12-10"
     },
     {
+     "title": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+     "one_liner": "It is the second year in a row that TIME has given its cover title to AI, after naming the Architects of AI in 2025.",
+     "summary": "TIME magazine named Dario Amodei, co-founder and chief executive of Anthropic, its Person of the Year for 2026 on Thursday morning. TIME editor-in-chief Sam Jacobs called him the author of this dizzying moment and described him as a self-declared referee in the AI race, ABC News reports. Amodei told TIME that his company has a responsibility to be careful and to get AI right, according to USA TODAY. The pick follows TIME's 2025 choice of the Architects of AI as a group, and comes weeks after Anthropic began trading on the Nasdaq on November 19. TheWrap notes TIME disclosed that Salesforce, whose chief executive owns TIME, is an Anthropic investor, and that TIME has a licensing deal with OpenAI.",
+     "eli5": "A famous magazine picks one person each year who shaped the world the most, and this year it picked the boss of the company that makes Claude.",
+     "why_it_matters": "It shows how central AI labs and their leaders have become to the public story of 2026, well beyond the tech industry.",
+     "topic": "industry",
+     "type": "person",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [
+      "dario-amodei"
+     ],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year",
+       "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+       "name": "ABC News",
+       "kind": "press"
+      },
+      {
+       "title": "Time Names Anthropic CEO Dario Amodei Its 2026 Person of the Year After Blockbuster IPO",
+       "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/",
+       "name": "TheWrap",
+       "kind": "press"
+      },
+      {
+       "title": "Dario Amodei named Time's Person of the Year",
+       "url": "https://www.yahoo.com/news/us/articles/dario-amodei-named-times-person-131530453.html",
+       "name": "USA TODAY (via Yahoo)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-10T11:04:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 4,
+     "id": "2026-12-10-time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Getty Images loses its UK appeal against Stability AI as judges rule model weights are not an infringing copy",
+     "one_liner": "The Court of Appeal unanimously upheld the High Court's rejection of Getty's secondary copyright claim over Stable Diffusion.",
+     "summary": "The Court of Appeal in London dismissed Getty Images' appeal in its copyright case against Stability AI on Thursday, Reuters reports. Getty had argued that bringing the Stable Diffusion model into the UK amounted to importing an infringing copy of its photos, a claim the High Court rejected in November 2025. According to Let's Data Science, the three judges held that the UK rules on importing and dealing in infringing copies cover only tangible objects, and Getty had accepted that the model does not store copies of its works. Getty dropped its main claim that training reproduced its images in June 2025, because the training happened outside the UK, which Reuters says limits the ruling's wider weight. Stability's general counsel Christian Dowell said the decision resolves the core copyright concerns, while a Getty spokesperson said it shows governments need stronger transparency rules. Getty still has a separate case against Stability in the United States.",
+     "eli5": "A photo company said an AI picture tool was an illegal copy of its photos, and a UK court said no, because the tool's numbers do not actually contain the photos.",
+     "why_it_matters": "It is the most senior UK ruling so far on whether a trained AI model can itself count as an infringing copy, and it went against rights holders.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "diffusion-model",
+      "dataset"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator",
+       "name": "The Star (Reuters)",
+       "kind": "press"
+      },
+      {
+       "title": "UK Court of Appeal rejects Getty's copyright claim against Stability AI",
+       "url": "https://letsdatascience.com/news/uk-court-of-appeal-rejects-gettys-copyright-claim-against-st-660762cc",
+       "name": "Let's Data Science",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-10T12:46:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 5,
+     "id": "2026-12-10-getty-images-loses-its-uk-appeal-against-stability-ai-as-jud",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Nscale pauses work on its West Virginia data center meant for Anthropic while it looks for financing",
+     "one_liner": "TechCrunch ties the pause to tighter funding for neoclouds as Nvidia pulls back.",
+     "summary": "Nscale is starting what it calls a managed ramp-down of work at the Monarch Compute Campus in West Virginia while it sorts out project financing, TechCrunch reports, citing the company's own post. Nscale hopes to close new financing in the first quarter, but says market conditions are making it take longer, so the pause now looks likely to run into 2027. The company had been due to supply about a third of Monarch's initial 1.38 gigawatts to Anthropic, which has said it would spend up to $45 billion to use Nvidia chips hosted there. TechCrunch notes Nvidia's delayed quarterly report warned that neocloud partners have faced delays in raising capital. Nscale had reportedly planned to go public in November but has pushed its IPO to next year. West Virginia MetroNews first reported the pause.",
+     "eli5": "A company building a giant computer warehouse for Anthropic ran short of money, so it is stopping work until it finds more.",
+     "why_it_matters": "It is a concrete sign that the money behind the AI data center boom is getting harder to find, even for projects tied to a top lab.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-10T14:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 6,
+     "id": "2026-12-10-nscale-pauses-work-on-its-west-virginia-data-center-meant-fo",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Anthropic ends the Claude Duet waitlist and opens its work agent in more than 150 countries",
+     "one_liner": "Duet leaves research preview for Pro, Max, Ultra and Team plans, but not yet in the EEA, UK or Switzerland.",
+     "summary": "Anthropic says Claude Duet, its proactive agent for everyday work, is out of research preview and available without a waitlist in more than 150 countries on iOS, Android, Mac and the web. It is open to Pro, Max, Ultra and Team subscribers, while Enterprise customers can ask for a private beta, and it runs on Claude Opus 5.5 by default. Anthropic says Duet now asks about a third less often before email, calendar and document tasks, and a classifier checks planned actions before important steps. The European Economic Area, the UK and Switzerland are not covered yet, and The Decoder notes rival agents from Meta and OpenAI are already live in the EEA. Duet shares usage limits with Claude and Claude Code, and Anthropic says it will publish more safety and privacy details in the coming days.",
+     "eli5": "Anthropic's helper that can do work tasks for you on its own is now open to paying users in most countries, without waiting in line.",
+     "why_it_matters": "It puts Anthropic's consumer agent in direct competition with OpenAI's Dots and Meta's Muse across most markets.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "agent",
+      "computer-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Work has a new rhythm with Claude Duet",
+       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+       "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "You no longer have to wait for Claude Duet as Anthropic expands access",
+       "url": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+       "name": "XDA Developers",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-10T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 7,
+     "id": "2026-12-10-anthropic-ends-the-claude-duet-waitlist-and-opens-its-work-a",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1, new speech-to-text models for developers",
+     "one_liner": "The batch model handles up to 8 hours of audio in 93 languages, and Google says it now powers YouTube auto-captions.",
+     "summary": "Google launched two speech-to-text models, Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for real-time streaming, available through the Gemini API and Google AI Studio. Transcribe 1 covers 93 languages, accepts recordings up to 8 hours with word-level timestamps, and can separate up to 8 speakers on clips under 15 minutes, Google says. Live 1 covers 88 languages and is aimed at voice agents and phone calls. Google cites Artificial Analysis results of a 2.2% word error rate for Transcribe 1, down from 2.6%, and 2.6% for Live 1 on streaming audio. Both models accept up to 1,000 custom terms, and Google says they are coming to the Gemini app and YouTube captions, with Chrome and Antigravity rolling out.",
+     "eli5": "Google made a new tool that turns long recordings and live speech into written text more accurately than before.",
+     "why_it_matters": "Cheaper, more accurate transcription is a building block for voice agents and captioning, and Google is pushing it into its biggest products at once.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1",
+       "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/",
+       "name": "TestingCatalog",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-10T17:11:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 8,
+     "id": "2026-12-10-google-releases-gemini-transcribe-1-and-transcribe-live-1-ne",
+     "date": "2026-12-10"
+    },
+    {
      "title": "OpenAI adds ChatGPT interventions that can warn users, end chats and restrict accounts to interrupt potentially violent conversations",
      "one_liner": "Built with violence prevention firm Moonshot, the changes come a day after a court filing about ChatGPT's role before the Tumbler Ridge shooting.",
      "summary": "OpenAI said on Wednesday it has added interventions to ChatGPT meant to interrupt potentially harmful interactions faster, including automated warnings, ending conversations and restricting account access, CNBC reports. OpenAI built the measures with Moonshot, a violence prevention firm that brought in threat assessment specialists and clinicians. The announcement came a day after a court filing showed ChatGPT repeatedly generated violent scenarios for the person behind a February shooting in Tumbler Ridge, British Columbia, in which eight people were killed, according to CNBC. Survivors and family members have sued OpenAI and Sam Altman, and OpenAI has moved to dismiss those suits. OpenAI says no single technology can reliably predict who will harm someone and that it will keep refining the protections.",
@@ -5216,7 +5454,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 4,
+     "rank": 9,
      "id": "2026-12-10-openai-adds-chatgpt-interventions-that-can-warn-users-end-ch",
      "date": "2026-12-10"
     },
@@ -5262,7 +5500,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 5,
+     "rank": 10,
      "id": "2026-12-10-coding-ai-startup-magic-stops-chasing-frontier-models-cuts-s",
      "date": "2026-12-10"
     },
@@ -5302,7 +5540,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-10-senator-josh-hawley-introduces-a-one-year-moratorium-on-ai-d",
      "date": "2026-12-10"
     },
@@ -5347,7 +5585,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-10-black-forest-labs-buys-zurich-robotics-startup-mimic-and-lau",
      "date": "2026-12-10"
     },
@@ -5392,7 +5630,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 8,
+     "rank": 13,
      "id": "2026-12-10-openai-says-a-typical-chatgpt-query-uses-0-33-watt-hours-of",
      "date": "2026-12-10"
     },
@@ -5437,7 +5675,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 9,
+     "rank": 14,
      "id": "2026-12-10-anthropic-launches-claude-explore-a-page-for-finding-and-reu",
      "date": "2026-12-10"
     },
@@ -5476,15 +5714,84 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-10",
-     "rank": 10,
+     "rank": 15,
      "id": "2026-12-10-valkai-an-ai-tool-for-drug-trials-and-regulatory-filings-rea",
      "date": "2026-12-10"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-11": {
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T01:20:32Z",
+   "stories": [
+    {
+     "title": "Jensen Huang tells House intelligence panel that Nvidia chips were diverted to China and says Nvidia will keep ownership of systems it supplies abroad",
+     "one_liner": "In a prepared statement for a closed session, Huang apologised for an affair that he said reflected poor judgment about security and set out new anti-smuggling steps.",
+     "summary": "Nvidia chief executive Jensen Huang told the House Intelligence Committee in a classified session on Thursday that recent reporting appears to confirm Nvidia chips have been diverted to China, according to his prepared statement as reported by the New York Post and the Daily Caller. He said the complexity of the supply chain explains how diversion happens but does not excuse it. Huang said Nvidia will now supply complete systems to partners and keep ownership of them for their whole lifespan, with periodic physical inspections and a tool it calls Nvidia Fleet Intelligence to check where GPUs are, ABC News and the Daily Caller report. Cloud providers would have to tell Nvidia who their end users are, and Huang said this model would have addressed the concerns raised about Megaspeed. He again called his affair with a former Megaspeed executive a serious personal mistake that reflected poor judgment about security, and said he was sorry. Committee chairman Rick Crawford said he was disappointed by Huang's inability to answer some questions, and ranking Democrat Jim Himes called the affair an immense counterintelligence failure, the New York Post reports.",
+     "eli5": "Nvidia's boss told Congress that some of the company's powerful chips ended up in China when they should not have, and promised Nvidia will keep owning the machines it sends abroad so it can track them.",
+     "why_it_matters": "It is the first time Nvidia's leadership has acknowledged diversion this plainly, and owning systems for life would be a big change to how the world's main AI chip supplier sells abroad.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-governance"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Nvidia's CEO concedes to Congress that its chips reached China and outlines a lifetime ownership model for overseas AI systems.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jensen Huang admits 'Nvidia chips have been diverted to China' before House Intelligence Committee",
+       "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-admit-nvidia-chips-184634435.html",
+       "name": "New York Post (via Yahoo)",
+       "kind": "press"
+      },
+      {
+       "title": "Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China",
+       "url": "https://dailycaller.com/2026/12/10/jensen-huang-nvidia-ai-chips-china-smuggling-house-intelligence-committee/",
+       "name": "Daily Caller",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang will tell House Intelligence Committee of steps taken to prevent chip smuggling",
+       "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+       "name": "ABC News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-10T18:46:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-11",
+     "rank": 1,
+     "id": "2026-12-11-jensen-huang-tells-house-intelligence-panel-that-nvidia-chip",
+     "date": "2026-12-11"
+    }
+   ],
+   "stats": {
+    "items": 1,
+    "stories": 1,
+    "published": 1,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

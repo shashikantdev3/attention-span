@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:21:23Z",
+ "updated_at": "2026-12-11T01:21:30Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,38 @@
  ],
  "posts": [
   {
+   "id": "bsky-natolambert.bsky.social-3n4d5qz32qi2b",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4d5qz32qi2b",
+   "posted_at": "2026-12-10T15:07:09Z",
+   "text": "Posted this 151 days ago. Feel like I got the timing about right with all the anti-open policy action bubbling up.\nwww.interconnects.ai/p/6-months-t...",
+   "links": [
+    {
+     "text": "www.interconnects.ai/p/6-months-t...",
+     "url": "https://www.interconnects.ai/p/6-months-to-live-for-open-models"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.interconnects.ai/p/6-months-to-live-for-open-models",
+    "title": "6 months to live for open models",
+    "text": "The most serious test to date of open source AI’s viability is happening right now."
+   },
+   "likes": 23,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Lambert points back to his essay from 151 days ago, titled 6 months to live for open models, and argues its timing looks right given the anti-open policy moves now emerging.",
+   "concepts": [
+    "open-weight-model",
+    "ai-regulation"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-11"
+  },
+  {
    "id": "bsky-simonwillison.net-3n4bolfv4jk24",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,8 +2026,8 @@
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 43,
-   "reposts": 3,
+   "likes": 55,
+   "reposts": 4,
    "via": "feed",
    "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",
    "concepts": [
@@ -2021,7 +2053,7 @@
     }
    ],
    "context": null,
-   "likes": 162,
+   "likes": 175,
    "reposts": 31,
    "via": "feed",
    "meaning": "Mollick points to new OpenAI data on energy and water per query, noting the median query uses 0.33 Wh, about where LLMs were two years ago despite far more inference per query, which he reads as efficiency gains.",
@@ -2047,7 +2079,7 @@
     }
    ],
    "context": null,
-   "likes": 43,
+   "likes": 44,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert notes that 3 of the 5 trending open models on the Interconnects dashboard now come from US labs, which he says has not happened since the Llama days.",
@@ -2068,8 +2100,8 @@
    "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
    "links": [],
    "context": null,
-   "likes": 94,
-   "reposts": 11,
+   "likes": 99,
+   "reposts": 12,
    "via": "feed",
    "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
    "concepts": [],
@@ -2270,7 +2302,7 @@
    "text": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?",
    "links": [],
    "context": null,
-   "likes": 114,
+   "likes": 115,
    "reposts": 12,
    "via": "feed",
    "meaning": "Mollick argues that science's institutions and ways of thinking were built around what human minds can and cannot do, and asks how we would design science from scratch now that both human and artificial intelligence exist.",
