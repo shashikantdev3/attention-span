@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:21:30Z",
+ "updated_at": "2026-12-11T13:21:42Z",
  "window_days": 7,
  "groups": [
   {
@@ -1994,7 +1994,7 @@
     "title": "6 months to live for open models",
     "text": "The most serious test to date of open source AI’s viability is happening right now."
    },
-   "likes": 23,
+   "likes": 27,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert points back to his essay from 151 days ago, titled 6 months to live for open models, and argues its timing looks right given the anti-open policy moves now emerging.",
@@ -2026,7 +2026,7 @@
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 55,
+   "likes": 57,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",
@@ -2053,7 +2053,7 @@
     }
    ],
    "context": null,
-   "likes": 175,
+   "likes": 177,
    "reposts": 31,
    "via": "feed",
    "meaning": "Mollick points to new OpenAI data on energy and water per query, noting the median query uses 0.33 Wh, about where LLMs were two years ago despite far more inference per query, which he reads as efficiency gains.",
@@ -2079,7 +2079,7 @@
     }
    ],
    "context": null,
-   "likes": 44,
+   "likes": 45,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert notes that 3 of the 5 trending open models on the Interconnects dashboard now come from US labs, which he says has not happened since the Llama days.",
