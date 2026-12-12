@@ -3,8 +3,8 @@
   {
    "date": "2026-12-12",
    "file": "2026-12.json",
-   "count": 10,
-   "spotlight": 1,
+   "count": 16,
+   "spotlight": 2,
    "lead": "OpenAI releases GPT-6.3 Astra, which can see and hear video directly and work on one problem for up to 24 hours"
   },
   {
@@ -464,5 +464,5 @@
   }
  ],
  "latest": "2026-12-12",
- "updated": "2026-12-12T13:26:00Z"
+ "updated": "2026-12-12T13:27:45Z"
 }

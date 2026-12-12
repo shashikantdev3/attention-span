@@ -608,3 +608,8 @@
 2026-12-01  https://x.com/AnthropicAI/status/2127538548119339339 | Anthropic statement on its lattice cryptography papers (linked by MIT Technology Review and The Decoder)
 2026-12-03  https://x.com/theo/status/2128310795385840058 | Theo on Grok Build pricing for non-Grok models
 2026-12-03  https://x.com/OpenAI/status/2128275305320399293 | OpenAI announces deal with SpaceX keeping its models in Grok Build
+2026-12-12  https://x.com/edzitron/status/2131538469474468328 | Zitron on the WSJ report about OpenAI sales (via Techmeme)
+2026-12-12  https://x.com/sama/status/2131470192236515461 | Altman on the GPT-6.3 Astra launch (via Techmeme)
+2026-12-12  https://x.com/OpenAI/status/2131466959531442389 | OpenAI announces GPT-6.3 Astra (via Techmeme)
+2026-12-12  https://x.com/AndrewCurran_/status/2131199518591070592 | Curran on the Anthropic risk report (via Techmeme)
+2026-12-12  https://x.com/demishassabis/status/2131052223035810213 | Hassabis on AlphaFold Kinome (via ai.info)

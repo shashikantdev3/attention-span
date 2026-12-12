@@ -6505,7 +6505,7 @@
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "generated_at": "2026-12-12T01:29:54Z",
+   "generated_at": "2026-12-12T13:27:45Z",
    "stories": [
     {
      "title": "OpenAI releases GPT-6.3 Astra, which can see and hear video directly and work on one problem for up to 24 hours",
@@ -6575,6 +6575,52 @@
      "date": "2026-12-12"
     },
     {
+     "title": "Microsoft says attackers used the ARTEX AI framework in many of the attacks on a critical Windows web server flaw, hunting for keys that outlast the patch",
+     "one_liner": "Huntress counts 3,374 servers hit at about 3,051 organizations since the flaw, known as NemesIIS, was patched on Tuesday.",
+     "summary": "Microsoft says its analysts directly saw ARTEX, a framework that runs hacking tools through AI agents, in many of the attacks on CVE-2026-142748, the ASP.NET flaw known as NemesIIS. OpenAI and Searchlight Cyber disclosed that flaw this week, and Microsoft patched it on December 8. On one server, the agents spent 21 minutes exploring what they could reach, including a search for the machine keys that ASP.NET uses to trust data. Microsoft warns that patching does not remove access gained with stolen keys, so keys should be replaced where a break-in is suspected, and servers must be rebooted after updating. The Hacker News reports that security firm Huntress counted 3,374 compromised servers at about 3,051 organizations by late Friday, with new cases slowing sharply from Wednesday's peak. Bitdefender looked at 655 organizations and rated 100 as showing suspected AI agent activity. Nobody has established who is behind the attacks, and Microsoft does not say whether the searches for secrets succeeded.",
+     "eli5": "Burglars sent robot helpers through a broken door to look for spare keys. Fixing the door is not enough if they already copied the keys.",
+     "why_it_matters": "It shows AI agents being used in mass attacks within days of a fix, which leaves defenders very little time to patch and clean up.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Microsoft directly observed AI agent tooling in many attacks of a mass exploitation wave that has hit thousands of servers.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+       "name": "Microsoft Security Blog",
+       "kind": "original"
+      },
+      {
+       "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-11T21:40:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 2,
+     "id": "2026-12-12-microsoft-says-attackers-used-the-artex-ai-framework-in-many",
+     "date": "2026-12-12"
+    },
+    {
      "title": "Maryland declares a state of emergency over the AI-driven attack on its unemployment system and sends in National Guard cyber specialists",
      "one_liner": "Governor Wes Moore's order came three days after the state took its claims portal offline, leaving about 1,600 people without payments on time.",
      "summary": "Maryland Governor Wes Moore declared a state of emergency on Friday over the cyberattack that forced the state's unemployment insurance portal, BEACON, offline. Fox 5 reports that Maryland is the first state to take that step over the wave of attacks, which officials believe were AI-assisted. CBS says at least 17 state systems have been targeted. The order lets the state change rules quickly, deploy National Guard members who specialize in cybersecurity and look for other ways to verify claims. About 90% of current claimants were expected to be paid on time, leaving roughly 1,600 waiting. Labor Secretary Portia Wu said whether personal information was exposed is still under investigation, and it is not known who is behind the attacks. Moore called on Congress and the White House for support and for AI guardrails.",
@@ -6622,8 +6668,100 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-12-maryland-declares-a-state-of-emergency-over-the-ai-driven-at",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Commerce officials say Jensen Huang's closeness to Trump slowed export control probes that touched Nvidia, CBS News reports",
+     "one_liner": "Sources told CBS that at least 40 chip smuggling cases were left hanging when a special enforcement unit was shut; the department denies any special treatment.",
+     "summary": "Current and former Commerce Department officials told CBS News that the agency moved slowly on chip smuggling cases because Nvidia's CEO was seen as having President Trump's ear. The sources say nobody explicitly ordered agents to leave Nvidia alone, but that cases involving the company ground to a halt in practice. They say closing the Disruptive Technology Strike Force left at least 40 cases hanging, all about illegal trade in Nvidia chips. They also say requests in 2025 for subpoenas, inspections and help from foreign governments were denied or went unanswered when cases came too close to Nvidia. A Commerce spokesperson said the department never denied such requests and rejected any suggestion of special treatment, adding that it has supported charges against 18 people in six Nvidia smuggling investigations. Commerce Secretary Howard Lutnick has denied being soft on smugglers, and some sources said they did not think he or his export control chief was deliberately obstructing the work.",
+     "eli5": "Some officials say they were slow to check on a big chip company because its boss is friends with the president. Their department says that is not true.",
+     "why_it_matters": "The claims move the Nvidia export scandal from the company to the agency meant to police it, as Congress weighs tighter chip rules.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China",
+       "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+       "name": "CBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-12T00:54:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 4,
+     "id": "2026-12-12-commerce-officials-say-jensen-huang-s-closeness-to-trump-slo",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "OpenAI's enterprise business was 42% short of its target in November, and three big customers cut spending on its flagship model by 95%, the WSJ reports",
+     "one_liner": "The new figures add detail to last week's report that OpenAI's revenue growth had stalled after GPT-6.2 Astra.",
+     "summary": "OpenAI missed nearly all of its quarterly targets as of November, according to figures reviewed by The Wall Street Journal and relayed by The Decoder and TNW. Its enterprise business came in 42% below target, and total revenue rose only 3% from October. The Decoder says GitHub, Jane Street and OpenRouter together spent 95% less on GPT-6.2 Astra than on the model before it. TNW adds that the company also struggled to grow advertising sales with major clients, and notes it has not verified the report itself. The Journal had already reported on December 4 that OpenAI ended November about 20% below its annualized revenue goal; the breakdown by business and customer is what is new. The figures came out the same day OpenAI released GPT-6.3 Astra, which is meant to win those users back.",
+     "eli5": "OpenAI hoped to sell a lot more to companies last month, but sold much less than planned because many did not like its last model.",
+     "why_it_matters": "It shows how quickly large customers can move spending when one model disappoints, just as OpenAI raises money and prepares to go public.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+       "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI missed its enterprise sales target by 42%, WSJ reports",
+       "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+       "name": "TNW",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+       "name": "Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-11T23:53:57Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 5,
+     "id": "2026-12-12-openai-s-enterprise-business-was-42-short-of-its-target-in-n",
      "date": "2026-12-12"
     },
     {
@@ -6673,7 +6811,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-12-trump-signs-a-memorandum-telling-federal-agencies-to-find-an",
      "date": "2026-12-12"
     },
@@ -6714,8 +6852,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-12-the-white-house-is-reviewing-a-plan-for-tech-companies-to-fu",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026 and expects sales to grow tenfold in five years",
+     "one_liner": "Rotating chairman Eric Xu says supply is still the main limit and that China's chipmaking will trail the world's best for a long time.",
+     "summary": "Huawei shipped more than 1 million of its Ascend AI computing products this year, more than it expected, rotating chairman Eric Xu told its core suppliers. TNW, citing Bloomberg and the South China Morning Post, reports that Xu expects Ascend sales to grow tenfold over the next five years, with each new chip generation roughly doubling in computing power. He said not having enough supply is still the main thing holding Huawei back, and urged suppliers to prepare capacity and develop local alternatives. Xu also admitted that China's chipmaking technology will lag the world leaders for a long time because of limits on advanced processes, key equipment and raw materials. Huawei expects total business of a record 1 trillion yuan, about $150 billion, this year.",
+     "eli5": "Huawei makes computer brains for AI in China. It sold over a million this year and wants to sell ten times more, but it cannot make them fast enough.",
+     "why_it_matters": "Huawei is the main homegrown alternative to Nvidia in China, so its output shows how far export controls are holding China back.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+       "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+       "name": "TNW",
+       "kind": "press"
+      },
+      {
+       "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+       "name": "Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-12T04:21:39Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 8,
+     "id": "2026-12-12-huawei-says-it-shipped-more-than-1-million-ascend-ai-product",
      "date": "2026-12-12"
     },
     {
@@ -6754,8 +6937,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 5,
+     "rank": 9,
      "id": "2026-12-12-maxine-waters-asks-the-sec-whether-it-is-investigating-jense",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Google pauses work with AI training data supplier Mercor, Forbes reports, days after a dispute over its Chinese customers",
+     "one_liner": "A source says the decision is not linked to Mercor's business in China, and Google has not given a public reason.",
+     "summary": "Google has suspended its work with Mercor, a San Francisco startup that uses human experts to prepare training data for AI models, according to a Forbes report. Google has not publicly explained the move, and The420, relaying the reports, says a person familiar with the matter indicated it is not connected to Mercor's operations in China. The pause follows criticism from US lawmakers, including the chairman of the House China committee, over training data sold to Chinese firms. Mercor has said Chinese clients bring in less than 1% of its revenue, and it has begun winding that work down. The startup raised $750 million about a month ago at a $20 billion valuation. Meta paused its own work with Mercor in April after a supply chain security breach.",
+     "eli5": "Mercor pays experts to write lessons that teach AI. Google, one of its big customers, has stopped using it for now and has not said why.",
+     "why_it_matters": "A few data suppliers serve most top AI labs, so losing one large customer can hurt a supplier quickly and raises questions about who else sees the data.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google Pauses Work With AI Data Labeler Mercor",
+       "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+       "name": "Forbes",
+       "kind": "press"
+      },
+      {
+       "title": "AI Startup Mercor Suffers Setback as Google Pauses Work",
+       "url": "https://www.the420.in/rs-1-80-lakh-crore-ai-startup-mercor-suffers-setback-as-google-pauses-work/",
+       "name": "The420",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-11T22:59:06Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 10,
+     "id": "2026-12-12-google-pauses-work-with-ai-training-data-supplier-mercor-for",
      "date": "2026-12-12"
     },
     {
@@ -6807,7 +7035,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-12-economists-writing-for-the-anthropic-institute-find-ai-capab",
      "date": "2026-12-12"
     },
@@ -6847,7 +7075,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-12-a-us-stopgap-funding-bill-would-let-the-president-appoint-th",
      "date": "2026-12-12"
     },
@@ -6884,8 +7112,51 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 8,
+     "rank": 13,
      "id": "2026-12-12-openai-is-telling-wall-street-it-aims-to-go-public-in-the-fi",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "HashiCorp confirms customers were affected by the HCP Terraform breach as the cloud service stays offline for a fourth day",
+     "one_liner": "The IBM-owned company says a small subset of customers was hit and has been told directly, but gives no date for the service's return.",
+     "summary": "HashiCorp has confirmed that a breach of HCP Terraform, its hosted service for managing cloud infrastructure with code, affected some customers. The company calls them a small subset and says it has notified them directly, The Hacker News reports. The service has been offline since Wednesday, when HashiCorp found unauthorized access and shut it down to contain the problem. HCP Terraform can hold sensitive data such as provider credentials and access tokens, but the company's bulletin does not say whether any of it was accessed. Versions that customers run themselves, including Terraform and Vault, are not affected by this access, the company says. The breach follows an attack on HashiCorp's build systems last week, and the company has not said whether the two are connected. This is a cloud security story rather than an AI one, but many teams use the service to run the infrastructure their software depends on.",
+     "eli5": "A tool that many companies use to set up their computers in the cloud was broken into, so its maker switched it off. Some customers were affected.",
+     "why_it_matters": "Teams that rely on the service cannot use it, and may need to replace cloud credentials stored there if more bad news follows.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "ibm"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      },
+      {
+       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-12T10:53:27Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 14,
+     "id": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
      "date": "2026-12-12"
     },
     {
@@ -6925,7 +7196,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-12-openai-confirms-it-will-not-reveal-its-jony-ive-hardware-dev",
      "date": "2026-12-12"
     },
@@ -6962,15 +7233,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-12-anthropic-co-founder-tom-brown-and-his-wife-are-giving-perso",
      "date": "2026-12-12"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 16,
+    "stories": 16,
+    "published": 16,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

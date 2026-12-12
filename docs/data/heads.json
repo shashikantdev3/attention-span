@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T13:22:51Z",
+ "updated_at": "2026-12-12T13:27:46Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,92 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n4h4mzhbt22n",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n",
+   "posted_at": "2026-12-12T04:57:40Z",
+   "text": "There is already a degree of \"soft nationalization\" occurring, since the only active regulatory power right now for controlling AI is the national security apparatus.",
+   "links": [],
+   "context": {
+    "kind": "quote",
+    "url": "",
+    "title": "Quoted post by @tedunderwood.com",
+    "text": "The thing that is troubling me right now is that I see a bunch of forces — the labs' desire for regulatory capture, govt desire for control, and uninformed moral panic of anxious white-collar workers — converging on the likelihood of nationalizing AI under a national security frame."
+   },
+   "likes": 50,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Mollick argues that a degree of soft nationalization of AI is already happening, because the national security apparatus is the only regulator actively controlling it right now.",
+   "concepts": [
+    "ai-regulation",
+    "ai-governance"
+   ],
+   "story": "2026-12-11-us-officials-and-top-ai-companies-are-discussing-a-soft-nati",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4h4i7w26s2n",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4i7w26s2n",
+   "posted_at": "2026-12-12T04:54:59Z",
+   "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
+   "links": [],
+   "context": null,
+   "likes": 74,
+   "reposts": 7,
+   "via": "feed",
+   "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4gutmdskc2n",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
+   "posted_at": "2026-12-12T02:38:11Z",
+   "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
+   "links": [],
+   "context": null,
+   "likes": 154,
+   "reposts": 18,
+   "via": "feed",
+   "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131538469474468328",
+   "platform": "x",
+   "url": "https://x.com/edzitron/status/2131538469474468328",
+   "posted_at": "2026-12-11T23:55:47Z",
+   "date_only": false,
+   "text": "This is brutal, a company in decline. If OpenAI were public, its investors would be screaming for a change in leadership. Even if 6.3 is \"good\" in whatever way a new model can be, I'm not sure how you reverse this decline. Enterprise revenue only grew *1%* month-over-month! https://t.co/TJBkqtOjDt",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This is brutal, a company in decline. If OpenAI were public, its investors would be screaming for a change in leadership. Even if 6.3 is &quot;good&quot; in whatever way a new model can be, I&#39;m not sure how you reverse this decline. Enterprise revenue only grew *1%* month-over-month! <a href=\"https://t.co/TJBkqtOjDt\">https://t.co/TJBkqtOjDt</a> <a href=\"https://t.co/OZTb1wz8HN\">pic.twitter.com/OZTb1wz8HN</a></p>&mdash; Ed Zitron (@edzitron) <a href=\"https://x.com/edzitron/status/2131538469474468328?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ed-zitron",
+   "note": "Zitron on the WSJ report about OpenAI sales (via Techmeme)",
+   "meaning": "Zitron argues that OpenAI is a company in decline, pointing to enterprise revenue growing only 1% month over month. He doubts that a better model such as 6.3 would be enough to turn that around.",
+   "concepts": [],
+   "story": "2026-12-12-openai-s-enterprise-business-was-42-short-of-its-target-in-n",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n4gepto56s2e",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -2019,6 +2105,91 @@
     "vibe-coding"
    ],
    "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131470192236515461",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2131470192236515461",
+   "posted_at": "2026-12-11T19:24:29Z",
+   "date_only": false,
+   "text": "GPT-6.3 Astra is here!\n\nPlease forgive us for the last model. We are so back. Team really cooked.\n\nIt made its own launch video and I love it. https://t.co/GAS9kKodIL",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">GPT-6.3 Astra is here!<br><br>Please forgive us for the last model. We are so back. Team really cooked.<br><br>It made its own launch video and I love it. <a href=\"https://t.co/GAS9kKodIL\">https://t.co/GAS9kKodIL</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131470192236515461?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman on the GPT-6.3 Astra launch (via Techmeme)",
+   "meaning": "Altman announces GPT-6.3 Astra, asks users to forgive OpenAI for its last model and praises the team. He says the new model made its own launch video.",
+   "concepts": [
+    "multimodal-model"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131466959531442389",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2131466959531442389",
+   "posted_at": "2026-12-11T19:11:38Z",
+   "date_only": false,
+   "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">GPT-6.3 Astra can build things end to end that no model could before.<br><br>Including this video.<br><br>It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.<br><br>Rolling out today, with 3x more usage for Plus, Pro, and Business vs… <a href=\"https://t.co/HaLQeKcltK\">pic.twitter.com/HaLQeKcltK</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2131466959531442389?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "OpenAI announces GPT-6.3 Astra (via Techmeme)",
+   "meaning": "OpenAI says GPT-6.3 Astra can build things end to end that no earlier model could, and claims it leads in coding, visual design and professional work. Paid plans get 3x more usage.",
+   "concepts": [
+    "foundation-model"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131199518591070592",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+   "posted_at": "2026-12-11T01:28:55Z",
+   "date_only": false,
+   "text": "The accompanying report, the Risk Report has now been posted. In regards to the newly revealed Model 7: Anthropic says it does not believe it could reliably stop - or even *detect* - Model 7 creating a rogue internal deployment (a persistent, unmonitored instance of itself) if it… https://t.co/EjOWA7WHEr",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The accompanying report, the Risk Report has now been posted. In regards to the newly revealed Model 7: Anthropic says it does not believe it could reliably stop - or even *detect* - Model 7 creating a rogue internal deployment (a persistent, unmonitored instance of itself) if it… <a href=\"https://t.co/EjOWA7WHEr\">https://t.co/EjOWA7WHEr</a> <a href=\"https://t.co/roiVOhbLWF\">pic.twitter.com/roiVOhbLWF</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2131199518591070592?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "Curran on the Anthropic risk report (via Techmeme)",
+   "meaning": "Curran highlights a line in Anthropic's Risk Report: the company does not believe it could reliably stop, or even detect, its Model 7 creating a rogue internal deployment, meaning a persistent, unmonitored copy of itself.",
+   "concepts": [
+    "ai-safety",
+    "alignment"
+   ],
+   "story": "2026-12-11-anthropic-raises-two-of-its-catastrophic-risk-ratings-for-it",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131052223035810213",
+   "platform": "x",
+   "url": "https://x.com/demishassabis/status/2131052223035810213",
+   "posted_at": "2026-12-10T15:43:37Z",
+   "date_only": false,
+   "text": "Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables! https://t.co/iTKKwYERC3",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables! <a href=\"https://t.co/iTKKwYERC3\">https://t.co/iTKKwYERC3</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2131052223035810213?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "demis-hassabis",
+   "note": "Hassabis on AlphaFold Kinome (via ai.info)",
+   "meaning": "Hassabis announces AlphaFold Kinome, which builds on AlphaFold 3 to help researchers understand disease. He says all 150M+ predictions are freely available.",
+   "concepts": [
+    "deep-learning"
+   ],
+   "story": null,
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-12"
