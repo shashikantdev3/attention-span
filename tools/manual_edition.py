@@ -39,6 +39,30 @@ AGGREGATORS = ("techmeme.com", "biztoc.com", "latent.space/p/ainews", "news.smol
                "fxtwitter.com", "news.google.com", "flipboard.com", "ground.news", "allsides.com", "msn.com",
                "yahoo.com/news/aggregat", "claude.ai/artifact", "claude.site")
 DASHES = ("—", "–", " -- ")
+# Words that rank a story ("the first", "a rare move"). An outside check of six editions (12 Dec 2026)
+# found that most unsupported lines were these, so each one needs a cited page that says it.
+RANKING = re.compile(
+    r"\b(one of the (?:first|few|clearest|largest|biggest|most|strongest|highest|best|worst)|the first|first[- ](?:ever|time)"
+    r"|rare(?:ly)?|unusual(?:ly)?|unprecedented|never before|historic|landmark|the (?:largest|biggest|clearest|strongest|only)"
+    r"|most (?:important|serious|significant|powerful))\b", re.I)
+OUTLETS = ("Reuters", "Bloomberg", "The Information", "Coinpaper", "CNBC", "TechCrunch", "The Verge", "Financial Times", "FT",
+           "Wall Street Journal", "New York Times", "Washington Post", "Axios", "Politico", "The Block", "BBC", "Guardian",
+           "Associated Press", "Wired", "Ars Technica", "Semafor", "Business Insider", "Fortune", "Forbes", "Nikkei", "SemiAnalysis")
+
+
+def wording(s):
+    """Warnings for lines that the story's own sources may not back."""
+    out = []
+    for f in ("one_liner", "summary", "why_it_matters", "spotlight_reason"):
+        for m in RANKING.finditer(str(s.get(f) or "")):
+            out.append(f"'{m.group(0)}' in {f}: keep it only if a cited page says it, and say who")
+    names = " ".join(f"{x.get('name', '')} {x.get('title', '')}" for x in s.get("sources", []))
+    text = f"{s.get('one_liner', '')} {s.get('summary', '')} {s.get('why_it_matters', '')}"
+    for o in OUTLETS:
+        said = re.search(rf"\b{re.escape(o)}\b[^.]{{0,12}}\b(?:report|says|said|notes|counts|relaying)", text)
+        if said and o.lower() not in names.lower():
+            out.append(f"text credits {o}, which is not in the story's sources: cite the page or drop the claim")
+    return out
 
 
 def now():
@@ -218,6 +242,7 @@ def cmd_check(a):
             t1, t2 = tok(s["title"]), tok(o["title"])
             if t1 and t2 and len(t1 & t2) / len(t1 | t2) >= 0.45:
                 warns.append(f"{sid}: title close to {d} story {o['id']}")
+        warns += [f"{sid}: {w}" for w in wording(s)]
         if not (ROOT / "docs" / "s" / f"{sid}.html").exists():
             warns.append(f"{sid}: no page docs/s/{sid}.html yet (run tools/bundle_data.py)")
     spots = sum(1 for s in stories if s.get("spotlight"))
