@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T13:21:42Z",
+ "updated_at": "2026-12-12T01:30:09Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,54 @@
  ],
  "posts": [
   {
+   "id": "bsky-natolambert.bsky.social-3n4gepto56s2e",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e",
+   "posted_at": "2026-12-11T21:49:45Z",
+   "text": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
+   "links": [],
+   "context": null,
+   "likes": 22,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Nathan Lambert expects to spend much of 2027 on policy work in Washington. He argues that the case for open models rests on innovation, safety and spreading power, which he calls very American ideals.",
+   "concepts": [
+    "open-weight-model",
+    "ai-regulation"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4g5bqqvvs2n",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
+   "posted_at": "2026-12-11T19:36:36Z",
+   "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. mossmere.netlify.app",
+   "links": [
+    {
+     "text": "mossmere.netlify.app",
+     "url": "https://mossmere.netlify.app/"
+    }
+   ],
+   "context": null,
+   "likes": 95,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "After early testing, Ethan Mollick says GPT-6.3 Astra is much easier to steer than GPT-6.2 and far more pleasant to work with. As an example he shares a fantasy city simulation it built, with an economy, characters and quests.",
+   "concepts": [
+    "vibe-coding"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-12"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n4d5qz32qi2b",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -1994,7 +2042,7 @@
     "title": "6 months to live for open models",
     "text": "The most serious test to date of open source AI’s viability is happening right now."
    },
-   "likes": 27,
+   "likes": 29,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert points back to his essay from 151 days ago, titled 6 months to live for open models, and argues its timing looks right given the anti-open policy moves now emerging.",
@@ -2100,7 +2148,7 @@
    "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
    "links": [],
    "context": null,
-   "likes": 99,
+   "likes": 100,
    "reposts": 12,
    "via": "feed",
    "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
