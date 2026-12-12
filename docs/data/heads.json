@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:30:09Z",
+ "updated_at": "2026-12-12T13:22:51Z",
  "window_days": 7,
  "groups": [
   {
@@ -1984,7 +1984,7 @@
    "text": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
    "links": [],
    "context": null,
-   "likes": 22,
+   "likes": 33,
    "reposts": 2,
    "via": "feed",
    "meaning": "Nathan Lambert expects to spend much of 2027 on policy work in Washington. He argues that the case for open models rests on innovation, safety and spreading power, which he calls very American ideals.",
@@ -2011,8 +2011,8 @@
     }
    ],
    "context": null,
-   "likes": 95,
-   "reposts": 4,
+   "likes": 115,
+   "reposts": 5,
    "via": "feed",
    "meaning": "After early testing, Ethan Mollick says GPT-6.3 Astra is much easier to steer than GPT-6.2 and far more pleasant to work with. As an example he shares a fantasy city simulation it built, with an economy, characters and quests.",
    "concepts": [
@@ -2148,7 +2148,7 @@
    "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
    "links": [],
    "context": null,
-   "likes": 100,
+   "likes": 101,
    "reposts": 12,
    "via": "feed",
    "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
@@ -2177,7 +2177,7 @@
     "title": "Pre-Obsoleted Report 1",
     "text": ""
    },
-   "likes": 114,
+   "likes": 115,
    "reposts": 13,
    "via": "feed",
    "meaning": "Mollick says his lab spent six months building scaffolding to help AI make games, only for AI models to improve enough that the scaffolding was no longer needed. The lab is releasing the tools anyway as its first Pre-Obsoleted Report.",
@@ -2388,7 +2388,7 @@
    "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
    "links": [],
    "context": null,
-   "likes": 95,
+   "likes": 96,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick argues that the small graphical simulations and visualizations now built into ChatGPT, Claude and Gemini answers deserve more attention, since such inline illustrations were a long-time teaching dream that is now simply a standard chatbot feature.",

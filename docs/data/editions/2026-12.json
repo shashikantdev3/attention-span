@@ -5863,7 +5863,7 @@
   },
   "2026-12-11": {
    "date": "2026-12-11",
-   "generated_at": "2026-12-12T01:31:08Z",
+   "generated_at": "2026-12-12T13:26:00Z",
    "stories": [
     {
      "title": "Jensen Huang tells House intelligence panel that Nvidia chips were diverted to China and says Nvidia will keep ownership of systems it supplies abroad",
@@ -6060,6 +6060,59 @@
      "date": "2026-12-11"
     },
     {
+     "title": "Newsom orders California agencies to prepare an emergency shutoff procedure for rogue AI and metrics for self-improving models",
+     "one_liner": "The executive order gets the state ready for tougher AI laws that lawmakers are still debating.",
+     "summary": "California Governor Gavin Newsom signed an executive order on Friday telling state agencies to get ready for stricter rules on advanced AI. Agencies must write guidelines for containing dangerous systems, including an emergency shutoff procedure for rogue AI. They must also define the key metrics on recursive self-improvement, where a model designs its own successor without human input, that developers should disclose to the state. Other parts call for replacing outdated encryption and updating job classes and pay so the state can hire AI experts. StateScoop reports that two bills introduced on Monday, AB 1 and SB 27, would give California new power to oversee frontier AI developers and step in when systems threaten public safety. The order builds on a November expert report that Newsom commissioned.",
+     "eli5": "California's governor told his teams to plan how to switch off an AI that goes wrong, before the new rules are even finished.",
+     "why_it_matters": "Many top AI labs are based in California, so its rules could shape how frontier models are built while Congress has no national standard.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "kill-switch",
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+       "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+       "name": "Governor of California",
+       "kind": "original"
+      },
+      {
+       "title": "Newsom executive order prepares California for tougher AI safety rules",
+       "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/",
+       "name": "StateScoop",
+       "kind": "press"
+      },
+      {
+       "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+       "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+       "name": "KCRA",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-11T16:01:01Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-12",
+     "rank": 5,
+     "id": "2026-12-11-newsom-orders-california-agencies-to-prepare-an-emergency-sh",
+     "date": "2026-12-11"
+    },
+    {
      "title": "Wall Street sinks as AI stocks sell off after Nscale pauses its Anthropic data center, with the Dow down more than 1,400 points in afternoon trading",
      "one_liner": "Nvidia, Apple and Alphabet each lost more than $100 billion in market value as worries about financing the AI buildout met higher rate fears.",
      "summary": "US stocks fell sharply on Thursday as investors grew more worried about AI spending, UPI reports. In afternoon trading the Dow Jones Industrial Average was down 1,413 points, or 2.8%, with the S&P 500 down 2.6% and the Nasdaq down 2.8%, on track for the worst session since November 5. UPI says Nvidia fell about 5% to near its low for the year, AMD about 6% and Intel about 7%, while Nvidia, Apple and Alphabet each shed more than $100 billion in value. The selling picked up after Nscale said it was suspending construction of its West Virginia data center for Anthropic while it seeks more financing. A day earlier the Federal Reserve raised rates by a quarter point and signalled more increases in 2027, adding to the pressure.",
@@ -6097,7 +6150,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-11",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-11-wall-street-sinks-as-ai-stocks-sell-off-after-nscale-pauses",
      "date": "2026-12-11"
     },
@@ -6138,7 +6191,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-11-house-votes-197-224-against-advancing-the-defense-bill-stall",
      "date": "2026-12-11"
     },
@@ -6178,7 +6231,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-11",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-11-a-14-year-google-engineer-resigns-publicly-saying-google-bro",
      "date": "2026-12-11"
     },
@@ -6225,7 +6278,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-11-a-developer-reports-that-gitlab-puts-hidden-instructions-for",
      "date": "2026-12-11"
     },
@@ -6273,7 +6326,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-11",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-11-apple-s-homeview-27-3-update-lets-owners-talk-to-chatgpt-cla",
      "date": "2026-12-11"
     },
@@ -6313,7 +6366,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-11-runlayer-raises-90-million-at-an-850-million-valuation-to-co",
      "date": "2026-12-11"
     },
@@ -6352,7 +6405,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-11-rogo-raises-400-million-at-a-3-75-billion-valuation-for-its",
      "date": "2026-12-11"
     },
@@ -6393,7 +6446,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-11-karman-industries-raises-320-million-for-heat-pumps-that-coo",
      "date": "2026-12-11"
     },
@@ -6434,15 +6487,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 13,
+     "rank": 14,
      "id": "2026-12-11-ai-agent-instinct-launches-its-own-app-as-whatsapp-prepares",
      "date": "2026-12-11"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
