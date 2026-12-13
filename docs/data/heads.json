@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:28:36Z",
+ "updated_at": "2026-12-13T01:30:35Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,72 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n4iof36hp22n",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n",
+   "posted_at": "2026-12-12T19:48:01Z",
+   "text": "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.\n\nI gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender, and do a walkthrough\n\nA very large improvement",
+   "links": [],
+   "context": {
+    "kind": "quote",
+    "url": "",
+    "title": "Quoted post by @emollick.bsky.social",
+    "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
+   },
+   "likes": 52,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4imyllns22m",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
+   "posted_at": "2026-12-12T19:23:08Z",
+   "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
+   "links": [],
+   "context": null,
+   "likes": 66,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131732854883373302",
+   "platform": "x",
+   "url": "https://x.com/natolambert/status/2131732854883373302",
+   "posted_at": "2026-12-12T12:48:12Z",
+   "date_only": false,
+   "text": "I feel like X is a giant echo chamber and both Alex and micro1 have pretty clear incentives to take down their biggest competitor by any means necessary and the real world is messy and far more complicated. https://t.co/cOZ37rvIAI",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I feel like X is a giant echo chamber and both Alex and micro1 have pretty clear incentives to take down their biggest competitor by any means necessary and the real world is messy and far more complicated. <a href=\"https://t.co/cOZ37rvIAI\">https://t.co/cOZ37rvIAI</a></p>&mdash; Nathan Lambert (@natolambert) <a href=\"https://x.com/natolambert/status/2131732854883373302?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-lambert",
+   "note": "On Google pausing work with Mercor (linked by Techmeme)",
+   "meaning": "Lambert urges caution about the attacks on a data company, calling X a giant echo chamber. He argues that Alex and micro1 have clear incentives to take down their biggest competitor, and that the real world is messier.",
+   "concepts": [
+    "dataset"
+   ],
+   "story": "2026-12-12-google-pauses-work-with-ai-training-data-supplier-mercor-for",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n4h4mzhbt22n",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2150,6 +2216,48 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131405474407043568",
+   "platform": "x",
+   "url": "https://x.com/deedydas/status/2131405474407043568",
+   "posted_at": "2026-12-11T15:07:19Z",
+   "date_only": false,
+   "text": "Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and is ~4mos ahead of the frontier.\n\nThe rate of progress in AI could mean going from automating 1 week of human work today to 100,000 years by…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and is ~4mos ahead of the frontier.<br><br>The rate of progress in AI could mean going from automating 1 week of human work today to 100,000 years by… <a href=\"https://t.co/hnC9Vf7ONk\">pic.twitter.com/hnC9Vf7ONk</a></p>&mdash; Deedy (@deedydas) <a href=\"https://x.com/deedydas/status/2131405474407043568?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "deedy-das",
+   "note": "On Anthropic's Model 7 (linked by Techmeme)",
+   "meaning": "Das says Anthropic's internal Model 7 can handle tasks about 4x longer than the best public model, saturates 99% of internal benchmarks and is roughly 4 months ahead of the frontier.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2026-12-11-anthropic-raises-two-of-its-catastrophic-risk-ratings-for-it",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131375424819134487",
+   "platform": "x",
+   "url": "https://x.com/matthew_d_green/status/2131375424819134487",
+   "posted_at": "2026-12-11T13:07:54Z",
+   "date_only": false,
+   "text": "Some of the top cryptographers in my field have written an open letter to the frontier AI labs, explaining the impact that closing access to research models will have on our security. https://t.co/6bHWKtatBa",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Some of the top cryptographers in my field have written an open letter to the frontier AI labs, explaining the impact that closing access to research models will have on our security. <a href=\"https://t.co/6bHWKtatBa\">https://t.co/6bHWKtatBa</a></p>&mdash; Matthew Green (@matthew_d_green) <a href=\"https://x.com/matthew_d_green/status/2131375424819134487?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "matthew-green",
+   "note": "On the cryptography researchers' letter to Anthropic and OpenAI (linked by Techmeme)",
+   "meaning": "Green shares an open letter in which some of the top cryptographers in his field explain to frontier AI labs how closing access to research models will affect security.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-11-leading-cryptographers-urge-anthropic-and-openai-to-change-c",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
   },
   {
    "id": "x-2131199518591070592",

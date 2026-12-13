@@ -7449,6 +7449,138 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-13": {
+   "date": "2026-12-13",
+   "generated_at": "2026-12-13T01:30:34Z",
+   "stories": [
+    {
+     "title": "OpenAI's extended Riemann hypothesis proof passes two outside computer checks, while mathematicians find bugs in some of its other new proofs",
+     "one_liner": "Separate checks hosted at MIT and by Michael Rubinstein accepted the Lean proof, though one page warns that matching the statements to the papers is a separate question.",
+     "summary": "Two outside checks have accepted the computer-readable proof of the extended Riemann hypothesis that OpenAI posted on December 12. A status page on the site of MIT mathematician Andrew Sutherland says every check passed, with all 2,008 modules accepted by two proof checkers. Michael Rubinstein ran a separate set of checks using Claude Code, with several independent checkers, and also reports that all passed. Sutherland's page cautions that these runs test OpenAI's formal statements, and that whether those say what the papers claim is a separate question. Rubinstein's page says the statements were read by hand and say what they should. On the abc conjecture, Sutherland's site shows the main statements passing and one of four challenge files failing over a mismatch in a helper proof, while some checks on Schanuel's conjecture were stopped for lack of memory. Scientific American reports that mathematicians have found bugs in some of the other proofs, which may be easy to fix, and that David Loeffler said the work does not seem to use the methods of contemporary number theory.",
+     "eli5": "OpenAI said its AI solved a famous number puzzle. Two other people had computers check every step of the answer, and the computers said it works.",
+     "why_it_matters": "A proof accepted by independent checkers is much stronger evidence than a company's own claim. It still leaves mathematicians to confirm that the formal statements match the conjectures and to understand why the argument works.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Outside checkers accepted an AI-produced proof of the extended Riemann hypothesis within hours of its release.",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://math.mit.edu/~drew/erh/",
+       "name": "Andrew Sutherland, MIT",
+       "title": "The extended Riemann hypothesis: verification status",
+       "kind": "original"
+      },
+      {
+       "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+       "name": "Michael Rubinstein",
+       "title": "Checks of OpenAI's Lean proof of the extended Riemann hypothesis",
+       "kind": "original"
+      },
+      {
+       "url": "https://math.mit.edu/~drew/abc/",
+       "name": "Andrew Sutherland, MIT",
+       "title": "The abc conjecture: verification status",
+       "kind": "original"
+      },
+      {
+       "url": "https://math.mit.edu/~drew/schanuel/",
+       "name": "Andrew Sutherland, MIT",
+       "title": "Schanuel's conjecture: verification status",
+       "kind": "original"
+      },
+      {
+       "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+       "name": "Scientific American",
+       "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+       "kind": "press"
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50870672",
+       "name": "Hacker News",
+       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-12T21:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 1,
+     "id": "2026-12-13-openai-s-extended-riemann-hypothesis-proof-passes-two-outsid",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Australia's prime minister says AI companies must be a solution to global hacking as he prepares to meet Amodei, Altman and Pichai in Miami",
+     "one_liner": "Anthony Albanese arrived ahead of the G20 summit and will push for access to frontier models that can detect and prevent hacks, ABC News reports.",
+     "summary": "Australian Prime Minister Anthony Albanese landed in Miami ahead of the G20 summit and said AI companies must help stop the current wave of hacking. ABC News quotes him saying they must be \"a solution, not an accelerant\" to global hacking. He is due to sit down with Anthropic's Dario Amodei, OpenAI's Sam Altman and Google's Sundar Pichai before the two-day summit. ABC reports that he will push for access to frontier models that can detect and prevent hacks. Albanese also said that humans must remain in control of artificial intelligence. At home, Liberal frontbencher Tim Wilson criticised him for being away on the anniversary of the Bondi attack.",
+     "eli5": "Australia's leader flew to a big meeting and plans to tell the heads of three AI companies that they must help stop hackers.",
+     "why_it_matters": "It shows a national leader asking AI companies directly for access to models that can find and stop hacks. The meetings had not taken place when ABC published.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "anthropic",
+      "openai",
+      "google"
+     ],
+     "people": [
+      "dario-amodei",
+      "sam-altman"
+     ],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+       "name": "ABC News (Australia)",
+       "title": "PM demands AI companies help solve hacking wave ahead of G20",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-13T01:20:56Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 2,
+     "id": "2026-12-13-australia-s-prime-minister-says-ai-companies-must-be-a-solut",
+     "date": "2026-12-13"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }

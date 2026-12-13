@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "date": "2026-12-13",
+   "file": "2026-12.json",
+   "count": 2,
+   "spotlight": 1,
+   "lead": "OpenAI's extended Riemann hypothesis proof passes two outside computer checks, while mathematicians find bugs in some of its other new proofs"
+  },
+  {
    "date": "2026-12-12",
    "file": "2026-12.json",
    "count": 20,
@@ -463,6 +470,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-12",
- "updated": "2026-12-13T01:29:33Z"
+ "latest": "2026-12-13",
+ "updated": "2026-12-13T01:30:34Z"
 }

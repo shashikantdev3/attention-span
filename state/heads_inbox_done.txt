@@ -613,3 +613,6 @@
 2026-12-12  https://x.com/OpenAI/status/2131466959531442389 | OpenAI announces GPT-6.3 Astra (via Techmeme)
 2026-12-12  https://x.com/AndrewCurran_/status/2131199518591070592 | Curran on the Anthropic risk report (via Techmeme)
 2026-12-12  https://x.com/demishassabis/status/2131052223035810213 | Hassabis on AlphaFold Kinome (via ai.info)
+2026-12-13  https://x.com/natolambert/status/2131732854883373302 | On Google pausing work with Mercor (linked by Techmeme)
+2026-12-13  https://x.com/deedydas/status/2131405474407043568 | On Anthropic's Model 7 (linked by Techmeme)
+2026-12-13  https://x.com/matthew_d_green/status/2131375424819134487 | On the cryptography researchers' letter to Anthropic and OpenAI (linked by Techmeme)
