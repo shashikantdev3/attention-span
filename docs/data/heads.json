@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T13:27:46Z",
+ "updated_at": "2026-12-13T01:28:36Z",
  "window_days": 7,
  "groups": [
   {
@@ -1989,8 +1989,8 @@
     "title": "Quoted post by @tedunderwood.com",
     "text": "The thing that is troubling me right now is that I see a bunch of forces — the labs' desire for regulatory capture, govt desire for control, and uninformed moral panic of anxious white-collar workers — converging on the likelihood of nationalizing AI under a national security frame."
    },
-   "likes": 50,
-   "reposts": 1,
+   "likes": 67,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues that a degree of soft nationalization of AI is already happening, because the national security apparatus is the only regulator actively controlling it right now.",
    "concepts": [
@@ -2011,7 +2011,7 @@
    "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
    "links": [],
    "context": null,
-   "likes": 74,
+   "likes": 101,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
@@ -2032,8 +2032,8 @@
    "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
    "links": [],
    "context": null,
-   "likes": 154,
-   "reposts": 18,
+   "likes": 188,
+   "reposts": 19,
    "via": "feed",
    "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
    "concepts": [],
@@ -2070,7 +2070,7 @@
    "text": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
    "links": [],
    "context": null,
-   "likes": 33,
+   "likes": 36,
    "reposts": 2,
    "via": "feed",
    "meaning": "Nathan Lambert expects to spend much of 2027 on policy work in Washington. He argues that the case for open models rests on innovation, safety and spreading power, which he calls very American ideals.",
@@ -2097,7 +2097,7 @@
     }
    ],
    "context": null,
-   "likes": 115,
+   "likes": 120,
    "reposts": 5,
    "via": "feed",
    "meaning": "After early testing, Ethan Mollick says GPT-6.3 Astra is much easier to steer than GPT-6.2 and far more pleasant to work with. As an example he shares a fantasy city simulation it built, with an economy, characters and quests.",
@@ -2319,7 +2319,7 @@
    "text": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. \n\nThis paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
    "links": [],
    "context": null,
-   "likes": 101,
+   "likes": 100,
    "reposts": 12,
    "via": "feed",
    "meaning": "Mollick highlights a paper finding that applicants using AI make junior candidates harder to assess, leading to tougher interviews and less hiring of early career workers, which he ties to AI breaking systems for judging people.",
@@ -2380,7 +2380,7 @@
     "title": "GitHub - natolambert/colloquium: A markdown native slides tool for academics building with agents.",
     "text": "A markdown native slides tool for academics building with agents. - natolambert/colloquium"
    },
-   "likes": 37,
+   "likes": 38,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert advises people using agents to make slides not to tie themselves to one model's ecosystem and to build on existing markdown slide software instead of vibe coding from scratch. He shares his own open-source tool for academics.",
@@ -2440,7 +2440,7 @@
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 36,
+   "likes": 37,
    "reposts": 1,
    "via": "feed",
    "meaning": "Willison shares a video on this year's changes to his LLM command line tool, including showing reasoning tokens, working with any OpenAI-compatible endpoint and tighter links to Datasette.",

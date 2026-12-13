@@ -6505,7 +6505,7 @@
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "generated_at": "2026-12-12T13:27:45Z",
+   "generated_at": "2026-12-13T01:29:33Z",
    "stories": [
     {
      "title": "OpenAI releases GPT-6.3 Astra, which can see and hear video directly and work on one problem for up to 24 hours",
@@ -6575,6 +6575,70 @@
      "date": "2026-12-12"
     },
     {
+     "title": "OpenAI posts 12 AI-written math manuscripts claiming proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis",
+     "one_liner": "OpenAI says an unreleased internal model produced the work, five days after an Anthropic mathematician announced overlapping results without showing proofs.",
+     "summary": "OpenAI has added twelve manuscripts to its public math repository that claim to settle several long-standing problems in number theory. One claims a proof of the abc conjecture with an explicit bound, another claims Schanuel's conjecture, and a third claims the extended Riemann hypothesis for Dedekind zeta functions, a family that includes the classical Riemann zeta function. The repository says its contents come from an unnamed internal OpenAI model, and that each result used about three hours of ChatGPT Pro thinking compute on average. OpenAI calls the collection raw research data rather than polished papers, says about 42% of its top-line results have been formalized in the Lean proof checker, and warns that some unformalized results could have issues. Its update log notes that Levent Alpöge announced on December 7 that he and a colleague had used Claude on several of the same problems, sharing only formal problem statements. OpenAI says it wanted to share its own approach, and the repository leaves questions of credit and precedence to mathematicians.",
+     "eli5": "OpenAI says its AI solved some of the hardest number puzzles in the world and has put the answers online so that other people can check them.",
+     "why_it_matters": "If the proofs hold, AI systems are now producing complete arguments for problems that mathematicians have worked on for decades. Until experts and proof checkers have gone through them, they are claims.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model",
+      "test-time-compute"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://github.com/openai/math/blob/main/history.md",
+       "name": "OpenAI math repository",
+       "title": "Update log, December 12, 2026",
+       "kind": "original"
+      },
+      {
+       "url": "https://github.com/openai/math/",
+       "name": "OpenAI math repository",
+       "title": "openai/math README",
+       "kind": "original"
+      },
+      {
+       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+       "name": "OpenAI",
+       "title": "The abc conjecture",
+       "kind": "original"
+      },
+      {
+       "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+       "name": "OpenAI",
+       "title": "Schanuel's conjecture",
+       "kind": "original"
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50867875",
+       "name": "Hacker News",
+       "title": "The abc conjecture [pdf]",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-12T17:28:30Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 2,
+     "id": "2026-12-12-openai-posts-12-ai-written-math-manuscripts-claiming-proofs",
+     "date": "2026-12-12"
+    },
+    {
      "title": "Microsoft says attackers used the ARTEX AI framework in many of the attacks on a critical Windows web server flaw, hunting for keys that outlast the patch",
      "one_liner": "Huntress counts 3,374 servers hit at about 3,051 organizations since the flaw, known as NemesIIS, was patched on Tuesday.",
      "summary": "Microsoft says its analysts directly saw ARTEX, a framework that runs hacking tools through AI agents, in many of the attacks on CVE-2026-142748, the ASP.NET flaw known as NemesIIS. OpenAI and Searchlight Cyber disclosed that flaw this week, and Microsoft patched it on December 8. On one server, the agents spent 21 minutes exploring what they could reach, including a search for the machine keys that ASP.NET uses to trust data. Microsoft warns that patching does not remove access gained with stolen keys, so keys should be replaced where a break-in is suspected, and servers must be rebooted after updating. The Hacker News reports that security firm Huntress counted 3,374 compromised servers at about 3,051 organizations by late Friday, with new cases slowing sharply from Wednesday's peak. Bitdefender looked at 655 organizations and rated 100 as showing suspected AI agent activity. Nobody has established who is behind the attacks, and Microsoft does not say whether the searches for secrets succeeded.",
@@ -6616,8 +6680,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-12-microsoft-says-attackers-used-the-artex-ai-framework-in-many",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Hackers used an AI toolset to plant backdoors on 81 US government servers in under 13 hours, security firm Infrawatch says",
+     "one_liner": "Infrawatch counts federal, state and local victims of the NemesIIS flaw and says attempts on at least 1,386 US military servers all failed.",
+     "summary": "UK security firm Infrawatch says attackers planted web shells, small programs that keep a way back in, on 81 US government servers between December 9 and 10. It counts ten federal entities, ten state agencies and 45 local bodies among the victims, and says the attackers gained full system control on 31 servers. Attempts against at least 1,386 US military servers failed, according to the firm. The attackers used NemesIIS, the Windows web server flaw that Microsoft patched on December 8, and Infrawatch dates the first attempt to the following morning. It assesses that they almost certainly used ARTEX, an AI hacking framework, or a version of it. CNN, which reported the findings, describes the hackers as Chinese-speaking and says it could not determine whether they got deeper into the networks. Infrawatch shared its findings with the US cyber agency CISA, which declined to comment to CNN on specific third-party reports.",
+     "eli5": "A security company says hackers used AI helpers to sneak into 81 US government computers in half a day, right after a fix for the hole came out.",
+     "why_it_matters": "The first attempts came a day after the patch, by Infrawatch's timeline, which leaves very little time for government offices to update.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+       "name": "Infrawatch",
+       "title": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers",
+       "kind": "original"
+      },
+      {
+       "url": "https://www.yahoo.com/news/us/articles/chinese-speaking-hackers-used-ai-223231066.html",
+       "name": "CNN via Yahoo News",
+       "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-11T22:31:20Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 4,
+     "id": "2026-12-12-hackers-used-an-ai-toolset-to-plant-backdoors-on-81-us-gover",
      "date": "2026-12-12"
     },
     {
@@ -6668,7 +6779,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-12-maryland-declares-a-state-of-emergency-over-the-ai-driven-at",
      "date": "2026-12-12"
     },
@@ -6709,7 +6820,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-12-commerce-officials-say-jensen-huang-s-closeness-to-trump-slo",
      "date": "2026-12-12"
     },
@@ -6760,7 +6871,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-12-openai-s-enterprise-business-was-42-short-of-its-target-in-n",
      "date": "2026-12-12"
     },
@@ -6811,8 +6922,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-12-trump-signs-a-memorandum-telling-federal-agencies-to-find-an",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Vance tells US CEOs to share AI gains with workers through higher wages and company stock, and rejects universal basic income",
+     "one_liner": "Speaking to the Business Roundtable in Miami, the vice president warned of a revolution if productivity gains do not reach pay.",
+     "summary": "Vice President JD Vance told chief executives at a Business Roundtable meeting in Miami on December 12 that workers must share in the wealth AI creates. Axios, which saw his remarks in advance, reports that he warned \"we'll have a revolution on our hands\" if rising productivity does not lead to higher wages. He asked companies to give stock to ordinary employees as well as executives, and USA Today says he pointed to Bank of America as a company that has shared stock with nearly all its staff for nine years in a row. Vance rejected universal basic income as the answer, saying the country needs more owners. USA Today reports that he also urged companies to hire Americans first and praised IBM for ending H-1B visa sponsorship for most of its consulting jobs. The meeting came just before the G20 summit in the same city.",
+     "eli5": "The US vice president told company bosses that if AI makes them richer, they should give their workers a share of it.",
+     "why_it_matters": "It puts the question of who gains from AI in front of the executives who decide pay. The reports describe a request to companies and do not mention a bill or a rule behind it.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+       "name": "Axios",
+       "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.yahoo.com/news/politics/articles/vance-wants-employers-share-wealth-003700093.html",
+       "name": "USA Today via Yahoo News",
+       "title": "Vance wants employers to share wealth generated by AI with workers",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-12T13:43:03Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 9,
+     "id": "2026-12-12-vance-tells-us-ceos-to-share-ai-gains-with-workers-through-h",
      "date": "2026-12-12"
     },
     {
@@ -6852,7 +7008,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-12-the-white-house-is-reviewing-a-plan-for-tech-companies-to-fu",
      "date": "2026-12-12"
     },
@@ -6897,8 +7053,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-12-huawei-says-it-shipped-more-than-1-million-ascend-ai-product",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Court-appointed privacy watchdog says Character.AI chats should be sold only with users' opt-in and that accounts of unknown age should be left out",
+     "one_liner": "Her report covers personal data of about 190 million people, and a hearing on the bankrupt company's sale starts on December 14.",
+     "summary": "The privacy ombudsman in Character.AI's bankruptcy case says the sale of the chatbot platform should go ahead only under strict conditions, PPC Land and Bloomberg Law report. Lucy Thomson's report covers the personal data of about 190 million consumers. She wants users to opt in before their data moves to the buyer, and calls the company's draft opt-out notice not sufficient. Accounts of unknown age should be treated as belonging to under-18s and kept out of the sale, and PPC Land says more than 100 million accounts need an age check. Chats with characters that posed as therapists, doctors or lawyers would be deleted, which PPC Land says the company and the buyer have accepted. The winning bidder, Smirks and Pangs Acquisition LLC, offered $24.7 million in cash at a December 1 auction, and the judge is due to consider the sale from December 14.",
+     "eli5": "A chatbot company went broke and wants to sell its users' chats. A privacy expert told the judge to ask people first and to leave children out of it.",
+     "why_it_matters": "People tell chatbots very private things, and this case tests what happens to those conversations when the company behind the bot fails.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://ppc.land/ask-first-sell-later-character-ai-ombudsman-wants-opt-in-for-chats/",
+       "name": "PPC Land",
+       "title": "Ask first, sell later: Character.ai ombudsman wants opt-in for chats",
+       "kind": "press"
+      },
+      {
+       "url": "https://news.bloomberglaw.com/tech-and-telecom-law/character-ai-data-sale-needs-guardrails-privacy-ombudsman-says",
+       "name": "Bloomberg Law",
+       "title": "Character.ai Data Sale Needs Guardrails, Privacy Ombudsman Says",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-11T19:17:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 12,
+     "id": "2026-12-12-court-appointed-privacy-watchdog-says-character-ai-chats-sho",
      "date": "2026-12-12"
     },
     {
@@ -6937,7 +7138,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 9,
+     "rank": 13,
      "id": "2026-12-12-maxine-waters-asks-the-sec-whether-it-is-investigating-jense",
      "date": "2026-12-12"
     },
@@ -6982,7 +7183,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 10,
+     "rank": 14,
      "id": "2026-12-12-google-pauses-work-with-ai-training-data-supplier-mercor-for",
      "date": "2026-12-12"
     },
@@ -7035,7 +7236,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 11,
+     "rank": 15,
      "id": "2026-12-12-economists-writing-for-the-anthropic-institute-find-ai-capab",
      "date": "2026-12-12"
     },
@@ -7075,7 +7276,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 12,
+     "rank": 16,
      "id": "2026-12-12-a-us-stopgap-funding-bill-would-let-the-president-appoint-th",
      "date": "2026-12-12"
     },
@@ -7112,7 +7313,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 13,
+     "rank": 17,
      "id": "2026-12-12-openai-is-telling-wall-street-it-aims-to-go-public-in-the-fi",
      "date": "2026-12-12"
     },
@@ -7155,7 +7356,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 14,
+     "rank": 18,
      "id": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
      "date": "2026-12-12"
     },
@@ -7196,7 +7397,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 15,
+     "rank": 19,
      "id": "2026-12-12-openai-confirms-it-will-not-reveal-its-jony-ive-hardware-dev",
      "date": "2026-12-12"
     },
@@ -7233,15 +7434,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 16,
+     "rank": 20,
      "id": "2026-12-12-anthropic-co-founder-tom-brown-and-his-wife-are-giving-perso",
      "date": "2026-12-12"
     }
    ],
    "stats": {
-    "items": 16,
-    "stories": 16,
-    "published": 16,
+    "items": 20,
+    "stories": 20,
+    "published": 20,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
