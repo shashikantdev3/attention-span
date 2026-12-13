@@ -6505,7 +6505,7 @@
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "generated_at": "2026-12-13T01:29:33Z",
+   "generated_at": "2026-12-13T13:29:38Z",
    "stories": [
     {
      "title": "OpenAI releases GPT-6.3 Astra, which can see and hear video directly and work on one problem for up to 24 hours",
@@ -6927,6 +6927,98 @@
      "date": "2026-12-12"
     },
     {
+     "title": "US will require export licenses to every country for backside power chip technology and three quantum computing technologies",
+     "one_liner": "The Commerce Department rule takes effect when it is published, which is scheduled for December 15, and applications will be reviewed case by case.",
+     "summary": "The US Commerce Department has filed an interim final rule that requires a license to export four groups of chip and quantum technology to any country. One group is software and technology for backside power delivery, a chip design approach that the department says cuts power loss and increases logic density for advanced computing. The others are large helium refrigeration systems, design software for circuits that run at very low temperatures, and ultra-stable resonator cavities. The Bureau of Industry and Security says the cooling systems are needed for quantum computers large enough to break encryption. Applications will be judged case by case, and only two limited license exceptions apply, one for US government use and one for a listed group of destinations. The rule is scheduled for publication on December 15 and takes effect that day, with 60 days for public comments.",
+     "eli5": "The US made a new rule: companies must ask permission before sending some special chip and quantum computer technology to any other country.",
+     "why_it_matters": "Backside power delivery is a technique for advanced processors, so the rule reaches chipmaking as well as quantum labs. It applies to all destinations, although some can use an exception.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+       "url": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+       "name": "Bureau of Industry and Security, Federal Register",
+       "kind": "original"
+      },
+      {
+       "title": "BIS rule: worldwide licences for quantum tech",
+       "url": "https://casrai.org/news/bis-worldwide-license-quantum-helium-cryo-ecad-backside-power-controls-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-11T19:50:25Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 9,
+     "id": "2026-12-12-us-will-require-export-licenses-to-every-country-for-backsid",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Anthropic's early backer Jaan Tallinn calls on AI labs to stop training more capable models",
+     "one_liner": "The Skype co-founder told the Financial Times that plans by Anthropic and OpenAI to pace development do not leave safety research enough time.",
+     "summary": "Jaan Tallinn, the Skype co-founder who led Anthropic's $124 million Series A round in 2021, has called for a halt to training more capable AI models. He told the Financial Times that proposals from Anthropic and OpenAI to pace the frontier do not give safety research enough time, according to an Investing.com report on the interview. \"Instead of running off the cliff, they want to walk off the cliff,\" he said. He compared pushing ahead with models that nobody fully understands to Russian roulette. Tallinn still holds a stake in Anthropic estimated at several billion dollars, and he cannot sell yet because of a lock-up after the company's listing last month.",
+     "eli5": "A man who gave Anthropic money when it was small now says all AI companies should stop making their AI smarter until it is safe.",
+     "why_it_matters": "The call comes from an investor with a large financial interest in Anthropic's success, and it goes further than the slower pace that the labs themselves have proposed.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic's first major investor calls for pause on training new AI models - FT",
+       "url": "https://www.investing.com/news/stock-market-news/anthropics-first-major-investor-calls-for-pause-on-training-new-ai-models--ft-5083485",
+       "name": "Investing.com, on the Financial Times interview",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic's first major investor calls for pause on training new AI models - FT",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-first-major-investor-calls-122322842.html",
+       "name": "Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-12T12:23:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 10,
+     "id": "2026-12-12-anthropic-s-early-backer-jaan-tallinn-calls-on-ai-labs-to-st",
+     "date": "2026-12-12"
+    },
+    {
      "title": "Vance tells US CEOs to share AI gains with workers through higher wages and company stock, and rejects universal basic income",
      "one_liner": "Speaking to the Business Roundtable in Miami, the vice president warned of a revolution if productivity gains do not reach pay.",
      "summary": "Vice President JD Vance told chief executives at a Business Roundtable meeting in Miami on December 12 that workers must share in the wealth AI creates. Axios, which saw his remarks in advance, reports that he warned \"we'll have a revolution on our hands\" if rising productivity does not lead to higher wages. He asked companies to give stock to ordinary employees as well as executives, and USA Today says he pointed to Bank of America as a company that has shared stock with nearly all its staff for nine years in a row. Vance rejected universal basic income as the answer, saying the country needs more owners. USA Today reports that he also urged companies to hire Americans first and praised IBM for ending H-1B visa sponsorship for most of its consulting jobs. The meeting came just before the G20 summit in the same city.",
@@ -6967,7 +7059,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-12-vance-tells-us-ceos-to-share-ai-gains-with-workers-through-h",
      "date": "2026-12-12"
     },
@@ -7008,7 +7100,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-12-the-white-house-is-reviewing-a-plan-for-tech-companies-to-fu",
      "date": "2026-12-12"
     },
@@ -7053,7 +7145,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-12-huawei-says-it-shipped-more-than-1-million-ascend-ai-product",
      "date": "2026-12-12"
     },
@@ -7098,7 +7190,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-12-court-appointed-privacy-watchdog-says-character-ai-chats-sho",
      "date": "2026-12-12"
     },
@@ -7138,7 +7230,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-12-maxine-waters-asks-the-sec-whether-it-is-investigating-jense",
      "date": "2026-12-12"
     },
@@ -7183,7 +7275,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-12-google-pauses-work-with-ai-training-data-supplier-mercor-for",
      "date": "2026-12-12"
     },
@@ -7236,7 +7328,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-12-economists-writing-for-the-anthropic-institute-find-ai-capab",
      "date": "2026-12-12"
     },
@@ -7276,7 +7368,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-12-a-us-stopgap-funding-bill-would-let-the-president-appoint-th",
      "date": "2026-12-12"
     },
@@ -7313,7 +7405,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-12-openai-is-telling-wall-street-it-aims-to-go-public-in-the-fi",
      "date": "2026-12-12"
     },
@@ -7356,7 +7448,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
      "date": "2026-12-12"
     },
@@ -7397,7 +7489,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 19,
+     "rank": 21,
      "id": "2026-12-12-openai-confirms-it-will-not-reveal-its-jony-ive-hardware-dev",
      "date": "2026-12-12"
     },
@@ -7434,15 +7526,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-12",
-     "rank": 20,
+     "rank": 22,
      "id": "2026-12-12-anthropic-co-founder-tom-brown-and-his-wife-are-giving-perso",
      "date": "2026-12-12"
     }
    ],
    "stats": {
-    "items": 20,
-    "stories": 20,
-    "published": 20,
+    "items": 22,
+    "stories": 22,
+    "published": 22,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

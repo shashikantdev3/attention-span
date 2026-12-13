@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:30:35Z",
+ "updated_at": "2026-12-13T13:19:26Z",
  "window_days": 7,
  "groups": [
   {
@@ -1989,8 +1989,8 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
    },
-   "likes": 52,
-   "reposts": 4,
+   "likes": 65,
+   "reposts": 7,
    "via": "feed",
    "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
    "concepts": [
@@ -2010,8 +2010,8 @@
    "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
    "links": [],
    "context": null,
-   "likes": 66,
-   "reposts": 4,
+   "likes": 81,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
    "concepts": [],
@@ -2055,7 +2055,7 @@
     "title": "Quoted post by @tedunderwood.com",
     "text": "The thing that is troubling me right now is that I see a bunch of forces — the labs' desire for regulatory capture, govt desire for control, and uninformed moral panic of anxious white-collar workers — converging on the likelihood of nationalizing AI under a national security frame."
    },
-   "likes": 67,
+   "likes": 68,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues that a degree of soft nationalization of AI is already happening, because the national security apparatus is the only regulator actively controlling it right now.",
@@ -2077,7 +2077,7 @@
    "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
    "links": [],
    "context": null,
-   "likes": 101,
+   "likes": 103,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
@@ -2098,7 +2098,7 @@
    "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
    "links": [],
    "context": null,
-   "likes": 188,
+   "likes": 192,
    "reposts": 19,
    "via": "feed",
    "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
@@ -2136,7 +2136,7 @@
    "text": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
    "links": [],
    "context": null,
-   "likes": 36,
+   "likes": 37,
    "reposts": 2,
    "via": "feed",
    "meaning": "Nathan Lambert expects to spend much of 2027 on policy work in Washington. He argues that the case for open models rests on innovation, safety and spreading power, which he calls very American ideals.",
@@ -2353,7 +2353,7 @@
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 57,
+   "likes": 58,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",
