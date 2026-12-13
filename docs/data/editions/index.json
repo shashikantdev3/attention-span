@@ -3,7 +3,7 @@
   {
    "date": "2026-12-13",
    "file": "2026-12.json",
-   "count": 2,
+   "count": 7,
    "spotlight": 1,
    "lead": "OpenAI's extended Riemann hypothesis proof passes two outside computer checks, while mathematicians find bugs in some of its other new proofs"
   },
@@ -471,5 +471,5 @@
   }
  ],
  "latest": "2026-12-13",
- "updated": "2026-12-13T13:29:57Z"
+ "updated": "2026-12-13T13:31:06Z"
 }

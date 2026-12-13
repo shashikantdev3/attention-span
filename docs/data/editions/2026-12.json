@@ -7544,7 +7544,7 @@
   },
   "2026-12-13": {
    "date": "2026-12-13",
-   "generated_at": "2026-12-13T01:30:34Z",
+   "generated_at": "2026-12-13T13:30:35Z",
    "stories": [
     {
      "title": "OpenAI's extended Riemann hypothesis proof passes two outside computer checks, while mathematicians find bugs in some of its other new proofs",
@@ -7617,6 +7617,194 @@
      "date": "2026-12-13"
     },
     {
+     "title": "Deleted GitHub posts suggest Baidu trained an ERNIE model on an estimated 6,144 restricted Nvidia B300 chips, Tom's Hardware reports",
+     "one_liner": "A developer's bug report mentioned 768 servers of a chip labelled B30Z, and the line was removed minutes later.",
+     "summary": "Baidu appears to have trained one of its ERNIE models on an estimated 6,144 Nvidia B300 GPUs, Tom's Hardware reports. The evidence is a public GitHub bug report by a developer on PaddlePaddle, Baidu's AI framework, which mentioned 768 nodes of a chip called B30Z before the line was deleted. An OpenAI researcher spotted the edit and posted about it on December 11. Nvidia sells no product by that name, but another deleted line carried a version number that Nvidia gives only to the B300 and GB300, according to the report. The total assumes eight GPUs in each server. The model named is ERNIE-5.5-Omni-Flash, a sibling of the ERNIE 5.5 Flash model that Baidu released in November. The posts do not show where the chips are, and Tom's Hardware says they are not proof of wrongdoing, because Chinese firms have been able to rent such servers abroad.",
+     "eli5": "Someone at a Chinese company wrote online which computer chips they used, then quickly erased it. The chips look like ones the US does not let Nvidia sell to China.",
+     "why_it_matters": "The US bars Nvidia from selling these chips to China. If the estimate is right, a major Chinese lab had access to a large cluster of them, though the posts leave open whether that was through renting abroad or some other route.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+       "name": "Tom's Hardware",
+       "kind": "press"
+      },
+      {
+       "title": "6,144 Blackwell Ultra GPUs: Deleted Bug Report Points to Baidu Training on Banned Nvidia B300s",
+       "url": "https://chipdispatch.com/articles/6-144-blackwell-ultra-gpus-deleted-bug-report-points-to-baidu-training-on-banned",
+       "name": "Chip Dispatch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-13T12:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 2,
+     "id": "2026-12-13-deleted-github-posts-suggest-baidu-trained-an-ernie-model-on",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "UK prime minister Andy Burnham heads to the G20 in Miami seeking talks on keeping advanced AI under human control",
+     "one_liner": "He wants a deal next year, when Britain holds the G20 presidency, and must keep a regulation-averse Trump on side, Reuters reports.",
+     "summary": "British Prime Minister Andy Burnham is travelling to the G20 summit in Miami hoping to start talks on international rules for advanced AI, Reuters reports. His aim is an agreement next year, when Britain holds the G20 presidency and plans a leaders' summit in Manchester in November. Burnham's four principles are human control at every level, openness from developers, independent verification and using AI for good. Britain's AI Security Institute published three draft best practices on December 10 to feed the discussion. They cover monitoring AI systems used inside labs, sharing measures of how much AI research is automated, and documenting risks before high-stakes steps such as a large training run. The institute calls them documents for discussion and says that following them would not be enough on its own. Reuters describes President Trump as more averse to regulation, though he told CBS last month that he does not mind guardrails.",
+     "eli5": "Britain's leader is going to a big meeting to ask other countries to agree that people must always stay in charge of very clever computers.",
+     "why_it_matters": "Britain takes over the G20 presidency from the US after Miami, so Burnham can put frontier AI risk on the group's agenda for a year. The drafts show what London would ask labs to do.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Britain's Burnham heads to G20 with ambitious AI aims",
+       "url": "https://www.yahoo.com/news/politics/articles/britains-burnham-heads-g20-ambitious-000327802.html",
+       "name": "Reuters via Yahoo News",
+       "kind": "press"
+      },
+      {
+       "title": "Towards safer frontier AI development: our first technical best practices",
+       "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+       "name": "UK AI Security Institute",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-13T00:03:27Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 3,
+     "id": "2026-12-13-uk-prime-minister-andy-burnham-heads-to-the-g20-in-miami-see",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "LangChain says sending well-defined tasks to a cheaper model cut its internal agent's cost per thread by 42%",
+     "one_liner": "A small decision model picks between Claude Opus 5.5 and GPT-6.1 Sol on the first message, and about 70% of threads went to the cheaper one.",
+     "summary": "LangChain has published results from routing requests inside Robin, its internal agent, between two models. Open-ended requests go to Claude Opus 5.5 at high effort and well-defined ones go to GPT-6.1 Sol at medium effort, with a decision model called Jev choosing on the first message. The company says the average cost per thread fell from $1.94 to $1.13, with no meaningful drop in task completion, user friction or merged pull requests. Before that, it studied 658 threads with human users. Opus did better on open-ended requests, but on well-specified ones it showed no edge while costing 3.9 times as much. About 70% of threads ended up on Sol. LangChain notes that its tests do not yet measure everything that matters, such as the quality of the code in a pull request.",
+     "eli5": "A company taught its helper to give easy jobs to a cheaper robot brain and hard jobs to an expensive one. It saved a lot of money and the work still got done.",
+     "why_it_matters": "It gives teams a worked example with numbers: sort requests by how clearly they are specified, then pay for the stronger model only where it helps. These are LangChain's own figures from its own agent.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other",
+      "anthropic",
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "decision-model",
+      "effort-controls"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+       "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+       "name": "LangChain",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-12T18:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 4,
+     "id": "2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Clashes with Xi over AI policy were behind the fall of Shanghai's Communist Party chief, the WSJ reports",
+     "one_liner": "Xi signalled in July that the city's AI progress fell short and compared it unfavourably with Hangzhou, according to accounts of the report.",
+     "summary": "Disputes over artificial intelligence were behind the downfall of Shanghai party secretary Chen Jining, the Wall Street Journal reports. The party's anti-corruption body announced an investigation into Chen on November 24, and the official ground is suspected violations of discipline and law, not AI. According to Crypto Briefing's account of the Journal report, the friction goes back to a visit in July, when Xi Jinping signalled that Shanghai's AI progress was short of expectations and compared it unfavourably with Hangzhou. Vice Premier Zhang Guoqing has run the city since December 7. Reuters reported on December 4 that two AI companies backed by Shanghai state capital, StepFun and Infinigence, halted plans to list in Hong Kong after the investigation was announced. Reuters said it had not established wrongdoing by any company it named.",
+     "eli5": "A powerful city boss in China lost his job. A newspaper says one reason is that the country's leader was unhappy with how the city handled AI.",
+     "why_it_matters": "Shanghai is home to several Chinese AI companies, and two have already put listings on hold. The Journal's account suggests that a city's AI results now carry political weight in Beijing.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy",
+       "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a",
+       "name": "The Wall Street Journal",
+       "kind": "press"
+      },
+      {
+       "title": "Xi reportedly removed Shanghai party chief over AI policy clashes, WSJ says",
+       "url": "https://cryptobriefing.com/xi-removes-shanghai-chief-ai-policy/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      },
+      {
+       "title": "Exclusive: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say",
+       "url": "https://ca.finance.yahoo.com/news/exclusive-chinese-ai-firms-halt-100011650.html",
+       "name": "Reuters via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-13T05:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 5,
+     "id": "2026-12-13-clashes-with-xi-over-ai-policy-were-behind-the-fall-of-shang",
+     "date": "2026-12-13"
+    },
+    {
      "title": "Australia's prime minister says AI companies must be a solution to global hacking as he prepares to meet Amodei, Altman and Pichai in Miami",
      "one_liner": "Anthony Albanese arrived ahead of the G20 summit and will push for access to frontier models that can detect and prevent hacks, ABC News reports.",
      "summary": "Australian Prime Minister Anthony Albanese landed in Miami ahead of the G20 summit and said AI companies must help stop the current wave of hacking. ABC News quotes him saying they must be \"a solution, not an accelerant\" to global hacking. He is due to sit down with Anthropic's Dario Amodei, OpenAI's Sam Altman and Google's Sundar Pichai before the two-day summit. ABC reports that he will push for access to frontier models that can detect and prevent hacks. Albanese also said that humans must remain in control of artificial intelligence. At home, Liberal frontbencher Tim Wilson criticised him for being away on the anniversary of the Bondi attack.",
@@ -7658,15 +7846,66 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 2,
+     "rank": 6,
      "id": "2026-12-13-australia-s-prime-minister-says-ai-companies-must-be-a-solut",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Samsung is considering an investment of about $200 million in Korean AI chip designer Rebellions, Korean media report",
+     "one_liner": "The reported deal would value Rebellions at 5 trillion won ahead of a planned listing next year, and Samsung declined to confirm it.",
+     "summary": "Samsung Electronics is weighing an equity investment in Rebellions, a Korean designer of AI chips, according to Korean media reports citing industry sources. The Seoul Economic Daily puts the sum at about $200 million and says talks are in their final stage, while The Korea Times gives 300 billion won, or about $226 million. Both put the company's value at 5 trillion won after the investment, about 47% above the 3.4 trillion won of its funding round in March. The money would come from the Samsung Catalyst Fund. The Seoul Economic Daily adds that venture firms are planning to put in about $100 million more. Rebellions plans to go public next year, and its chips are made by Samsung's foundry. Samsung declined to confirm the report, and Asia Economy says the method and size are not final.",
+     "eli5": "Samsung may buy a small piece of a company that designs chips for AI. Samsung already makes that company's chips in its factories.",
+     "why_it_matters": "Samsung already makes Rebellions' chips, and two Samsung affiliates joined an earlier funding round. The deal would bring the two closer shortly before Rebellions tries to list its shares.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Samsung considers $226 mil. investment in Korean chipmaker Rebellions",
+       "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions",
+       "name": "The Korea Times",
+       "kind": "press"
+      },
+      {
+       "title": "Samsung Electronics to Invest $200 Million in Rebellions",
+       "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
+       "name": "Seoul Economic Daily",
+       "kind": "press"
+      },
+      {
+       "title": "Samsung Electronics reviews 300 billion won investment in AI chip designer Rebellions (in Korean)",
+       "url": "https://view.asiae.co.kr/article/2026121318502116945",
+       "name": "Asia Economy",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-13T05:29:45Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-13",
+     "rank": 7,
+     "id": "2026-12-13-samsung-is-considering-an-investment-of-about-200-million-in",
      "date": "2026-12-13"
     }
    ],
    "stats": {
-    "items": 2,
-    "stories": 2,
-    "published": 2,
+    "items": 7,
+    "stories": 7,
+    "published": 7,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

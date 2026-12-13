@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LangChain says sending well-defined tasks to a cheaper model cut its internal agent&#x27;s cost per thread by 42% | Attention Span</title>
+<meta name="description" content="A small decision model picks between Claude Opus 5.5 and GPT-6.1 Sol on the first message, and about 70% of threads went to the cheaper one.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="LangChain says sending well-defined tasks to a cheaper model cut its internal agent&#x27;s cost per thread by 42%">
+<meta property="og:description" content="A small decision model picks between Claude Opus 5.5 and GPT-6.1 Sol on the first message, and about 70% of threads went to the cheaper one.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "LangChain says sending well-defined tasks to a cheaper model cut its internal agent's cost per thread by 42%", "description": "A small decision model picks between Claude Opus 5.5 and GPT-6.1 Sol on the first message, and about 70% of threads went to the cheaper one.", "datePublished": "2026-12-12T18:37:00Z", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://www.langchain.com/blog/second-frontier-of-intelligence"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-13.html">Sunday, 13 December 2026</a>, Dev tools,
+1 source</p>
+<h1>LangChain says sending well-defined tasks to a cheaper model cut its internal agent&#x27;s cost per thread by 42%</h1>
+<p class="one-liner">A small decision model picks between Claude Opus 5.5 and GPT-6.1 Sol on the first message, and about 70% of threads went to the cheaper one.</p>
+<p>LangChain has published results from routing requests inside Robin, its internal agent, between two models. Open-ended requests go to Claude Opus 5.5 at high effort and well-defined ones go to GPT-6.1 Sol at medium effort, with a decision model called Jev choosing on the first message. The company says the average cost per thread fell from $1.94 to $1.13, with no meaningful drop in task completion, user friction or merged pull requests. Before that, it studied 658 threads with human users. Opus did better on open-ended requests, but on well-specified ones it showed no edge while costing 3.9 times as much. About 70% of threads ended up on Sol. LangChain notes that its tests do not yet measure everything that matters, such as the quality of the code in a pull request.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>A company taught its helper to give easy jobs to a cheaper robot brain and hard jobs to an expensive one. It saved a lot of money and the work still got done.</p></div>
+<div class="why"><h4>Why it matters</h4><p>It gives teams a worked example with numbers: sort requests by how clearly they are specified, then pay for the stronger model only where it helps. These are LangChain&#x27;s own figures from its own agent.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://www.langchain.com/blog/second-frontier-of-intelligence" rel="noopener">LangChain: What It Actually Takes to Build on the Second Frontier of Intelligence</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><span class="chip">Anthropic</span><span class="chip">OpenAI</span><a class="chip concept" href="../c/agent.html">AI agent</a><a class="chip concept" href="../c/decision-model.html">Decision model</a><a class="chip concept" href="../c/effort-controls.html">Effort controls</a></div>
+<p class="asof">Written from the sources above and checked by a second AI model; every number was matched against the sources.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-13/2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

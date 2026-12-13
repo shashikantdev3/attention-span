@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T13:19:26Z",
+ "updated_at": "2026-12-13T13:30:59Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,49 @@
  ],
  "posts": [
   {
+   "id": "x-2131870791688175710",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2131870791688175710",
+   "posted_at": "2026-12-12T21:56:19Z",
+   "date_only": false,
+   "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and<br><br>it can even order you a lobster salad</p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131870791688175710?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman on what GPT-6.3 Astra can do (linked by Today in AI digest)",
+   "meaning": "Altman says GPT-6.3 Astra can build complex software systems, find new mathematics, automate dull work and control robots, then jokes that it can also order a lobster salad.",
+   "concepts": [
+    "agent"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131865781931753511",
+   "platform": "x",
+   "url": "https://x.com/willdepue/status/2131865781931753511",
+   "posted_at": "2026-12-12T21:36:25Z",
+   "date_only": false,
+   "text": "An Update on Checkpoint Forensics\n\nOn November 12, I discovered fingerprints from open-source model weights that four Chinese AI labs had initialized their frontier models on NVIDIA Blackwell GPUs, which are barred from export to China. But I couldn't show where those GPUs…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">An Update on Checkpoint Forensics<br><br>On November 12, I discovered fingerprints from open-source model weights that four Chinese AI labs had initialized their frontier models on NVIDIA Blackwell GPUs, which are barred from export to China. But I couldn&#39;t show where those GPUs… <a href=\"https://t.co/jNBO92cRLu\">pic.twitter.com/jNBO92cRLu</a></p>&mdash; will depue (@willdepue) <a href=\"https://x.com/willdepue/status/2131865781931753511?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "will-depue",
+   "note": "Depue on Blackwell fingerprints in Chinese models (linked by AGI Hunt)",
+   "meaning": "Depue returns to his November finding that weights from four Chinese labs carry fingerprints of Nvidia Blackwell GPUs, which are barred from export to China. He says his first report could not show where those GPUs were.",
+   "concepts": [
+    "gpu",
+    "open-weight-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n4iof36hp22n",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1989,7 +2032,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
    },
-   "likes": 65,
+   "likes": 66,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
@@ -2021,6 +2064,48 @@
    "added": "2026-12-13"
   },
   {
+   "id": "x-2131814510151516209",
+   "platform": "x",
+   "url": "https://x.com/thsottiaux/status/2131814510151516209",
+   "posted_at": "2026-12-12T18:12:41Z",
+   "date_only": false,
+   "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. <br><br>Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the…</p>&mdash; Tibo (@thsottiaux) <a href=\"https://x.com/thsottiaux/status/2131814510151516209?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "tibo-sottiaux",
+   "note": "Sottiaux on GPT-6.3 Astra demand and ChatGPT speed (linked by Today in AI digest)",
+   "meaning": "Sottiaux, who leads Codex, says adoption of GPT-6.3 Astra is growing faster than any model his team has seen. He says speeds on the subscription plans are slightly degraded while OpenAI moves compute to fix it.",
+   "concepts": [
+    "inference"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131803672946630736",
+   "platform": "x",
+   "url": "https://x.com/danintheory/status/2131803672946630736",
+   "posted_at": "2026-12-12T17:29:37Z",
+   "date_only": false,
+   "text": "We made a transcendent update to our math repo. https://t.co/DcNz6NHza5",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We made a transcendent update to our math repo. <a href=\"https://t.co/DcNz6NHza5\">https://t.co/DcNz6NHza5</a></p>&mdash; Dan Roberts (@danintheory) <a href=\"https://x.com/danintheory/status/2131803672946630736?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "dan-roberts",
+   "note": "Roberts on the OpenAI math manuscripts (linked by Today in AI digest)",
+   "meaning": "Roberts, an OpenAI researcher, announces an update to the company's public math repository. The word transcendent looks like a pun on transcendence theory, the field of one of the new claimed proofs.",
+   "concepts": [
+    "reasoning-model"
+   ],
+   "story": "2026-12-12-openai-posts-12-ai-written-math-manuscripts-claiming-proofs",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
    "id": "x-2131732854883373302",
    "platform": "x",
    "url": "https://x.com/natolambert/status/2131732854883373302",
@@ -2037,6 +2122,28 @@
     "dataset"
    ],
    "story": "2026-12-12-google-pauses-work-with-ai-training-data-supplier-mercor-for",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131686169880809662",
+   "platform": "x",
+   "url": "https://x.com/gdb/status/2131686169880809662",
+   "posted_at": "2026-12-12T09:42:42Z",
+   "date_only": false,
+   "text": "software is becoming disposable, and taste is becoming the moat",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">software is becoming disposable, and taste is becoming the moat</p>&mdash; Greg Brockman (@gdb) <a href=\"https://x.com/gdb/status/2131686169880809662?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "greg-brockman",
+   "note": "Brockman on disposable software (linked by Today in AI digest)",
+   "meaning": "Brockman argues that software is becoming something people can throw away and remake, so good taste is turning into the lasting advantage.",
+   "concepts": [
+    "vibe-coding",
+    "coding-assistant"
+   ],
+   "story": null,
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-13"
@@ -2216,6 +2323,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-12"
+  },
+  {
+   "id": "x-2131430880895816139",
+   "platform": "x",
+   "url": "https://x.com/jackclarkSF/status/2131430880895816139",
+   "posted_at": "2026-12-11T16:48:16Z",
+   "date_only": false,
+   "text": "We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the findings here and to see what other scientists do with this dataset! https://t.co/CfiBrFlO3L",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the findings here and to see what other scientists do with this dataset! <a href=\"https://t.co/CfiBrFlO3L\">https://t.co/CfiBrFlO3L</a> <a href=\"https://t.co/B0FYdcQDQd\">pic.twitter.com/B0FYdcQDQd</a></p>&mdash; Jack Clark (@jackclarkSF) <a href=\"https://x.com/jackclarkSF/status/2131430880895816139?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "jack-clark",
+   "note": "Clark on the Anthropic survey (linked by Techmeme)",
+   "meaning": "Clark says Anthropic used Claude to survey nearly half a million people about how they feel about AI. It is publishing nearly 200,000 transcripts from people who agreed to share them, and he hopes other scientists will use the data.",
+   "concepts": [
+    "dataset"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-13"
   },
   {
    "id": "x-2131405474407043568",
