@@ -185,8 +185,12 @@ def build():
     for d, ed in editions.items():
         items = "".join(f'<li><a href="../s/{e(s["id"])}.html">{e(s["title"])}</a><p>{e(s["one_liner"])}</p></li>'
                         for s in ed["stories"])
+        n_checked = sum(1 for s in ed["stories"] if (s.get("checked") or {}).get("model")
+                        and not s["checked"]["model"].startswith("editor"))
+        how = ("and fact-checked by a second AI model" if n_checked == len(ed["stories"]) else
+               f"and {n_checked} of them fact-checked by a second AI model" if n_checked else "and linked to them")
         body = f"""<h1>AI news for {e(long_date(d))}</h1>
-<p class="one-liner">{len(ed['stories'])} stories, each written from its sources and fact-checked.</p>
+<p class="one-liner">{len(ed['stories'])} stories, each written from its sources {how}.</p>
 <ol class="static-list">{items}</ol>
 <p><a href="../w/{iso_week(d)}.html">The rest of this week</a></p>"""
         lead = ed["stories"][0]["title"] if ed["stories"] else ""

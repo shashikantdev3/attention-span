@@ -112,6 +112,9 @@
     </div>`;
   }
 
+  // stories marked "editor (...)" were written without the fact-checking model
+  const secondChecked = (s) => !!(s.checked && s.checked.model) && !s.checked.model.startsWith("editor");
+
   function kicker(s) {
     return `<div class="kicker"><span class="rank">${String(s.rank).padStart(2, "0")}</span>
       <span>${esc(topicName(s.topic))}</span>
@@ -189,7 +192,7 @@
     const spot = ed.stories.filter((s) => s.spotlight);
     view.innerHTML = `
       <div class="page-head"><h2>${day === dates[0] ? "Today" : "Edition"}: ${esc(longDate(day))}</h2>
-        <p>${plural(ed.stories.length, "story")} chosen from ${st.items || "?"} items across ${st.sources_ok || "?"} sources.</p></div>
+        <p>${plural(ed.stories.length, "story")}${st.sources_ok ? ` chosen from ${st.items || "?"} items across ${st.sources_ok} sources` : ", each written from the sources it links"}.</p></div>
       ${spanStrip(ed)}
       <div class="today-grid">
         <div>
@@ -207,9 +210,10 @@
             <a href="#/today/${day}/${esc(s.id)}">${esc(s.title)}</a></li>`).join("")}</ol>
           ${spot.length ? `<h4>${icon("spot")} Spotlight</h4>${spot.map((s) => `<p class="stat-line"><a href="#/today/${day}/${esc(s.id)}">${esc(s.title)}</a></p>`).join("")}<br>` : ""}
           <h4>How this edition was made</h4>
+          ${st.editor ? `<p class="stat-line">Researched on the web and written from the sources each story links.</p>` : `
           <p class="stat-line"><b>${st.items ?? "?"}</b> items collected, grouped into <b>${st.stories ?? "?"}</b> stories.</p>
-          <p class="stat-line"><b>${ed.stories.length}</b> published after a separate fact-check.</p>
-          <p class="stat-line"><b>${st.dropped ?? 0}</b> dropped because a claim was not in the sources.</p>
+          <p class="stat-line"><b>${st.dropped ?? 0}</b> dropped because a claim was not in the sources.</p>`}
+          <p class="stat-line"><b>${ed.stories.filter(secondChecked).length}</b> of <b>${ed.stories.length}</b> published stories went through a separate check by a second AI model.</p>
           <br><h4>Past editions</h4>
           <ul class="archive">${D.index.editions.slice(0, 7).map((e) => `<li><a href="#/today/${e.date}" ${e.date === day ? 'aria-current="true"' : ""}>
             <time>${esc(fmtDate(e.date))}</time>${esc(e.lead)}</a></li>`).join("")}</ul>
@@ -619,7 +623,7 @@
           <p class="stat-line">Every night the public Bluesky posts of the ${onBsky} people with a checked Bluesky account are read
             automatically. Replies and reposts are left out, and so is anything not about AI or data.</p>
           <p class="stat-line">X posts are picked by an editor, never scraped, and shown through X's own embedded post. See the <a href="#/context-window">Context Window</a>.</p>
-          <p class="stat-line">Each note is written only from the post and checked by a second AI model. Opinions stay with the person who posted them.</p>
+          <p class="stat-line">Each note is written only from the post. Most also went through a check by a second AI model; notes added since 24 November 2026 have not. Opinions stay with the person who posted them.</p>
           <br><h4>Who is followed</h4>
           <p class="stat-line"><a href="#/heads/all">${peopleOnly().length} people and ${accountsOnly().length} accounts, by group</a></p>
         </aside>
@@ -667,7 +671,7 @@
           <h4>How this works</h4>
           <p class="stat-line">An editor reads the accounts we follow and picks the few posts worth your time. Nothing is collected automatically from X.</p>
           <p class="stat-line">Each post is shown through X's own embedded post, exactly as it was posted, so it always links back to X.</p>
-          <p class="stat-line">The note under each post is our reading of it, written only from the post and checked by a second AI model.</p>
+          <p class="stat-line">The note under each post is our reading of it, written only from the post. Most also went through a check by a second AI model; notes added since 24 November 2026 have not.</p>
           <p class="stat-line">A post its author deletes disappears from here within a week. If you posted something here and want it taken down,
             <a href="${REPO}/issues/new?title=Remove%20a%20post" target="_blank" rel="noopener">open an issue</a> and it will be removed.</p>
           <br><h4>Who we read</h4>
@@ -802,7 +806,7 @@
     const site = location.protocol.startsWith("http") ? location.origin + location.pathname : "";
     const summary = `The week in AI, ${weekRange(w)}${ongoing ? " (so far)" : ""}\n\n` +
       top.slice(0, 5).map((s, n) => `${n + 1}. ${s.title}\n${s.one_liner}`).join("\n\n") +
-      `\n\nEvery story is written from its sources and fact-checked.${site ? `\nRead the full week: ${site}#/week/${w.id}` : ""}`;
+      `\n\nEvery story is written from its sources and links to them.${site ? `\nRead the full week: ${site}#/week/${w.id}` : ""}`;
     view.innerHTML = `
       <div class="page-head"><h2>Week in Review</h2>
         <p>${esc(weekRange(w))}${ongoing ? ", so far" : ""}. ${plural(w.dates.length, "edition")}, ${plural(stories.length, "story")}${posts.length ? `, ${plural(posts.length, "post")} from the people we follow` : ""}.</p></div>
@@ -873,7 +877,12 @@
       <div class="page-head"><h2>About Attention Span</h2></div>
       <p>Attention Span is a daily AI news bulletin with a memory. Every story is tagged with the same index as a history of AI
         from 1943 to today, so you can follow any piece of news back to the ideas it came from.</p>
-      <h3>How a nightly edition is made</h3>
+      <h3>How an edition is made</h3>
+      <p>Editions are made in one of two ways, and every story page says at the bottom whether a second AI model checked it.</p>
+      <p><b>Researched editions</b>, which is every edition since 23 November 2026: an AI assistant searches the web for the day's news,
+        opens the sources and writes each story from them. Code checks the dates, the links and the format. No second AI model checks
+        these stories.</p>
+      <p><b>Pipeline editions</b>, which is most of what came before:</p>
       <ol>
         <li>Collect everything from the last 24 hours, from 40 sources: official blogs from OpenAI, Anthropic (news, research and its
           Frontier Red Team), Google, Microsoft, Meta, Mistral, Qwen and NVIDIA; the Power BI and Fabric blogs; new feature releases of
@@ -889,8 +898,8 @@
       </ol>
       <h3>Attention Heads</h3>
       <p><a href="#/heads">Attention Heads</a> follows what ${peopleOnly().length} people who shape AI post. Public Bluesky posts are read
-        each night through Bluesky's open API. Each post is quoted in full with a short note on what it means, written only from the post
-        and checked by a second model.</p>
+        each night through Bluesky's open API. Each post is quoted in full with a short note on what it means, written only from the post.
+        Most also went through a check by a second AI model; notes added since 24 November 2026 have not.</p>
       <h3>Posts from X</h3>
       <p>The <a href="#/context-window">Context Window</a> shows posts from X that an editor picked by hand. Nothing is scraped and no account
         is automated: each post is shown through X's own embedded post, exactly as it was posted. Every week each X post is checked again, and

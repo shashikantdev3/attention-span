@@ -6,7 +6,7 @@ A daily AI news bulletin with a memory. Every story is tagged with the same inde
 from 1943 to today, a glossary with lineage, the labs and the people behind it. It runs twice a day on a laptop
 and publishes as a static site on GitHub Pages.
 
-- **Today**: the last 24 hours, picked, summarised from the sources, fact-checked, with a "like I'm 5" line for each story.
+- **Today**: the last 24 hours, picked, summarised from the sources, with a "like I'm 5" line for each story.
 - **Timeline**: 103 moments from 1943 to 2026 in seven eras. 91 dates are machine-checked against arXiv, Crossref or the source page.
 - **Concepts**: 97 terms as an A to Z index, each with its layer in the AI stack, a plain definition and what it evolved from and led to.
 - **Labs**: one page per lab with its dated releases and news.
@@ -56,6 +56,10 @@ Every record (news story, history entry, concept, person) uses the same tags, so
 7. **Attention Heads**: read the new public Bluesky posts of the people in `seed/heads.py`, plus any links in
    `state/heads_inbox.txt`; keep the posts about AI or data; write a short note on each from the post alone; check every
    note with a second model and every number with code. Saved to `docs/data/heads.json`. A failure here never stops the edition.
+
+**Editions without the pipeline.** Every edition since 23 November 2026 was researched on the web by an AI assistant and
+added with `tools/manual_edition.py` (notes on posts with `tools/manual_heads.py`). They skip the second-model check in
+steps 5 and 7; code still checks dates, links and format. The site says so on each story page.
 
 Free tiers used: Gemini (Flash for the editor, Flash-Lite for writing) and Groq. A night uses about 25 to 40 calls.
 Claude (prepaid credits) checks the facts and stands in for the editor when Gemini is busy, about $0.10 to $0.20 a night.
