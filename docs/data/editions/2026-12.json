@@ -7410,11 +7410,11 @@
      "date": "2026-12-12"
     },
     {
-     "title": "HashiCorp confirms customers were affected by the HCP Terraform breach as the cloud service stays offline for a fourth day",
-     "one_liner": "The IBM-owned company says a small subset of customers was hit and has been told directly, but gives no date for the service's return.",
-     "summary": "HashiCorp has confirmed that a breach of HCP Terraform, its hosted service for managing cloud infrastructure with code, affected some customers. The company calls them a small subset and says it has notified them directly, The Hacker News reports. The service has been offline since Wednesday, when HashiCorp found unauthorized access and shut it down to contain the problem. HCP Terraform can hold sensitive data such as provider credentials and access tokens, but the company's bulletin does not say whether any of it was accessed. Versions that customers run themselves, including Terraform and Vault, are not affected by this access, the company says. The breach follows an attack on HashiCorp's build systems last week, and the company has not said whether the two are connected. This is a cloud security story rather than an AI one, but many teams use the service to run the infrastructure their software depends on.",
-     "eli5": "A tool that many companies use to set up their computers in the cloud was broken into, so its maker switched it off. Some customers were affected.",
-     "why_it_matters": "Teams that rely on the service cannot use it, and may need to replace cloud credentials stored there if more bad news follows.",
+     "title": "HashiCorp breach explained: an attack on its build systems, then a break-in that took HCP Terraform offline",
+     "one_liner": "The IBM-owned maker of Terraform and Vault is handling two security incidents at once. What happened, what is known, what is not, and what users are told to do.",
+     "summary": "HashiCorp, the IBM-owned company behind Terraform and Vault, disclosed two security incidents within days. On 5 December it found suspicious activity in the systems that build and test its software. On 9 December it said someone had gained unauthorized access to HCP Terraform, its hosted cloud service, and it switched the service off. It says a small subset of customers was affected and has been told directly. The company has found no evidence that any published release was tampered with, and it has not said whether the two incidents are connected. This is a cloud security story rather than an AI one, but many teams use these tools to run the infrastructure their software depends on.",
+     "eli5": "Many companies use HashiCorp's tools to set up their computers in the cloud. Someone got into the workshop where those tools are made, and someone also got into the online service that runs them, so the company switched that service off while it checks what happened.",
+     "why_it_matters": "Terraform often holds the keys to a company's whole cloud setup. A break-in at the company that makes it can therefore reach far beyond that company, and customers who depend on the hosted service cannot use it until it returns.",
      "topic": "dev-tools",
      "type": "event",
      "labs": [
@@ -7427,15 +7427,39 @@
      "new_terms": [],
      "sources": [
       {
+       "title": "HCSEC-2026-64: Security Update Regarding HashiCorp CI Systems",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+       "name": "HashiCorp security bulletin",
+       "kind": "original"
+      },
+      {
+       "title": "Unauthorized access within the HCP Terraform environment",
+       "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+       "name": "HashiCorp status page",
+       "kind": "original"
+      },
+      {
+       "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+       "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+       "name": "Aikido Security",
+       "kind": "original"
+      },
+      {
        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
        "name": "The Hacker News",
        "kind": "press"
       },
       {
-       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-       "name": "BleepingComputer",
+       "title": "Hold off on new releases of affected projects: researchers issue alert after HashiCorp breach exposes credentials",
+       "url": "https://www.itpro.com/cyber-resilience/data-breaches/hold-off-on-new-releases-of-affected-projects-researchers-issue-alert-after-hashicorp-breach-exposes-credentials",
+       "name": "IT Pro",
+       "kind": "press"
+      },
+      {
+       "title": "HashiCorp Breach HCSEC-2026-64: HCP Terraform Suspended",
+       "url": "https://scalr.com/learning-center/hashicorp-ci-breach-what-terraform-users-should-do",
+       "name": "Scalr (a Terraform Cloud competitor)",
        "kind": "press"
       }
      ],
@@ -7450,7 +7474,88 @@
      "added_by_editor": "2026-12-12",
      "rank": 20,
      "id": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
-     "date": "2026-12-12"
+     "date": "2026-12-12",
+     "article": {
+      "updated": "2026-12-14",
+      "sections": [
+       {
+        "h": "First, what HashiCorp makes",
+        "p": [
+         "Terraform lets a team describe its cloud setup in text files: which servers, networks and databases it wants, and how they connect. Terraform reads the files and creates everything. Vault, another HashiCorp product, stores secrets such as passwords and access keys.",
+         "You can run Terraform on your own machines, or use HCP Terraform, the version HashiCorp hosts for you. It used to be called Terraform Cloud. The difference matters here, because the hosted service is the one that was broken into and switched off.",
+         "To do its job, the hosted service has to hold sensitive things. The Hacker News, citing HashiCorp's own documentation, lists state files (Terraform's record of everything it has built), variables, cloud provider credentials, and user, team and organization tokens."
+        ]
+       },
+       {
+        "h": "Incident one: the build systems",
+        "p": [
+         "HashiCorp says it identified potentially malicious activity in its continuous integration systems on 5 December. These are the automated systems that test code and build the software customers download.",
+         "The most detailed public account comes from the security firm Aikido. It says two of HashiCorp's own automation accounts on GitHub were used to push malicious branches to 12 code repositories, including Vault, Packer and the Terraform providers for AWS, Azure and Google Cloud. A provider is the plugin that lets Terraform talk to one particular cloud.",
+         "According to Aikido, the planted code ran inside the build jobs and collected the secrets those jobs could see. It says logs show credentials leaving the build environment, and that they appear to include keys used for publishing HashiCorp releases. It also says an attempt to log in to the Vault server used by the build system did not succeed.",
+         "Release keys are sensitive because they help prove that a download really comes from HashiCorp. Aikido put the concern this way: \"The real risk is the next release.\""
+        ]
+       },
+       {
+        "h": "Incident two: HCP Terraform",
+        "p": [
+         "On 9 December HashiCorp added a second finding to the same bulletin: unauthorized access inside HCP Terraform. It suspended the service to contain the activity. Its status page lists a full outage and also names HCP Waypoint, another hosted product, as affected.",
+         "On 11 December it said a small subset of customers had been affected and had been notified directly. It has not given a number."
+        ]
+       },
+       {
+        "h": "What HashiCorp says is safe",
+        "list": [
+         "Published releases: no evidence that any community or enterprise release was compromised.",
+         "The Signore1 signing key: that part of the investigation is complete, and found no evidence the key was compromised or taken.",
+         "Release signing: a review of 4 to 8 December found no unauthorized signing that succeeded.",
+         "Software that customers run themselves, including Vault, Terraform, Packer, Boundary, Consul and Nomad: not affected by the HCP Terraform access."
+        ],
+        "p": [
+         "These are the company's own findings. It also says the wider investigation is not finished."
+        ]
+       },
+       {
+        "h": "What is still unknown",
+        "list": [
+         "Whether the two incidents are connected. The bulletin covers both but does not say.",
+         "How the intruder got into HCP Terraform, and for how long.",
+         "Whether customers' state files, variables or tokens were read. The bulletin does not address this.",
+         "How many customers are affected.",
+         "Who did it. None of the sources we read names anyone.",
+         "When the service will return. HashiCorp says it is strengthening security before it restores the service, and gives no date."
+        ]
+       },
+       {
+        "h": "What users are told to do",
+        "p": [
+         "HashiCorp's bulletin gives four steps:"
+        ],
+        "list": [
+         "Check activity logs for anything suspicious, including the warning signs listed in the bulletin.",
+         "Pin Terraform dependencies with lock files, so versions cannot change without you noticing.",
+         "Download providers only from official channels such as the Terraform Registry.",
+         "Pause automatic upgrades of Terraform, its providers and other HashiCorp software for now."
+        ]
+       },
+       {
+        "h": "Advice from outside HashiCorp",
+        "p": [
+         "Aikido goes a little further and suggests using only packages published before 5 December. Scalr advises replacing long-lived cloud keys stored in the hosted service and checking cloud audit logs. Scalr sells a competing product, so it has an interest in this story, but HashiCorp has not said whether those stored keys were seen."
+        ]
+       },
+       {
+        "h": "Timeline",
+        "list": [
+         "5 December: HashiCorp spots suspicious activity in its build systems.",
+         "7 December: HashiCorp publishes its bulletin, HCSEC-2026-64, and Aikido publishes its analysis.",
+         "8 December: HashiCorp reports no evidence that the Signore1 key or published releases were compromised.",
+         "9 December: HashiCorp discloses unauthorized access to HCP Terraform and suspends the service.",
+         "11 December: HashiCorp confirms that a small subset of customers was affected.",
+         "14 December: the service is still suspended, according to Scalr's running update."
+        ]
+       }
+      ]
+     }
     },
     {
      "title": "OpenAI confirms it will not reveal its Jony Ive hardware device this year",

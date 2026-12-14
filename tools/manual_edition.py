@@ -12,7 +12,8 @@ checks that every edition must pass before it is committed.
 
 stories.json is a JSON list of stories with: title, one_liner, summary, eli5, why_it_matters, topic, type,
 labs, people, concepts, spotlight, spotlight_reason, sources [{title, url, name, kind}], published (UTC ISO).
-Optional: rank (wanted position in the final list), new_terms, buzz.
+Optional: rank (wanted position in the final list), new_terms, buzz, and article for a full-length piece on the
+story's own page: {"updated": "YYYY-MM-DD", "sections": [{"h": heading, "p": [paragraphs], "list": [items]}]}.
 After add/order/drop, run python tools/bundle_data.py, then check.
 """
 import argparse
@@ -203,7 +204,7 @@ def cmd_check(a):
                   "published", "rank", "id", "date"]:
             if s.get(f) in (None, "", []):
                 errors.append(f"{sid}: missing {f}")
-        for f in TEXT + ["new_terms"]:
+        for f in TEXT + ["new_terms", "article"]:
             txt = json.dumps(s.get(f, ""), ensure_ascii=False)
             if any(d in txt for d in DASHES):
                 errors.append(f"{sid}: dash in {f}")

@@ -109,6 +109,17 @@ concepts and the people behind it.</p>
     return url
 
 
+def article_html(s):
+    """The optional long version of a story: story["article"] = {"updated", "sections": [{"h", "p": [], "list": []}]}."""
+    out = []
+    for sec in (s.get("article") or {}).get("sections", []):
+        out.append(f"<h2>{e(sec['h'])}</h2>")
+        out += [f"<p>{e(p)}</p>" for p in sec.get("p", [])]
+        if sec.get("list"):
+            out.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in sec["list"]) + "</ul>")
+    return "".join("\n" + x for x in out)
+
+
 def build():
     meta = read(DATA / "meta.json", {})
     labs = {l["id"]: l["name"] for l in meta.get("labs", [])}
@@ -140,26 +151,31 @@ def build():
         src = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}: {e(x["title"])}</a> '
                       f'<span class="kind">{e(x["kind"])}</span></li>' for x in s.get("sources", []))
         tags = "".join(f'<span class="chip">{e(labs.get(l, l))}</span>' for l in s.get("labs", [])) + concept_chips(s.get("concepts", []))
+        art = s.get("article")
+        updated = art["updated"] if art else s["date"]
+        n_src = len(s.get("sources", [])) if art else s.get("buzz", 1)
+        note = (f"Written from the sources above. Last updated {long_date(updated)}." if art else
+                "Written from the sources above and checked by a second AI model; every number was matched against the sources.")
         body = f"""<article class="static-story">
 <p class="static-kicker"><a href="../e/{e(s['date'])}.html">{e(long_date(s['date']))}</a>, {e(topics.get(s.get('topic'), s.get('topic', '')))},
-{s.get('buzz', 1)} source{'s' if s.get('buzz', 1) != 1 else ''}</p>
+{n_src} source{'s' if n_src != 1 else ''}{f", updated {e(short_date(updated))}" if art else ""}</p>
 <h1>{e(s['title'])}</h1>
 <p class="one-liner">{e(s['one_liner'])}</p>
 <p>{e(s['summary'])}</p>
-{f'<div class="eli5"><h4>Like I am 5</h4><p>{e(s["eli5"])}</p></div>' if s.get('eli5') else ''}
+{f'<div class="eli5"><h4>Like I am 5</h4><p>{e(s["eli5"])}</p></div>' if s.get('eli5') else ''}{article_html(s)}
 {f'<div class="why"><h4>Why it matters</h4><p>{e(s["why_it_matters"])}</p></div>' if s.get('why_it_matters') else ''}
 <div class="sources"><h4>Sources, original first</h4><ol>{src}</ol></div>
 {f'<div class="tags">{tags}</div>' if tags else ''}
-<p class="asof">Written from the sources above and checked by a second AI model; every number was matched against the sources.</p>
+<p class="asof">{note}</p>
 </article>"""
         ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"][:110],
-              "description": s["one_liner"], "datePublished": s.get("published") or s["date"], "dateModified": s["date"],
+              "description": s["one_liner"], "datePublished": s.get("published") or s["date"], "dateModified": updated,
               "author": {"@type": "Organization", "name": NAME, "url": SITE},
               "publisher": {"@type": "Organization", "name": NAME, "url": SITE},
               "mainEntityOfPage": SITE + f"s/{s['id']}.html", "image": SITE + OG_IMAGE,
               "isBasedOn": [x["url"] for x in s.get("sources", []) if x.get("kind") != "discussion"]}
         urls.append((page(f"s/{s['id']}.html", s["title"], s["one_liner"], body, f"#/today/{s['date']}/{s['id']}",
-                          ld=ld), s["date"]))
+                          ld=ld), updated))
 
     # editions
     for d, ed in editions.items():

@@ -103,6 +103,7 @@
     const tags = chipsLabs(s.labs) + chipsPeople(s.people) + chipsConcepts(s.concepts);
     return `<div class="detail">
       <p>${esc(s.summary)}</p>
+      ${s.article ? `<p><a href="s/${esc(s.id)}.html"><b>Read the full article</b></a></p>` : ""}
       ${s.eli5 ? `<div class="eli5"><h4>${icon("eli5")} Like I'm 5</h4><p>${esc(s.eli5)}</p></div>` : ""}
       ${s.why_it_matters ? `<div class="why"><h4>Why it matters</h4><p>${esc(s.why_it_matters)}</p></div>` : ""}
       ${s.spotlight_reason ? `<div class="why"><h4>${icon("spot")} Why it is in the spotlight</h4><p>${esc(s.spotlight_reason)}</p></div>` : ""}
@@ -114,7 +115,7 @@
   function kicker(s) {
     return `<div class="kicker"><span class="rank">${String(s.rank).padStart(2, "0")}</span>
       <span>${esc(topicName(s.topic))}</span>
-      <span>${plural(s.buzz || 1, "source")}</span>
+      <span>${plural(s.article ? s.sources.length : s.buzz || 1, "source")}</span>
       ${s.spotlight ? `<span class="spot">Spotlight</span>` : ""}</div>`;
   }
 
@@ -814,7 +815,7 @@
         <div>
           <h3 class="section-title">The stories that mattered most</h3>
           <ol class="wk-top">${top.map((s) => `<li><div class="kicker"><span>${esc(fmtDate(s.date))}</span><span>${esc(topicName(s.topic))}</span>
-            <span>${plural(s.buzz || 1, "source")}</span></div>
+            <span>${plural(s.article ? s.sources.length : s.buzz || 1, "source")}</span></div>
             <a class="wk-title" href="#/today/${esc(s.date)}/${esc(s.id)}">${esc(s.title)}</a><p>${esc(s.one_liner)}</p></li>`).join("")}</ol>
           <h3 class="section-title">What the week was about</h3>
           ${countBoard(topics, 9)}
