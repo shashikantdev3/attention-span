@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "date": "2026-12-14",
+   "file": "2026-12.json",
+   "count": 3,
+   "spotlight": 0,
+   "lead": "An Azure Storage failure disrupts Microsoft's cloud in many regions at once and takes virtual machines and databases down with it"
+  },
+  {
    "date": "2026-12-13",
    "file": "2026-12.json",
    "count": 10,
@@ -470,6 +477,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-13",
- "updated": "2026-12-14T01:19:47Z"
+ "latest": "2026-12-14",
+ "updated": "2026-12-14T01:21:12Z"
 }

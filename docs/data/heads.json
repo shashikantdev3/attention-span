@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T13:30:59Z",
+ "updated_at": "2026-12-14T01:21:13Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,157 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n4lprwibis2c",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+   "posted_at": "2026-12-14T00:51:05Z",
+   "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
+   "links": [
+    {
+     "text": "datasette.io/videos/day-1...",
+     "url": "https://datasette.io/videos/day-13-shot-scraper-video"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://datasette.io/videos/day-13-shot-scraper-video",
+    "title": "shot-scraper video, to help agents make videos of their work",
+    "text": "Transcript of a Datasette video, with frames from the video."
+   },
+   "likes": 13,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Willison presents shot-scraper video, his command line tool that records demos of web apps from a storyboard file. He designed the format to be easy for agents to write, so they can show their work.",
+   "concepts": [
+    "agent",
+    "tool-use"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "bsky-simonwillison.net-3n4lhao6ikk2z",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+   "posted_at": "2026-12-13T22:18:16Z",
+   "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+   "links": [
+    {
+     "text": "simonwillison.net/2026/Dec/13/...",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
+   },
+   "likes": 31,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
+   "concepts": [
+    "multimodal-model"
+   ],
+   "story": "2026-12-12-openai-releases-gpt-6-3-astra-which-can-see-and-hear-video-d",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4ldbktsec2f",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
+   "posted_at": "2026-12-13T21:07:11Z",
+   "text": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.\n\nI had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI. Not all the ideas are great, but they can inspire yours industrial-atlas.netlify.app",
+   "links": [
+    {
+     "text": "industrial-atlas.netlify.app",
+     "url": "https://industrial-atlas.netlify.app/"
+    }
+   ],
+   "context": null,
+   "likes": 49,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Mollick says many founders sell AI products to industries, but fewer use AI to transform the industries themselves. He had GPT-6.3 Astra imagine changes for 1,012 industries and says not all the ideas are great.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "x-2132200923648942461",
+   "platform": "x",
+   "url": "https://x.com/edzitron/status/2132200923648942461",
+   "posted_at": "2026-12-13T19:48:09Z",
+   "date_only": false,
+   "text": "40k Blackwell GPUs if they were in a gb200 nvl72 would be, at $4m a pop, about $2.2bn. Seems like a lot to me! Billions of dollars’ worth. https://t.co/7rHwxpqCAB",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">40k Blackwell GPUs if they were in a gb200 nvl72 would be, at $4m a pop, about $2.2bn. Seems like a lot to me! Billions of dollars’ worth. <a href=\"https://t.co/7rHwxpqCAB\">https://t.co/7rHwxpqCAB</a></p>&mdash; Ed Zitron (@edzitron) <a href=\"https://x.com/edzitron/status/2132200923648942461?ref_src=twsrc%5Etfw\">December 13, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ed-zitron",
+   "note": "cited by Techmeme under the Blackwell in China report",
+   "meaning": "Zitron estimates that 40k Blackwell GPUs, if they were in Nvidia's GB200 NVL72 systems, would be worth about $2.2bn, and says that seems like a lot to him.",
+   "concepts": [
+    "gpu"
+   ],
+   "story": "2026-12-13-tencent-and-alibaba-models-carry-the-fingerprint-of-restrict",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "x-2132195092957909002",
+   "platform": "x",
+   "url": "https://x.com/GavinSBaker/status/2132195092957909002",
+   "posted_at": "2026-12-13T19:24:59Z",
+   "date_only": false,
+   "text": "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.\n\n40,000 Blackwells is an *irrelevant* amount of compute relative to what we have in America and insufficient to train a frontier model. https://t.co/rkM2SJ4Gx1",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.<br><br>40,000 Blackwells is an *irrelevant* amount of compute relative to what we have in America and insufficient to train a frontier model. <a href=\"https://t.co/rkM2SJ4Gx1\">https://t.co/rkM2SJ4Gx1</a></p>&mdash; Gavin Baker (@GavinSBaker) <a href=\"https://x.com/GavinSBaker/status/2132195092957909002?ref_src=twsrc%5Etfw\">December 13, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gavin-baker",
+   "note": "cited by Techmeme under the Blackwell in China report",
+   "meaning": "Baker argues that 40,000 Blackwell chips in China is not a large amount. He says Nvidia has sold roughly 10 million of them, and that 40,000 is too few to train a frontier model.",
+   "concepts": [
+    "gpu",
+    "scaling-laws"
+   ],
+   "story": "2026-12-13-tencent-and-alibaba-models-carry-the-fingerprint-of-restrict",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "x-2132065698134516080",
+   "platform": "x",
+   "url": "https://x.com/kyleichan/status/2132065698134516080",
+   "posted_at": "2026-12-13T10:50:48Z",
+   "date_only": false,
+   "text": "The purge of Shanghai party chief Chen Jining is seen by some as a clash between two different AI strategies for China:\n\n1. A more internationalist one with foreign capital & collaboration\n\n2. One more focused on technological self-reliance @Lingling_Wei https://t.co/O4ZU81JJ4M",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The purge of Shanghai party chief Chen Jining is seen by some as a clash between two different AI strategies for China:<br><br>1. A more internationalist one with foreign capital &amp; collaboration<br><br>2. One more focused on technological self-reliance <a href=\"https://x.com/Lingling_Wei?ref_src=twsrc%5Etfw\">@Lingling_Wei</a> <a href=\"https://t.co/O4ZU81JJ4M\">https://t.co/O4ZU81JJ4M</a></p>&mdash; Kyle Chan (@kyleichan) <a href=\"https://x.com/kyleichan/status/2132065698134516080?ref_src=twsrc%5Etfw\">December 13, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "kyle-chan",
+   "note": "cited by Techmeme under the WSJ story on Xi, Shanghai and AI",
+   "meaning": "Chan says some see the purge of Shanghai party chief Chen Jining as a clash between two AI strategies for China: one open to foreign capital and collaboration, the other focused on technological self-reliance.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-13-clashes-with-xi-over-ai-policy-were-behind-the-fall-of-shang",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
    "id": "x-2131870791688175710",
    "platform": "x",
    "url": "https://x.com/sama/status/2131870791688175710",
@@ -2032,8 +2183,8 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
    },
-   "likes": 66,
-   "reposts": 7,
+   "likes": 70,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
    "concepts": [
@@ -2053,8 +2204,8 @@
    "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
    "links": [],
    "context": null,
-   "likes": 81,
-   "reposts": 5,
+   "likes": 92,
+   "reposts": 6,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
    "concepts": [],
@@ -2184,7 +2335,7 @@
    "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
    "links": [],
    "context": null,
-   "likes": 103,
+   "likes": 104,
    "reposts": 7,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
@@ -2205,7 +2356,7 @@
    "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
    "links": [],
    "context": null,
-   "likes": 192,
+   "likes": 194,
    "reposts": 19,
    "via": "feed",
    "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
