@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T01:21:13Z",
+ "updated_at": "2026-12-14T13:20:09Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,46 @@
  ],
  "posts": [
   {
+   "id": "x-2132360079894528453",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2132360079894528453",
+   "posted_at": "2026-12-14T06:20:35Z",
+   "date_only": false,
+   "text": "We are in the Singularity https://t.co/LGeO6Kc7RB",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We are in the Singularity <a href=\"https://t.co/LGeO6Kc7RB\">https://t.co/LGeO6Kc7RB</a></p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2132360079894528453?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "linked by Techmeme under the Quanta math story",
+   "meaning": "Elon Musk claims we are already in the Singularity, the idea of a point where machine intelligence runs ahead of people. He gives no evidence in the post itself, so read it as his opinion.",
+   "concepts": [
+    "agi"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "x-2132311826457047475",
+   "platform": "x",
+   "url": "https://x.com/kyleichan/status/2132311826457047475",
+   "posted_at": "2026-12-14T03:08:50Z",
+   "date_only": false,
+   "text": "“There is close to an off switch to the artificial intelligence boom in the supply of rare earths,” said Kyle Chan, a specialist in China’s technology development at the Brookings Institution, a Washington research group. https://t.co/IOqeAR7RtZ",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">“There is close to an off switch to the artificial intelligence boom in the supply of rare earths,” said Kyle Chan, a specialist in China’s technology development at the Brookings Institution, a Washington research group. <a href=\"https://t.co/IOqeAR7RtZ\">https://t.co/IOqeAR7RtZ</a></p>&mdash; Kyle Chan (@kyleichan) <a href=\"https://x.com/kyleichan/status/2132311826457047475?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "kyle-chan",
+   "note": "linked by Techmeme under the US-China story",
+   "meaning": "Kyle Chan of Brookings shares his own quote: he sees the supply of rare earths as close to an off switch for the AI boom.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
    "id": "bsky-simonwillison.net-3n4lprwibis2c",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,8 +2034,8 @@
     "title": "shot-scraper video, to help agents make videos of their work",
     "text": "Transcript of a Datasette video, with frames from the video."
    },
-   "likes": 13,
-   "reposts": 1,
+   "likes": 51,
+   "reposts": 4,
    "via": "feed",
    "meaning": "Willison presents shot-scraper video, his command line tool that records demos of web apps from a storyboard file. He designed the format to be easy for agents to write, so they can show their work.",
    "concepts": [
@@ -2026,8 +2066,8 @@
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
    },
-   "likes": 31,
-   "reposts": 1,
+   "likes": 45,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
    "concepts": [
@@ -2052,8 +2092,8 @@
     }
    ],
    "context": null,
-   "likes": 49,
-   "reposts": 3,
+   "likes": 78,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Mollick says many founders sell AI products to industries, but fewer use AI to transform the industries themselves. He had GPT-6.3 Astra imagine changes for 1,012 industries and says not all the ideas are great.",
    "concepts": [],
@@ -2106,6 +2146,27 @@
    "added": "2026-12-14"
   },
   {
+   "id": "x-2132189610436600182",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2132189610436600182",
+   "posted_at": "2026-12-13T19:03:11Z",
+   "date_only": false,
+   "text": "The intelligence explosion has begun, and once it reaches your field, seemingly intractable problems will be solved in exactly this way: by alien minds taking strange, hidden paths that no human would ever have seen, and none could ever have traversed. This is the future. https://t.co/9Ec59hRsa3",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The intelligence explosion has begun, and once it reaches your field, seemingly intractable problems will be solved in exactly this way: by alien minds taking strange, hidden paths that no human would ever have seen, and none could ever have traversed. This is the future. <a href=\"https://t.co/9Ec59hRsa3\">https://t.co/9Ec59hRsa3</a> <a href=\"https://t.co/swSbz1Dy4b\">pic.twitter.com/swSbz1Dy4b</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2132189610436600182?ref_src=twsrc%5Etfw\">December 13, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "linked by Techmeme",
+   "meaning": "Andrew Curran argues that an intelligence explosion has begun, and that AI will solve seemingly intractable problems by strange routes no human would have found.",
+   "concepts": [
+    "agi"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
    "id": "x-2132065698134516080",
    "platform": "x",
    "url": "https://x.com/kyleichan/status/2132065698134516080",
@@ -2122,6 +2183,27 @@
     "ai-governance"
    ],
    "story": "2026-12-13-clashes-with-xi-over-ai-policy-were-behind-the-fall-of-shang",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "x-2131873029315825947",
+   "platform": "x",
+   "url": "https://x.com/deedydas/status/2131873029315825947",
+   "posted_at": "2026-12-12T22:05:13Z",
+   "date_only": false,
+   "text": "\"We estimate Chinese operators can access ~126,000 mixed datacenter Blackwell GPUs across Chinese labs and offshore Asian clouds. Our model puts ~27,000 to ~40,000 on mainland soil\"\n\nPretty damning evidence that there are B300s in China and even explicit efforts to hide them! https://t.co/f5bpcMMIuM",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">&quot;We estimate Chinese operators can access ~126,000 mixed datacenter Blackwell GPUs across Chinese labs and offshore Asian clouds. Our model puts ~27,000 to ~40,000 on mainland soil&quot;<br><br>Pretty damning evidence that there are B300s in China and even explicit efforts to hide them! <a href=\"https://t.co/f5bpcMMIuM\">https://t.co/f5bpcMMIuM</a></p>&mdash; Deedy (@deedydas) <a href=\"https://x.com/deedydas/status/2131873029315825947?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "deedy-das",
+   "note": "linked by Techmeme under the Blackwell story",
+   "meaning": "Deedy Das quotes an estimate that Chinese operators can reach about 126,000 Blackwell GPUs, with about 27,000 to 40,000 of them in mainland China. Das calls it pretty damning evidence that B300 chips are there.",
+   "concepts": [
+    "gpu"
+   ],
+   "story": "2026-12-13-tencent-and-alibaba-models-carry-the-fingerprint-of-restrict",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-14"
@@ -2183,7 +2265,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
    },
-   "likes": 70,
+   "likes": 71,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
@@ -2204,7 +2286,7 @@
    "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
    "links": [],
    "context": null,
-   "likes": 92,
+   "likes": 93,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
@@ -2234,6 +2316,25 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-13"
+  },
+  {
+   "id": "x-2131813284403884098",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2131813284403884098",
+   "posted_at": "2026-12-12T18:07:48Z",
+   "date_only": false,
+   "text": "openai/math has been updated. https://t.co/Ov0A0iNXmB",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">openai/math has been updated. <a href=\"https://t.co/Ov0A0iNXmB\">https://t.co/Ov0A0iNXmB</a> <a href=\"https://t.co/GEsaXscpDo\">pic.twitter.com/GEsaXscpDo</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2131813284403884098?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "linked by Techmeme under the OpenAI math story",
+   "meaning": "Andrew Curran points out that OpenAI has updated its public math repository, which is where it posts proofs written by its models.",
+   "concepts": [],
+   "story": "2026-12-12-openai-posts-12-ai-written-math-manuscripts-claiming-proofs",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-14"
   },
   {
    "id": "x-2131803672946630736",
@@ -2313,7 +2414,7 @@
     "title": "Quoted post by @tedunderwood.com",
     "text": "The thing that is troubling me right now is that I see a bunch of forces — the labs' desire for regulatory capture, govt desire for control, and uninformed moral panic of anxious white-collar workers — converging on the likelihood of nationalizing AI under a national security frame."
    },
-   "likes": 68,
+   "likes": 69,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues that a degree of soft nationalization of AI is already happening, because the national security apparatus is the only regulator actively controlling it right now.",
@@ -2356,7 +2457,7 @@
    "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
    "links": [],
    "context": null,
-   "likes": 194,
+   "likes": 195,
    "reposts": 19,
    "via": "feed",
    "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
@@ -2394,7 +2495,7 @@
    "text": "Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will be worth it. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals.",
    "links": [],
    "context": null,
-   "likes": 37,
+   "likes": 38,
    "reposts": 2,
    "via": "feed",
    "meaning": "Nathan Lambert expects to spend much of 2027 on policy work in Washington. He argues that the case for open models rests on innovation, safety and spreading power, which he calls very American ideals.",
@@ -2421,7 +2522,7 @@
     }
    ],
    "context": null,
-   "likes": 120,
+   "likes": 121,
    "reposts": 5,
    "via": "feed",
    "meaning": "After early testing, Ethan Mollick says GPT-6.3 Astra is much easier to steer than GPT-6.2 and far more pleasant to work with. As an example he shares a fantasy city simulation it built, with an economy, characters and quests.",
@@ -2632,7 +2733,7 @@
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
     "text": "YouTube video by Simon Willison"
    },
-   "likes": 58,
+   "likes": 59,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison shows Qwen 3.5 4B and Qwen 4 35B-A3B running locally to power Datasette Agent, saying both handle SQL well and the larger one can build custom HTML and JS dashboards, plus a new plugin for running local models.",

@@ -8069,12 +8069,66 @@
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "generated_at": "2026-12-14T01:21:12Z",
+   "generated_at": "2026-12-14T13:21:14Z",
    "stories": [
+    {
+     "title": "DeepSeek updates its open V4.1 Flash model, trained on both Nvidia and Huawei Ascend chips, with large gains in computer use and long agent tasks",
+     "one_liner": "The new version keeps the same API name and price, and the weights are free to download under the MIT license.",
+     "summary": "DeepSeek has released DeepSeek-V4.1-Flash-1214, the second update to the small model it launched in September. Its change log says the model was trained jointly on Nvidia chips and Ascend 950DT chips, the line made by Huawei. DeepSeek's own tests show the score on Terminal-Bench 4.1 rising from 39.2 to 61.1 against the October version, and on Terminal-Bench Science from 11.3 to 46.5. On OSWorld V2.1, a test of operating a computer, it reports 83.3, above its figure for GPT 6.2 Sol (75.5) and below Claude Opus 5.5 (87.2). The company says the model calls tools in parallel, so it spends less time waiting and finishes tasks sooner with about the same amount of output. Its model card says the model performs on par with open models several times its size but still trails leading proprietary ones. The website, app and API have already switched to it, and developers keep using the name deepseek-flash at the same price.",
+     "eli5": "DeepSeek made its small, free AI model better at using a computer by itself and at long jobs. Part of its schooling was done on Chinese chips instead of only American ones.",
+     "why_it_matters": "Builders who already call deepseek-flash get the new model without changing code, and anyone can download the weights. The change log is also DeepSeek's own statement that Ascend chips were used in training, not only to run the finished model. The scores are the company's and have not been checked by others here.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "deepseek",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "computer-use",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+       "name": "DeepSeek",
+       "title": "Change log: DeepSeek-V4.1-Flash-1214 (in Chinese)",
+       "kind": "original"
+      },
+      {
+       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+       "name": "DeepSeek on Hugging Face",
+       "title": "DeepSeek-V4.1-Flash-1214 model card",
+       "kind": "original"
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50889013",
+       "name": "Hacker News",
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T12:40:17Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 1,
+     "id": "2026-12-14-deepseek-updates-its-open-v4-1-flash-model-trained-on-both-n",
+     "date": "2026-12-14"
+    },
     {
      "title": "An Azure Storage failure disrupts Microsoft's cloud in many regions at once and takes virtual machines and databases down with it",
      "one_liner": "Microsoft suspects a recent software or configuration change and says it has found no evidence of a cyberattack.",
-     "summary": "Microsoft's Azure cloud has been hit by a storage failure that began at about 17:30 UTC on 13 December. The Register reported that at least a dozen services were affected, including Virtual Machines, Azure SQL Database, Cosmos DB, Key Vault and Web Apps, with problems in all Azure locations other than China. Microsoft traces the trouble to the Host Agent, software that manages the servers behind Azure Storage, which has been crashing or failing to start. It sees signs of memory corruption and believes a recent software or configuration change may be involved, but has not confirmed the root cause. New server failures steadied after it paused deployments. In its latest update before this edition, Microsoft said about half of the affected virtual machines had recovered in the previous 45 minutes and that the fix was being rolled out to more storage clusters. Indian airline IndiGo blamed a global Microsoft outage for cancelled flights and manual check-in, Startup Fortune reports, though Microsoft has not confirmed the link.",
+     "summary": "Microsoft's Azure cloud has been hit by a storage failure that began at about 17:30 UTC on 13 December. The Register reported that at least a dozen services were affected, including Virtual Machines, Azure SQL Database, Cosmos DB, Key Vault and Web Apps, with problems in all Azure locations other than China. Microsoft traces the trouble to the Host Agent, software that manages the servers behind Azure Storage, which has been crashing or failing to start. It sees signs of memory corruption and believes a recent software or configuration change may be involved, but has not confirmed the root cause. New server failures steadied after it paused deployments. ITPro, citing Microsoft's status update, later put the start at 17:20 UTC and said about 97.8% of affected storage nodes were restored by 00:28 UTC on 14 December, with disruption lasting more than 11 hours overall. Indian airline IndiGo blamed a global Microsoft outage for manual check-in and cancelled more than 200 flights, affecting about 51,000 passengers, ITPro says.",
      "eli5": "Many apps and websites keep their files on Microsoft's computers. A helper program on those computers started crashing, so lots of services stopped working until Microsoft could repair them.",
      "why_it_matters": "Many AI apps and agents keep their data, secrets and databases on Azure. Startup Fortune reports that Microsoft warned several paired regions were failing too, so switching to a neighboring region might not have helped.",
      "topic": "microsoft",
@@ -8103,6 +8157,12 @@
        "kind": "press"
       },
       {
+       "url": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption",
+       "name": "ITPro",
+       "title": "Microsoft outage: What we know so far as agent 'memory corruption' sparks lengthy Azure Storage disruption",
+       "kind": "press"
+      },
+      {
        "title": "Azure storage outage forces IndiGo into manual check-in and flight cancellations",
        "url": "https://startupfortune.com/azure-storage-outage-forces-indigo-into-manual-check-in-and-flight-cancellations",
        "name": "Startup Fortune",
@@ -8124,8 +8184,96 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-14-an-azure-storage-failure-disrupts-microsoft-s-cloud-in-many",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "A bipartisan Senate bill would let the US Commerce Department examine top AI developers and temporarily block risky model releases, Semafor reports",
+     "one_liner": "The proposal from Republican Jim Banks and Democrat Andy Kim covers only closed models above set levels of revenue or compute spending.",
+     "summary": "Senators Jim Banks of Indiana and Andy Kim of New Jersey have a proposal that would give the Commerce Department power over the release of advanced AI models, according to details shared with Semafor. Commerce could examine covered developers to collect the information it needs to judge national security risks. Developers would have to share what their models can do in cyber and national security, and the risks they pose. Commerce could also issue a temporary cease-and-desist order when a specific act or practice creates an imminent or substantial national security threat. That power would be limited to a narrow set of risks and open to review by a court. The bill would apply only to closed-source models with more than $500 million in revenue or more than $1 billion in compute spending.",
+     "eli5": "Two US senators from rival parties want the government to be able to look inside the biggest AI companies. If a new AI looked dangerous, officials could order a pause, and a judge could check that order.",
+     "why_it_matters": "Semafor says the proposal may be narrow enough to draw broad support in Congress, and notes that it is striking for a Republican to back government power over what a private AI company releases. Open-weight models fall outside it as described. It is still a proposal, not law.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+       "name": "Semafor",
+       "title": "Exclusive: Bipartisan proposal could block AI models",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T07:59:07Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 3,
+     "id": "2026-12-14-a-bipartisan-senate-bill-would-let-the-us-commerce-departmen",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "South Korea unveils free AI assistants for the whole population, run by SK Telecom, KT and Kakao on homegrown models",
+     "one_liner": "The 'AI for All' services open on Tuesday at 10am local time and can be reached by phone call, text or messaging app.",
+     "summary": "South Korea's science ministry held a launch event on Monday for 'AI for All', a state-backed program that gives everyone free access to Korean AI assistants. Three teams led by SK Telecom, KT and Kakao run the services, with money and GPU support from the government. SK Telecom's agent, A.ll, can issue public certificates, call restaurants and book trains. KT's Eeumcube works by call, text and TV, and links to partner services in education, fashion and real estate. Kakao's Dr.TalkTalk sits inside the KakaoTalk messenger and uses Kakao's own model along with LG's Exaone. The ministry plans to add personal agents from 2027 for tasks such as managing assets and planning retirement. Government data cited by Free Malaysia Today says more than 23 million people in the country used ChatGPT last year.",
+     "eli5": "South Korea is giving everyone a free AI helper made in their own country. You can phone it or text it to book a train or get an official paper.",
+     "why_it_matters": "The program is a test of whether a government can win people over to local AI when foreign services are already popular. Korea JoongAng Daily reports that Meta's Muse passed 460,000 daily users in Korea four days after its launch there.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.koreajoongangdaily.com/business/korea-to-open-free-homegrown-ai-assistants-to-bring-public-services-closer-to-everyone/13022071",
+       "name": "Korea JoongAng Daily",
+       "title": "Korea to open free homegrown AI assistants to bring public services closer to everyone",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/south-korea-launches-free-homegrown-ai-chatbot",
+       "name": "Free Malaysia Today",
+       "title": "South Korea launches free homegrown AI chatbot",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T07:18:34Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 4,
+     "id": "2026-12-14-south-korea-unveils-free-ai-assistants-for-the-whole-populat",
      "date": "2026-12-14"
     },
     {
@@ -8170,7 +8318,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-14-leaders-of-australia-canada-germany-and-mexico-meet-altman-a",
      "date": "2026-12-14"
     },
@@ -8219,15 +8367,175 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 3,
+     "rank": 6,
      "id": "2026-12-14-dario-amodei-tells-60-minutes-ai-needs-a-speed-limit-and-put",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Meta's Instagram, Facebook, WhatsApp and Muse AI agent are hit by an outage the company blames on an internal technical issue",
+     "one_liner": "Meta says the disruption was not a cyberattack. Downdetector logged more than 180,000 problem reports for Instagram.",
+     "summary": "Meta's main services were disrupted on Monday, with trouble reported on Instagram, Facebook and WhatsApp. CNBC found that images would not send on WhatsApp, some Facebook feeds would not load, and some Instagram profiles showed the screen meant for new users. The tracking site Downdetector recorded more than 180,000 reports about Instagram from about midnight US Eastern time, and about 40,000 about Facebook. It also recorded problems with Muse, Meta's AI agent. By around 6:40am Eastern, reports had dropped to fewer than 200 for Instagram and around 100 for Facebook. Meta spokesperson Andy Stone said a technical issue in an internal system had disrupted some services and that it was not a cyberattack.",
+     "eli5": "Instagram, Facebook, WhatsApp and Meta's AI helper stopped working properly for a while. Meta says something inside its own systems broke and nobody attacked it.",
+     "why_it_matters": "The outage hit Meta's AI agent at the same time as its social apps. It came within hours of the Azure storage failure, but no source read for this story links the two.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+       "name": "CNBC",
+       "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T06:25:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 7,
+     "id": "2026-12-14-meta-s-instagram-facebook-whatsapp-and-muse-ai-agent-are-hit",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Chinese server maker H3C plans to halve its guarantee for Nvidia purchases to $1 billion from April 2027",
+     "one_liner": "A filing by parent company Unisplendour gives no reason for the lower cap.",
+     "summary": "Unisplendour says its H3C unit plans to guarantee up to $1 billion of purchases from Nvidia, according to a Reuters report carried by The Edge Malaysia. H3C would repay Nvidia if two of its subsidiaries could not, which lets them receive products before paying in full. The current limit is $2 billion and ends on March 31, 2027. The two are not directly comparable, because the old guarantee covers one subsidiary and the new one would cover two. The new guarantee would run from April 1, 2027 to May 31, 2029 and still needs shareholder approval. The filing, dated December 10, does not say which Nvidia products are involved or whether US export controls would affect them.",
+     "eli5": "A Chinese company promises to pay Nvidia if its smaller companies cannot. It now plans to promise half as much money as before.",
+     "why_it_matters": "The plan shows H3C wants to keep buying from Nvidia while US rules tighten, the report says. Reuters also reported last month that Tencent, Alibaba and ByteDance were moving part of their 2027 Nvidia budgets to Chinese alternatives. A guarantee is an upper limit, so a lower one does not by itself show that purchases are falling.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://theedgemalaysia.com/node/829679",
+       "name": "The Edge Malaysia (Reuters)",
+       "title": "China's H3C plans US$1 bil Nvidia product purchase-credit guarantee, down from US$2 bil",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T11:54:45Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 8,
+     "id": "2026-12-14-chinese-server-maker-h3c-plans-to-halve-its-guarantee-for-nv",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "OpenAI plans at least two Texas data centers of $4 billion or more each on land owned by the Wilks fracking family, Semafor reports",
+     "one_liner": "Eastland County officials were due to vote on Monday on a 10-year property tax waiver for Project Primrose.",
+     "summary": "OpenAI is planning a data center project called Project Primrose on a 3,500-acre site in Eastland County, about two hours west of Dallas, Semafor reports. Government records describe at least two data centers, each an investment of at least $4 billion. OpenAI confirmed to Semafor that the land is a ranch owned by a subsidiary of the Wilks family's company. County officials were set to vote on Monday on waiving property taxes for 10 years in return for yearly payments of $6 million per facility. OpenAI has pledged $50 million to a community fund, and says it will cover electricity costs and use cooling that does not draw on local public water. Local paper The Alliance Gazette reported on December 10 that the project was still a proposal, with no agreement signed and no final site plan. The result of the vote was not known when this was written.",
+     "eli5": "OpenAI wants to build giant computer buildings on a ranch in Texas. The local council has to decide whether to let it skip some taxes in return for yearly payments.",
+     "why_it_matters": "The deal shows what OpenAI is offering a rural county after the public backlash against data centers that Semafor describes. The plan also faces state politics: the incoming Texas governor has pledged to pause new data center approvals until lawmakers pass protections.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
+       "name": "Semafor",
+       "title": "Exclusive: OpenAI plans new Texas data centers on land owned by billionaire fracking family",
+       "kind": "press"
+      },
+      {
+       "url": "https://thealliancegazette.com/2026/12/10/project-primrose-how-to-have-a-say-december-14/",
+       "name": "The Alliance Gazette",
+       "title": "Project Primrose: How to have a say before and after the Dec. 14 meeting",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T00:24:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 9,
+     "id": "2026-12-14-openai-plans-at-least-two-texas-data-centers-of-4-billion-or",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "At least nine brokerages start covering Anthropic shares with buy ratings, with the stock up 47% since its November IPO",
+     "one_liner": "The wave came as limits on research by banks that worked on the share sale ran out.",
+     "summary": "At least nine brokerages, among them Goldman Sachs and Morgan Stanley, began covering Anthropic on Monday with ratings equivalent to buy, Bloomberg reports. The reports arrived once the research restrictions that follow a stock market listing had expired. The newest price targets run from $148 to $175, with Morgan Stanley the most optimistic of the new group. Bloomberg says the analysts point to the company's market position and growth prospects. Anthropic shares had gained 47% from the November IPO to Friday's close.",
+     "eli5": "Banks tell people which company shares they think are worth buying. Many of them just said Anthropic, the company that makes Claude, is one of those.",
+     "why_it_matters": "Bloomberg notes that the reports come from banks that underwrote the IPO, so they helped sell the shares they now recommend. Readers should weigh the ratings with that in mind.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+       "name": "Bloomberg",
+       "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T06:52:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 10,
+     "id": "2026-12-14-at-least-nine-brokerages-start-covering-anthropic-shares-wit",
      "date": "2026-12-14"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

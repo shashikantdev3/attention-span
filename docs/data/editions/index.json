@@ -3,9 +3,9 @@
   {
    "date": "2026-12-14",
    "file": "2026-12.json",
-   "count": 3,
+   "count": 10,
    "spotlight": 0,
-   "lead": "An Azure Storage failure disrupts Microsoft's cloud in many regions at once and takes virtual machines and databases down with it"
+   "lead": "DeepSeek updates its open V4.1 Flash model, trained on both Nvidia and Huawei Ascend chips, with large gains in computer use and long agent tasks"
   },
   {
    "date": "2026-12-13",
@@ -478,5 +478,5 @@
   }
  ],
  "latest": "2026-12-14",
- "updated": "2026-12-14T01:21:12Z"
+ "updated": "2026-12-14T13:21:14Z"
 }
