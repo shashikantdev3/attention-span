@@ -154,8 +154,12 @@ def build():
         art = s.get("article")
         updated = art["updated"] if art else s["date"]
         n_src = len(s.get("sources", [])) if art else s.get("buzz", 1)
-        note = (f"Written from the sources above. Last updated {long_date(updated)}." if art else
+        # stories marked "editor (...)" never went through the fact-checking model, so the page must not say they did
+        by_hand = str((s.get("checked") or {}).get("model", "")).startswith("editor")
+        note = ("Written from the sources above. This text has not been through our second AI model check." if by_hand else
                 "Written from the sources above and checked by a second AI model; every number was matched against the sources.")
+        if art:
+            note += f" Last updated {long_date(updated)}."
         body = f"""<article class="static-story">
 <p class="static-kicker"><a href="../e/{e(s['date'])}.html">{e(long_date(s['date']))}</a>, {e(topics.get(s.get('topic'), s.get('topic', '')))},
 {n_src} source{'s' if n_src != 1 else ''}{f", updated {e(short_date(updated))}" if art else ""}</p>
