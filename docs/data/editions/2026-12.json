@@ -7544,7 +7544,7 @@
   },
   "2026-12-13": {
    "date": "2026-12-13",
-   "generated_at": "2026-12-13T13:30:35Z",
+   "generated_at": "2026-12-14T01:19:47Z",
    "stories": [
     {
      "title": "OpenAI's extended Riemann hypothesis proof passes two outside computer checks, while mathematicians find bugs in some of its other new proofs",
@@ -7617,6 +7617,114 @@
      "date": "2026-12-13"
     },
     {
+     "title": "Tencent and Alibaba models carry the fingerprint of restricted Nvidia Blackwell chips, a new analysis says, bringing the count to six Chinese labs",
+     "one_liner": "Researcher Will DePue also found Alibaba logs listing 48 Blackwell GPUs beside machine names that point to Inner Mongolia and Shanghai.",
+     "summary": "Will DePue of Unemployment Labs has published a second report on Nvidia chips used by Chinese AI labs. It says Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry a number pattern left by Nvidia's Blackwell GB200 or GB300 chips when a model's starting weights are created. His November report named DeepSeek, Moonshot AI, MiniMax and Ant Group, so the total is now six labs. He also found 90 GPU identifiers in Alibaba's public performance logs, 48 of them next to machine names that suggest Ulanqab in Inner Mongolia or Shanghai. From this and other public records he estimates that Chinese operators can use about 126,000 Blackwell data center GPUs worldwide, with 27,000 to 40,000 of them in mainland China. The report says the evidence does not prove where any chip sits or how it was obtained, and that the estimate rests on assumptions the records cannot confirm.",
+     "eli5": "Every kind of computer chip leaves a tiny pattern in an AI model, a bit like a fingerprint. A researcher found the pattern of chips that need US permission to go to China inside models from two more Chinese companies.",
+     "why_it_matters": "These chips need a US license for export to China, and the report says none have been reported. Evidence taken from published model files and logs gives officials and outsiders a way to check chip controls that does not depend on what companies say.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "qwen",
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "pretraining",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+       "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+       "name": "Unemployment Labs",
+       "kind": "original"
+      },
+      {
+       "title": "Will DePue Identifies Blackwell GPU Traces Linked to China",
+       "url": "https://www.tokenpost.com/news/technology/73964",
+       "name": "TokenPost",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-12T21:36:52Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 2,
+     "id": "2026-12-13-tencent-and-alibaba-models-carry-the-fingerprint-of-restrict",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "US-China AI talks stall before the G20 in Miami, the FT reports, as the US trade chief says chip controls will stay",
+     "one_liner": "Jamieson Greer says Washington will not trade away controls on sensitive technology to avoid retaliation from Beijing.",
+     "summary": "Plans for an official US-China session on AI at the G20 summit in Miami have stalled, the Financial Times reports. The FT says new US limits on Chinese remote access to advanced chips and the scandal around Nvidia's Jensen Huang have complicated the talks. One of its sources said Washington gave the Chinese side no warning of the remote access rule, which led Beijing to question the point of the dialogue. A hotline for reporting AI incidents, part of the framework agreed in September, has not been set up. On Sunday US Trade Representative Jamieson Greer told ABC that China 'always likes to retaliate' and that the US will control sensitive goods, Politico reports. He called the new rules on smuggling and remote access important for protecting the 'crown jewels of our AI stack'. Donald Trump and Xi Jinping are due to have dinner on Tuesday.",
+     "eli5": "The US and China planned to talk about keeping AI safe, but the talks are stuck. One reason is that the US made new rules about who can use its best computer chips.",
+     "why_it_matters": "The September framework was meant to let the two countries warn each other about AI incidents. Without a working channel, that promise has no mechanism behind it, and the chip dispute now sits in the way of the safety talks.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Financial Times report on the stalled US-China AI dialogue",
+       "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+       "name": "Financial Times",
+       "kind": "press"
+      },
+      {
+       "title": "Trump trade chief denies administration went soft on chips to maintain China truce",
+       "url": "https://www.yahoo.com/news/politics/articles/trump-trade-chief-denies-administration-174327529.html",
+       "name": "Politico (on Yahoo News)",
+       "kind": "press"
+      },
+      {
+       "title": "US-China AI Safety Talks Stall Before Trump-Xi Miami Meeting",
+       "url": "https://www.tokenpost.com/news/regulation/74222",
+       "name": "TokenPost",
+       "kind": "press"
+      },
+      {
+       "title": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner",
+       "url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner",
+       "name": "ZeroHedge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-13T14:38:03Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 3,
+     "id": "2026-12-13-us-china-ai-talks-stall-before-the-g20-in-miami-the-ft-repor",
+     "date": "2026-12-13"
+    },
+    {
      "title": "Deleted GitHub posts suggest Baidu trained an ERNIE model on an estimated 6,144 restricted Nvidia B300 chips, Tom's Hardware reports",
      "one_liner": "A developer's bug report mentioned 768 servers of a chip labelled B30Z, and the line was removed minutes later.",
      "summary": "Baidu appears to have trained one of its ERNIE models on an estimated 6,144 Nvidia B300 GPUs, Tom's Hardware reports. The evidence is a public GitHub bug report by a developer on PaddlePaddle, Baidu's AI framework, which mentioned 768 nodes of a chip called B30Z before the line was deleted. An OpenAI researcher spotted the edit and posted about it on December 11. Nvidia sells no product by that name, but another deleted line carried a version number that Nvidia gives only to the B300 and GB300, according to the report. The total assumes eight GPUs in each server. The model named is ERNIE-5.5-Omni-Flash, a sibling of the ERNIE 5.5 Flash model that Baidu released in November. The posts do not show where the chips are, and Tom's Hardware says they are not proof of wrongdoing, because Chinese firms have been able to rent such servers abroad.",
@@ -7659,7 +7767,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-12-13-deleted-github-posts-suggest-baidu-trained-an-ernie-model-on",
      "date": "2026-12-13"
     },
@@ -7705,8 +7813,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-13-uk-prime-minister-andy-burnham-heads-to-the-g20-in-miami-see",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Chinese leaders warn of an AI investment bubble and worry that a US slowdown would hit exports, Bloomberg reports",
+     "one_liner": "About a third of China's data center investment is paid for by government funds, and some of that capacity sits idle.",
+     "summary": "Chinese leaders have warned repeatedly about too much investment in AI and the chance of a bubble bursting, Bloomberg reports. Officials are concerned that a cooling of AI spending in the US could hurt China's exports and financial markets, according to an account of the report by Bloomingbit. Computers and semiconductors made up more than 60% of the growth in China's exports this year, customs data show. Xi Jinping used an October visit to a data center in Inner Mongolia to call for guarding against disorderly development in advanced industries. This month central bank governor Pan Gongsheng said AI companies in some countries lean too heavily on risky borrowing and shadow banking. Research firm Rhodium Group says government funds finance about a third of China's data center investment, and idle capacity is concentrated in centers built by local government finance bodies with lower grade chips.",
+     "eli5": "China's leaders are worried that people are spending too much money on AI too fast. If the spending suddenly stops in America, Chinese factories that sell computer parts could lose business.",
+     "why_it_matters": "China sells much of the hardware that the AI build-out needs, so a drop in US spending would reach its economy even if its own AI companies stayed healthy.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+       "name": "Bloomberg",
+       "kind": "press"
+      },
+      {
+       "title": "China Leaders Repeatedly Warn on AI Investment Bubble, Fear U.S. Slowdown Could Hit Exports",
+       "url": "https://en.bloomingbit.io/feed/news/126488",
+       "name": "Bloomingbit",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-13T08:05:34Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-14",
+     "rank": 6,
+     "id": "2026-12-13-chinese-leaders-warn-of-an-ai-investment-bubble-and-worry-th",
      "date": "2026-12-13"
     },
     {
@@ -7748,7 +7902,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-13-langchain-says-sending-well-defined-tasks-to-a-cheaper-model",
      "date": "2026-12-13"
     },
@@ -7800,7 +7954,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-13-clashes-with-xi-over-ai-policy-were-behind-the-fall-of-shang",
      "date": "2026-12-13"
     },
@@ -7846,7 +8000,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-13-australia-s-prime-minister-says-ai-companies-must-be-a-solut",
      "date": "2026-12-13"
     },
@@ -7897,15 +8051,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-13",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-13-samsung-is-considering-an-investment-of-about-200-million-in",
      "date": "2026-12-13"
     }
    ],
    "stats": {
-    "items": 7,
-    "stories": 7,
-    "published": 7,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
