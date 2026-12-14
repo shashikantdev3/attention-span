@@ -518,3 +518,42 @@ footer.site { border-top: 3px double var(--rule); }
 .static-app { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--rule-soft); color: var(--ink-2); }
 .nav a .icon { width: 18px; height: 18px; }
 .nav .theme-btn, .nav .search-btn { padding: 6px 8px; }
+
+/* ---------------- Dropout: outages and breaches ---------------- */
+.down-now { border: 1px solid var(--rule); border-left: 6px solid var(--yellow); padding: 12px 16px; margin: 0 0 24px; }
+.down-now.clear { border-left-color: var(--ink-3); }
+.down-now h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.down-now p { margin: 0 0 4px; }
+.state { border: 1px solid var(--ink-3); padding: 0 7px; font-size: 0.85rem; color: var(--ink-2); }
+.state.open { background: var(--yellow); border-color: var(--yellow); color: #1F2420; }
+.strip { margin: 0 0 26px; }
+.strip-row { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: center; padding: 3px 0; }
+.strip-name { font-size: 0.95rem; color: var(--ink-2); }
+.strip-days { display: grid; grid-template-columns: repeat(31, minmax(0, 1fr)); gap: 2px; }
+.strip-days > * { height: 20px; display: block; background: var(--panel); position: relative; }
+.strip-days > .critical, .strip-key .critical { background: var(--ink); }
+.strip-days > .major, .strip-key .major { background: var(--yellow); }
+.strip-days > a:hover { outline: 2px solid var(--ink); outline-offset: 1px; }
+.strip-ends { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.72rem; color: var(--ink-3); }
+.strip-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 6px 0 0; font-size: 0.88rem; color: var(--ink-2); }
+.strip-key i { display: inline-block; width: 12px; height: 12px; vertical-align: -1px; margin-right: 4px; }
+.outage { padding: 18px 0 16px; border-bottom: 1px solid var(--rule-soft); scroll-margin-top: 64px; }
+.outage.found h3 { background: var(--wash); }
+.outage h3 { margin: 6px 0 8px; font-size: 1.4rem; line-height: 1.2; font-weight: 600; }
+.outage p { margin: 0 0 10px; max-width: var(--measure); }
+.outage dl { margin: 0; max-width: var(--measure); font-size: 0.98rem; }
+.outage dl > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; padding: 4px 0; border-top: 1px solid var(--rule-soft); }
+.outage dt { color: var(--ink-3); font-variant: small-caps; letter-spacing: 0.04em; }
+.outage dd { margin: 0; overflow-wrap: anywhere; }
+h3.older { margin: 28px 0 0; }
+@media (max-width: 680px) {
+  .strip-row { grid-template-columns: 1fr; gap: 2px; padding: 5px 0; }
+  .strip-days { gap: 1px; }
+  .outage dl > div { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* eleven sections have to fit one line on a laptop */
+.nav .wrap { gap: 2px; }
+.nav a { font-size: 0.91rem; padding-left: 3px; padding-right: 3px; }
+.nav a .icon { width: 16px; height: 16px; }
+.nav .search-btn kbd { display: none; }

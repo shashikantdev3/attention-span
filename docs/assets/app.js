@@ -3,7 +3,7 @@
   "use strict";
 
   const D = { meta: null, timeline: [], concepts: [], people: [], index: { editions: [] }, editions: {}, stories: [],
-    heads: { people: [], posts: [], groups: [], window_days: 7 } };
+    heads: { people: [], posts: [], groups: [], window_days: 7 }, outages: { services: [], causes: {}, entries: [] } };
   const by = { concept: {}, person: {}, lab: {}, layer: {}, era: {}, type: {}, entry: {}, topic: {}, head: {}, group: {}, story: {} };
   const view = document.getElementById("view");
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -79,6 +79,7 @@
     }
     D.stories = Object.values(D.editions).flatMap((ed) => ed.stories);
     try { D.heads = await getJSON("data/heads.json"); } catch (e) { /* no Attention Heads data yet */ }
+    try { D.outages = await getJSON("data/outages.json"); } catch (e) { /* no Dropout data yet */ }
     D.heads.people = D.heads.people || []; D.heads.posts = D.heads.posts || []; D.heads.groups = D.heads.groups || [];
     D.heads.people.forEach((h) => (by.head[h.id] = h));
     D.heads.groups.forEach((g) => (by.group[g.id] = g));
@@ -214,6 +215,7 @@
           <p class="stat-line"><b>${st.items ?? "?"}</b> items collected, grouped into <b>${st.stories ?? "?"}</b> stories.</p>
           <p class="stat-line"><b>${st.dropped ?? 0}</b> dropped because a claim was not in the sources.</p>`}
           <p class="stat-line"><b>${ed.stories.filter(secondChecked).length}</b> of <b>${ed.stories.length}</b> published stories went through a separate check by a second AI model.</p>
+          ${day === D.index.latest ? dropoutRail() : ""}
           <br><h4>Past editions</h4>
           <ul class="archive">${D.index.editions.slice(0, 7).map((e) => `<li><a href="#/today/${e.date}" ${e.date === day ? 'aria-current="true"' : ""}>
             <time>${esc(fmtDate(e.date))}</time>${esc(e.lead)}</a></li>`).join("")}</ul>
@@ -705,6 +707,115 @@
     draw("");
   }
 
+  // ------------------------------------------------------------ Dropout: outages and breaches
+  const DAY = 86400000;
+  const serviceName = (id) => (D.outages.services.find((s) => s.id === id) || { name: id }).name;
+  const openOutages = () => D.outages.entries.filter((x) => !x.ended);
+  const istStamp = (iso) => `${fmtDate(istDay(iso)).replace(/ \d{4}$/, "")}, ${istTime(iso)} IST`;
+  function lasted(x) {
+    const m = Math.round((new Date(x.ended || D.outages.updated_at) - new Date(x.started)) / 60000);
+    const d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), r = m % 60;
+    if (d) return plural(d, "day") + (h ? ` ${plural(h, "hour")}` : "");
+    return h ? plural(h, "hour") + (r ? ` ${r} min` : "") : `${m} min`;
+  }
+
+  function dropoutRail() {
+    const open = openOutages();
+    const week = D.outages.entries.filter((x) => Date.now() - new Date(x.started) < 7 * DAY);
+    if (!D.outages.entries.length) return "";
+    return `<br><h4>Dropout</h4>
+      ${open.map((x) => `<p class="stat-line"><span class="state open">Still down</span> <a href="#/dropout/${esc(x.id)}">${esc((x.name || serviceName(x.service)))}</a></p>`).join("")}
+      <p class="stat-line"><a href="#/dropout">${plural(week.length, "major outage")} in the last 7 days</a></p>`;
+  }
+
+  function outageCard(x) {
+    const story = x.story && by.story[x.story];
+    return `<article class="outage" id="o-${esc(x.id)}">
+      <div class="kicker"><span class="rank">${esc((x.name || serviceName(x.service)))}</span>
+        <span class="state ${x.ended ? "" : "open"}">${x.ended ? "Fixed" : "Still down"}</span>
+        ${x.day_only ? "" : `<span>${x.ended ? "" : "so far "}${esc(lasted(x))}</span>`}</div>
+      <h3>${esc(x.title)}</h3>
+      <p>${esc(x.what)}</p>
+      <dl>
+        <div><dt>When</dt><dd>${x.day_only ? esc(fmtDate(x.started.slice(0, 10))) : `${esc(istStamp(x.started))} to ${x.ended ? esc(istDay(x.ended) === istDay(x.started) ? `${istTime(x.ended)} IST` : istStamp(x.ended)) : "now"}`}${x.time_note ? `. ${esc(x.time_note)}` : ""}</dd></div>
+        <div><dt>Cause</dt><dd><b>${esc(D.outages.causes[x.cause] || x.cause)}.</b> ${esc(x.cause_note || "")}</dd></div>
+        ${x.todo ? `<div><dt>What to do</dt><dd>${esc(x.todo)}</dd></div>` : ""}
+        <div><dt>Sources</dt><dd>${x.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(", ")}${
+          story ? `. <a href="#/today/${esc(story.date)}/${esc(story.id)}"><b>Read our story</b></a>` : ""}</dd></div>
+      </dl>
+    </article>`;
+  }
+
+  // one row per service, one cell per day, so a month of trouble reads at a glance
+  function outageStrip(list) {
+    const last = new Date(istDay(new Date().toISOString()) + "T00:00:00Z").getTime();
+    const days = Array.from({ length: 31 }, (_, i) => new Date(last - (30 - i) * DAY).toISOString().slice(0, 10));
+    const rows = D.outages.services.map((s) => [s, list.filter((x) => x.service === s.id)]).filter(([s, xs]) => s.id !== "other" || xs.length);
+    return `<section class="strip" aria-label="Outages in the last 31 days, by service">
+      ${rows.map(([s, xs]) => `<div class="strip-row"><span class="strip-name">${esc(s.name)}</span><span class="strip-days">${days.map((d) => {
+        const hit = xs.filter((x) => istDay(x.started) <= d && (x.ended ? istDay(x.ended) >= d : true));
+        if (!hit.length) return "<i></i>";
+        const top = hit.find((x) => x.impact === "critical") || hit[0];
+        return `<a class="${esc(top.impact)}" href="#/dropout/${esc(top.id)}" title="${esc(fmtDate(d))}: ${esc(hit.map((x) => x.title).join("; "))}"><span class="sr-only">${esc(s.name)}, ${esc(fmtDate(d))}: ${esc(top.title)}</span></a>`;
+      }).join("")}</span></div>`).join("")}
+      <div class="strip-row foot"><span class="strip-name"></span><span class="strip-ends"><span>${esc(fmtDate(days[0]))}</span><span>Today</span></span></div>
+      <p class="strip-key"><span><i class="critical"></i> Critical</span><span><i class="major"></i> Major</span><span>Each square is one day</span></p>
+    </section>`;
+  }
+
+  function pageDropout(id) {
+    const O = D.outages, all = O.entries.slice().sort((a, b) => b.started.localeCompare(a.started));
+    const recent = (x) => !x.ended || Date.now() - new Date(x.ended) < 31 * DAY;
+    const month = all.filter(recent), older = all.filter((x) => !recent(x));
+    const open = all.filter((x) => !x.ended);
+    const used = O.services.filter((s) => all.some((x) => x.service === s.id));
+    const causes = Object.entries(tally(month, (x) => x.cause)).sort((a, b) => b[1] - a[1]);
+    view.innerHTML = `
+      <div class="page-head"><h2>Dropout</h2>
+        <p>When the services we all build on go dark: major outages and breaches, why they happened and whether they are fixed.</p></div>
+      <div class="today-grid">
+        <div>
+          <div class="down-now ${open.length ? "" : "clear"}"><h3>${open.length ? "Still down" : "Nothing on this list is down"}</h3>
+            ${open.map((x) => `<p><a href="#/dropout/${esc(x.id)}">${esc((x.name || serviceName(x.service)))}: ${esc(x.title)}</a> <span class="asof">${esc(lasted(x))} so far</span></p>`).join("")}
+            <p class="asof">Last checked ${O.updated_at ? esc(istStamp(O.updated_at)) : "never"}. This page is not live.</p></div>
+          ${outageStrip(month)}
+          <div class="filters" role="group" aria-label="Show outages at">
+            <button type="button" class="chip on" data-s="" aria-pressed="true">All services</button>
+            ${used.map((s) => `<button type="button" class="chip" data-s="${esc(s.id)}" aria-pressed="false">${esc(s.name)}</button>`).join("")}
+          </div>
+          <div id="feed"></div>
+        </div>
+        <aside class="rail-box" aria-label="About Dropout">
+          <h4>The last 31 days</h4>
+          <p class="stat-line"><b>${month.length}</b> major outages at <b>${new Set(month.map((x) => x.name || x.service)).size}</b> services.</p>
+          ${causes.map(([c, n]) => `<p class="stat-line"><b>${n}</b> ${esc((O.causes[c] || c).toLowerCase())}</p>`).join("")}
+          <br><h4>What gets in</h4>
+          <p class="stat-line">Incidents the company itself rates major or critical, or that the press reported widely. Short blips that hit
+            a single model or a small feature are left out, so this is not a full count. Azure, Microsoft 365, AWS, Meta and Apple publish no
+            rating, so for them critical or major is our own call.</p>
+          <p class="stat-line">Facts come from official status pages first, then press reports. If a company has not given a cause, we say so.</p>
+          <br><h4>Need a warning, not a log?</h4>
+          <p class="stat-line">This page is updated twice a day, so it can be hours behind. For alerts, subscribe on the official status pages:</p>
+          <p class="stat-line">${O.services.filter((s) => s.status_url).map((s) => `<a href="${esc(s.status_url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(", ")}</p>
+          <br><h4>Why "Dropout"?</h4>
+          <p class="stat-line">In AI, dropout means switching off random parts of a network while it trains, so it learns not to rely on any one of them.</p>
+        </aside>
+      </div>`;
+    const draw = (sid) => {
+      const pick = (xs) => xs.filter((x) => !sid || x.service === sid);
+      const m = pick(month), o = pick(older);
+      $("#feed").innerHTML = (m.length ? m.map(outageCard).join("") : `<p class="empty">No major outage here in the last 31 days.</p>`) +
+        (o.length ? `<h3 class="older">Older</h3>${o.map(outageCard).join("")}` : "");
+    };
+    view.querySelectorAll("[data-s]").forEach((b) => b.addEventListener("click", () => {
+      view.querySelectorAll("[data-s]").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
+      draw(b.dataset.s);
+    }));
+    draw("");
+    const el = id && document.getElementById(`o-${id}`);
+    if (el) setTimeout(() => { el.classList.add("found"); el.scrollIntoView({ block: "start" }); }, 0);
+  }
+
   function pageHeadsAll() {
     const H = D.heads;
     const counts = {};
@@ -900,6 +1011,10 @@
       <p><a href="#/heads">Attention Heads</a> follows what ${peopleOnly().length} people who shape AI post. Public Bluesky posts are read
         each night through Bluesky's open API. Each post is quoted in full with a short note on what it means, written only from the post.
         Most also went through a check by a second AI model; notes added since 24 November 2026 have not.</p>
+      <h3>Dropout</h3>
+      <p><a href="#/dropout">Dropout</a> logs major outages and breaches at the services people build on, such as Azure, AWS, Cloudflare,
+        GitHub, Terraform, OpenAI and Claude. Facts come from each company's own status page first, then from press reports.
+        It is updated twice a day and is a record, not a live alarm.</p>
       <h3>Posts from X</h3>
       <p>The <a href="#/context-window">Context Window</a> shows posts from X that an editor picked by hand. Nothing is scraped and no account
         is automated: each post is shown through X's own embedded post, exactly as it was posted. Every week each X post is checked again, and
@@ -936,6 +1051,8 @@
   function buildIndex() {
     index = [
       ...D.stories.map((s) => ({ g: "News", t: s.title, d: `${fmtDate(s.date)}. ${s.one_liner}`, h: `#/today/${s.date}/${s.id}`, k: `${s.title} ${s.one_liner} ${s.summary}` })),
+      ...D.outages.entries.map((x) => ({ g: "Dropout", t: `${(x.name || serviceName(x.service))}: ${x.title}`, d: `${fmtDate(istDay(x.started))}. ${x.what}`,
+        h: `#/dropout/${x.id}`, k: `${(x.name || serviceName(x.service))} ${x.title} ${x.what} outage down breach` })),
       ...D.timeline.map((e) => ({ g: "History", t: e.title, d: `${fmtDate(e.date)}. ${e.one_liner}`, h: `#/timeline/${e.id}`, k: `${e.title} ${e.one_liner}` })),
       ...D.concepts.map((c) => ({ g: "Concepts", t: c.term, d: c.definition, h: `#/concepts/${c.id}`, k: `${c.term} ${(c.aka || []).join(" ")} ${c.definition}`, boost: 2 })),
       ...D.people.map((p) => ({ g: "People", t: p.name, d: p.role, h: `#/people/${p.id}`, k: `${p.name} ${p.aliases.join(" ")} ${p.known_for}`, boost: 2 })),
@@ -993,12 +1110,13 @@
       people: () => (params[0] ? pagePerson(params[0]) : pagePeople()),
       heads: () => (params[0] ? pageHead(params[0]) : pageHeads()),
       "context-window": () => pageContextWindow(params[0]),
+      dropout: () => pageDropout(params[0]),
       week: () => pageWeek(params[0]),
       stack: pageStack, about: pageAbout,
     };
     (pages[name] || notFound)();
-    if (keepScroll !== true && !params[1] && !(name === "timeline" && params[0])) window.scrollTo(0, 0);
-    const titles = { today: "Today", archive: "Archive", timeline: "Timeline", concepts: "Concepts", labs: "Labs", people: "People", heads: "Attention Heads", "context-window": "Context Window", week: "Week in Review", stack: "Stack map", about: "About" };
+    if (keepScroll !== true && !params[1] && !((name === "timeline" || name === "dropout") && params[0])) window.scrollTo(0, 0);
+    const titles = { today: "Today", archive: "Archive", timeline: "Timeline", concepts: "Concepts", labs: "Labs", people: "People", heads: "Attention Heads", "context-window": "Context Window", dropout: "Dropout", week: "Week in Review", stack: "Stack map", about: "About" };
     document.title = `${titles[name] || "Attention Span"}: Attention Span`;
   }
 

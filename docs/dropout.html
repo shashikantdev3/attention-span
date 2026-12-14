@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dropout: major tech outages and breaches | Attention Span</title>
+<meta name="description" content="Major outages and breaches at Azure, AWS, Cloudflare, GitHub, Terraform, OpenAI, Claude and others: what broke, why, and whether it is fixed.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/dropout.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Dropout: major tech outages and breaches">
+<meta property="og:description" content="Major outages and breaches at Azure, AWS, Cloudflare, GitHub, Terraform, OpenAI, Claude and others: what broke, why, and whether it is fixed.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/dropout.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<h1>Dropout</h1><p class="one-liner">Major outages and breaches at Azure, AWS, Cloudflare, GitHub, Terraform, OpenAI, Claude and others: what broke, why, and whether it is fixed.</p><p class="asof">Last checked 2026-12-14 18:51 UTC. Updated twice a day, not live.</p><article class="static-story" id="2026-12-14-m365-teams-sharepoint-onedrive-and-office-on"><h2>Microsoft 365: Teams, SharePoint, OneDrive and Office on the web become unreachable for some users</h2>
+<p class="asof">2026-12-14 11:05 UTC to 2026-12-14 16:00 UTC</p>
+<p>Some users could not open several Microsoft 365 services for about five hours, including Teams, SharePoint, OneDrive, Office on the web and the admin center. TechCrunch said most reports came from Europe.</p>
+<p><b>Cause: a service it relies on failed.</b> Microsoft traced it to the Azure DNS failure in West Europe on the same day.</p>
+
+<p>Sources: <a href="https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html" rel="noopener">Microsoft notice MO1591835 (University of Pennsylvania copy)</a>, <a href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/" rel="noopener">TechCrunch</a></p></article><article class="static-story" id="2026-12-14-azure-azure-dns-fails-in-west-europe-and-break"><h2>Microsoft Azure: Azure DNS fails in West Europe and breaks services that depend on it</h2>
+<p class="asof">2026-12-14 10:55 UTC to 2026-12-14 16:00 UTC</p>
+<p>Lookups through Azure DNS, including private zones, failed or timed out on and off for about five hours, mainly in West Europe. Azure Front Door, Databricks, managed identities, Entra ID and Microsoft Graph were among the services affected. It started hours after the Azure Storage outage ended.</p>
+<p><b>Cause: technical fault.</b> Microsoft says some servers behind West Europe&#x27;s DNS became unhealthy after reaching operational limits, and that it is still looking into other factors.</p>
+
+<p>Sources: <a href="https://azure.status.microsoft/en-us/status/history/" rel="noopener">Azure status history (JR7S-M18)</a></p></article><article class="static-story" id="2026-12-14-other-instagram-facebook-whatsapp-and-meta-s-a"><h2>Meta: Instagram, Facebook, WhatsApp and Meta&#x27;s AI agent Muse go down worldwide</h2>
+<p class="asof">2026-12-14 04:43 UTC to 2026-12-14 08:00 UTC. Times are approximate: they come from press reports, not from Meta</p>
+<p>Instagram, Facebook, WhatsApp, Messenger and Muse stopped working for users around the world for roughly three hours. Business tools such as Ads Manager and parts of the WhatsApp Business Platform were hit too.</p>
+<p><b>Cause: technical fault.</b> Meta&#x27;s communications chief said a technical issue in an internal system caused it, and that it was not a cyberattack.</p>
+
+<p>Sources: <a href="https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html" rel="noopener">Reuters via Yahoo</a>, <a href="https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage" rel="noopener">Euronews</a></p></article><article class="static-story" id="2026-12-13-azure-azure-storage-fails-in-multiple-regions"><h2>Microsoft Azure: Azure Storage fails in multiple regions, taking virtual machines and databases with it</h2>
+<p class="asof">2026-12-13 17:20 UTC to 2026-12-14 04:30 UTC</p>
+<p>Part of Azure&#x27;s storage went offline across multiple regions, so storage operations failed or slowed and services built on it, including virtual machines and databases, were disrupted. Some Microsoft 365 features, Fabric and Power BI were also hit. In India, the aviation minister said IndiGo cancelled 282 flights after its check-in systems went down for about six hours.</p>
+<p><b>Cause: technical fault.</b> Microsoft&#x27;s early finding is that a software agent that manages storage servers kept crashing, with signs of memory corruption. What set it off is still being investigated. It found no evidence of a cyberattack.</p>
+
+<p>Sources: <a href="https://azure.status.microsoft/en-us/status/history/" rel="noopener">Azure status history (YG6T-SK8)</a>, <a href="https://openthemagazine.com/india/microsoft-azure-outage-disrupts-indigo-check-in-systems-for-6-hours-282-flights-cancelled-civil-aviation-minister" rel="noopener">Open Magazine</a>, <a href="https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html" rel="noopener">Microsoft notice MO1590653 (University of Pennsylvania copy)</a></p></article><article class="static-story" id="2026-12-10-github-pull-request-reviews-and-comments-fail-a"><h2>GitHub: Pull request reviews and comments fail across GitHub.com</h2>
+<p class="asof">2026-12-10 17:04 UTC to 2026-12-10 17:17 UTC</p>
+<p>Nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS and OAuth token requests failed too. Overall 1.7% of requests to GitHub.com returned errors. Normal Git operations kept working. GitHub fixed it by switching the affected database cluster to a standby.</p>
+<p><b>Cause: bad update or change.</b> GitHub says a tools package was redeployed to its database servers several times in a short period, which slowed their disks while an unrelated Copilot fault was adding extra connections.</p>
+
+<p>Sources: <a href="https://www.githubstatus.com/incidents/07jlls0lbzmr" rel="noopener">GitHub status</a></p></article><article class="static-story" id="2026-12-10-hashicorp-terraform-registry-errors-break-some-ter"><h2>Terraform and HashiCorp: Terraform Registry errors break some terraform init runs</h2>
+<p class="asof">2026-12-10 00:46 UTC to 2026-12-10 03:45 UTC</p>
+<p>The public Terraform Registry returned server errors for about three hours, so some terraform init commands failed and some documentation pages would not load. It happened hours after HCP Terraform was suspended. HashiCorp called it a malfunction and did not link the two.</p>
+<p><b>Cause: cause not disclosed.</b> HashiCorp said a fix was put in place and gave no cause.</p>
+
+<p>Sources: <a href="https://status.hashicorp.com/incidents/01M9EPMD71E1QWAGN2FBKBKB4P" rel="noopener">HashiCorp status</a></p></article><article class="static-story" id="2026-12-09-hashicorp-hcp-terraform-is-switched-off-after-a-br"><h2>Terraform and HashiCorp: HCP Terraform is switched off after a break-in</h2>
+<p class="asof">2026-12-09 16:11 UTC to now, still down when last checked</p>
+<p>HashiCorp found unauthorized access inside HCP Terraform, formerly Terraform Cloud, and suspended the service to contain it. It says a small subset of customers was affected and has been told directly. Vault, Terraform, Packer, Boundary, Consul and Nomad that customers run themselves are not affected, the company says.</p>
+<p><b>Cause: security breach.</b> HashiCorp has not said how the intruder got in, or whether it is linked to the 5 December attack on its build systems.</p>
+<p><b>What to do:</b> HashiCorp advises checking activity logs, pinning Terraform dependencies with lock files, using only official download channels and pausing automatic upgrades.</p>
+<p>Sources: <a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W" rel="noopener">HashiCorp status</a>, <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844" rel="noopener">HashiCorp security bulletin</a>, <a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" rel="noopener">The Hacker News</a></p></article><article class="static-story" id="2026-12-07-github-github-actions-stops-queueing-new-workfl"><h2>GitHub: GitHub Actions stops queueing new workflow runs</h2>
+<p class="asof">2026-12-07 19:11 UTC to 2026-12-07 19:59 UTC</p>
+<p>Most new Actions runs could not be queued for about 20 minutes, and 13.82% of recorded runs were delayed. New GitHub Pages deployments fell by about 96% at the worst point, though existing sites stayed up. GitHub slowed incoming work, then let it build back up as the backlog cleared.</p>
+<p><b>Cause: technical fault.</b> GitHub says a database routing component stalled, and automatic retries kept the connections full after the first problem had cleared.</p>
+
+<p>Sources: <a href="https://www.githubstatus.com/incidents/53t083fsgv4t" rel="noopener">GitHub status</a></p></article><article class="static-story" id="2026-12-07-claude-claude-goes-down-across-the-app-api-clau"><h2>Claude: Claude goes down across the app, API, Claude Code and Cowork</h2>
+<p class="asof">2026-12-07 07:16 UTC to 2026-12-07 08:09 UTC</p>
+<p>Requests to multiple Claude models failed on claude.ai, the API, Claude Code and Claude Cowork for 53 minutes. Anthropic says it identified the cause, but the status page does not say what it was.</p>
+<p><b>Cause: cause not disclosed.</b> The status page says the cause was identified but does not name it.</p>
+
+<p>Sources: <a href="https://status.claude.com/incidents/ghh37vs48662" rel="noopener">Claude status</a></p></article><article class="static-story" id="2026-12-04-openai-openai-s-agents-api-returns-elevated-err"><h2>OpenAI: OpenAI&#x27;s Agents API returns elevated errors</h2>
+<p class="asof">2026-12-04 22:46 UTC to 2026-12-05 00:30 UTC</p>
+<p>Requests to the Agents API failed more often than normal for nearly two hours. OpenAI applied a mitigation and later confirmed that service had been normal since 4:30 PM Pacific time on 4 December.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC" rel="noopener">OpenAI status</a></p></article><article class="static-story" id="2026-12-02-github-github-actions-webhooks-and-notification"><h2>GitHub: GitHub Actions, webhooks and notifications stall for hours</h2>
+<p class="asof">2026-12-02 16:00 UTC to 2026-12-02 23:00 UTC. End time is approximate</p>
+<p>Actions workflows were delayed or never started, and webhooks, notifications, search updates and code scanning results fell behind. Actions recovered by 19:42 UTC and notifications shortly after 23:00 UTC. Some push and pull request events expired before they could be processed and cannot be replayed.</p>
+<p><b>Cause: overload.</b> GitHub blames a mix of too little infrastructure behind an internal service and retry settings that were too aggressive, which together overloaded the system.</p>
+<p><b>What to do:</b> If a workflow you expected never started, trigger it again: push a new commit, update the pull request or re-run the workflow.</p>
+<p>Sources: <a href="https://www.githubstatus.com/incidents/121bhnw0ptrb" rel="noopener">GitHub status</a></p></article><article class="static-story" id="2026-12-01-cloudflare-cloudflare-r2-storage-rejects-some-uploa"><h2>Cloudflare: Cloudflare R2 storage rejects some uploads in eastern North America</h2>
+<p class="asof">2026-12-01 23:54 UTC to 2026-12-02 02:14 UTC</p>
+<p>Some requests to write files to R2 buckets in eastern North America failed with server errors, and some were slow. Cloudflare said retrying was likely to work, and put a fix in place.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8" rel="noopener">Cloudflare status</a></p></article><article class="static-story" id="2026-11-30-openai-chatgpt-conversations-and-chatgpt-work-f"><h2>OpenAI: ChatGPT conversations and ChatGPT Work fail for some users</h2>
+<p class="asof">2026-11-30 20:45 UTC to 2026-11-30 21:37 UTC</p>
+<p>ChatGPT conversations and ChatGPT Work returned elevated errors, and some voice conversations may not have been saved to chat history. OpenAI applied a mitigation and reported a full recovery within the hour.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ" rel="noopener">OpenAI status</a></p></article><article class="static-story" id="2026-11-26-cloudflare-cloudflare-s-dashboard-and-api-return-er"><h2>Cloudflare: Cloudflare&#x27;s dashboard and API return errors</h2>
+<p class="asof">2026-11-26 16:03 UTC to 2026-11-26 18:17 UTC</p>
+<p>Requests to the Cloudflare dashboard and its API failed or showed errors, so customers had trouble changing settings. Cloudflare said cached sites and security at its edge were not affected. A fix was in place at 16:39 UTC and the incident was closed at 18:17 UTC.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm" rel="noopener">Cloudflare status</a></p></article><article class="static-story" id="2026-11-25-github-errors-across-git-over-ssh-pull-requests"><h2>GitHub: Errors across Git over SSH, pull requests, Actions and the GitHub API</h2>
+<p class="asof">2026-11-25 15:43 UTC to 2026-11-25 16:36 UTC</p>
+<p>Several GitHub services returned errors or ran slowly for just under an hour. Server errors averaged 3.92% of web requests and peaked at 17.3%. GitHub paused background work and switched to another database primary to clear the backlog.</p>
+<p><b>Cause: technical fault.</b> GitHub says a brief stall in database writes overwhelmed a connection proxy, which stayed full after the database had recovered.</p>
+
+<p>Sources: <a href="https://www.githubstatus.com/incidents/qn8mfv6q5hlx" rel="noopener">GitHub status</a></p></article><article class="static-story" id="2026-11-24-github-github-copilot-code-completions-fail-wor"><h2>GitHub: GitHub Copilot code completions fail worldwide</h2>
+<p class="asof">2026-11-24 23:10 UTC to 2026-11-25 01:15 UTC</p>
+<p>Inline code completions and Next Edit Suggestions were degraded in every region for about two hours. On average 34.2% of those requests failed, peaking at 51.6%. Service returned to normal after GitHub reverted the change.</p>
+<p><b>Cause: bad update or change.</b> GitHub says an account-level configuration change was incompatible with the models behind these features and put them into a crash loop.</p>
+
+<p>Sources: <a href="https://www.githubstatus.com/incidents/m0wx9qml7yjh" rel="noopener">GitHub status</a></p></article><article class="static-story" id="2026-11-23-claude-errors-on-all-main-claude-models"><h2>Claude: Errors on all main Claude models</h2>
+<p class="asof">2026-11-23 09:39 UTC to 2026-11-23 09:56 UTC</p>
+<p>Requests to Claude Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 and other models returned elevated errors for 17 minutes, across the app, the API, Claude Code and Cowork.</p>
+<p><b>Cause: cause not disclosed.</b> The status page says the cause was identified but does not name it.</p>
+
+<p>Sources: <a href="https://status.claude.com/incidents/yzs0s90d8fm8" rel="noopener">Claude status</a></p></article><article class="static-story" id="2026-11-20-hashicorp-hcp-terraform-website-and-api-return-err"><h2>Terraform and HashiCorp: HCP Terraform website and API return errors for over four hours</h2>
+<p class="asof">2026-11-20 16:09 UTC to 2026-11-20 20:34 UTC</p>
+<p>The HCP Terraform user interface and API returned elevated errors until HashiCorp deployed a fix.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://status.hashicorp.com/incidents/01M7WVH5PK724JXZEKMBR40P40" rel="noopener">HashiCorp status</a></p></article><article class="static-story" id="2026-11-18-hashicorp-terraform-runs-and-the-hcp-terraform-web"><h2>Terraform and HashiCorp: Terraform runs and the HCP Terraform website become unavailable</h2>
+<p class="asof">2026-11-18 16:11 UTC to 2026-11-18 17:39 UTC</p>
+<p>What began as errors and slowness became a full loss of Terraform runs and the HCP Terraform interface. HashiCorp deployed a fix within the hour and closed the incident after watching it.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://status.hashicorp.com/incidents/01M7QPTFKHQBM6C882TG3AHG4C" rel="noopener">HashiCorp status</a></p></article><article class="static-story" id="2026-11-17-other-icloud-sign-in-the-app-store-and-apple-p"><h2>Apple: iCloud sign-in, the App Store and Apple Pay fail for many users</h2>
+<p class="asof">2026-11-17. Reports disagree on when it began and ended</p>
+<p>Many people could not sign in to iCloud, download apps or pay with Apple Pay, and some Apple stores had system trouble. Apple said that afternoon that many systems were back, and Fox reported the status page later showed all services restored.</p>
+<p><b>Cause: bad update or change.</b> Apple blamed an internal update and said it was not a cyberattack.</p>
+
+<p>Sources: <a href="https://www.macrumors.com/2026/11/17/apple-outage-internal-update/" rel="noopener">MacRumors</a>, <a href="https://www.upi.com/Top_News/US/2026/11/17/apple-outage-icloud-pay-store/3741794952559/" rel="noopener">UPI</a>, <a href="https://www.fox5ny.com/news/apple-outage-users-report-issues-several-apple-services" rel="noopener">Fox 5 New York</a></p></article><article class="static-story" id="2026-11-16-claude-errors-on-claude-sonnet-5-5-fable-5-2-an"><h2>Claude: Errors on Claude Sonnet 5.5, Fable 5.2 and other models</h2>
+<p class="asof">2026-11-16 07:32 UTC to 2026-11-16 08:45 UTC</p>
+<p>Elevated errors hit Claude Sonnet 5.5, Claude Fable 5.2 and other models for 73 minutes, across the app, the API, Claude Code and Cowork.</p>
+<p><b>Cause: cause not disclosed.</b> The status page gives no cause.</p>
+
+<p>Sources: <a href="https://status.claude.com/incidents/r1b4f9bbnsx1" rel="noopener">Claude status</a></p></article><article class="static-story" id="2026-11-15-aws-aws-sign-in-and-connections-fail-in-us-e"><h2>AWS: AWS sign-in and connections fail in US-EAST-1</h2>
+<p class="asof">2026-11-15 11:05 UTC to 2026-11-15 14:21 UTC</p>
+<p>Customers who sign in through IAM Identity Center could not reach the AWS console or services such as Kiro and Connect, and new sign-ups failed. Sign-in was fixed at 13:20 UTC. Some network load balancers in one zone kept failing until 14:21 UTC.</p>
+<p><b>Cause: cause not disclosed.</b> AWS&#x27;s notice gives no cause.</p>
+<p><b>What to do:</b> AWS recommends retrying any requests that failed during the outage.</p>
+<p>Sources: <a href="https://health.aws.amazon.com/health/status" rel="noopener">AWS Health Dashboard</a></p></article><article class="static-story" id="2026-11-12-m365-outlook-and-exchange-go-down-worldwide-f"><h2>Microsoft 365: Outlook and Exchange go down worldwide for almost 24 hours</h2>
+<p class="asof">2026-11-12 16:20 UTC to 2026-11-13 16:10 UTC. Some customers were restored later, on 14 Nov</p>
+<p>Email through Exchange Online and Outlook failed around the world, along with parts of Teams, Copilot and other services that rely on it. AP reported effects on governments, courts and police. Microsoft said on 14 November that it had finished restoring the remaining customers, and later declared an internal Code Red on reliability, according to memos seen by Reuters.</p>
+<p><b>Cause: bad update or change.</b> Microsoft says traffic shifts during network maintenance and upgrades exposed a hidden bug, and requests piled up until servers ran out of capacity. It said this was not related to a cyberattack or AI agents.</p>
+
+<p>Sources: <a href="https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html" rel="noopener">Microsoft notice MO1550821 (University of Pennsylvania copy)</a>, <a href="https://www.ksat.com/business/2026/11/14/microsoft-says-services-fully-restored-after-hourslong-global-outage/" rel="noopener">AP via KSAT</a>, <a href="https://siliconangle.com/2026/11/24/microsoft-declares-internal-code-red-after-nearly-24-hour-microsoft-365-outage/" rel="noopener">SiliconANGLE</a></p></article>
+<p class="static-app"><a href="index.html#/dropout">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

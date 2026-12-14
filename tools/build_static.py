@@ -241,6 +241,24 @@ def build():
         urls.append((page(f"c/{c['id']}.html", f"What is {c['term']}? Plain definition and lineage", c["definition"][:300],
                           body, f"#/concepts/{c['id']}", ld=ld), index.get("updated", "")[:10] or date.today().isoformat()))
 
+    # Dropout: one plain page with every outage, newest first
+    out = read(DATA / "outages.json", {"entries": []})
+    if out["entries"]:
+        names = {s["id"]: s["name"] for s in out["services"]}
+        utc = lambda t: t[:16].replace("T", " ") + " UTC"  # noqa: E731
+        items = "".join(f"""<article class="static-story" id="{e(x['id'])}"><h2>{e(x.get('name') or names.get(x['service'], x['service']))}: {e(x['title'])}</h2>
+<p class="asof">{e(x['started'][:10]) if x.get('day_only') else e(utc(x['started'])) + ' to ' + (e(utc(x['ended'])) if x.get('ended') else 'now, still down when last checked')}{'. ' + e(x['time_note']) if x.get('time_note') else ''}</p>
+<p>{e(x['what'])}</p>
+<p><b>Cause: {e(out['causes'].get(x['cause'], x['cause']).lower())}.</b> {e(x.get('cause_note'))}</p>
+{f"<p><b>What to do:</b> {e(x['todo'])}</p>" if x.get('todo') else ''}
+<p>Sources: {', '.join(f'<a href="{e(s["url"])}" rel="noopener">{e(s["name"])}</a>' for s in x['sources'])}</p></article>"""
+                        for x in out["entries"])
+        desc = "Major outages and breaches at Azure, AWS, Cloudflare, GitHub, Terraform, OpenAI, Claude and others: what broke, why, and whether it is fixed."
+        urls.append((page("dropout.html", "Dropout: major tech outages and breaches", desc,
+                          f'<h1>Dropout</h1><p class="one-liner">{e(desc)}</p>'
+                          f'<p class="asof">Last checked {e(utc(out["updated_at"]))}. Updated twice a day, not live.</p>{items}',
+                          "#/dropout", kind="website"), out["updated_at"][:10]))
+
     # sitemap, robots, feed
     sm = "".join(f"<url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'

@@ -1,0 +1,699 @@
+{
+ "updated_at": "2026-12-14T18:51:10Z",
+ "services": [
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "status_url": "https://azure.status.microsoft/en-us/status/history/"
+  },
+  {
+   "id": "m365",
+   "name": "Microsoft 365",
+   "status_url": "https://status.cloud.microsoft/"
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "status_url": "https://health.aws.amazon.com/health/status"
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud",
+   "status_url": "https://status.cloud.google.com/summary"
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "status_url": "https://www.cloudflarestatus.com/history"
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "status_url": "https://www.githubstatus.com/history"
+  },
+  {
+   "id": "hashicorp",
+   "name": "Terraform and HashiCorp",
+   "status_url": "https://status.hashicorp.com/history"
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "status_url": "https://status.openai.com/history"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "status_url": "https://status.claude.com/history"
+  },
+  {
+   "id": "other",
+   "name": "Other services",
+   "status_url": ""
+  }
+ ],
+ "causes": {
+  "fault": "Technical fault",
+  "change": "Bad update or change",
+  "capacity": "Overload",
+  "breach": "Security breach",
+  "attack": "Attack",
+  "upstream": "A service it relies on failed",
+  "unknown": "Cause not disclosed"
+ },
+ "entries": [
+  {
+   "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "m365",
+   "title": "Teams, SharePoint, OneDrive and Office on the web become unreachable for some users",
+   "what": "Some users could not open several Microsoft 365 services for about five hours, including Teams, SharePoint, OneDrive, Office on the web and the admin center. TechCrunch said most reports came from Europe.",
+   "started": "2026-12-14T11:05:00Z",
+   "ended": "2026-12-14T16:00:00Z",
+   "cause": "upstream",
+   "impact": "major",
+   "cause_note": "Microsoft traced it to the Azure DNS failure in West Europe on the same day.",
+   "sources": [
+    {
+     "title": "Microsoft 365 service messages",
+     "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+     "name": "Microsoft notice MO1591835 (University of Pennsylvania copy)",
+     "kind": "official"
+    },
+    {
+     "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+     "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+     "name": "TechCrunch",
+     "kind": "press"
+    }
+   ],
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-12-14-azure-azure-dns-fails-in-west-europe-and-break",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "azure",
+   "title": "Azure DNS fails in West Europe and breaks services that depend on it",
+   "what": "Lookups through Azure DNS, including private zones, failed or timed out on and off for about five hours, mainly in West Europe. Azure Front Door, Databricks, managed identities, Entra ID and Microsoft Graph were among the services affected. It started hours after the Azure Storage outage ended.",
+   "started": "2026-12-14T10:55:00Z",
+   "ended": "2026-12-14T16:00:00Z",
+   "cause": "fault",
+   "impact": "major",
+   "cause_note": "Microsoft says some servers behind West Europe's DNS became unhealthy after reaching operational limits, and that it is still looking into other factors.",
+   "sources": [
+    {
+     "title": "Azure DNS experiencing issues primarily in West Europe",
+     "url": "https://azure.status.microsoft/en-us/status/history/",
+     "name": "Azure status history (JR7S-M18)",
+     "kind": "official"
+    }
+   ],
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-12-14-other-instagram-facebook-whatsapp-and-meta-s-a",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "other",
+   "name": "Meta",
+   "title": "Instagram, Facebook, WhatsApp and Meta's AI agent Muse go down worldwide",
+   "what": "Instagram, Facebook, WhatsApp, Messenger and Muse stopped working for users around the world for roughly three hours. Business tools such as Ads Manager and parts of the WhatsApp Business Platform were hit too.",
+   "started": "2026-12-14T04:43:00Z",
+   "ended": "2026-12-14T08:00:00Z",
+   "cause": "fault",
+   "impact": "critical",
+   "cause_note": "Meta's communications chief said a technical issue in an internal system caused it, and that it was not a cyberattack.",
+   "time_note": "Times are approximate: they come from press reports, not from Meta",
+   "story": "2026-12-14-meta-s-instagram-facebook-whatsapp-and-muse-ai-agent-are-hit",
+   "sources": [
+    {
+     "title": "Meta's Instagram, Facebook, WhatsApp recover after outage",
+     "url": "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+     "name": "Reuters via Yahoo",
+     "kind": "press"
+    },
+    {
+     "title": "Instagram, WhatsApp, Facebook back online",
+     "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
+     "name": "Euronews",
+     "kind": "press"
+    }
+   ],
+   "todo": "",
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-12-13-azure-azure-storage-fails-in-multiple-regions",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "azure",
+   "title": "Azure Storage fails in multiple regions, taking virtual machines and databases with it",
+   "what": "Part of Azure's storage went offline across multiple regions, so storage operations failed or slowed and services built on it, including virtual machines and databases, were disrupted. Some Microsoft 365 features, Fabric and Power BI were also hit. In India, the aviation minister said IndiGo cancelled 282 flights after its check-in systems went down for about six hours.",
+   "started": "2026-12-13T17:20:00Z",
+   "ended": "2026-12-14T04:30:00Z",
+   "cause": "fault",
+   "impact": "critical",
+   "cause_note": "Microsoft's early finding is that a software agent that manages storage servers kept crashing, with signs of memory corruption. What set it off is still being investigated. It found no evidence of a cyberattack.",
+   "story": "2026-12-14-an-azure-storage-failure-disrupts-microsoft-s-cloud-in-many",
+   "sources": [
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "url": "https://azure.status.microsoft/en-us/status/history/",
+     "name": "Azure status history (YG6T-SK8)",
+     "kind": "official"
+    },
+    {
+     "title": "Microsoft Azure outage disrupts IndiGo check-in systems",
+     "url": "https://openthemagazine.com/india/microsoft-azure-outage-disrupts-indigo-check-in-systems-for-6-hours-282-flights-cancelled-civil-aviation-minister",
+     "name": "Open Magazine",
+     "kind": "press"
+    },
+    {
+     "title": "Microsoft 365 service messages",
+     "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+     "name": "Microsoft notice MO1590653 (University of Pennsylvania copy)",
+     "kind": "official"
+    }
+   ],
+   "todo": "",
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-12-10-github-pull-request-reviews-and-comments-fail-a",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "github",
+   "feed_id": "github:07jlls0lbzmr",
+   "title": "Pull request reviews and comments fail across GitHub.com",
+   "what": "Nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS and OAuth token requests failed too. Overall 1.7% of requests to GitHub.com returned errors. Normal Git operations kept working. GitHub fixed it by switching the affected database cluster to a standby.",
+   "started": "2026-12-10T17:04:00Z",
+   "ended": "2026-12-10T17:17:00Z",
+   "cause": "change",
+   "cause_note": "GitHub says a tools package was redeployed to its database servers several times in a short period, which slowed their disks while an unrelated Copilot fault was adding extra connections.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Pull request reviews and comments fail across GitHub.com",
+     "url": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+     "name": "GitHub status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-10-hashicorp-terraform-registry-errors-break-some-ter",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "hashicorp",
+   "feed_id": "hashicorp:01M9EPMD71E1QWAGN2FBKBKB4P",
+   "title": "Terraform Registry errors break some terraform init runs",
+   "what": "The public Terraform Registry returned server errors for about three hours, so some terraform init commands failed and some documentation pages would not load. It happened hours after HCP Terraform was suspended. HashiCorp called it a malfunction and did not link the two.",
+   "started": "2026-12-10T00:46:11Z",
+   "ended": "2026-12-10T03:45:08Z",
+   "cause": "unknown",
+   "cause_note": "HashiCorp said a fix was put in place and gave no cause.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Terraform Registry errors break some terraform init runs",
+     "url": "https://status.hashicorp.com/incidents/01M9EPMD71E1QWAGN2FBKBKB4P",
+     "name": "HashiCorp status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-09-hashicorp-hcp-terraform-is-switched-off-after-a-br",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "hashicorp",
+   "feed_id": "hashicorp:01M9DS6RZCX399J3JDHHHVJ65W",
+   "title": "HCP Terraform is switched off after a break-in",
+   "what": "HashiCorp found unauthorized access inside HCP Terraform, formerly Terraform Cloud, and suspended the service to contain it. It says a small subset of customers was affected and has been told directly. Vault, Terraform, Packer, Boundary, Consul and Nomad that customers run themselves are not affected, the company says.",
+   "started": "2026-12-09T16:11:55Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "HashiCorp has not said how the intruder got in, or whether it is linked to the 5 December attack on its build systems.",
+   "impact": "critical",
+   "todo": "HashiCorp advises checking activity logs, pinning Terraform dependencies with lock files, using only official download channels and pausing automatic upgrades.",
+   "story": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
+   "time_note": "",
+   "sources": [
+    {
+     "title": "HCP Terraform is switched off after a break-in",
+     "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+     "name": "HashiCorp status",
+     "kind": "official"
+    },
+    {
+     "title": "HCSEC-2026-64",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+     "name": "HashiCorp security bulletin",
+     "kind": "official"
+    },
+    {
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-07-github-github-actions-stops-queueing-new-workfl",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "github",
+   "feed_id": "github:53t083fsgv4t",
+   "title": "GitHub Actions stops queueing new workflow runs",
+   "what": "Most new Actions runs could not be queued for about 20 minutes, and 13.82% of recorded runs were delayed. New GitHub Pages deployments fell by about 96% at the worst point, though existing sites stayed up. GitHub slowed incoming work, then let it build back up as the backlog cleared.",
+   "started": "2026-12-07T19:11:00Z",
+   "ended": "2026-12-07T19:59:00Z",
+   "cause": "fault",
+   "cause_note": "GitHub says a database routing component stalled, and automatic retries kept the connections full after the first problem had cleared.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "GitHub Actions stops queueing new workflow runs",
+     "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+     "name": "GitHub status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-07-claude-claude-goes-down-across-the-app-api-clau",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "claude",
+   "feed_id": "claude:ghh37vs48662",
+   "title": "Claude goes down across the app, API, Claude Code and Cowork",
+   "what": "Requests to multiple Claude models failed on claude.ai, the API, Claude Code and Claude Cowork for 53 minutes. Anthropic says it identified the cause, but the status page does not say what it was.",
+   "started": "2026-12-07T07:16:00Z",
+   "ended": "2026-12-07T08:09:00Z",
+   "cause": "unknown",
+   "cause_note": "The status page says the cause was identified but does not name it.",
+   "impact": "critical",
+   "todo": "",
+   "story": "2026-12-07-claude-suffers-a-53-minute-outage-hitting-claude-ai-the-api",
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Claude goes down across the app, API, Claude Code and Cowork",
+     "url": "https://status.claude.com/incidents/ghh37vs48662",
+     "name": "Claude status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-04-openai-openai-s-agents-api-returns-elevated-err",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "openai",
+   "feed_id": "openai:01M91KSA0G2CSC3N9HSRBXSWJC",
+   "title": "OpenAI's Agents API returns elevated errors",
+   "what": "Requests to the Agents API failed more often than normal for nearly two hours. OpenAI applied a mitigation and later confirmed that service had been normal since 4:30 PM Pacific time on 4 December.",
+   "started": "2026-12-04T22:46:18Z",
+   "ended": "2026-12-05T00:30:00Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "OpenAI's Agents API returns elevated errors",
+     "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+     "name": "OpenAI status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-02-github-github-actions-webhooks-and-notification",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "github",
+   "feed_id": "github:121bhnw0ptrb",
+   "title": "GitHub Actions, webhooks and notifications stall for hours",
+   "what": "Actions workflows were delayed or never started, and webhooks, notifications, search updates and code scanning results fell behind. Actions recovered by 19:42 UTC and notifications shortly after 23:00 UTC. Some push and pull request events expired before they could be processed and cannot be replayed.",
+   "started": "2026-12-02T16:00:00Z",
+   "ended": "2026-12-02T23:00:00Z",
+   "cause": "capacity",
+   "cause_note": "GitHub blames a mix of too little infrastructure behind an internal service and retry settings that were too aggressive, which together overloaded the system.",
+   "impact": "critical",
+   "todo": "If a workflow you expected never started, trigger it again: push a new commit, update the pull request or re-run the workflow.",
+   "story": null,
+   "time_note": "End time is approximate",
+   "sources": [
+    {
+     "title": "GitHub Actions, webhooks and notifications stall for hours",
+     "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+     "name": "GitHub status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-12-01-cloudflare-cloudflare-r2-storage-rejects-some-uploa",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "cloudflare",
+   "feed_id": "cloudflare:0s1hpgsin7u8",
+   "title": "Cloudflare R2 storage rejects some uploads in eastern North America",
+   "what": "Some requests to write files to R2 buckets in eastern North America failed with server errors, and some were slow. Cloudflare said retrying was likely to work, and put a fix in place.",
+   "started": "2026-12-01T23:54:28Z",
+   "ended": "2026-12-02T02:14:22Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Cloudflare R2 storage rejects some uploads in eastern North America",
+     "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+     "name": "Cloudflare status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-30-openai-chatgpt-conversations-and-chatgpt-work-f",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "openai",
+   "feed_id": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "title": "ChatGPT conversations and ChatGPT Work fail for some users",
+   "what": "ChatGPT conversations and ChatGPT Work returned elevated errors, and some voice conversations may not have been saved to chat history. OpenAI applied a mitigation and reported a full recovery within the hour.",
+   "started": "2026-11-30T20:45:58Z",
+   "ended": "2026-11-30T21:37:34Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "ChatGPT conversations and ChatGPT Work fail for some users",
+     "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+     "name": "OpenAI status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-26-cloudflare-cloudflare-s-dashboard-and-api-return-er",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "cloudflare",
+   "feed_id": "cloudflare:xiqj67vl5pqm",
+   "title": "Cloudflare's dashboard and API return errors",
+   "what": "Requests to the Cloudflare dashboard and its API failed or showed errors, so customers had trouble changing settings. Cloudflare said cached sites and security at its edge were not affected. A fix was in place at 16:39 UTC and the incident was closed at 18:17 UTC.",
+   "started": "2026-11-26T16:03:50Z",
+   "ended": "2026-11-26T18:17:04Z",
+   "cause": "unknown",
+   "impact": "major",
+   "cause_note": "The status page gives no cause.",
+   "sources": [
+    {
+     "title": "Cloudflare Dashboard and Cloudflare API service issues",
+     "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm",
+     "name": "Cloudflare status",
+     "kind": "official"
+    }
+   ],
+   "todo": "",
+   "story": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-11-25-github-errors-across-git-over-ssh-pull-requests",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "github",
+   "feed_id": "github:qn8mfv6q5hlx",
+   "title": "Errors across Git over SSH, pull requests, Actions and the GitHub API",
+   "what": "Several GitHub services returned errors or ran slowly for just under an hour. Server errors averaged 3.92% of web requests and peaked at 17.3%. GitHub paused background work and switched to another database primary to clear the backlog.",
+   "started": "2026-11-25T15:43:00Z",
+   "ended": "2026-11-25T16:36:00Z",
+   "cause": "fault",
+   "cause_note": "GitHub says a brief stall in database writes overwhelmed a connection proxy, which stayed full after the database had recovered.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Errors across Git over SSH, pull requests, Actions and the GitHub API",
+     "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+     "name": "GitHub status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-24-github-github-copilot-code-completions-fail-wor",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "github",
+   "feed_id": "github:m0wx9qml7yjh",
+   "title": "GitHub Copilot code completions fail worldwide",
+   "what": "Inline code completions and Next Edit Suggestions were degraded in every region for about two hours. On average 34.2% of those requests failed, peaking at 51.6%. Service returned to normal after GitHub reverted the change.",
+   "started": "2026-11-24T23:10:00Z",
+   "ended": "2026-11-25T01:15:00Z",
+   "cause": "change",
+   "cause_note": "GitHub says an account-level configuration change was incompatible with the models behind these features and put them into a crash loop.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "GitHub Copilot code completions fail worldwide",
+     "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
+     "name": "GitHub status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-23-claude-errors-on-all-main-claude-models",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "claude",
+   "feed_id": "claude:yzs0s90d8fm8",
+   "title": "Errors on all main Claude models",
+   "what": "Requests to Claude Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 and other models returned elevated errors for 17 minutes, across the app, the API, Claude Code and Cowork.",
+   "started": "2026-11-23T09:39:00Z",
+   "ended": "2026-11-23T09:56:00Z",
+   "cause": "unknown",
+   "cause_note": "The status page says the cause was identified but does not name it.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Errors on all main Claude models",
+     "url": "https://status.claude.com/incidents/yzs0s90d8fm8",
+     "name": "Claude status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-20-hashicorp-hcp-terraform-website-and-api-return-err",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "hashicorp",
+   "feed_id": "hashicorp:01M7WVH5PK724JXZEKMBR40P40",
+   "title": "HCP Terraform website and API return errors for over four hours",
+   "what": "The HCP Terraform user interface and API returned elevated errors until HashiCorp deployed a fix.",
+   "started": "2026-11-20T16:09:46Z",
+   "ended": "2026-11-20T20:34:55Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "HCP Terraform website and API return errors for over four hours",
+     "url": "https://status.hashicorp.com/incidents/01M7WVH5PK724JXZEKMBR40P40",
+     "name": "HashiCorp status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-18-hashicorp-terraform-runs-and-the-hcp-terraform-web",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "hashicorp",
+   "feed_id": "hashicorp:01M7QPTFKHQBM6C882TG3AHG4C",
+   "title": "Terraform runs and the HCP Terraform website become unavailable",
+   "what": "What began as errors and slowness became a full loss of Terraform runs and the HCP Terraform interface. HashiCorp deployed a fix within the hour and closed the incident after watching it.",
+   "started": "2026-11-18T16:11:16Z",
+   "ended": "2026-11-18T17:39:23Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "critical",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Terraform runs and the HCP Terraform website become unavailable",
+     "url": "https://status.hashicorp.com/incidents/01M7QPTFKHQBM6C882TG3AHG4C",
+     "name": "HashiCorp status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-17-other-icloud-sign-in-the-app-store-and-apple-p",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "other",
+   "name": "Apple",
+   "title": "iCloud sign-in, the App Store and Apple Pay fail for many users",
+   "what": "Many people could not sign in to iCloud, download apps or pay with Apple Pay, and some Apple stores had system trouble. Apple said that afternoon that many systems were back, and Fox reported the status page later showed all services restored.",
+   "started": "2026-11-17T14:00:00Z",
+   "ended": "2026-11-17T18:29:00Z",
+   "day_only": true,
+   "cause": "change",
+   "impact": "critical",
+   "cause_note": "Apple blamed an internal update and said it was not a cyberattack.",
+   "time_note": "Reports disagree on when it began and ended",
+   "sources": [
+    {
+     "title": "Apple Blames Internal Update for Outage",
+     "url": "https://www.macrumors.com/2026/11/17/apple-outage-internal-update/",
+     "name": "MacRumors",
+     "kind": "press"
+    },
+    {
+     "title": "Apple blames internal update for outage",
+     "url": "https://www.upi.com/Top_News/US/2026/11/17/apple-outage-icloud-pay-store/3741794952559/",
+     "name": "UPI",
+     "kind": "press"
+    },
+    {
+     "title": "Apple outage: Services restored after thousands of users reported issues",
+     "url": "https://www.fox5ny.com/news/apple-outage-users-report-issues-several-apple-services",
+     "name": "Fox 5 New York",
+     "kind": "press"
+    }
+   ],
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-11-16-claude-errors-on-claude-sonnet-5-5-fable-5-2-an",
+   "added": "2026-12-14T18:41:11Z",
+   "service": "claude",
+   "feed_id": "claude:r1b4f9bbnsx1",
+   "title": "Errors on Claude Sonnet 5.5, Fable 5.2 and other models",
+   "what": "Elevated errors hit Claude Sonnet 5.5, Claude Fable 5.2 and other models for 73 minutes, across the app, the API, Claude Code and Cowork.",
+   "started": "2026-11-16T07:32:00Z",
+   "ended": "2026-11-16T08:45:00Z",
+   "cause": "unknown",
+   "cause_note": "The status page gives no cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Errors on Claude Sonnet 5.5, Fable 5.2 and other models",
+     "url": "https://status.claude.com/incidents/r1b4f9bbnsx1",
+     "name": "Claude status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-14T18:41:11Z"
+  },
+  {
+   "id": "2026-11-15-aws-aws-sign-in-and-connections-fail-in-us-e",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "aws",
+   "feed_id": "aws:AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
+   "title": "AWS sign-in and connections fail in US-EAST-1",
+   "what": "Customers who sign in through IAM Identity Center could not reach the AWS console or services such as Kiro and Connect, and new sign-ups failed. Sign-in was fixed at 13:20 UTC. Some network load balancers in one zone kept failing until 14:21 UTC.",
+   "started": "2026-11-15T11:05:00Z",
+   "ended": "2026-11-15T14:21:00Z",
+   "cause": "unknown",
+   "impact": "major",
+   "cause_note": "AWS's notice gives no cause.",
+   "todo": "AWS recommends retrying any requests that failed during the outage.",
+   "sources": [
+    {
+     "title": "Increased Connectivity issues in US-EAST-1",
+     "url": "https://health.aws.amazon.com/health/status",
+     "name": "AWS Health Dashboard",
+     "kind": "official"
+    }
+   ],
+   "story": null,
+   "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-11-12-m365-outlook-and-exchange-go-down-worldwide-f",
+   "added": "2026-12-14T18:50:15Z",
+   "service": "m365",
+   "title": "Outlook and Exchange go down worldwide for almost 24 hours",
+   "what": "Email through Exchange Online and Outlook failed around the world, along with parts of Teams, Copilot and other services that rely on it. AP reported effects on governments, courts and police. Microsoft said on 14 November that it had finished restoring the remaining customers, and later declared an internal Code Red on reliability, according to memos seen by Reuters.",
+   "started": "2026-11-12T16:20:00Z",
+   "ended": "2026-11-13T16:10:00Z",
+   "cause": "change",
+   "impact": "critical",
+   "cause_note": "Microsoft says traffic shifts during network maintenance and upgrades exposed a hidden bug, and requests piled up until servers ran out of capacity. It said this was not related to a cyberattack or AI agents.",
+   "time_note": "Some customers were restored later, on 14 Nov",
+   "story": "2026-11-24-microsoft-declares-an-internal-code-red-after-its-24-hour-mi",
+   "sources": [
+    {
+     "title": "Microsoft 365 service messages",
+     "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+     "name": "Microsoft notice MO1550821 (University of Pennsylvania copy)",
+     "kind": "official"
+    },
+    {
+     "title": "Microsoft says services fully restored after hourslong global outage",
+     "url": "https://www.ksat.com/business/2026/11/14/microsoft-says-services-fully-restored-after-hourslong-global-outage/",
+     "name": "AP via KSAT",
+     "kind": "press"
+    },
+    {
+     "title": "Microsoft declares internal Code Red",
+     "url": "https://siliconangle.com/2026/11/24/microsoft-declares-internal-code-red-after-nearly-24-hour-microsoft-365-outage/",
+     "name": "SiliconANGLE",
+     "kind": "press"
+    }
+   ],
+   "todo": "",
+   "feed_id": null,
+   "updated": "2026-12-14T18:50:15Z"
+  }
+ ]
+}

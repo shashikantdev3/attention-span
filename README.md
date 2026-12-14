@@ -14,6 +14,9 @@ and publishes as a static site on GitHub Pages.
   "What it means" note and a "Most active this week" board. Free sources only: Bluesky's public API and X links you paste.
 - **Context Window**: X posts worth reading, picked by an editor each evening and shown through X's own embedded post,
   each with "What it means". A Hall of fame keeps the posts that changed the field. Nothing is scraped from X.
+- **Dropout**: major outages and breaches at the services people build on (Azure, Microsoft 365, AWS, Google Cloud,
+  Cloudflare, GitHub, Terraform and HashiCorp, OpenAI, Claude): what broke, for how long, why, whether it is fixed and what
+  to do. Facts come from official status pages first. It is a twice-daily record, not a live alarm.
 - **Week in Review**: the stories that mattered most each week, the themes, the labs and the most active voices,
   with a one-click plain-text summary to share.
 - **People**: ten people who shape the field, with their history and news mentions.
@@ -193,6 +196,26 @@ by our fact-checked summary (yes or no), is our wording the same, stronger or we
 and how much hype it has (0 to 4). Flagged headlines go to `state/reports/headline_honesty_<date>.md` for a person
 to reread; every answer is kept in `state/reports/headline_honesty.json`. One check costs about $0.00002.
 Use `--model` to try another decision model, for example TypeSafe's Jev.
+
+## Dropout: outages and breaches
+
+`docs/data/outages.json` holds the log, newest first; `tools/outages.py` keeps it.
+
+```
+python tools/outages.py collect            # reads the public status feeds, closes entries that were fixed,
+                                           # writes new major incidents to state/tmp/outages_pending.json
+python tools/outages.py apply --file x.json  # adds or updates entries written from those records
+python tools/outages.py check              # fields, dates, causes and sources; must report 0 errors
+python tools/bundle_data.py                # rebuilds the page, docs/dropout.html and the offline copy
+```
+
+- **What gets in:** incidents the company itself rates major or critical, or that the press reported widely. Blips that hit
+  one model or one small feature stay out (their ids go to `state/outages_skipped.json`), so this is not a full count.
+- **Cause:** technical fault, bad update or change, overload, breach, attack, a service it relies on, or not disclosed. A cause is
+  given only when the company or a named report gives one.
+- **Feeds:** Cloudflare, GitHub, HashiCorp, OpenAI and Claude (status page API), Google Cloud (JSON) and AWS (JSON, without
+  severity). Azure and Microsoft 365 have no usable feed of past incidents, so those come from Azure's incident history
+  page and from press reports.
 
 ## Pages for search engines
 
