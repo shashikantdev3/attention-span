@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:20:14Z",
+ "updated_at": "2026-12-15T13:19:33Z",
  "window_days": 7,
  "groups": [
   {
@@ -1984,8 +1984,8 @@
    "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
    "links": [],
    "context": null,
-   "likes": 36,
-   "reposts": 1,
+   "likes": 78,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues Siri is weak at the things a language model should handle well, even sending a message, and says he would like to swap it for any other AI agent.",
    "concepts": [
@@ -2038,7 +2038,7 @@
     "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
     "text": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo"
    },
-   "likes": 18,
+   "likes": 21,
    "reposts": 2,
    "via": "feed",
    "meaning": "Lambert's monthly open model roundup on Interconnects covers the SAFE AI and TRACE Acts in Washington, which he says would heavily affect open models, DeepSeek's new model, and other notable recent releases.",
@@ -2110,7 +2110,7 @@
     "title": "shot-scraper video, to help agents make videos of their work",
     "text": "Transcript of a Datasette video, with frames from the video."
    },
-   "likes": 63,
+   "likes": 68,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison presents shot-scraper video, his command line tool that records demos of web apps from a storyboard file. He designed the format to be easy for agents to write, so they can show their work.",
@@ -2142,7 +2142,7 @@
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
    },
-   "likes": 50,
+   "likes": 52,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
@@ -2168,7 +2168,7 @@
     }
    ],
    "context": null,
-   "likes": 83,
+   "likes": 86,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick says many founders sell AI products to industries, but fewer use AI to transform the industries themselves. He had GPT-6.3 Astra imagine changes for 1,012 industries and says not all the ideas are great.",
@@ -2362,7 +2362,7 @@
    "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
    "links": [],
    "context": null,
-   "likes": 94,
+   "likes": 95,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",

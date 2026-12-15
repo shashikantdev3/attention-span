@@ -8174,7 +8174,7 @@
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "generated_at": "2026-12-15T01:17:49Z",
+   "generated_at": "2026-12-15T13:24:00Z",
    "stories": [
     {
      "title": "OpenAI launches Skydive, which lets ChatGPT operate a Mac from spoken or typed requests while watching a live video feed of the screen",
@@ -8325,6 +8325,58 @@
      "date": "2026-12-14"
     },
     {
+     "title": "Claude can now build custom Home Screen widgets for iPhone, iPad and Android from a description",
+     "one_liner": "The beta is open to Pro, Max and Ultra plans, and each widget can use one connected app or approved websites.",
+     "summary": "Anthropic has added widget building to the Claude mobile app: the user describes a widget and Claude makes it for the Home Screen. Each widget can draw on one connected app or a set of approved websites, and can call Claude itself. Content refreshes about every 15 to 60 minutes while the app is closed, and updates pause if the app is not opened for seven days. The Decoder says each widget gets 30 Claude requests a day per device. Building widgets and their requests count toward the plan's usage limits. The beta needs iOS 26.4 or Android 12, and most health and finance connectors are not supported. Widgets cannot be shared yet.",
+     "eli5": "You can tell Claude what little box you want on your phone screen, like a countdown or your next meeting, and it builds it for you.",
+     "why_it_matters": "People who do not write code can make a small live tool for their own phone without an app store. The usage limits and the seven-day pause make it a personal helper rather than something to depend on.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "vibe-coding",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://claude.com/resources/articles/make-widgets",
+       "name": "Anthropic",
+       "title": "Make your own phone widgets with Claude",
+       "kind": "original"
+      },
+      {
+       "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+       "name": "The Decoder",
+       "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+       "kind": "press"
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+       "name": "TechCrunch",
+       "title": "Claude now lets you create widgets on iOS and Android",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-14T17:52:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 4,
+     "id": "2026-12-14-claude-can-now-build-custom-home-screen-widgets-for-iphone-i",
+     "date": "2026-12-14"
+    },
+    {
      "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep AI that builds AI under human direction",
      "one_liner": "A post by its head of alignment sets out three commitments, on the same day DeepSeek described its new model as a step towards self-improvement.",
      "summary": "OpenAI has published a post by Kai Chen, its head of alignment, on keeping humans able to understand AI as it grows more capable. It defines full recursive self-improvement as a closed loop in which AI designs, trains and deploys later models without people deciding what to adopt, and says OpenAI is not pursuing it. Automating experiments within limits that humans review does not count as full self-improvement, the post says, but a human research owner must present the evidence before large training runs, and deployment needs safety cases that humans have reviewed. OpenAI also commits to research on supervising stronger models, legibility and interpretability, and says it is building measures of how well its researchers understand and control AI-assisted research. The post says the company would rather never build superintelligence than build it in a way that takes control away from humanity, and that its team called RSI is being renamed Research Intelligence. The same day, DeepSeek's release note for V4.1 Flash 1214 had a section titled building towards recursive self-improvement, saying the model is stronger at tasks needed for its own training, such as writing kernels.",
@@ -8368,7 +8420,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-14-openai-says-it-is-not-pursuing-full-recursive-self-improveme",
      "date": "2026-12-14"
     },
@@ -8431,7 +8483,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-14-an-azure-storage-failure-disrupts-microsoft-s-cloud-in-many",
      "date": "2026-12-14"
     },
@@ -8469,7 +8521,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-14-an-mit-mathematician-s-checks-find-lean-accepts-the-claude-a",
      "date": "2026-12-14"
     },
@@ -8510,8 +8562,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-14-a-bipartisan-senate-bill-would-let-the-us-commerce-departmen",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "UK competition watchdog orders Meta to keep WhatsApp open to rival AI agents while it investigates",
+     "one_liner": "The CMA acted five days after opening its case, on the day Meta's restrictions were due to push the Instinct agent off the app.",
+     "summary": "The UK's Competition and Markets Authority has imposed interim measures that require Meta to let other AI agents operate on WhatsApp, on the same terms as just before its investigation opened on December 9. The regulator says it is concerned that Meta may be abusing a dominant position by shutting out rival agents while placing its own agent, Muse, prominently in the app. The order stays in place during the investigation and does not prejudge the outcome. TechCrunch reports that the agent maker Instinct had said it would have to stop serving WhatsApp users in some markets after December 14. A Meta spokesperson told TechCrunch there is no reason for the CMA to step in, because people can reach AI assistants through app stores, websites and other routes. Meta also says its policy applies to all AI assistants and that Muse does not use the business API in question.",
+     "eli5": "Britain's fairness referee told Meta it cannot lock other companies' AI helpers out of WhatsApp while it checks whether that is against the rules.",
+     "why_it_matters": "Developers of AI agents keep access to WhatsApp users in the UK for now. The case tests whether the owner of a big messaging app can decide which AI agents its users may reach there.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "meta",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+       "name": "UK Competition and Markets Authority",
+       "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+       "kind": "original"
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+       "name": "TechCrunch",
+       "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T18:11:24Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 9,
+     "id": "2026-12-14-uk-competition-watchdog-orders-meta-to-keep-whatsapp-open-to",
      "date": "2026-12-14"
     },
     {
@@ -8557,7 +8656,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-14-south-korea-unveils-free-ai-assistants-for-the-whole-populat",
      "date": "2026-12-14"
     },
@@ -8603,7 +8702,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-14-leaders-of-australia-canada-germany-and-mexico-meet-altman-a",
      "date": "2026-12-14"
     },
@@ -8652,7 +8751,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-14-dario-amodei-tells-60-minutes-ai-needs-a-speed-limit-and-put",
      "date": "2026-12-14"
     },
@@ -8691,7 +8790,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-14-meta-s-instagram-facebook-whatsapp-and-muse-ai-agent-are-hit",
      "date": "2026-12-14"
     },
@@ -8730,7 +8829,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-14-chinese-server-maker-h3c-plans-to-halve-its-guarantee-for-nv",
      "date": "2026-12-14"
     },
@@ -8775,7 +8874,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-14-openai-plans-at-least-two-texas-data-centers-of-4-billion-or",
      "date": "2026-12-14"
     },
@@ -8812,15 +8911,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-14-at-least-nine-brokerages-start-covering-anthropic-shares-wit",
      "date": "2026-12-14"
     }
    ],
    "stats": {
-    "items": 14,
-    "stories": 14,
-    "published": 14,
+    "items": 16,
+    "stories": 16,
+    "published": 16,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -10,7 +10,7 @@
   {
    "date": "2026-12-14",
    "file": "2026-12.json",
-   "count": 14,
+   "count": 16,
    "spotlight": 1,
    "lead": "OpenAI launches Skydive, which lets ChatGPT operate a Mac from spoken or typed requests while watching a live video feed of the screen"
   },
@@ -485,5 +485,5 @@
   }
  ],
  "latest": "2026-12-15",
- "updated": "2026-12-15T01:19:37Z"
+ "updated": "2026-12-15T13:24:17Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:21:26Z",
+ "updated_at": "2026-12-15T13:19:32Z",
  "services": [
   {
    "id": "azure",
@@ -242,7 +242,7 @@
    "title": "HCP Terraform is switched off after a break-in",
    "what": "HashiCorp found unauthorized access inside HCP Terraform, formerly Terraform Cloud, and suspended the service to contain it. It says a small subset of customers was affected and has been told directly. Vault, Terraform, Packer, Boundary, Consul and Nomad that customers run themselves are not affected, the company says. In its latest update HashiCorp says it is preparing to restore the service, expected by 8pm Eastern on December 14, and that each customer will then have to switch operations back on for their own tenant.",
    "started": "2026-12-09T16:11:55Z",
-   "ended": null,
+   "ended": "2026-12-15T05:33:38Z",
    "cause": "breach",
    "cause_note": "HashiCorp has not said how the intruder got in, or whether it is linked to the 5 December attack on its build systems.",
    "impact": "critical",
