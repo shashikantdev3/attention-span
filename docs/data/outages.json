@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:19:32Z",
+ "updated_at": "2026-12-15T13:25:06Z",
  "services": [
   {
    "id": "azure",
@@ -240,15 +240,15 @@
    "service": "hashicorp",
    "feed_id": "hashicorp:01M9DS6RZCX399J3JDHHHVJ65W",
    "title": "HCP Terraform is switched off after a break-in",
-   "what": "HashiCorp found unauthorized access inside HCP Terraform, formerly Terraform Cloud, and suspended the service to contain it. It says a small subset of customers was affected and has been told directly. Vault, Terraform, Packer, Boundary, Consul and Nomad that customers run themselves are not affected, the company says. In its latest update HashiCorp says it is preparing to restore the service, expected by 8pm Eastern on December 14, and that each customer will then have to switch operations back on for their own tenant.",
+   "what": "HashiCorp found unauthorized access inside HCP Terraform, formerly Terraform Cloud, and suspended the service for more than five days to contain it. It says a small subset of customers was affected and has been told directly. Vault, Terraform, Packer, Boundary, Consul and Nomad that customers run themselves are not affected, the company says. HashiCorp now says the service is fully restored, with auto-apply turned off on all runs and workspaces.",
    "started": "2026-12-09T16:11:55Z",
-   "ended": "2026-12-15T05:33:38Z",
+   "ended": "2026-12-15T03:21:25Z",
    "cause": "breach",
    "cause_note": "HashiCorp has not said how the intruder got in, or whether it is linked to the 5 December attack on its build systems.",
    "impact": "critical",
-   "todo": "HashiCorp advises checking activity logs, pinning Terraform dependencies with lock files, using only official download channels and pausing automatic upgrades. Once HashiCorp restores the service, customers must re-enable operations for their tenant themselves.",
+   "todo": "Log in and turn auto-apply back on yourself when you are ready. HashiCorp has extended audit logs for Standard and Premium customers back to November 26, but only until December 28, so check them before then. It also advises pinning dependencies with lock files and using only official download channels.",
    "story": "2026-12-12-hashicorp-confirms-customers-were-affected-by-the-hcp-terraf",
-   "time_note": "",
+   "time_note": "The end time is when HashiCorp posted that service was restored.",
    "sources": [
     {
      "title": "HCP Terraform is switched off after a break-in",
@@ -269,7 +269,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-15T01:21:26Z"
+   "updated": "2026-12-15T13:25:06Z"
   },
   {
    "id": "2026-12-07-github-github-actions-stops-queueing-new-workfl",

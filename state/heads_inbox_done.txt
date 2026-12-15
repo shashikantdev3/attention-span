@@ -636,3 +636,9 @@
 2026-12-14  https://x.com/deedydas/status/2131873029315825947 | linked by Techmeme under the Blackwell story
 2026-12-14  https://x.com/AndrewCurran_/status/2131813284403884098 | linked by Techmeme under the OpenAI math story
 2026-12-15  https://x.com/OpenAI/status/2132557293476823050 | OpenAI introduces Skydive, computer control by voice in ChatGPT for Mac
+2026-12-15  https://x.com/ValsAI/status/2132641253888315603 | Harness Bench, linked by Latent Space
+2026-12-15  https://x.com/ClaudeDevs/status/2132635379463537078 | eval-builder in Claude Code, linked by Latent Space
+2026-12-15  https://x.com/EpochAIResearch/status/2132617669035876672 | faulty benchmarks and capability indexes, linked by Latent Space
+2026-12-15  https://x.com/gdb/status/2132598117719851218 | Work tab removed, linked by Latent Space
+2026-12-15  https://x.com/sama/status/2132570430586376613 | Altman on Skydive, linked by Latent Space
+2026-12-15  https://x.com/perplexity_ai/status/2132549608811421988 | collaboration beats routing, linked by Latent Space

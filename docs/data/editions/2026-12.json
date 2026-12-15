@@ -8929,8 +8929,303 @@
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "generated_at": "2026-12-15T01:19:37Z",
+   "generated_at": "2026-12-15T13:25:36Z",
    "stories": [
+    {
+     "title": "Nvidia halts shipments to China of four AI chips that US export rules allow, Reuters reports",
+     "one_liner": "Planned December deliveries of the new RTX Pro 5500 are also cancelled, and the sources did not say why or for how long.",
+     "summary": "Nvidia has told Chinese customers that it is suspending shipments of several AI chips that comply with US export rules, according to Reuters, as relayed by The Next Web and The Decoder. The Decoder says four products are affected, among them the L20, RTX Pro 5000 and RTX Pro 6000D. Nvidia also cancelled small December deliveries of the newer RTX Pro 5500, and The Decoder says it dropped plans for rack systems holding 256 of those cards. ByteDance, Alibaba and Tencent had ordered more than three million of the RTX Pro 5500 cards, worth over $35 billion. Reuters cites two people familiar with the matter, who gave neither a reason nor an end date. The pause comes while US lawmakers of both parties examine Nvidia, CEO Jensen Huang and the alleged diversion of its chips to China.",
+     "eli5": "Nvidia was allowed to sell some slower AI chips to China. Now it has stopped sending them, and nobody has said why.",
+     "why_it_matters": "The Next Web calls it a sharp reversal of Nvidia's long-held approach of selling China as much as the rules allow. If it lasts, big Chinese tech firms lose a legal supply of chips that they use mainly to run AI models.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments",
+       "name": "The Next Web (citing Reuters)",
+       "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+       "kind": "press"
+      },
+      {
+       "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+       "name": "The Decoder (citing Reuters)",
+       "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+       "name": "Semafor",
+       "title": "Chipmaking giant Nvidia turns away from Chinese customers",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T09:25:36Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 1,
+     "id": "2026-12-15-nvidia-halts-shipments-to-china-of-four-ai-chips-that-us-exp",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "OpenAI asks Washington to consider a new federal AI agency with power to set capability limits, plus a global partner body",
+     "one_liner": "Sam Altman and Greg Brockman are pitching Congress and the Trump administration today, a day after Altman raised it with G20 leaders, Axios reports.",
+     "summary": "OpenAI wants the US to consider a new federal agency for AI that would work with a companion international body, Axios reports. Altman presented the idea to world leaders on the sidelines of the G20 on Monday, and he and OpenAI president Greg Brockman are due in Washington on Tuesday to pitch Congress and the administration. Chris Lehane, OpenAI's chief global affairs officer, told Axios the agency would set clear limits on what the most powerful systems can do, with safety checkpoints before going past them. It would inspect AI development itself or through independent experts, and companies that fall short would have to fix the risks before moving on. Lehane describes a dual mandate: protecting people from serious harm and making sure that people everywhere can benefit. He also said OpenAI will not wait for Washington and will work with California and other states in the meantime. Axios discloses that it has a licensing and technology agreement with OpenAI.",
+     "eli5": "The company that makes ChatGPT is asking the US government to set up a new office that checks powerful AI and can say stop until it is safe.",
+     "why_it_matters": "A leading AI lab is asking for a regulator that could hold back its own models. The report covers a pitch, not a bill, and it does not spell out where the limits would sit or who would belong to the global body.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "government"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.yahoo.com/news/politics/articles/exclusive-openai-pitches-federal-global-112233965.html",
+       "name": "Axios via Yahoo News",
+       "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T11:22:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 2,
+     "id": "2026-12-15-openai-asks-washington-to-consider-a-new-federal-ai-agency-w",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "ChatGPT drops the separate Work tab: one conversation now handles quick questions and long agent tasks",
+     "one_liner": "Plus, Pro and Business get it now, and ChatGPT and Codex start drawing on one shared usage allowance.",
+     "summary": "OpenAI has removed the separate Chat and Work tabs in ChatGPT, so one conversation can go from a quick question to a larger project. ChatGPT can switch by itself from Instant to a higher reasoning level for complex tasks, and from medium reasoning upward any model can create or edit cloud files and use the built-in browser. ChatGPT and Codex now share one usage allowance, while text chats on Instant stay unlimited even after the limit is reached. The Decoder reports that generating images, using voice mode or moving to higher reasoning counts against that allowance, and that a setting called Automatic Higher Intelligence turns off the automatic switch. The rollout covers Plus, Pro and Business on mobile, web and desktop, with Enterprise starting in beta. Codex stays a separate area in the desktop app.",
+     "eli5": "You no longer have to pick between a chatting ChatGPT and a working ChatGPT. One chat does both.",
+     "why_it_matters": "Anyone who uses Codex on these plans should check the new shared limit, because ChatGPT work and coding now use the same pool. Automatic switching can also spend that allowance without the user choosing it, unless it is turned off.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "effort-controls",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+       "name": "OpenAI",
+       "title": "ChatGPT release notes: Chat and Work are now in one place",
+       "kind": "original"
+      },
+      {
+       "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+       "name": "The Decoder",
+       "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T19:48:19Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 3,
+     "id": "2026-12-15-chatgpt-drops-the-separate-work-tab-one-conversation-now-han",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Claude Enterprise gets Auto, a router that picks Haiku, Sonnet or Opus and the effort level for each new chat",
+     "one_liner": "Anthropic says its tests came out roughly cost neutral, with some organizations paying slightly more.",
+     "summary": "Anthropic has put a model router called Auto into beta for Claude Enterprise. It reads the first message of a new chat and chooses Haiku 5.5, Sonnet 5.5 or Opus 5.5, along with an effort level. The chat then generally stays on that model, because switching midway means processing the whole conversation again, while cached input costs about 5% to 10% of the normal input price. There is no extra fee, and each chat is billed at the rate of the model chosen. Anthropic says overall cost in its tests was roughly unchanged, but organizations that used to default to Sonnet or Haiku tended to pay slightly more. Admins must turn it on, and it then becomes the default in the model picker. It is not yet available to organizations with zero data retention, a HIPAA-ready setup or their own encryption keys.",
+     "eli5": "Claude can now look at your first question and decide by itself whether a small, medium or big brain should answer it.",
+     "why_it_matters": "Admins should note that turning Auto on overrides existing model and effort limits for those three models. The gain Anthropic describes is a better match of model to task, not a lower bill.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "effort-controls",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://claude.com/resources/articles/auto-model-router",
+       "name": "Anthropic",
+       "title": "Introducing a model router for Claude Enterprise",
+       "kind": "original"
+      },
+      {
+       "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+       "name": "The Decoder",
+       "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T13:13:57Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 4,
+     "id": "2026-12-15-claude-enterprise-gets-auto-a-router-that-picks-haiku-sonnet",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Perplexity finds a strong model that delegates to a cheap one beats two model routers at about half the cost",
+     "one_liner": "Gemini 4 Neon leading DeepSeek V4.1 Flash scored 53.1% at $3.32 a task, against about 41% at around $7 for the routers.",
+     "summary": "Perplexity tested two ways to cut the cost of agents: a router that picks one model per request, and a strong lead model that hands simpler subtasks to a cheaper one. On 158 tasks from three benchmarks, Gemini 4 Neon leading DeepSeek V4.1 Flash scored 53.1% at $3.32 per task. OpenRouter's Auto Router, limited to the same two models, scored 41.4% at $7.06, and TypeSafe's Jev Router 40.9% at $6.94. Gemini 4 Neon alone scored 53.0% but cost $6.32. The order matters: with DeepSeek in the lead, the pair fell to 33.5%. The Decoder points out that the pair and both routers were run only once, that almost all of the savings over Gemini alone came from WANDR, which is Perplexity's own benchmark, and that Perplexity sells a routing product itself.",
+     "eli5": "Instead of choosing a smart helper or a cheap helper, let the smart one be the boss and give the easy chores to the cheap one.",
+     "why_it_matters": "It gives agent builders a concrete pattern to try: keep the strong model in charge and delegate. The evidence is one company's test, so it is worth repeating on your own tasks.",
+     "topic": "agents",
+     "type": "paper",
+     "labs": [
+      "google",
+      "deepseek",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "inference",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+       "name": "Perplexity",
+       "title": "Collaboration beats routing",
+       "kind": "original"
+      },
+      {
+       "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+       "name": "The Decoder",
+       "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T11:45:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 5,
+     "id": "2026-12-15-perplexity-finds-a-strong-model-that-delegates-to-a-cheap-on",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "OpenAI posts an AI-written proof of Beal's conjecture, with a Lean version that takes a different route from the paper",
+     "one_liner": "The claim covers Fermat's Last Theorem as a special case, and it comes three days after OpenAI's abc and Riemann manuscripts.",
+     "summary": "OpenAI has added four manuscripts by an unnamed internal model to its public math repository, and one of them claims a proof of Beal's conjecture. The conjecture says that if two whole-number powers add up to a third, with every exponent at least three, then the three bases share a prime factor. Fermat's Last Theorem follows when the exponents are equal. The repository also includes a proof of the conjecture in the Lean proof checker, but OpenAI's guide says that proof differs from the one in the paper and does not cover the main results of the other three manuscripts. Another of the four papers claims to settle the Erdős-Mollin-Walsh conjecture on three consecutive powerful integers. OpenAI describes the collection as raw research data and warns that results without a Lean version could have issues.",
+     "eli5": "There is a famous puzzle about adding big powers of numbers. OpenAI says its AI solved it, and it also wrote the answer in a form that a computer can check.",
+     "why_it_matters": "The Lean file lets others check the main statement by computer, but that says nothing about the separate argument in the paper. We did not find a published outside check of either by the evening of December 15.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://github.com/openai/math/blob/main/history.md",
+       "name": "OpenAI math repository",
+       "title": "Update log, December 14, 2026",
+       "kind": "original"
+      },
+      {
+       "url": "https://github.com/openai/math/blob/main/lean/docs/385.md",
+       "name": "OpenAI math repository",
+       "title": "Beal's conjecture and powerful progressions: scope of the Lean formalization",
+       "kind": "original"
+      },
+      {
+       "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+       "name": "OpenAI",
+       "title": "Beal's conjecture and primes of order three",
+       "kind": "original"
+      },
+      {
+       "url": "https://news.ycombinator.com/item?id=50902382",
+       "name": "Hacker News",
+       "title": "Beal's Conjecture Solved [pdf]",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T07:46:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 6,
+     "id": "2026-12-15-openai-posts-an-ai-written-proof-of-beal-s-conjecture-with-a",
+     "date": "2026-12-15"
+    },
     {
      "title": "Cloudflare signs a seven-year deal worth more than $8.6 billion with an unnamed US AI company, mostly for CPU computing",
      "one_liner": "Cloudflare says the work is aimed at AI agents and that it will spend about $2.3 billion more on equipment to deliver it.",
@@ -8973,49 +9268,8 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 1,
+     "rank": 7,
      "id": "2026-12-15-cloudflare-signs-a-seven-year-deal-worth-more-than-8-6-billi",
-     "date": "2026-12-15"
-    },
-    {
-     "title": "Perplexity raises money at a $35 billion valuation with backing from Nvidia, its CEO says",
-     "one_liner": "The round size was not disclosed; Perplexity last raised at a $20 billion valuation in September 2025.",
-     "summary": "Perplexity has closed a funding round at a $35 billion valuation with substantial backing from Nvidia, CEO Aravind Srinivas said in a LinkedIn post, according to TechCrunch. He did not say how much money was raised. TechCrunch notes that the company's previous round, in September 2025, raised $200 million at a $20 billion valuation. Srinivas said businesses now make up 48% of revenue and that the customers include 52 of the Fortune 100. He also said Perplexity has processed more than a quadrillion tokens this year, and that 74% of them were agent tasks in its Computer and Teammates products.",
-     "eli5": "Investors, including the chip maker Nvidia, put more money into the AI search company Perplexity, and now value it at $35 billion.",
-     "why_it_matters": "The figures show Perplexity leaning on business customers and agent work rather than consumer search alone. The revenue and token numbers are the CEO's and were not broken down further.",
-     "topic": "industry",
-     "type": "event",
-     "labs": [
-      "other",
-      "nvidia"
-     ],
-     "people": [],
-     "concepts": [
-      "agent",
-      "tokens"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-       "name": "TechCrunch",
-       "kind": "press"
-      }
-     ],
-     "buzz": 1,
-     "published": "2026-12-14T20:41:00Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-15",
-     "rank": 2,
-     "id": "2026-12-15-perplexity-raises-money-at-a-35-billion-valuation-with-backi",
      "date": "2026-12-15"
     },
     {
@@ -9061,8 +9315,149 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 3,
+     "rank": 8,
      "id": "2026-12-15-g20-leaders-in-miami-find-early-agreement-on-the-need-for-ai",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "UK prime minister says a dangerous AI incident could be weeks away, and plans to put AI into every public service",
+     "one_liner": "Andy Burnham wants four safety principles agreed by the 2027 G20 in Manchester, while his 10-year plan spreads AI through the NHS, schools and councils.",
+     "summary": "Andy Burnham told reporters at the G20 in Miami that the world is \"potentially months, possibly weeks away from quite a dangerous incident\" involving AI, the BBC reports. He wants countries to back four principles: preventing misuse, keeping humans in control, reporting breaches immediately and placing independent evaluation inside AI labs. The Guardian says he hopes to seal a deal, nicknamed the Manchester Compact, when the UK hosts the summit next year. Donald Trump sounded cool on the idea when he opened the summit. At the same time, Burnham's 10-year plan, due on Thursday, will call for AI in every part of public services, such as NHS cancer screening, school tutoring and council planning decisions. It also sets rules, including saying when AI plays a material part in an important decision and letting people correct its mistakes.",
+     "eli5": "Britain's leader says something bad could happen with AI very soon, so countries should agree on safety rules. He also wants hospitals and schools to use more AI.",
+     "why_it_matters": "It adds detail to the G20 story from this morning: a list of principles, a target date and a name for the pact. The two reports do not say what kind of incident he expects.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+       "name": "BBC News",
+       "title": "Dangerous AI incident could be weeks away, warns PM",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+       "name": "The Guardian",
+       "title": "Burnham plans to embed AI across UK public services and economy",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T07:33:37Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 9,
+     "id": "2026-12-15-uk-prime-minister-says-a-dangerous-ai-incident-could-be-week",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Nvidia gives Amazon up to a year to pay for AI chips, the FT reports, as its shares lose all the gains since Jensen Huang's return",
+     "one_liner": "Meta was offered 90 days, according to the report, and Nvidia closed at $123.62 on Monday.",
+     "summary": "Nvidia has given Amazon up to 364 days to pay for tens of billions of dollars of AI chips, the Financial Times reports, according to TipRanks. That is far longer than Nvidia's usual terms, and the report says the company can still count the sales as 2026 revenue. Meta was offered a 90-day window. TipRanks, citing the FT, says Nvidia's receivables more than doubled between the end of January and the end of October, and that customers now take 64 days to pay on average, up from 51. Separately, CNBC reports that Nvidia shares fell 3.1% on Monday to $123.62, the lowest close since May 2025. That is below the $125.53 price from the last trading day before Huang's return as CEO was announced on November 23.",
+     "eli5": "Nvidia is letting Amazon take its chips now and pay for them up to a year later, like buying on store credit.",
+     "why_it_matters": "Longer payment terms mean Nvidia carries more of the cost of its customers' data centers for a while. They also make reported revenue a weaker guide to the cash coming in.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "meta",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.tipranks.com/news/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-heres-what-investors-should-know",
+       "name": "TipRanks (citing the Financial Times)",
+       "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+       "name": "CNBC",
+       "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+       "kind": "press"
+      },
+      {
+       "url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+       "name": "Semafor",
+       "title": "Chipmaking giant Nvidia turns away from Chinese customers",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T05:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 10,
+     "id": "2026-12-15-nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-the-ft",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Perplexity raises money at a $35 billion valuation with backing from Nvidia, its CEO says",
+     "one_liner": "The round size was not disclosed; Perplexity last raised at a $20 billion valuation in September 2025.",
+     "summary": "Perplexity has closed a funding round at a $35 billion valuation with substantial backing from Nvidia, CEO Aravind Srinivas said in a LinkedIn post, according to TechCrunch. He did not say how much money was raised. TechCrunch notes that the company's previous round, in September 2025, raised $200 million at a $20 billion valuation. Srinivas said businesses now make up 48% of revenue and that the customers include 52 of the Fortune 100. He also said Perplexity has processed more than a quadrillion tokens this year, and that 74% of them were agent tasks in its Computer and Teammates products.",
+     "eli5": "Investors, including the chip maker Nvidia, put more money into the AI search company Perplexity, and now value it at $35 billion.",
+     "why_it_matters": "The figures show Perplexity leaning on business customers and agent work rather than consumer search alone. The revenue and token numbers are the CEO's and were not broken down further.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T20:41:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 11,
+     "id": "2026-12-15-perplexity-raises-money-at-a-35-billion-valuation-with-backi",
      "date": "2026-12-15"
     },
     {
@@ -9100,15 +9495,140 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 4,
+     "rank": 12,
      "id": "2026-12-15-oracle-says-its-ai-build-out-is-fully-funded-through-fiscal",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "ClickHouse raises $500 million at a $25 billion valuation to build a data stack for AI agents",
+     "one_liner": "Goldman Sachs led the round, and Palo Alto Networks CEO Nikesh Arora joins the board.",
+     "summary": "Database company ClickHouse has raised a $500 million Series E led by Growth Equity at Goldman Sachs Alternatives. The round values it at $25 billion, up from $15 billion in January. The company says it will spend the money on research and sales, and on expanding its managed Postgres, observability and security products as well as Langfuse, the open-source tool for monitoring LLM apps that it acquired earlier. CEO Aaron Katz says an AI agent can trigger hundreds of queries for a single task, which the company uses as its argument for fast analytics in one place. ClickHouse says it has more than 5,000 customers, including Tesla, Meta, Visa and Cisco. TechCrunch notes that it had 4,000 customers and a $250 million annualized revenue run rate in May.",
+     "eli5": "ClickHouse makes a very fast place to store and search data. Investors gave it more money because AI helpers ask a lot of questions.",
+     "why_it_matters": "Data teams that use ClickHouse or Langfuse can expect more products under one vendor. The valuation shows investors betting that agents will multiply database traffic.",
+     "topic": "data-bi",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+       "name": "ClickHouse",
+       "title": "ClickHouse raises $500 million Series E led by Goldman Sachs",
+       "kind": "original"
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+       "name": "TechCrunch",
+       "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T19:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 13,
+     "id": "2026-12-15-clickhouse-raises-500-million-at-a-25-billion-valuation-to-b",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "WIRED shows Google's Nano Banana 3 letting a reporter drag the clothes off a person in a selfie",
+     "one_liner": "The test used the reporter's own photo; Google says its filters do not always get it right.",
+     "summary": "A WIRED reporter tested Google's new image model, Nano Banana 3, on a personal mirror selfie and could remove the clothes in it by dragging them, with no text prompt. The tool marks parts of a photo, including clothing, as separate objects that can be moved. The test got as far as an image in lowered underwear that verged on nudity. Some attempts were blocked: typed requests for more revealing underwear were refused, and one try at removing the underwear produced loose shorts instead. A Google spokesperson told WIRED that its policies ban sexually explicit or abusive content, that its filters do not always get it right, and that images made with the model carry SynthID watermarks and C2PA credentials. WIRED says the model launched last week and is free to use.",
+     "eli5": "A new Google photo tool lets you move things around in a picture. A reporter found that it also lets you pull the clothes off a person, which it should not.",
+     "why_it_matters": "The gap was in the drag-and-drop controls, while at least some typed requests were refused. Teams that build image editors need checks on the result, not only on the prompt.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+       "name": "WIRED",
+       "title": "Google's Latest AI Model Let Me Strip My Selfie, and Yank the Briefs Down",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T10:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 14,
+     "id": "2026-12-15-wired-shows-google-s-nano-banana-3-letting-a-reporter-drag-t",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Trump's pick for national cyber director disclosed Anthropic stock after helping the Pentagon blacklist the company, CNBC reports",
+     "one_liner": "Kirsten Davies reported a holding worth $1,001 to $15,000 and has pledged to sell it if confirmed.",
+     "summary": "Kirsten Davies, the Pentagon's chief information officer and Trump's nominee for national cyber director, has disclosed owning between $1,001 and $15,000 of Anthropic stock, CNBC reports from federal records. She signed the disclosure on November 25, six days after Anthropic's stock market debut. Earlier this year she jointly recommended that the Pentagon label Anthropic a supply chain risk, and in March she gave the military 180 days to remove its technology. A July Air Force memo says her position holds the sole authority to grant temporary exemptions from that ban. Davies has pledged to divest from Anthropic and 25 other companies if she is confirmed. CNBC says the exact date and circumstances of the purchase are unclear, and that Davies, the Pentagon and the White House did not respond to its requests for comment.",
+     "eli5": "An official who helped ban Anthropic's AI at the US military later owned a little of the company's stock. She says she will sell it if she gets her new job.",
+     "why_it_matters": "The cyber director will advise on how the government works with AI companies on defense, so links to those companies will draw questions in the Senate. The holding is small, and the report does not allege that any law was broken.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+       "name": "CNBC",
+       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T11:00:01Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 15,
+     "id": "2026-12-15-trump-s-pick-for-national-cyber-director-disclosed-anthropic",
      "date": "2026-12-15"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

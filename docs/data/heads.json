@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:19:33Z",
+ "updated_at": "2026-12-15T13:25:42Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,77 @@
  ],
  "posts": [
   {
+   "id": "bsky-marcorus.bsky.social-3n4pcog6rca25",
+   "person": "marco-russo",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/marcorus.bsky.social/post/3n4pcog6rca25",
+   "posted_at": "2026-12-15T11:07:07Z",
+   "text": "Every sales transaction without a valid customer key ends up in the same blank row. How that row works in Direct Lake, and how to find the real problems, in this article + video:\nhttps://www.sqlbi.com/articles/blank-rows-and-missing-keys-in-direct-lake/?aff=bsky\n\n#dax #powerbi #directlake",
+   "links": [
+    {
+     "text": "https://www.sqlbi.com/articles/blank-rows-and-missing-keys-in-direct-lake/?aff=bsky",
+     "url": "https://www.sqlbi.com/articles/blank-rows-and-missing-keys-in-direct-lake/?aff=bsky"
+    }
+   ],
+   "context": null,
+   "likes": 0,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Russo explains that sales rows without a valid customer key all land in the same blank row. His article and video show how that row works in Direct Lake and how to find the real problems.",
+   "concepts": [
+    "semantic-model",
+    "onelake"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132641253888315603",
+   "platform": "x",
+   "url": "https://x.com/ValsAI/status/2132641253888315603",
+   "posted_at": "2026-12-15T00:57:52Z",
+   "date_only": false,
+   "text": "How much does the harness actually matter for agents? Today we're releasing Harness Bench, our benchmark that tests how much the harness changes a coding agent's score and cost.\n\nWe ran Claude Opus 5.5, GPT-6.2 Sol, and Gemini 4 Neon on three harnesses each: Pi, OpenCode, and the…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">How much does the harness actually matter for agents? Today we&#39;re releasing Harness Bench, our benchmark that tests how much the harness changes a coding agent&#39;s score and cost.<br><br>We ran Claude Opus 5.5, GPT-6.2 Sol, and Gemini 4 Neon on three harnesses each: Pi, OpenCode, and the… <a href=\"https://t.co/n4pevb8B5s\">pic.twitter.com/n4pevb8B5s</a></p>&mdash; Vals AI (@ValsAI) <a href=\"https://x.com/ValsAI/status/2132641253888315603?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-valsai",
+   "note": "Harness Bench, linked by Latent Space",
+   "meaning": "Vals AI is releasing Harness Bench, which measures how much the software wrapped around a model changes a coding agent's score and cost. It ran Claude Opus 5.5, GPT-6.2 Sol and Gemini 4 Neon on three harnesses each.",
+   "concepts": [
+    "benchmark",
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132635379463537078",
+   "platform": "x",
+   "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+   "posted_at": "2026-12-15T00:34:31Z",
+   "date_only": false,
+   "text": "We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We&#39;re making it easier to build your own code review evals.<br><br>/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed. <a href=\"https://t.co/pzH8MrkpWv\">pic.twitter.com/pzH8MrkpWv</a></p>&mdash; ClaudeDevs (@ClaudeDevs) <a href=\"https://x.com/ClaudeDevs/status/2132635379463537078?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-claudedevs",
+   "note": "eval-builder in Claude Code, linked by Latent Space",
+   "meaning": "A new Claude Code command, /eval-builder, turns a team's past pull requests into a test of /code-review. It shows which known bugs the review caught and which it missed.",
+   "concepts": [
+    "coding-assistant",
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n4o7b7t2hk2m",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1998,6 +2069,69 @@
    "added": "2026-12-15"
   },
   {
+   "id": "x-2132617669035876672",
+   "platform": "x",
+   "url": "https://x.com/EpochAIResearch/status/2132617669035876672",
+   "posted_at": "2026-12-14T23:24:09Z",
+   "date_only": false,
+   "text": "Using faulty benchmarks in capability indexes can affect assessments of whether AI R&D is accelerating.\n\nTo show this, we evaluated a “naïve” ECI that uses lower-quality benchmarking than the true ECI. It scores today's best model, Fable 5.2, at 168 instead of 172. At the…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Using faulty benchmarks in capability indexes can affect assessments of whether AI R&amp;D is accelerating.<br><br>To show this, we evaluated a “naïve” ECI that uses lower-quality benchmarking than the true ECI. It scores today&#39;s best model, Fable 5.2, at 168 instead of 172. At the… <a href=\"https://t.co/ip2fsvWmit\">pic.twitter.com/ip2fsvWmit</a></p>&mdash; Epoch AI (@EpochAIResearch) <a href=\"https://x.com/EpochAIResearch/status/2132617669035876672?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-epochai",
+   "note": "faulty benchmarks and capability indexes, linked by Latent Space",
+   "meaning": "Epoch AI says faulty benchmarks can distort judgments about whether AI research is speeding up. Its capability index puts Fable 5.2 at 172, but a naive version built on lower-quality benchmarks gives 168.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132598117719851218",
+   "platform": "x",
+   "url": "https://x.com/gdb/status/2132598117719851218",
+   "posted_at": "2026-12-14T22:06:27Z",
+   "date_only": false,
+   "text": "No more work tab! The best UI is no UI. https://t.co/b39OCTyfAn",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">No more work tab! The best UI is no UI. <a href=\"https://t.co/b39OCTyfAn\">https://t.co/b39OCTyfAn</a></p>&mdash; Greg Brockman (@gdb) <a href=\"https://x.com/gdb/status/2132598117719851218?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "greg-brockman",
+   "note": "Work tab removed, linked by Latent Space",
+   "meaning": "Brockman welcomes the removal of the separate Work tab and argues that the best interface is no interface.",
+   "concepts": [
+    "agent"
+   ],
+   "story": "2026-12-15-chatgpt-drops-the-separate-work-tab-one-conversation-now-han",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132570430586376613",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2132570430586376613",
+   "posted_at": "2026-12-14T20:16:26Z",
+   "date_only": false,
+   "text": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Skydive is very fast and when it works well you feel like a superhero.<br><br>It is a small reminder of how much better technology can get.</p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2132570430586376613?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman on Skydive, linked by Latent Space",
+   "meaning": "Altman says Skydive is very fast and that, when it works well, it makes you feel like a superhero. He calls it a small reminder of how much better technology can get.",
+   "concepts": [
+    "computer-use"
+   ],
+   "story": "2026-12-14-openai-launches-skydive-which-lets-chatgpt-operate-a-mac-fro",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
    "id": "x-2132557293476823050",
    "platform": "x",
    "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -2015,6 +2149,28 @@
     "agent"
    ],
    "story": "2026-12-14-openai-launches-skydive-which-lets-chatgpt-operate-a-mac-fro",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132549608811421988",
+   "platform": "x",
+   "url": "https://x.com/perplexity_ai/status/2132549608811421988",
+   "posted_at": "2026-12-14T18:53:42Z",
+   "date_only": false,
+   "text": "Our latest research shows that multi-agent collaboration can beat model routing on agentic tasks.\n\nWhen a strong model delegates simpler subtasks to a cheaper one, the pair beats routers using the same two models by about 12 points at under half the cost.https://t.co/Rj5B4mVIOt",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Our latest research shows that multi-agent collaboration can beat model routing on agentic tasks.<br><br>When a strong model delegates simpler subtasks to a cheaper one, the pair beats routers using the same two models by about 12 points at under half the cost.<a href=\"https://t.co/Rj5B4mVIOt\">https://t.co/Rj5B4mVIOt</a> <a href=\"https://t.co/82yvSe9jsM\">pic.twitter.com/82yvSe9jsM</a></p>&mdash; Perplexity (@perplexity_ai) <a href=\"https://x.com/perplexity_ai/status/2132549608811421988?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-perplexity",
+   "note": "collaboration beats routing, linked by Latent Space",
+   "meaning": "Perplexity says that when a strong model hands simpler subtasks to a cheaper one, the pair beats routers using the same two models by about 12 points at under half the cost.",
+   "concepts": [
+    "agent",
+    "inference"
+   ],
+   "story": "2026-12-15-perplexity-finds-a-strong-model-that-delegates-to-a-cheap-on",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-15"
