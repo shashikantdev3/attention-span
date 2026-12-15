@@ -8830,12 +8830,186 @@
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "generated_at": "2026-12-15T01:18:27Z",
-   "stories": [],
+   "generated_at": "2026-12-15T01:19:37Z",
+   "stories": [
+    {
+     "title": "Cloudflare signs a seven-year deal worth more than $8.6 billion with an unnamed US AI company, mostly for CPU computing",
+     "one_liner": "Cloudflare says the work is aimed at AI agents and that it will spend about $2.3 billion more on equipment to deliver it.",
+     "summary": "Cloudflare says it has signed a seven-year agreement worth more than $8.6 billion with what it calls a leading US-based AI company, which it does not name. The deal has two parts: a $7.9 billion contract for CPU computing infrastructure, and more than $750 million in extra cloud services under an expanded commitment from the same customer. Cloudflare says about 45% of the computing capacity should be ready by the end of the second quarter of its 2027 fiscal year, with full deployment by the end of that year. It expects about $2.3 billion of extra capital spending and says it can pay for it from its $5.1 billion of cash and securities. The company ties the CPU focus to AI agents, which it predicts will outnumber humans online by 1,000 to 1 within five years. CNBC reports that Cloudflare shares rose 9% after hours, and that CEO Matthew Prince told Mad Money that AI will make the internet safer after about two years of disruption.",
+     "eli5": "A big AI company is renting a huge amount of ordinary computer power from Cloudflare for seven years, to run AI helpers that do tasks on the internet.",
+     "why_it_matters": "Most AI computing deals are about GPUs; this one is mostly about CPUs, which Cloudflare links to running many agents rather than training models. The buyer is unnamed, so it is not yet clear which lab is planning for that much agent traffic.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+       "name": "Cloudflare (SEC filing)",
+       "kind": "original"
+      },
+      {
+       "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+       "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T00:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 1,
+     "id": "2026-12-15-cloudflare-signs-a-seven-year-deal-worth-more-than-8-6-billi",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Perplexity raises money at a $35 billion valuation with backing from Nvidia, its CEO says",
+     "one_liner": "The round size was not disclosed; Perplexity last raised at a $20 billion valuation in September 2025.",
+     "summary": "Perplexity has closed a funding round at a $35 billion valuation with substantial backing from Nvidia, CEO Aravind Srinivas said in a LinkedIn post, according to TechCrunch. He did not say how much money was raised. TechCrunch notes that the company's previous round, in September 2025, raised $200 million at a $20 billion valuation. Srinivas said businesses now make up 48% of revenue and that the customers include 52 of the Fortune 100. He also said Perplexity has processed more than a quadrillion tokens this year, and that 74% of them were agent tasks in its Computer and Teammates products.",
+     "eli5": "Investors, including the chip maker Nvidia, put more money into the AI search company Perplexity, and now value it at $35 billion.",
+     "why_it_matters": "The figures show Perplexity leaning on business customers and agent work rather than consumer search alone. The revenue and token numbers are the CEO's and were not broken down further.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T20:41:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 2,
+     "id": "2026-12-15-perplexity-raises-money-at-a-35-billion-valuation-with-backi",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "G20 leaders in Miami find early agreement on the need for AI guardrails, with Finland's president warning of an AI catastrophe within six months",
+     "one_liner": "Putin called for strict control of military AI, Xi urged members to diffuse risks, and the UK wants an AI pact signed when it hosts next year.",
+     "summary": "On the first day of the G20 summit at Trump National Doral Miami, several leaders raised alarm about how fast AI is developing, the Associated Press reports. Finnish President Alexander Stubb said he expects an AI catastrophe of some kind within six months, pointing to rogue AI agents and frontier models, but gave no details. UK Prime Minister Andy Burnham said AI will top the agenda when Britain takes over the G20 presidency next year, and the AP says he wants a global AI pact signed at the Manchester summit. Singapore's Lawrence Wong said AI has changed the cyber threat environment for everyone. Speaking by video, Vladimir Putin said the world must keep strict control over AI, especially in the military, and Xi Jinping urged members to diffuse the risks of new technologies. The AP notes that last year's summit in South Africa treated AI as one item among many.",
+     "eli5": "Leaders of the world's big economies met in Miami, and many of them said AI is moving fast enough that it needs rules, though they have not agreed on any yet.",
+     "why_it_matters": "Leaders who often disagree, including those of China and Russia, spoke of controlling AI on the same day. Nothing binding was agreed on day one, so the test is what the summit statement and the UK's planned pact contain.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+       "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
+       "name": "Associated Press (via MPR News)",
+       "kind": "press"
+      },
+      {
+       "title": "LIVE: Russia-Ukraine war dominates G20; US signs deals with India, Vietnam",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
+       "name": "Al Jazeera",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T19:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 3,
+     "id": "2026-12-15-g20-leaders-in-miami-find-early-agreement-on-the-need-for-ai",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Oracle says its AI build-out is fully funded through fiscal 2030 as quarterly revenue rises 38% to $22.1 billion",
+     "one_liner": "Its contract backlog reached $638 billion, below what analysts expected, and free cash flow was negative $24.4 billion for the quarter.",
+     "summary": "Oracle said its spending plans are fully funded from fiscal 2027 through fiscal 2030, not counting refinancing of existing debt, and that its gigawatt-scale campus in Abilene, Texas is finished ahead of schedule, TechCrunch reports. Revenue for its second fiscal quarter rose 38% to $22.1 billion, above the $21.3 billion analysts expected. Remaining performance obligations, the value of signed contracts not yet delivered, reached $638 billion, up $115 billion from a year earlier but below the $689 billion analysts expected. Free cash flow was negative $24.4 billion, which Oracle put down to faster data center construction, and it guided to $90 billion to $95 billion of capital spending this fiscal year. Oracle says it will defer about $110 billion of upfront costs through customer prepayments, customer-supplied hardware and vendor financing. Its finance chief said one vendor financing deal, a $15.7 billion committed facility, will be disclosed in a filing the next day.",
+     "eli5": "Oracle is spending enormous sums to build AI data centers and told investors it already has the money lined up for the next few years.",
+     "why_it_matters": "Oracle is building data centers on a huge scale for AI customers, and its stock is near a 52-week low, TechCrunch notes. The plan relies partly on customers and suppliers fronting costs, so those deals carry part of the risk.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Oracle thumbs its nose at AI bears, says it's fully funded through 2030 for its AI build out",
+       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T00:46:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 4,
+     "id": "2026-12-15-oracle-says-its-ai-build-out-is-fully-funded-through-fiscal",
+     "date": "2026-12-15"
+    }
+   ],
    "stats": {
     "items": 4,
-    "stories": 0,
-    "published": 0,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

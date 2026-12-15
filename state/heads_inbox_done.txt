@@ -635,3 +635,4 @@
 2026-12-14  https://x.com/AndrewCurran_/status/2132189610436600182 | linked by Techmeme
 2026-12-14  https://x.com/deedydas/status/2131873029315825947 | linked by Techmeme under the Blackwell story
 2026-12-14  https://x.com/AndrewCurran_/status/2131813284403884098 | linked by Techmeme under the OpenAI math story
+2026-12-15  https://x.com/OpenAI/status/2132557293476823050 | OpenAI introduces Skydive, computer control by voice in ChatGPT for Mac

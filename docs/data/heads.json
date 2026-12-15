@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T13:20:09Z",
+ "updated_at": "2026-12-15T01:20:14Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,82 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n4o7b7t2hk2m",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m",
+   "posted_at": "2026-12-15T00:33:23Z",
+   "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
+   "links": [],
+   "context": null,
+   "likes": 36,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Mollick argues Siri is weak at the things a language model should handle well, even sending a message, and says he would like to swap it for any other AI agent.",
+   "concepts": [
+    "personal-agent",
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "x-2132557293476823050",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "posted_at": "2026-12-14T19:24:14Z",
+   "date_only": false,
+   "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK,…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">You speak. Skydive does.<br><br>Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.<br><br>Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK,… <a href=\"https://t.co/ZPcwFNgi4P\">pic.twitter.com/ZPcwFNgi4P</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2132557293476823050?ref_src=twsrc%5Etfw\">December 14, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "OpenAI introduces Skydive, computer control by voice in ChatGPT for Mac",
+   "meaning": "OpenAI announces Skydive, a ChatGPT feature that carries out what you say or type on your computer. It is rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA and UK, among others.",
+   "concepts": [
+    "computer-use",
+    "agent"
+   ],
+   "story": "2026-12-14-openai-launches-skydive-which-lets-chatgpt-operate-a-mac-fro",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4n3lpspbm2k",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4n3lpspbm2k",
+   "posted_at": "2026-12-14T13:55:01Z",
+   "text": "Monthly open model roundup on Interconnects. Reflections on:\n1. The SAFE AI and TRACE Acts in DC which would heavily impact open models.\n2. DeepSeek's new model today & great few months of releases.\n3. The other 20-30 most important models in the last month. \nwww.interconnects.ai/p/latest-ope...",
+   "links": [
+    {
+     "text": "www.interconnects.ai/p/latest-ope...",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty",
+    "text": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo"
+   },
+   "likes": 18,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Lambert's monthly open model roundup on Interconnects covers the SAFE AI and TRACE Acts in Washington, which he says would heavily affect open models, DeepSeek's new model, and other notable recent releases.",
+   "concepts": [
+    "open-weight-model",
+    "ai-regulation"
+   ],
+   "story": "2026-12-14-deepseek-updates-its-open-v4-1-flash-model-trained-on-both-n",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-15"
+  },
+  {
    "id": "x-2132360079894528453",
    "platform": "x",
    "url": "https://x.com/elonmusk/status/2132360079894528453",
@@ -2034,7 +2110,7 @@
     "title": "shot-scraper video, to help agents make videos of their work",
     "text": "Transcript of a Datasette video, with frames from the video."
    },
-   "likes": 51,
+   "likes": 63,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison presents shot-scraper video, his command line tool that records demos of web apps from a storyboard file. He designed the format to be easy for agents to write, so they can show their work.",
@@ -2066,7 +2142,7 @@
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
    },
-   "likes": 45,
+   "likes": 50,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
@@ -2092,8 +2168,8 @@
     }
    ],
    "context": null,
-   "likes": 78,
-   "reposts": 5,
+   "likes": 83,
+   "reposts": 6,
    "via": "feed",
    "meaning": "Mollick says many founders sell AI products to industries, but fewer use AI to transform the industries themselves. He had GPT-6.3 Astra imagine changes for 1,012 industries and says not all the ideas are great.",
    "concepts": [],
@@ -2265,7 +2341,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built buildings, Boullée’s 1784 Centograph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough to emphasize its scale."
    },
-   "likes": 71,
+   "likes": 72,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick gave GPT-6.3 the same Blender task he once gave GPT-6: rebuild a never-built 1784 monument to Newton from old drawings and film a walkthrough. He calls the result a very large improvement.",
@@ -2286,7 +2362,7 @@
    "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
    "links": [],
    "context": null,
-   "likes": 93,
+   "likes": 94,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
@@ -2437,7 +2513,7 @@
    "links": [],
    "context": null,
    "likes": 104,
-   "reposts": 7,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
    "concepts": [
