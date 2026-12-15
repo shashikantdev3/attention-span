@@ -3,9 +3,9 @@
   {
    "date": "2026-12-14",
    "file": "2026-12.json",
-   "count": 10,
-   "spotlight": 0,
-   "lead": "DeepSeek updates its open V4.1 Flash model, trained on both Nvidia and Huawei Ascend chips, with large gains in computer use and long agent tasks"
+   "count": 14,
+   "spotlight": 1,
+   "lead": "OpenAI launches Skydive, which lets ChatGPT operate a Mac from spoken or typed requests while watching a live video feed of the screen"
   },
   {
    "date": "2026-12-13",
@@ -478,5 +478,5 @@
   }
  ],
  "latest": "2026-12-14",
- "updated": "2026-12-14T18:25:14Z"
+ "updated": "2026-12-15T01:19:23Z"
 }

@@ -8174,8 +8174,102 @@
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "generated_at": "2026-12-14T13:21:14Z",
+   "generated_at": "2026-12-15T01:17:49Z",
    "stories": [
+    {
+     "title": "OpenAI launches Skydive, which lets ChatGPT operate a Mac from spoken or typed requests while watching a live video feed of the screen",
+     "one_liner": "OpenAI says it finishes computer tasks more than five times faster than ChatGPT's earlier computer use, at similar accuracy.",
+     "summary": "OpenAI has introduced Skydive, a new way to use a computer through ChatGPT: the user speaks or types, and it looks at the screen, clicks, types and moves between apps while the user watches and can take over at any moment. Instead of taking repeated screenshots, it streams a live video feed of the desktop, and OpenAI says images, video and audio from the app are never stored. OpenAI says it may keep a transcript, a text summary of what was on screen and a record of actions if its safety checks flag a concern. On the OSWorld 2.1 test, OpenAI reports accuracy similar to its existing computer use with GPT-6.1 Terra, but tasks take about 2 minutes instead of 11. It also says Skydive pauses for a few seconds before actions such as sending a message or permanently deleting files. Skydive is rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, the UK and Switzerland, and to Business Premium users everywhere, with Windows promised later. Usage comes out of the existing ChatGPT and Codex allowance; OpenAI lists, for example, about 5 hours a week on Pro 100 and 25 hours on Pro 500 at the default speed.",
+     "eli5": "You tell ChatGPT what you want done on your Mac, out loud or by typing, and it does the clicking and typing for you while you watch, a lot faster than before.",
+     "why_it_matters": "Computer use has been slow; OpenAI's own numbers say Skydive cuts a typical test task from 11 minutes to about 2. It also asks users to let ChatGPT watch their whole desktop live, so whatever is on screen is in view. The speed and accuracy figures are OpenAI's own.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "computer-use",
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "OpenAI's new way to have ChatGPT run a Mac by voice is, by its own figures, more than five times faster than its earlier computer use.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meet Skydive",
+       "url": "https://openai.com/index/meet-skydive/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+       "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt",
+       "name": "9to5Mac",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 1,
+     "id": "2026-12-14-openai-launches-skydive-which-lets-chatgpt-operate-a-mac-fro",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Google rolls out a free Gemini agent for consumers in an Agent tab, and upgrades Gemini Live to a new Gemini 4 Live model",
+     "one_liner": "The agent starts in the US, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows.",
+     "summary": "Google has started rolling out a new Gemini agent in the Gemini app, reached through an Agent tab and built around one continuous conversation. In a post by Josh Woodward, Google says the agent can act on its own initiative, for example with a morning rundown or by flagging an unpaid invoice, a double booking or an urgent email, and otherwise stays quiet. Its web work runs in hardware-isolated virtual machines on Google Cloud, and users can watch progress, take over the screen and approve important actions with a voice command or one tap. With permission it can sign in using Google Password Manager and pay with Google Pay in the US, and it can call businesses in some countries. The agent is free for eligible users, starting in the US, Canada, Australia and South Korea, with more countries promised early next year. Google is also moving Gemini Live to a new Gemini 4 Live model with agent features on Android and iOS, free in more than 70 languages, though the agent features exclude the UK and the EEA. SiliconANGLE reports that Gemini 4 Live cuts the time to the first spoken reply to less than a third of its predecessor's.",
+     "eli5": "Google's Gemini app now has a helper that can do chores on the web for you, like calling shops for quotes or paying for things, and it may tap you on the shoulder when something needs attention.",
+     "why_it_matters": "Google is putting a free agent that can log in, pay and make calls in front of ordinary users, not only paying business customers as in its December 9 launch. It arrived the same day as OpenAI's Skydive, so both companies are pushing agents that act for people into their main apps.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent",
+      "computer-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meet the new Gemini agent, built to stay steps ahead",
+       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+       "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T17:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 2,
+     "id": "2026-12-14-google-rolls-out-a-free-gemini-agent-for-consumers-in-an-age",
+     "date": "2026-12-14"
+    },
     {
      "title": "DeepSeek updates its open V4.1 Flash model, trained on both Nvidia and Huawei Ascend chips, with large gains in computer use and long agent tasks",
      "one_liner": "The new version keeps the same API name and price, and the weights are free to download under the MIT license.",
@@ -8226,8 +8320,56 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 1,
+     "rank": 3,
      "id": "2026-12-14-deepseek-updates-its-open-v4-1-flash-model-trained-on-both-n",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep AI that builds AI under human direction",
+     "one_liner": "A post by its head of alignment sets out three commitments, on the same day DeepSeek described its new model as a step towards self-improvement.",
+     "summary": "OpenAI has published a post by Kai Chen, its head of alignment, on keeping humans able to understand AI as it grows more capable. It defines full recursive self-improvement as a closed loop in which AI designs, trains and deploys later models without people deciding what to adopt, and says OpenAI is not pursuing it. Automating experiments within limits that humans review does not count as full self-improvement, the post says, but a human research owner must present the evidence before large training runs, and deployment needs safety cases that humans have reviewed. OpenAI also commits to research on supervising stronger models, legibility and interpretability, and says it is building measures of how well its researchers understand and control AI-assisted research. The post says the company would rather never build superintelligence than build it in a way that takes control away from humanity, and that its team called RSI is being renamed Research Intelligence. The same day, DeepSeek's release note for V4.1 Flash 1214 had a section titled building towards recursive self-improvement, saying the model is stronger at tasks needed for its own training, such as writing kernels.",
+     "eli5": "OpenAI says it will not let its AI make new, smarter AI all on its own; people have to look at the evidence and say yes before each big step.",
+     "why_it_matters": "Self-improving AI has become a policy issue this month, with California bills and a Newsom order aimed at it, and OpenAI now states a written line it says it will not cross. The commitments are OpenAI's own; there is no outside check on them yet, and another lab described heading the other way the same day.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "deepseek"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "alignment",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Preserving human understanding in the age of superintelligence",
+       "url": "https://openai.com/index/preserving-human-understanding/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+       "url": "https://api-docs.deepseek.com/news/news261214/",
+       "name": "DeepSeek",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-14T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 4,
+     "id": "2026-12-14-openai-says-it-is-not-pursuing-full-recursive-self-improveme",
      "date": "2026-12-14"
     },
     {
@@ -8289,8 +8431,46 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-14-an-azure-storage-failure-disrupts-microsoft-s-cloud-in-many",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "An MIT mathematician's checks find Lean accepts the Claude-assisted proofs of all 41 statements Levent Alpöge published, including abc",
+     "one_liner": "The page says the computer checks pass but does not settle whether the formal statements say what mathematicians intend.",
+     "summary": "Andrew Sutherland of MIT has posted the results of checking the Lean proofs behind the claims Anthropic's Levent Alpöge made on December 7, with the checks run using Claude Code. He received 15 Lean projects on December 12, together about 14.6 million lines of Lean built on the Mathlib library. His page says all 41 published statements, which include the abc inequality, the extended Riemann hypothesis and the Bombieri-Lang, Szpiro, Vojta and Zilber-Pink conjectures, are proved in these projects. Each proof relies only on Lean's three standard axioms, is accepted by Lean's kernel, and was rechecked by several independent proof checkers, with no check failing. Some checkers hit their own limits on some targets without rejecting anything, the page says. It adds that whether the statements mean what is intended is a separate question it does not settle.",
+     "eli5": "A math professor ran the computer proofs that Claude helped write through several strict checking programs, and none of them found a mistake. Whether the questions were written down exactly right is still being looked at.",
+     "why_it_matters": "It is an outside computer check of the claims reported here on December 8, and it comes a day after mathematicians found bugs in some of OpenAI's new proofs. It shows the Lean code is valid, but whether the formal statements match the famous problems still has to be judged by mathematicians.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Verification of the Alpöge-Anonymous-Claude Lean proofs",
+       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+       "name": "MIT (Andrew Sutherland)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-14T16:28:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-15",
+     "rank": 6,
+     "id": "2026-12-14-an-mit-mathematician-s-checks-find-lean-accepts-the-claude-a",
      "date": "2026-12-14"
     },
     {
@@ -8330,7 +8510,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 3,
+     "rank": 7,
      "id": "2026-12-14-a-bipartisan-senate-bill-would-let-the-us-commerce-departmen",
      "date": "2026-12-14"
     },
@@ -8377,7 +8557,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 4,
+     "rank": 8,
      "id": "2026-12-14-south-korea-unveils-free-ai-assistants-for-the-whole-populat",
      "date": "2026-12-14"
     },
@@ -8423,7 +8603,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 5,
+     "rank": 9,
      "id": "2026-12-14-leaders-of-australia-canada-germany-and-mexico-meet-altman-a",
      "date": "2026-12-14"
     },
@@ -8472,7 +8652,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 6,
+     "rank": 10,
      "id": "2026-12-14-dario-amodei-tells-60-minutes-ai-needs-a-speed-limit-and-put",
      "date": "2026-12-14"
     },
@@ -8511,7 +8691,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-14-meta-s-instagram-facebook-whatsapp-and-muse-ai-agent-are-hit",
      "date": "2026-12-14"
     },
@@ -8550,7 +8730,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 8,
+     "rank": 12,
      "id": "2026-12-14-chinese-server-maker-h3c-plans-to-halve-its-guarantee-for-nv",
      "date": "2026-12-14"
     },
@@ -8595,7 +8775,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 9,
+     "rank": 13,
      "id": "2026-12-14-openai-plans-at-least-two-texas-data-centers-of-4-billion-or",
      "date": "2026-12-14"
     },
@@ -8632,15 +8812,30 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-14",
-     "rank": 10,
+     "rank": 14,
      "id": "2026-12-14-at-least-nine-brokerages-start-covering-anthropic-shares-wit",
      "date": "2026-12-14"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-15": {
+   "date": "2026-12-15",
+   "generated_at": "2026-12-15T01:18:27Z",
+   "stories": [],
+   "stats": {
+    "items": 4,
+    "stories": 0,
+    "published": 0,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
