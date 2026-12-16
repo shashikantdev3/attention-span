@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:25:42Z",
+ "updated_at": "2026-12-16T01:26:58Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,270 @@
  ],
  "posts": [
   {
+   "id": "x-2132957138096152716",
+   "platform": "x",
+   "url": "https://x.com/ArtificialAnlys/status/2132957138096152716",
+   "posted_at": "2026-12-15T21:53:04Z",
+   "date_only": false,
+   "text": "Google has released a new decision model, Gemini Decision 2. It ties for #1 on the Artificial Analysis Decision Index and sits on the Pareto frontier for capability vs. Time per Task\n\nGemini Decision 2 from @GoogleDeepMind scores 79 on the Artificial Analysis Decision Index v2.1,…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Google has released a new decision model, Gemini Decision 2. It ties for #1 on the Artificial Analysis Decision Index and sits on the Pareto frontier for capability vs. Time per Task<br><br>Gemini Decision 2 from <a href=\"https://x.com/GoogleDeepMind?ref_src=twsrc%5Etfw\">@GoogleDeepMind</a> scores 79 on the Artificial Analysis Decision Index v2.1,… <a href=\"https://t.co/6cc2sxqj0d\">pic.twitter.com/6cc2sxqj0d</a></p>&mdash; Artificial Analysis (@ArtificialAnlys) <a href=\"https://x.com/ArtificialAnlys/status/2132957138096152716?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-artificialanalysis",
+   "note": "Gemini Decision 2 scores, linked by Techmeme",
+   "meaning": "Artificial Analysis says Google's new Gemini Decision 2 scores 79 on its Decision Index and ties for first place. It also places the model on the frontier for capability against time per task.",
+   "concepts": [
+    "decision-model",
+    "benchmark"
+   ],
+   "story": "2026-12-16-google-releases-gemini-decision-2-which-scores-text-images-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4qdx2pon62b",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b",
+   "posted_at": "2026-12-15T21:02:31Z",
+   "text": "I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research project, which was incredibly clean on the back of just getting the right prompt. It was sort of, tell the model the sort of results you want, and then you got it.",
+   "links": [],
+   "context": null,
+   "likes": 15,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Lambert describes a collaborator's research project that came out very clean once the right prompt was found: they told the model what kind of results they wanted and got them. He calls it a striking moment in seeing AI progress.",
+   "concepts": [
+    "prompt-engineering"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4qdrbwyl72b",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdrbwyl72b",
+   "posted_at": "2026-12-15T20:59:17Z",
+   "text": "There's some deep synergy between Muse - runs in the cloud, simple, clean, gets stuck on auth & ai blocks - and Skydive/Codex - handles complex, local, work, hard to use at the same time as yourself. I regularly hand off between them, big opportunity for 1 product to do both",
+   "links": [],
+   "context": null,
+   "likes": 3,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Lambert hands work between two agents: Muse, which runs simply in the cloud but gets stuck on logins and AI blocks, and Skydive or Codex, which handles complex local work. He sees an opening for one product that does both.",
+   "concepts": [
+    "agent",
+    "computer-use"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4qce2qpn22d",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d",
+   "posted_at": "2026-12-15T20:34:00Z",
+   "text": "I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of data about everything, much of which no living person has ever read, and it is all locked away.",
+   "links": [],
+   "context": null,
+   "likes": 61,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick wants Google Books to let language models read its collection, at least for scholars. He argues that it holds a huge amount of knowledge that no living person has read and that is now locked away.",
+   "concepts": [
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132933588140392879",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+   "posted_at": "2026-12-15T20:19:30Z",
+   "date_only": false,
+   "text": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.\n\nTogether, we’re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.<br><br>Together, we’re sharing how the operation used each of our services: <a href=\"https://t.co/VLQNJHkA7Q\">https://t.co/VLQNJHkA7Q</a></p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2132933588140392879?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "linked by Techmeme",
+   "meaning": "Anthropic says that it, OpenAI and Meta disrupted an effort to trick foreign nationals into supporting Russia's war against Ukraine. The companies are publishing together how the operation used each of their services.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-16-anthropic-openai-and-meta-expose-a-moscow-firm-that-used-ai",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132929618852364621",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2132929618852364621",
+   "posted_at": "2026-12-15T20:03:43Z",
+   "date_only": false,
+   "text": "Definitely worth listening to the full remarks and not just the pulled headline about opposition to global governance. \n\nTrump makes clear that the admin is opposed to a formal big international governance system through e.g. the UN, but it actually makes me more optimistic about… https://t.co/X7J49nOnM8",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Definitely worth listening to the full remarks and not just the pulled headline about opposition to global governance. <br><br>Trump makes clear that the admin is opposed to a formal big international governance system through e.g. the UN, but it actually makes me more optimistic about… <a href=\"https://t.co/X7J49nOnM8\">https://t.co/X7J49nOnM8</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2132929618852364621?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Trump on AI guardrails, linked by Techmeme",
+   "meaning": "Calvin advises listening to Trump's full remarks, not only the headline. He reads them as opposing a formal global governance system, for example through the UN, yet says they leave him more optimistic.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-16-trump-rejects-global-ai-rules-as-the-g20-ends-but-says-the-u",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132922319513239687",
+   "platform": "x",
+   "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+   "posted_at": "2026-12-15T19:34:43Z",
+   "date_only": false,
+   "text": "BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 \n\nTo prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">BREAKING NEWS🚨: <a href=\"https://x.com/OpenAI?ref_src=twsrc%5Etfw\">@OpenAI</a> submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 <br><br>To prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark… <a href=\"https://t.co/FdHZBJUpwZ\">pic.twitter.com/FdHZBJUpwZ</a></p>&mdash; SemiAnalysis (@SemiAnalysis_) <a href=\"https://x.com/SemiAnalysis_/status/2132922319513239687?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-semianalysis",
+   "note": "OpenAI Jalapeño chip on AgentX, linked by Techmeme",
+   "meaning": "SemiAnalysis says OpenAI submitted its Jalapeño chip to the AgentX benchmark and got up to 17x better performance per watt than Nvidia's Vera Rubin NVL72. OpenAI ran a Meta model to show that the chip is general-purpose.",
+   "concepts": [
+    "inference",
+    "gpu"
+   ],
+   "story": "2026-12-16-openai-s-jalape-o-chip-posts-up-to-17-times-the-performance",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4q3cz5l4c2d",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d",
+   "posted_at": "2026-12-15T18:28:08Z",
+   "text": "I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI outside of work.\n\nIn a Stanford survey of 1,853 US chatbot users, 79% say they saved time & 44% saved money. Overall, 83% say AI has been positive for them and 7% negative.",
+   "links": [],
+   "context": null,
+   "likes": 107,
+   "reposts": 15,
+   "via": "feed",
+   "meaning": "Mollick points to a Stanford survey of 1,853 US chatbot users: 79% say they saved time, 44% saved money, and 83% call AI positive for them. He stresses that people gain a lot from AI outside work.",
+   "concepts": [
+    "chatbot"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132898781733761348",
+   "platform": "x",
+   "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+   "posted_at": "2026-12-15T18:01:11Z",
+   "date_only": false,
+   "text": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Lyria 4 is our newest music model for creators and artists. <br><br>It maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. <a href=\"https://t.co/yuO4RmbUwH\">pic.twitter.com/yuO4RmbUwH</a></p>&mdash; Google DeepMind (@GoogleDeepMind) <a href=\"https://x.com/GoogleDeepMind/status/2132898781733761348?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-googledeepmind",
+   "note": "Lyria 4, linked by Techmeme",
+   "meaning": "Google DeepMind introduces Lyria 4, a music model for creators and artists. It maps out a song from your own recordings, so you can rework sections, genres or instrument tracks without starting over.",
+   "concepts": [
+    "generative-model"
+   ],
+   "story": "2026-12-15-google-s-lyria-4-plans-a-whole-song-before-generating-it-and",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4psqqgnos2f",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4psqqgnos2f",
+   "posted_at": "2026-12-15T15:54:45Z",
+   "text": "In fields where AI abilities are focused, productivity gains can be extreme.\n\nThis chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon. Not all tasks are like this yet, but more will be, soon.",
+   "links": [],
+   "context": null,
+   "likes": 84,
+   "reposts": 10,
+   "via": "feed",
+   "meaning": "Mollick highlights a chart from Anthropic's report on agents in its own research, where work that took a month now takes an afternoon. He says not all tasks are like this yet, but expects more to be soon.",
+   "concepts": [
+    "agent"
+   ],
+   "story": "2026-12-15-anthropic-says-about-43-000-ai-agents-run-at-once-inside-the",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132863679729144211",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2132863679729144211",
+   "posted_at": "2026-12-15T15:41:42Z",
+   "date_only": false,
+   "text": "Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Come for the math updates, stay for Dan&#39;s adjective choices <a href=\"https://t.co/5zmYVej5zW\">https://t.co/5zmYVej5zW</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2132863679729144211?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman on the math results, linked by The Verge",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4po7s3kmr2b",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4po7s3kmr2b",
+   "posted_at": "2026-12-15T14:33:41Z",
+   "text": "Two pieces of investigation\n1. How Hugging Face changed their download tracking & how we are accommodating the shift for our analysis of open model adoption\n2. The record adoption numbers we’re seeing in local models. 2026 was takeoff for local open model agents\nwww.interconnects.ai/p/can-you-tr...",
+   "links": [
+    {
+     "text": "www.interconnects.ai/p/can-you-tr...",
+     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "title": "Can you trust Hugging Face downloads as a metric of success?",
+    "text": "+ a constant acceleration in local model adoption across 2026."
+   },
+   "likes": 19,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Lambert shares an article on how Hugging Face changed its download tracking and what that means for measuring open model use. He says local models show record adoption and calls 2026 the takeoff year for local open model agents.",
+   "concepts": [
+    "open-weight-model",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
    "id": "bsky-marcorus.bsky.social-3n4pcog6rca25",
    "person": "marco-russo",
    "platform": "bluesky",
@@ -1989,7 +2253,7 @@
     }
    ],
    "context": null,
-   "likes": 0,
+   "likes": 1,
    "reposts": 0,
    "via": "feed",
    "meaning": "Russo explains that sales rows without a valid customer key all land in the same blank row. His article and video show how that row works in Direct Lake and how to find the real problems.",
@@ -2055,7 +2319,7 @@
    "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
    "links": [],
    "context": null,
-   "likes": 78,
+   "likes": 89,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues Siri is weak at the things a language model should handle well, even sending a message, and says he would like to swap it for any other AI agent.",
@@ -2298,7 +2562,7 @@
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
    },
-   "likes": 52,
+   "likes": 54,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
@@ -2646,7 +2910,7 @@
     "title": "Quoted post by @tedunderwood.com",
     "text": "The thing that is troubling me right now is that I see a bunch of forces — the labs' desire for regulatory capture, govt desire for control, and uninformed moral panic of anxious white-collar workers — converging on the likelihood of nationalizing AI under a national security frame."
    },
-   "likes": 69,
+   "likes": 70,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick argues that a degree of soft nationalization of AI is already happening, because the national security apparatus is the only regulator actively controlling it right now.",
@@ -2668,7 +2932,7 @@
    "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
    "links": [],
    "context": null,
-   "likes": 104,
+   "likes": 105,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",

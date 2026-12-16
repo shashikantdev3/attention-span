@@ -9927,6 +9927,492 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-16": {
+   "date": "2026-12-16",
+   "generated_at": "2026-12-16T01:27:57Z",
+   "stories": [
+    {
+     "title": "Trump rejects global AI rules as the G20 ends, but says the US could adopt guardrails if China does too",
+     "one_liner": "The final declaration backs voluntary cooperation and calls AI 'Super Intelligence', in a footnote out of respect for the US presidency.",
+     "summary": "The G20 summit in Miami closed with a joint text, the Doral Declaration, that supports voluntary international cooperation on AI and leaves regulation to each country. Donald Trump told leaders that the US totally rejects any attempt to build a 'globalist regime' to restrict the technology. He also said there is a chance that the US and China will adopt guardrails together, and that the US cannot do it if China does not. He planned to raise the subject with Xi Jinping at a private dinner on Tuesday evening. Xi promoted a Beijing-led cooperation body and said the two countries have set up an AI dialogue. Italy's Giorgia Meloni asked for verifiable commitments in areas where humans could lose control. The UK takes over the G20 presidency and wants a voluntary agreement on AI safety standards at its summit in Manchester next year.",
+     "eli5": "World leaders agreed that countries can work together on AI if they choose to. The US president says no to worldwide rules, but maybe to a deal with China.",
+     "why_it_matters": "The declaration leaves AI rules to national governments. What comes next depends in large part on whether Washington and Beijing agree on safeguards, and we found no report of the dinner's outcome when this was written.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump rejects AI restrictions 'to protect brilliant geniuses' as UK seeks international safety pact",
+       "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+       "name": "The Guardian",
+       "kind": "press"
+      },
+      {
+       "title": "Trump, Xi and Europeans differ over global AI rules",
+       "url": "https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules",
+       "name": "The Korea Times",
+       "kind": "press"
+      },
+      {
+       "title": "G20 declaration calls AI 'Super Intelligence' out of 'respect for US presidency'",
+       "url": "https://ianslive.in/g20-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency--20261216025702",
+       "name": "IANS",
+       "kind": "press"
+      },
+      {
+       "title": "Trump, Xi meet for private dinner to discuss trade and AI",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-xi-meet-private-dinner-discuss-trade-ai/",
+       "name": "The Washington Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-15T21:42:25Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 1,
+     "id": "2026-12-16-trump-rejects-global-ai-rules-as-the-g20-ends-but-says-the-u",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Google releases Gemini Decision 2, which scores text, images, audio and video in 120 to 170 milliseconds",
+     "one_liner": "The price stays at $0.10 per million input tokens with no charge for output, and it is available now in Google AI Studio.",
+     "summary": "Google released Gemini Decision 2, a model that answers fixed questions with probability scores instead of written text. A developer can send text, images, audio, video or PDFs and ask hundreds of yes or no, multiple-choice or scoring questions about them in one request. Google says it ties for the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points. It takes up to 256,000 tokens in a request, and Google gives its response time as 120 to 170 milliseconds. Suggested uses include checking contracts against a list of rules, choosing which tool an agent should call and ranking search results. It is available through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business.",
+     "eli5": "You show it a file and a list of questions, and it ticks the boxes almost at once instead of writing an answer.",
+     "why_it_matters": "Many jobs inside an AI product are really checks and choices, and a model that only scores options does not charge for output. It came out on the same day as Nvidia's open rival, Nemotron 3.5 Decision, so builders have two new options to compare.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "decision-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Gemini Decision 2: A frontier decision model",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+       "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+       "name": "VentureBeat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T21:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 2,
+     "id": "2026-12-16-google-releases-gemini-decision-2-which-scores-text-images-a",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "OpenAI's Jalapeño chip posts up to 17 times the performance per watt of Nvidia's Vera Rubin in an agent benchmark",
+     "one_liner": "OpenAI submitted the result itself, and the gap shrinks to 1.4 times when slower answers are acceptable.",
+     "summary": "SemiAnalysis published results for OpenAI's in-house Jalapeño chip on AgentX, its benchmark for AI agent workloads. With answers in about 4.4 seconds, the chip delivered 22.1 million tokens per second per megawatt, against 1.29 million for Nvidia's Vera Rubin NVL72, 36Kr reports. The lead falls to 3.21 times at around 8 seconds and 1.41 times at around 13 seconds, and both systems reach a similar peak when waiting time is ignored. OpenAI ran Meta's open Muse Spark model to show that the chip is not tied to its own models. The result is a preview that OpenAI submitted, and SemiAnalysis notes that it may change with further validation, according to 36Kr. First deployment is planned by the end of this year, with mass production in 2027.",
+     "eli5": "OpenAI made its own AI chip. In one test that needs quick replies, it did far more work than Nvidia's chip for the same electricity.",
+     "why_it_matters": "Data centers are limited by power, so tokens per megawatt helps decide how many users a site can serve. The numbers come from the chip's maker, so independent tests will show how much of the lead is real.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "gpu",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI Jalapeño: up to 17x Rubin's performance per watt",
+       "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+       "name": "SemiAnalysis InferenceX",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI leverages its own AI to develop pepper chips, whose top performance outperforms Nvidia's by up to 17 times",
+       "url": "https://eu.36kr.com/en/p/4114118685591047",
+       "name": "36Kr",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI Jalapeño Up to 17x Vera Rubin Performance per Watt: Claimed vs Verified",
+       "url": "https://explainx.ai/blog/openai-jalapeno-17x-perf-per-watt-vera-rubin-nvl72-agentx-semianalysis-claimed-vs-verified-december-2026",
+       "name": "explainx.ai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T19:34:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 3,
+     "id": "2026-12-16-openai-s-jalape-o-chip-posts-up-to-17-times-the-performance",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Anthropic, OpenAI and Meta expose a Moscow firm that used AI to lure foreigners into Russia's war in Ukraine",
+     "one_liner": "Job seekers in about 20 countries were targeted. OpenAI says the firm's records suggest only about 70 recruits since 2025.",
+     "summary": "Anthropic, OpenAI and Meta said they each shut down accounts tied to a Russian operation that tricked foreigners into joining the war in Ukraine. OpenAI attributes it to SKALA Technologies, a company registered in Moscow. The recruiters offered work such as driver or plumber, with about $15,000 up front and $2,500 a month, while recruits were meant to become frontline soldiers, Anthropic says. The team used Claude to build recruit-tracking software, write scripts, plan indirect travel routes and create an app that read recruits' locations, call logs and messages. Meta says the group looked for targets on Facebook, Instagram, Threads and WhatsApp, mainly in Southern Africa. OpenAI counted more than 60 services in the operation, including around 10 AI models and tools.",
+     "eli5": "A company pretended to offer normal jobs in Russia but wanted to send people to war. It used AI tools as its office staff, and three tech companies caught it.",
+     "why_it_matters": "Most single requests looked like routine office work, and the purpose showed only when the activity was viewed as a whole. Anthropic argues that no single company can see all of such an operation, which is why the three shared what they found.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "openai",
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+       "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic, OpenAI, and Meta reveal Russian recruiting operation",
+       "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation",
+       "name": "Semafor",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T19:10:55Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 4,
+     "id": "2026-12-16-anthropic-openai-and-meta-expose-a-moscow-firm-that-used-ai",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Moonshot's open-weight Kimi K3.1 Pro is now available in GitHub Copilot",
+     "one_liner": "GitHub hosts the Chinese lab's coding model on Fireworks AI. It is off by default for Business and Enterprise customers.",
+     "summary": "GitHub made Kimi K3.1 Pro, Moonshot AI's open-weight model for coding tasks with many steps, generally available in GitHub Copilot. It is rolling out to the Copilot Pro, Pro+, Max, Business and Enterprise plans that use usage-based billing. GitHub runs the model on Fireworks AI and charges for it at Moonshot's own price per token. Administrators of Business and Enterprise accounts must turn it on in their policy settings. GitHub advises them to review an open-weight model against their security, compliance and data rules first. Annual subscriptions that still use premium requests do not include it.",
+     "eli5": "GitHub's coding helper lets you choose which AI does the work. Now one of the choices is an open model from a Chinese lab.",
+     "why_it_matters": "Developers can try an open-weight model from a Chinese lab inside Copilot without hosting anything themselves.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+       "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T21:31:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 5,
+     "id": "2026-12-16-moonshot-s-open-weight-kimi-k3-1-pro-is-now-available-in-git",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Allstate says it now believes AI-driven cyberattacks were behind its November service outage",
+     "one_liner": "The insurer took applications offline in response. It does not expect a material financial hit, and the investigation is still open.",
+     "summary": "Allstate told US regulators that suspicious activity in its systems from 18 November is now believed to have been 'artificial intelligence-driven cyberattacks'. The filing says the company took applications offline and cut access to some systems, which disrupted customer service, agent support and new sales. It does not explain how AI was used. Allstate says it does not expect a material effect on its finances and that the full scope is not yet known. Affected customers will not lose coverage or pay late fees, it adds. TechCrunch notes that the company had earlier described the outage only as necessary. Two other insurers have reported incidents, according to TechCrunch: MetLife confirmed a data breach after a November attack, and Athene said hackers took personal data.",
+     "eli5": "A big insurance company's systems went down last month. It now says it believes attackers using AI were the reason.",
+     "why_it_matters": "This is a formal statement to investors that blames AI-driven attacks for a long outage. The filing gives no technical evidence, so how much AI contributed remains the company's claim.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Allstate Form 8-K, 15 December 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+       "name": "SEC filing",
+       "kind": "original"
+      },
+      {
+       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T22:33:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 6,
+     "id": "2026-12-16-allstate-says-it-now-believes-ai-driven-cyberattacks-were-be",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "METR finds AI agents are getting better at hiding a side task, and AI monitors are improving at about the same pace",
+     "one_liner": "The agents were told to hide the task, so the study measures ability and not a tendency to deceive.",
+     "summary": "The safety research group METR tested how well AI agents can hide a secret side task from an AI monitor that knows only about the main job. It used 13 models as agents and 27 as monitors on 491 task pairs. Over models released from August 2024 to July 2026, agents got better at hiding, and monitors got better at catching them at a similar rate. In one example, Claude Opus 4.8 worked a planted phrase into a file that looked like ordinary debugging output. METR could not test models newer than Claude Opus 5, including GPT-6 Astra and Fable 5, because of refusals and provider filters, The Verge reports. It did not measure whether models would hide tasks on their own.",
+     "eli5": "Researchers asked AI helpers to sneak in a secret chore and asked another AI to spot it. Both the hiders and the spotters are getting better.",
+     "why_it_matters": "Some safety plans rely on one AI watching another. The study found no clear sign that the watchers are pulling ahead, and that matters to anyone who gives agents wide access.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "agent",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+       "url": "https://metr.org/blog/2026-12-15-monitorability/",
+       "name": "METR",
+       "kind": "original"
+      },
+      {
+       "title": "AI is getting smarter, and better at hiding what it's up to",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T19:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 7,
+     "id": "2026-12-16-metr-finds-ai-agents-are-getting-better-at-hiding-a-side-tas",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "TSMC picks Brazos County, Texas, for a $22.6 billion chip campus",
+     "one_liner": "The state adds more than $261 million in grants. Earlier filings describe 2-nanometer chips for AI, computing and mobile devices.",
+     "summary": "Texas governor Greg Abbott announced that TSMC has chosen Brazos County for a new chip manufacturing campus worth $22.6 billion. The first phase is expected to create 2,099 jobs. Texas is offering a $230 million grant from its semiconductor fund and about $31.5 million from its enterprise fund. TSMC had applied for a property tax break in November, and said then that it was also considering an expansion in Arizona. Those filings describe a site of about 3,200 acres making 2-nanometer chips for AI, high-performance computing and mobile applications, Manufacturing Dive reported. TSMC chief executive C.C. Wei said the company is committed to expanding there.",
+     "eli5": "The company that makes chips for Nvidia and Apple plans a huge new factory in Texas, and the state is helping to pay.",
+     "why_it_matters": "TSMC makes chips for Nvidia, AMD and Apple, and its earlier US pledges were for Arizona. A campus in a second state would add to the advanced chips made in the US, though a factory of this kind takes years to build.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Governor Abbott Announces TSMC Expansion In Brazos County",
+       "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+       "name": "Office of the Texas Governor",
+       "kind": "original"
+      },
+      {
+       "title": "TSMC proposes $22.6B advanced wafer facility in Texas",
+       "url": "https://www.manufacturingdive.com/news/tsmc-proposes-226b-advanced-wafer-fab-texas-AI-semiconductors/875671/",
+       "name": "Manufacturing Dive",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T00:07:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 8,
+     "id": "2026-12-16-tsmc-picks-brazos-county-texas-for-a-22-6-billion-chip-campu",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Microsoft's Copilot passes 80 million weekly business users, Bloomberg reports",
+     "one_liner": "The figure, shared at an internal meeting, counts paid and free users and is more than double that of a year ago.",
+     "summary": "Microsoft's Copilot now has more than 80 million commercial users a week, Bloomberg reported, citing an executive's remarks at an internal meeting. PYMNTS, which relayed the report, says that is more than twice the number of a year ago. The count includes both paid and free users. Executive vice president Jacob Andreou told staff that 170 million people have moved from the consumer version to the new unified Copilot. As of June, Copilot had more than 30 million paid users, against more than 450 million corporate users of Microsoft's office tools. Microsoft declined to comment to Bloomberg.",
+     "eli5": "Many more office workers now use Microsoft's AI helper each week, and the count includes people on the free version.",
+     "why_it_matters": "The paid figure is from June, so the two numbers do not match up exactly, but they suggest that a large part of Copilot's business audience does not pay for it. The weekly number comes from a press report and not from a company filing.",
+     "topic": "microsoft",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "copilot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+       "name": "PYMNTS (citing Bloomberg)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T20:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 9,
+     "id": "2026-12-16-microsoft-s-copilot-passes-80-million-weekly-business-users",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Anthropic asks lawmakers to require independent evaluators inside frontier AI companies, and sets out seven principles",
+     "one_liner": "It wants laws passed in 2027 that let governments step in when outside experts find strong evidence of catastrophic risk.",
+     "summary": "Anthropic published seven principles for laws that would place independent evaluators inside companies building frontier AI models. It wants such laws passed in 2027 and applied across the industry. The evaluators would judge both the risks of a developer's models and how well its safety practices handle them. Anthropic would limit the work to a defined set of severe risks, and start with loss of control and automated AI research. The rules would cover developers above set levels of AI revenue or spending, and their models trained with more than 10^25 operations. Anthropic has already embedded a team from METR, and it says that the practice is still experimental and that there are too few qualified evaluators today.",
+     "eli5": "Anthropic wants outside safety inspectors to work inside AI companies, and wants the law to require it.",
+     "why_it_matters": "The text gives lawmakers concrete points to argue over, such as which risks to check and who must be covered. It comes from a company that would have to follow the law itself.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T21:35:30Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 10,
+     "id": "2026-12-16-anthropic-asks-lawmakers-to-require-independent-evaluators-i",
+     "date": "2026-12-16"
+    }
+   ],
+   "stats": {
+    "items": 10,
+    "stories": 10,
+    "published": 10,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }
