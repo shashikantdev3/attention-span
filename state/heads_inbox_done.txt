@@ -648,3 +648,9 @@
 2026-12-16  https://x.com/SemiAnalysis_/status/2132922319513239687 | OpenAI Jalapeño chip on AgentX, linked by Techmeme
 2026-12-16  https://x.com/GoogleDeepMind/status/2132898781733761348 | Lyria 4, linked by Techmeme
 2026-12-16  https://x.com/sama/status/2132863679729144211 | Altman on the math results, linked by The Verge
+2026-12-16  https://x.com/JeffDean/status/2133181605690683397 | open-weight letter against the TRACE Act, linked by Techmeme
+2026-12-16  https://x.com/AnthropicAI/status/2132995845255803075 | Alignment blog on concealment, linked by Latent Space
+2026-12-16  https://x.com/AnthropicAI/status/2132984863087059173 | Economic Index, linked by Techmeme
+2026-12-16  https://x.com/OfficialLoganK/status/2132955991616741488 | Gemini Decision 2, linked by Latent Space
+2026-12-16  https://x.com/ClaudeDevs/status/2132951643415367772 | Claude Code voice beta, linked by Latent Space
+2026-12-16  https://x.com/EpochAIResearch/status/2132886308192456930 | smuggled chip share, linked by Latent Space

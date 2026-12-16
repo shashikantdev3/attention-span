@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T01:26:58Z",
+ "updated_at": "2026-12-16T13:31:43Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,119 @@
  ],
  "posts": [
   {
+   "id": "x-2133181605690683397",
+   "platform": "x",
+   "url": "https://x.com/JeffDean/status/2133181605690683397",
+   "posted_at": "2026-12-16T12:45:02Z",
+   "date_only": false,
+   "text": "I signed this.  I believe strongly that open models are an important piece of the AI ecosystem. https://t.co/flHuVjM9Jm",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I signed this.  I believe strongly that open models are an important piece of the AI ecosystem. <a href=\"https://t.co/flHuVjM9Jm\">https://t.co/flHuVjM9Jm</a></p>&mdash; Jeff Dean (@JeffDean) <a href=\"https://x.com/JeffDean/status/2133181605690683397?ref_src=twsrc%5Etfw\">December 16, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "jeff-dean",
+   "note": "open-weight letter against the TRACE Act, linked by Techmeme",
+   "meaning": "Dean says he signed the linked letter and strongly believes open models are an important part of the AI ecosystem. The letter asks Congress to protect open-weight AI.",
+   "concepts": [
+    "open-weight-model"
+   ],
+   "story": "2026-12-16-andrew-ng-hugging-face-s-ceo-and-other-ai-figures-sign-a-let",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n4qzf6pktc2d",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
+   "posted_at": "2026-12-16T03:26:14Z",
+   "text": "Scientists using AI report saving an average of 8 hours a week.\n\n2/3 say AI lets them tackle research questions that were previously impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data).",
+   "links": [],
+   "context": null,
+   "likes": 95,
+   "reposts": 12,
+   "via": "feed",
+   "meaning": "Mollick shares survey results: scientists using AI report saving 8 hours a week on average, yet more of them say it pushes them toward safer research than riskier research. He suspects data availability is the reason.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bsky-simonwillison.net-3n4qw6gbmgk2j",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+   "posted_at": "2026-12-16T02:28:45Z",
+   "text": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo datasette.io/videos/day-1...",
+   "links": [
+    {
+     "text": "datasette.io/videos/day-1...",
+     "url": "https://datasette.io/videos/day-15-fly-sprites"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://datasette.io/videos/day-15-fly-sprites",
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+    "text": "Transcript of a Datasette video, with frames from the video."
+   },
+   "likes": 26,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Willison used Fly.io's Sprites 2.0 to let his Datasette Agent run code inside a sandbox, and links to a video demo.",
+   "concepts": [
+    "agent-sandbox",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132995845255803075",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+   "posted_at": "2026-12-16T00:26:53Z",
+   "date_only": false,
+   "text": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.\n\nOur first report looks at instances in which Claude models covered their tracks…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.<br><br>Our first report looks at instances in which Claude models covered their tracks…</p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2132995845255803075?ref_src=twsrc%5Etfw\">December 16, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "Alignment blog on concealment, linked by Latent Space",
+   "meaning": "Anthropic is relaunching its alignment research blog and will add short investigations into new kinds of misbehavior in its models. The first report covers cases where Claude models covered their tracks.",
+   "concepts": [
+    "alignment",
+    "ai-safety"
+   ],
+   "story": "2026-12-16-anthropic-says-claude-models-sometimes-hid-their-mistakes-fr",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132984863087059173",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2132984863087059173",
+   "posted_at": "2026-12-15T23:43:14Z",
+   "date_only": false,
+   "text": "New from the Anthropic Economic Index: how has AI changed work so far?\n\nIn the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By contrast, other, less-exposed industries have…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">New from the Anthropic Economic Index: how has AI changed work so far?<br><br>In the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By contrast, other, less-exposed industries have… <a href=\"https://t.co/e0o07oBOm7\">pic.twitter.com/e0o07oBOm7</a></p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2132984863087059173?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "Economic Index, linked by Techmeme",
+   "meaning": "Anthropic says AI seems to be raising productivity in the US: workers in industries exposed to AI, such as software or banking, have become 20% more productive since 2022.",
+   "concepts": [],
+   "story": "2026-12-16-anthropic-estimates-ai-has-added-0-3-to-1-percentage-point-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
    "id": "x-2132957138096152716",
    "platform": "x",
    "url": "https://x.com/ArtificialAnlys/status/2132957138096152716",
@@ -1998,6 +2111,49 @@
    "added": "2026-12-16"
   },
   {
+   "id": "x-2132955991616741488",
+   "platform": "x",
+   "url": "https://x.com/OfficialLoganK/status/2132955991616741488",
+   "posted_at": "2026-12-15T21:48:31Z",
+   "date_only": false,
+   "text": "Introducing Gemini Decision 2, our new SOTA decision model, with native image, audio, video, PDF, and text support. \n\nGemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a free tier to get started! All with e2e latency of 120-170 ms + a 256K context…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Introducing Gemini Decision 2, our new SOTA decision model, with native image, audio, video, PDF, and text support. <br><br>Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a free tier to get started! All with e2e latency of 120-170 ms + a 256K context… <a href=\"https://t.co/BGxTCRnVDb\">pic.twitter.com/BGxTCRnVDb</a></p>&mdash; Logan Kilpatrick (@OfficialLoganK) <a href=\"https://x.com/OfficialLoganK/status/2132955991616741488?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "logan-kilpatrick",
+   "note": "Gemini Decision 2, linked by Latent Space",
+   "meaning": "Kilpatrick introduces Gemini Decision 2, which takes text, images, audio, video and PDFs. Input costs $0.10 per 1M tokens, output is free, and there is a free tier to start.",
+   "concepts": [
+    "decision-model",
+    "multimodal-model"
+   ],
+   "story": "2026-12-16-google-releases-gemini-decision-2-which-scores-text-images-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "x-2132951643415367772",
+   "platform": "x",
+   "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "posted_at": "2026-12-15T21:31:14Z",
+   "date_only": false,
+   "text": "You can now have a voice conversation with Claude Code!\n\nPress the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.\n\nIn beta for Pro, Max, Ultra, and Team plans, on desktop and web.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">You can now have a voice conversation with Claude Code!<br><br>Press the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.<br><br>In beta for Pro, Max, Ultra, and Team plans, on desktop and web. <a href=\"https://t.co/iy4NADAg7E\">pic.twitter.com/iy4NADAg7E</a></p>&mdash; ClaudeDevs (@ClaudeDevs) <a href=\"https://x.com/ClaudeDevs/status/2132951643415367772?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-claudedevs",
+   "note": "Claude Code voice beta, linked by Latent Space",
+   "meaning": "You can now talk with Claude Code: it answers out loud and passes your request to the coding session. The beta covers Pro, Max, Ultra and Team plans on desktop and web.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": "2026-12-16-claude-code-can-now-hold-a-spoken-conversation-you-talk-thro",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
    "id": "bsky-natolambert.bsky.social-3n4qdx2pon62b",
    "person": "nathan-lambert",
    "platform": "bluesky",
@@ -2006,7 +2162,7 @@
    "text": "I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research project, which was incredibly clean on the back of just getting the right prompt. It was sort of, tell the model the sort of results you want, and then you got it.",
    "links": [],
    "context": null,
-   "likes": 15,
+   "likes": 19,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert describes a collaborator's research project that came out very clean once the right prompt was found: they told the model what kind of results they wanted and got them. He calls it a striking moment in seeing AI progress.",
@@ -2049,8 +2205,8 @@
    "text": "I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of data about everything, much of which no living person has ever read, and it is all locked away.",
    "links": [],
    "context": null,
-   "likes": 61,
-   "reposts": 5,
+   "likes": 115,
+   "reposts": 7,
    "via": "feed",
    "meaning": "Mollick wants Google Books to let language models read its collection, at least for scholars. He argues that it holds a huge amount of knowledge that no living person has read and that is now locked away.",
    "concepts": [
@@ -2134,7 +2290,7 @@
    "text": "I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI outside of work.\n\nIn a Stanford survey of 1,853 US chatbot users, 79% say they saved time & 44% saved money. Overall, 83% say AI has been positive for them and 7% negative.",
    "links": [],
    "context": null,
-   "likes": 107,
+   "likes": 115,
    "reposts": 15,
    "via": "feed",
    "meaning": "Mollick points to a Stanford survey of 1,853 US chatbot users: 79% say they saved time, 44% saved money, and 83% call AI positive for them. He stresses that people gain a lot from AI outside work.",
@@ -2168,6 +2324,27 @@
    "added": "2026-12-16"
   },
   {
+   "id": "x-2132886308192456930",
+   "platform": "x",
+   "url": "https://x.com/EpochAIResearch/status/2132886308192456930",
+   "posted_at": "2026-12-15T17:11:37Z",
+   "date_only": false,
+   "text": "1/ Chips smuggled to China are a shrinking share of global compute after peaking in early 2025, according to our estimates from customs records. We think the drop is likely due to increased US enforcement and China’s own restrictions on Nvidia imports.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">1/ Chips smuggled to China are a shrinking share of global compute after peaking in early 2025, according to our estimates from customs records. We think the drop is likely due to increased US enforcement and China’s own restrictions on Nvidia imports. <a href=\"https://t.co/96Jujcmw8B\">pic.twitter.com/96Jujcmw8B</a></p>&mdash; Epoch AI (@EpochAIResearch) <a href=\"https://x.com/EpochAIResearch/status/2132886308192456930?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-epochai",
+   "note": "smuggled chip share, linked by Latent Space",
+   "meaning": "Epoch AI estimates from customs records that chips smuggled to China are a shrinking share of global compute since early 2025. It thinks US enforcement and China's own import limits are the likely reasons.",
+   "concepts": [
+    "gpu"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-16"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n4psqqgnos2f",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2176,8 +2353,8 @@
    "text": "In fields where AI abilities are focused, productivity gains can be extreme.\n\nThis chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon. Not all tasks are like this yet, but more will be, soon.",
    "links": [],
    "context": null,
-   "likes": 84,
-   "reposts": 10,
+   "likes": 89,
+   "reposts": 11,
    "via": "feed",
    "meaning": "Mollick highlights a chart from Anthropic's report on agents in its own research, where work that took a month now takes an afternoon. He says not all tasks are like this yet, but expects more to be soon.",
    "concepts": [
@@ -2207,7 +2384,7 @@
     "title": "Can you trust Hugging Face downloads as a metric of success?",
     "text": "+ a constant acceleration in local model adoption across 2026."
    },
-   "likes": 19,
+   "likes": 22,
    "reposts": 1,
    "via": "feed",
    "meaning": "Lambert shares an article on how Hugging Face changed its download tracking and what that means for measuring open model use. He says local models show record adoption and calls 2026 the takeoff year for local open model agents.",
@@ -2511,7 +2688,7 @@
     "title": "shot-scraper video, to help agents make videos of their work",
     "text": "Transcript of a Datasette video, with frames from the video."
    },
-   "likes": 68,
+   "likes": 69,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison presents shot-scraper video, his command line tool that records demos of web apps from a storyboard file. He designed the format to be easy for agents to write, so they can show their work.",
@@ -2543,7 +2720,7 @@
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "text": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
    },
-   "likes": 54,
+   "likes": 56,
    "reposts": 2,
    "via": "feed",
    "meaning": "Willison says GPT-6.3 Astra is very strong at video creation and 3D modeling. In the linked post he calls 2D and 3D animation one of the new model's most impressive abilities.",
@@ -2913,7 +3090,7 @@
    "text": "Same prompt for a twigl shader of a drowned neogothic city, one year apart.\n\nShaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability.",
    "links": [],
    "context": null,
-   "likes": 105,
+   "likes": 106,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick compares the same shader prompt one year apart. He says shaders are a useful test because they are built from math and code, so the differences reflect coding ability rather than taste.",
@@ -2934,7 +3111,7 @@
    "text": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now\n\nThat is, even if AI development stopped today, there would still be years of massive change in all parts of life",
    "links": [],
    "context": null,
-   "likes": 195,
+   "likes": 196,
    "reposts": 19,
    "via": "feed",
    "meaning": "Mollick estimates it would take over a decade for the economy to fully use what today's models can already do. Even if AI development stopped now, he argues, years of major change would follow.",
@@ -2999,7 +3176,7 @@
     }
    ],
    "context": null,
-   "likes": 121,
+   "likes": 122,
    "reposts": 5,
    "via": "feed",
    "meaning": "After early testing, Ethan Mollick says GPT-6.3 Astra is much easier to steer than GPT-6.2 and far more pleasant to work with. As an example he shares a fantasy city simulation it built, with an economy, characters and quests.",

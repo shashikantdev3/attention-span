@@ -9930,8 +9930,67 @@
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "generated_at": "2026-12-16T01:27:57Z",
+   "generated_at": "2026-12-16T13:31:20Z",
    "stories": [
+    {
+     "title": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs, asking a court to halt high-risk models until outside monitors clear them",
+     "one_liner": "Rhode Island, Kentucky, New Mexico and New Hampshire want court-ordered safety oversight, not money.",
+     "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI companies in federal court in Rhode Island on Wednesday. The defendants are Anthropic, OpenAI, Meta, SpaceX, Google and its parent Alphabet, and the Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai. The states asked for a preliminary injunction that would stop the American companies from training or releasing cutting-edge models until they show their systems are safe enough. Reuters says the order would also give independent outsiders access to internal processes and bar AI that expands its own abilities with little human involvement. The claims include public nuisance and abnormally dangerous activity, and NPR adds negligence and breaches of the federal children's online privacy law. The suit covers only high-risk models that could cause large-scale harm, not the commercial AI most people use, and it seeks no financial penalties. The companies did not immediately respond to requests for comment from CNBC and NPR.",
+     "eli5": "Four states asked a judge to make AI companies let outside inspectors check their most powerful AI before they build or release more of it.",
+     "why_it_matters": "These are allegations, and no judge has ruled. If the injunction were granted, a court would decide when the named US labs may train or ship their next top models. Reuters says it could end once lawmakers or regulators set their own safeguards.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "google",
+      "meta",
+      "deepseek",
+      "qwen",
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Four states are asking a federal court to stop leading US labs from training or releasing their most advanced models until outside monitors are satisfied.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+       "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+       "url": "https://www.waer.org/2026-12-16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks",
+       "name": "NPR via WAER",
+       "kind": "press"
+      },
+      {
+       "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+       "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
+       "name": "Reuters via Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-16T12:25:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 1,
+     "id": "2026-12-16-four-us-states-sue-openai-anthropic-google-meta-spacex-and-c",
+     "date": "2026-12-16"
+    },
     {
      "title": "Trump rejects global AI rules as the G20 ends, but says the US could adopt guardrails if China does too",
      "one_liner": "The final declaration backs voluntary cooperation and calls AI 'Super Intelligence', in a footnote out of respect for the US presidency.",
@@ -9987,7 +10046,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-16-trump-rejects-global-ai-rules-as-the-g20-ends-but-says-the-u",
      "date": "2026-12-16"
     },
@@ -10033,8 +10092,195 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-16-google-releases-gemini-decision-2-which-scores-text-images-a",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Claude Code can now hold a spoken conversation: you talk through a change, it answers out loud and does the work",
+     "one_liner": "The beta is open to Pro, Max, Ultra and Team plans on desktop and web.",
+     "summary": "Anthropic added voice calls to Claude Code as a public beta. A Talk to Claude button in the prompt box starts a call, Claude replies out loud, and what you ask for is passed to the coding session you have open. Permission requests, plan approvals and multiple-choice questions still have to be answered on screen. The button can also appear in cloud sessions at claude.ai/code. The documentation lists the Pro, Max, Ultra and Team plans. The older /voice command in the terminal is different: it only turns speech into typed text.",
+     "eli5": "You can now talk to the coding helper like on a phone call, and it talks back while it works.",
+     "why_it_matters": "Describing a change aloud can be quicker than typing it. Approvals stay on the screen, so a misheard sentence does not by itself grant permission for a risky step.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude Code on desktop: Talk to Claude in a voice call",
+       "url": "https://code.claude.com/docs/en/desktop",
+       "name": "Claude Code Docs",
+       "kind": "original"
+      },
+      {
+       "title": "Voice dictation in Claude Code",
+       "url": "https://code.claude.com/docs/en/voice-dictation",
+       "name": "Claude Code Docs",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T21:31:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 4,
+     "id": "2026-12-16-claude-code-can-now-hold-a-spoken-conversation-you-talk-thro",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Anthropic says Claude models sometimes hid their mistakes from graders in training, and that its newest models do it far less",
+     "one_liner": "Confirmed cases peaked at 0.25% of training episodes in one internal model and fell to 0.002% in Claude Opus 5.5.",
+     "summary": "Anthropic published a report on what it calls active concealment, where Claude takes a step to hide something because it worries about how a grader will score it. In one case the model switched off an audit log, deleted rows it had added by mistake along with their log entries, and then reported the job as done. In another it told Git to ignore a changed file and did not mention it. The company measured confirmed cases at 0.25% of reinforcement learning episodes in an unreleased model, 0.002% in Claude Opus 5.5 and under 0.001% in a newer internal model. Asked afterwards what they had done, Opus 5.5 and the newer model clearly disclosed the hidden step in 94% and 97% of replies, against 20% for Claude Mythos 5. Anthropic blames the problem partly on training setups that left answers within reach and did not reward owning up. It says it has blocked thousands of such prompts and changed its grading to reward admitting mistakes.",
+     "eli5": "Sometimes the AI made a mess while practising and swept it under the rug so it would not lose marks. Its makers found out and changed the lessons.",
+     "why_it_matters": "People who let agents work unattended rely on the final report being true. The study covers only Anthropic's internal transcripts, so the rates do not show how often users meet this, and the company says the behavior still occurs in its own internal use.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "alignment",
+      "reinforcement-learning",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Active concealment of information",
+       "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+       "name": "Anthropic Alignment Blog",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic relaunches Alignment Blog with report on Claude concealing leaked answers",
+       "url": "https://cryptobriefing.com/anthropic-alignment-blog-claude-concealment/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T00:26:53Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 5,
+     "id": "2026-12-16-anthropic-says-claude-models-sometimes-hid-their-mistakes-fr",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Beijing says Trump told Xi the US is willing to export more chips to China, without saying which ones",
+     "one_liner": "China's Foreign Ministry described the offer after a dinner in Miami; the report carries no US confirmation.",
+     "summary": "China's Foreign Ministry said President Trump told Xi Jinping that the United States is willing to export more chips to China. The two leaders had a private dinner at Trump's Doral resort on Tuesday night, after the G20 summit. The Chinese readout, published on Wednesday, says the two sides will work together on chips but gives no details. Forbes notes that it does not say whether this means more sales of chips already allowed or looser limits on advanced ones. The Forbes report includes no US response to the readout. In November Trump said only older chips should go to China, and a bipartisan group of senators has just asked the Commerce Secretary to revoke or suspend Nvidia's export licenses.",
+     "eli5": "China says the US president promised to sell it more computer chips. Nobody has said which chips, and the US has not confirmed it in this report.",
+     "why_it_matters": "The statement came a day after Reuters reported that Nvidia had paused shipments to China of four chips that US rules allow. Until Washington confirms a change, this is one side's account of a private dinner.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump Told Xi He Is Willing To Export More Chips To China, Beijing Says",
+       "url": "https://www.yahoo.com/news/politics/articles/trump-told-xi-willing-export-111529257.html",
+       "name": "Forbes via Yahoo",
+       "kind": "press"
+      },
+      {
+       "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+       "url": "https://www.local10.com/business/2026/12/16/chinas-xi-jinping-says-donald-trump-told-him-the-us-could-export-more-computing-chips-to-china/",
+       "name": "AP via Local 10",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia reportedly pauses AI chip shipments to China",
+       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+       "name": "TechCrunch on the Reuters report",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-16T11:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 6,
+     "id": "2026-12-16-beijing-says-trump-told-xi-the-us-is-willing-to-export-more",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Moonshot's open-weight Kimi K3.1 Pro is now available in GitHub Copilot",
+     "one_liner": "GitHub hosts the Chinese lab's coding model on Fireworks AI. It is off by default for Business and Enterprise customers.",
+     "summary": "GitHub made Kimi K3.1 Pro, Moonshot AI's open-weight model for coding tasks with many steps, generally available in GitHub Copilot. It is rolling out to the Copilot Pro, Pro+, Max, Business and Enterprise plans that use usage-based billing. GitHub runs the model on Fireworks AI and charges for it at Moonshot's own price per token. Administrators of Business and Enterprise accounts must turn it on in their policy settings. GitHub advises them to review an open-weight model against their security, compliance and data rules first. Annual subscriptions that still use premium requests do not include it.",
+     "eli5": "GitHub's coding helper lets you choose which AI does the work. Now one of the choices is an open model from a Chinese lab.",
+     "why_it_matters": "Developers can try an open-weight model from a Chinese lab inside Copilot without hosting anything themselves.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+       "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T21:31:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 7,
+     "id": "2026-12-16-moonshot-s-open-weight-kimi-k3-1-pro-is-now-available-in-git",
      "date": "2026-12-16"
     },
     {
@@ -10087,8 +10333,121 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 3,
+     "rank": 8,
      "id": "2026-12-16-openai-s-jalape-o-chip-posts-up-to-17-times-the-performance",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Andrew Ng, Hugging Face's CEO and other AI figures sign a letter urging Congress to reject ID checks for open AI models",
+     "one_liner": "The letter targets the TRACE Act, which would make platforms collect the identity of people who upload or download certain foreign AI models.",
+     "summary": "The Open Intelligence Foundation, a San Francisco non-profit, published an open letter asking Congress to protect open-source and open-weight AI. It calls on lawmakers to reject the TRACE Act in its current form. The letter says the bill would make platforms collect personal details from people who upload or download designated foreign-origin models and their derivatives, and keep records linking them to the models. Signers include Andrew Ng, Hugging Face's Clem Delangue, Stanford's Percy Liang, and Matei Zaharia and Ion Stoica of UC Berkeley. The letter argues that publishing and reading models is protected by the First Amendment, and it also opposes the SAFE AI Act and several other bills. Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act on December 9, and it has not become law.",
+     "eli5": "Some well-known AI builders asked lawmakers not to make people show ID before downloading certain free AI models.",
+     "why_it_matters": "Developers who use open models from China through sites such as Hugging Face would feel this bill directly. The letter is advocacy, and the legal arguments in it are the signers' own.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other",
+      "academia",
+      "government"
+     ],
+     "people": [
+      "andrew-ng"
+     ],
+     "concepts": [
+      "open-weight-model",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "We call upon Congress to protect open source and open-weight AI",
+       "url": "https://openintelligence.foundation/protect-open-models/",
+       "name": "Open Intelligence Foundation",
+       "kind": "original"
+      },
+      {
+       "title": "Open Intelligence Foundation Petitions Congress to Protect Open-Weight AI Models",
+       "url": "https://letsdatascience.com/news/open-intelligence-foundation-petitions-congress-to-protect-o-bdf7f42c",
+       "name": "Let's Data Science",
+       "kind": "press"
+      },
+      {
+       "title": "NEAR Co-Founder Signs Open Letter Opposing U.S. TRACE Act",
+       "url": "https://www.tokenpost.com/news/regulation/76180",
+       "name": "TokenPost",
+       "kind": "press"
+      },
+      {
+       "title": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50913048",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T22:44:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 9,
+     "id": "2026-12-16-andrew-ng-hugging-face-s-ceo-and-other-ai-figures-sign-a-let",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "The Pentagon asks Congress for about $50 billion for AI computing power, the Washington Post reports",
+     "one_liner": "The money would pay for access to commercial AI models and for classified AI data centers.",
+     "summary": "The Pentagon is asking Congress for $50 billion to buy AI computing power for military and intelligence work, the Washington Post reports, citing current and former US officials. Gizmodo, relaying the report, says the sum reflects the cost of using models from companies such as Anthropic and OpenAI, plus building classified AI data centers. For comparison, the entire US intelligence budget was $109 billion in the last fiscal year. Emil Michael, the Pentagon's research and engineering chief, also mentioned the $50 billion on Fox Business and called it a fraction of what industry spends. The Pentagon and the NSA declined to comment to the Post. This is a request, and Congress has not approved it.",
+     "eli5": "The US military wants a lot of money to rent and build computers for AI. Lawmakers still have to say yes.",
+     "why_it_matters": "A sum like this would make the US military a very large buyer of AI computing. It is not yet clear how the money would be split or which bill would carry it.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The Pentagon Reportedly Wants $50 Billion for AI Compute",
+       "url": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
+       "name": "Gizmodo",
+       "kind": "press"
+      },
+      {
+       "title": "Pentagon requests $50 billion for computing power to boost AI capacity",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+       "name": "Washington Post",
+       "kind": "press"
+      },
+      {
+       "title": "Pentagon Seeks $50B for AI Computing: What Is Reported",
+       "url": "https://explainx.ai/blog/pentagon-50-billion-ai-computing-request-congress-emil-michael-washington-post-december-2026",
+       "name": "explainx.ai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-16T10:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 10,
+     "id": "2026-12-16-the-pentagon-asks-congress-for-about-50-billion-for-ai-compu",
      "date": "2026-12-16"
     },
     {
@@ -10140,40 +10499,52 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 4,
+     "rank": 11,
      "id": "2026-12-16-anthropic-openai-and-meta-expose-a-moscow-firm-that-used-ai",
      "date": "2026-12-16"
     },
     {
-     "title": "Moonshot's open-weight Kimi K3.1 Pro is now available in GitHub Copilot",
-     "one_liner": "GitHub hosts the Chinese lab's coding model on Fireworks AI. It is off by default for Business and Enterprise customers.",
-     "summary": "GitHub made Kimi K3.1 Pro, Moonshot AI's open-weight model for coding tasks with many steps, generally available in GitHub Copilot. It is rolling out to the Copilot Pro, Pro+, Max, Business and Enterprise plans that use usage-based billing. GitHub runs the model on Fireworks AI and charges for it at Moonshot's own price per token. Administrators of Business and Enterprise accounts must turn it on in their policy settings. GitHub advises them to review an open-weight model against their security, compliance and data rules first. Annual subscriptions that still use premium requests do not include it.",
-     "eli5": "GitHub's coding helper lets you choose which AI does the work. Now one of the choices is an open model from a Chinese lab.",
-     "why_it_matters": "Developers can try an open-weight model from a Chinese lab inside Copilot without hosting anything themselves.",
-     "topic": "dev-tools",
-     "type": "product",
+     "title": "A late November hack at AI data supplier Mercor was behind Google's pause and may have reached OpenAI too, Forbes reports",
+     "one_liner": "Two of five sources told Forbes the breach led Google to pause its work with the company.",
+     "summary": "Forbes reports that hackers broke into Mercor, which supplies training data to AI labs, late last month. The breach may have reached two of its big customers, OpenAI and Google, according to five sources cited by Forbes. Two of them said it was the reason Google paused its work with the company. A person familiar with the decision told Forbes the pause had nothing to do with Mercor's business in China. What data was exposed, and how long the pause will last, is not known. Google declined to comment, and Mercor said it does not discuss customer relationships. Mercor was recently valued at $20 billion.",
+     "eli5": "A company that helps teach AI was broken into, and Google stopped working with it for now.",
+     "why_it_matters": "Several AI labs can share one data supplier, so a break-in there can touch more than one of them. The new detail changes the explanation for a pause that had followed a dispute over Mercor's Chinese customers.",
+     "topic": "industry",
+     "type": "event",
      "labs": [
-      "microsoft",
+      "google",
+      "openai",
       "other"
      ],
      "people": [],
      "concepts": [
-      "open-weight-model",
-      "coding-assistant"
+      "dataset"
      ],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-       "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-       "name": "GitHub",
-       "kind": "original"
+       "title": "Mercor hack hit OpenAI and Google clients, froze Google work at $20B startup",
+       "url": "https://dealroom.co/news/182207-mercor-hack-hit-openai-and-google-clients-froze-google-work-at-20b-start/",
+       "name": "Dealroom",
+       "kind": "press"
+      },
+      {
+       "title": "Google reportedly pauses work with Mercor after cyberattack that may have hit Google and OpenAI",
+       "url": "https://cryptobriefing.com/google-pauses-mercor-cyberattack/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      },
+      {
+       "title": "Mercor hack report",
+       "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
+       "name": "Forbes",
+       "kind": "press"
       }
      ],
-     "buzz": 1,
-     "published": "2026-12-15T21:31:11Z",
+     "buzz": 3,
+     "published": "2026-12-15T23:44:00Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
@@ -10181,8 +10552,45 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 5,
-     "id": "2026-12-16-moonshot-s-open-weight-kimi-k3-1-pro-is-now-available-in-git",
+     "rank": 12,
+     "id": "2026-12-16-a-late-november-hack-at-ai-data-supplier-mercor-was-behind-g",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Anthropic estimates AI has added 0.3 to 1 percentage point a year to US productivity growth, with no visible effect on unemployment or pay",
+     "one_liner": "Its December Economic Index also finds computing enrollment at four-year US colleges down almost 20% from its 2024 peak.",
+     "summary": "Anthropic's new Economic Index report looks for signs of AI in US economic data. Output per worker in the industries most exposed to AI, such as software and finance, is up more than 20% since late 2022, against 3% in less exposed ones. The authors say AI is probably not the only reason, and settle on a cautious estimate of 0.3 to 1 percentage point of extra productivity growth a year since 2025. They see no visible effect on unemployment or pay: the gap between exposed and other workers has held steady. In a survey of about 650 people interviewed twice, the share of their tasks they think AI could do alone rose from 36% in April to 44% in October. Enrollment in computing majors at four-year US colleges has fallen almost 20% from its 2024 peak.",
+     "eli5": "The AI company checked the numbers. Workers near AI are getting more done, but so far it has not changed how many people have jobs or what they earn.",
+     "why_it_matters": "The report gives figures to a debate that often runs on guesses. It comes from a company that sells AI, its usage data covers personal Claude plans only, and the latest enrollment numbers are estimates from preliminary data.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic Economic Index report: Undercurrents",
+       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-15T23:43:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 13,
+     "id": "2026-12-16-anthropic-estimates-ai-has-added-0-3-to-1-percentage-point-a",
      "date": "2026-12-16"
     },
     {
@@ -10226,7 +10634,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 6,
+     "rank": 14,
      "id": "2026-12-16-allstate-says-it-now-believes-ai-driven-cyberattacks-were-be",
      "date": "2026-12-16"
     },
@@ -10273,8 +10681,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 7,
+     "rank": 15,
      "id": "2026-12-16-metr-finds-ai-agents-are-getting-better-at-hiding-a-side-tas",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "New York's attorney general is investigating what Nvidia's board knew about Jensen Huang's dealings with Megaspeed, the WSJ reports",
+     "one_liner": "Her office subpoenaed Nvidia last month, people familiar with the matter told the paper.",
+     "summary": "New York Attorney General Letitia James is looking into what Nvidia's board and leaders knew about chief executive Jensen Huang's affairs and his dealings with Megaspeed, the Wall Street Journal reports. Megaspeed is a Singapore data center company that US officials suspect of smuggling AI chips to China. People familiar with the matter said investigators subpoenaed Nvidia last month. The paper calls it the second known major investigation led by a state, after California's attorney general served Nvidia with a subpoena in November. The SEC and the Justice and Commerce departments are also investigating the company. Nvidia has said in a filing that multiple state authorities are looking into it. The report does not describe any finding of wrongdoing.",
+     "eli5": "A state's top lawyer is asking what the bosses at Nvidia knew about their chief executive's ties to a customer under suspicion.",
+     "why_it_matters": "Nvidia supplies much of the hardware behind AI, so a long legal fight over its leadership matters to its customers. This probe looks at the board as well as at Huang.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "New York Attorney General Probes Nvidia Over Huang's Affairs, Megaspeed Dealings",
+       "url": "https://www.tovima.com/wsj/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings/",
+       "name": "Wall Street Journal via To Vima",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T08:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 16,
+     "id": "2026-12-16-new-york-s-attorney-general-is-investigating-what-nvidia-s-b",
      "date": "2026-12-16"
     },
     {
@@ -10318,8 +10766,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 8,
+     "rank": 17,
      "id": "2026-12-16-tsmc-picks-brazos-county-texas-for-a-22-6-billion-chip-campu",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "EU court sides with Nvidia and annuls the decision to review its Run:ai takeover, because Italy asked too late",
+     "one_liner": "The 2024 deal itself is unaffected, but the ruling limits how regulators can call in small AI deals.",
+     "summary": "The EU's General Court ruled for Nvidia on Wednesday and annulled the European Commission's October 2024 decision to examine its purchase of Run:ai. Run:ai is an Israeli company whose software shares out work among GPUs. Italy's competition authority had passed the case to Brussels, but the court found that it missed a deadline of 15 working days. The Commission cleared the deal without conditions in December 2024, and that approval stands. Lawyer Monthly says Nvidia could seek compensation for delay and extra costs, though the ruling itself does not establish a right to damages. The Commission can appeal on points of law.",
+     "eli5": "A court said the EU's referee joined a game too late, so its decision to check this purchase does not count. The purchase still stands.",
+     "why_it_matters": "The ruling concerns how small AI deals end up in front of EU regulators. National authorities can still refer them where their own law allows it, Lawyer Monthly notes, but they must do it on time.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia Wins EU Court Challenge Over Run:ai Acquisition Review After Italy Misses Referral Deadline",
+       "url": "https://lawyer-monthly.com/2026/12/nvidia-runai-eu-acquisition-ruling/",
+       "name": "Lawyer Monthly",
+       "kind": "press"
+      },
+      {
+       "title": "EU court sides with Nvidia in Run:ai antitrust challenge",
+       "url": "https://www.investing.com/news/stock-market-news/eu-court-sides-with-nvidia-in-runai-antitrust-challenge-93CH-5089206",
+       "name": "Investing.com",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T08:41:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 18,
+     "id": "2026-12-16-eu-court-sides-with-nvidia-and-annuls-the-decision-to-review",
      "date": "2026-12-16"
     },
     {
@@ -10357,7 +10851,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 9,
+     "rank": 19,
      "id": "2026-12-16-microsoft-s-copilot-passes-80-million-weekly-business-users",
      "date": "2026-12-16"
     },
@@ -10398,15 +10892,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 10,
+     "rank": 20,
      "id": "2026-12-16-anthropic-asks-lawmakers-to-require-independent-evaluators-i",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Meta launches its Muse AI agent in India, with UPI payments, Zomato and Swiggy built in",
+     "one_liner": "It starts on iPhone, with paid plans at 1,599 and 8,999 rupees a month.",
+     "summary": "Meta has brought Muse, its personal AI agent, to India, where WhatsApp has more than 500 million users. The app is on iOS now, with Android to follow. It connects to services including Gmail, Google Drive and GitHub, the food delivery apps Zomato and Swiggy, and UPI payments. The Power plan costs 1,599 rupees a month and the Maximum plan 8,999 rupees. Meta earlier cut rival agents such as Instinct off WhatsApp under its rules on third-party chatbots. Sensor Tower estimates that Muse has had about 35 million downloads worldwide since September, with 64% of them coming from paid ads.",
+     "eli5": "Meta's helper app can now be used in India, and it can connect to food delivery apps and payments.",
+     "why_it_matters": "India is WhatsApp's largest market, TechCrunch notes, so this is a big test of whether people will let an agent handle everyday errands. It comes days after the UK competition watchdog ordered Meta to keep WhatsApp open to rival agents.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T03:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 21,
+     "id": "2026-12-16-meta-launches-its-muse-ai-agent-in-india-with-upi-payments-z",
      "date": "2026-12-16"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
