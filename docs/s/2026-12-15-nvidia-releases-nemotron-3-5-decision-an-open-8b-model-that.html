@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nvidia releases Nemotron 3.5 Decision, an open 8B model that picks an option instead of writing text | Attention Span</title>
+<meta name="description" content="It is built to take small, frequent choices off the hands of large models: which tool to call, which model to use, whether an action is safe.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-that.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Nvidia releases Nemotron 3.5 Decision, an open 8B model that picks an option instead of writing text">
+<meta property="og:description" content="It is built to take small, frequent choices off the hands of large models: which tool to call, which model to use, whether an action is safe.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-that.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Nvidia releases Nemotron 3.5 Decision, an open 8B model that picks an option instead of writing text", "description": "It is built to take small, frequent choices off the hands of large models: which tool to call, which model to use, whether an action is safe.", "datePublished": "2026-12-15T16:00:00Z", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-that.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/", "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16", "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision", "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-15.html">Tuesday, 15 December 2026</a>, Models,
+4 sources</p>
+<h1>Nvidia releases Nemotron 3.5 Decision, an open 8B model that picks an option instead of writing text</h1>
+<p class="one-liner">It is built to take small, frequent choices off the hands of large models: which tool to call, which model to use, whether an action is safe.</p>
+<p>Nvidia released Nemotron 3.5 Decision, an open-weight model of about 8.5 billion parameters that scores a set of options and returns a probability for each one. It does not generate text, so it can answer many small questions inside an AI agent quickly. It reads up to 131,072 tokens and handles up to 256 options per question, VentureBeat reports. Nvidia&#x27;s Joey Conway told VentureBeat that roughly 20% of the decisions in an agent loop are simple enough for such a model. The weights are on Hugging Face, cleared for commercial use, with a recipe for fine-tuning on your own examples. The model card warns that its scores are not calibrated probabilities of being right and that it does not replace dedicated safety models, VentureBeat adds.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Some questions only need a pick from a list, not an essay. This small model just picks, and gives each option a score.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Agents can make hundreds of small choices per task, and using a large model for each one is slow and costly. An open model that you can run and tune yourself gives builders another option next to the closed decision models from Google and others.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/" rel="noopener">NVIDIA: NVIDIA Nemotron 3.5 Decision brings fast, accurate decisions to AI agents</a> <span class="kind">original</span></li><li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16" rel="noopener">Hugging Face: NVIDIA-Nemotron-3.5-Decision-8B-BF16 model card</a> <span class="kind">original</span></li><li><a href="https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision" rel="noopener">VentureBeat: Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision</a> <span class="kind">press</span></li><li><a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" rel="noopener">TechCrunch: Nvidia is latest to challenge Jev with its first open weight decision model</a> <span class="kind">press</span></li></ol></div>
+<div class="tags"><span class="chip">NVIDIA</span><a class="chip concept" href="../c/decision-model.html">Decision model</a><a class="chip concept" href="../c/open-weight-model.html">Open-weight model</a><a class="chip concept" href="../c/agent.html">AI agent</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-15/2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-that">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
   {
    "date": "2026-12-15",
    "file": "2026-12.json",
-   "count": 15,
+   "count": 21,
    "spotlight": 0,
    "lead": "Nvidia halts shipments to China of four AI chips that US export rules allow, Reuters reports"
   },
@@ -485,5 +485,5 @@
   }
  ],
  "latest": "2026-12-15",
- "updated": "2026-12-15T13:25:39Z"
+ "updated": "2026-12-16T01:25:46Z"
 }

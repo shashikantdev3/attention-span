@@ -8929,7 +8929,7 @@
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "generated_at": "2026-12-15T13:25:36Z",
+   "generated_at": "2026-12-16T01:25:46Z",
    "stories": [
     {
      "title": "Nvidia halts shipments to China of four AI chips that US export rules allow, Reuters reports",
@@ -9075,6 +9075,110 @@
      "date": "2026-12-15"
     },
     {
+     "title": "Google's Lyria 4 plans a whole song before generating it and lets you edit one section or instrument",
+     "one_liner": "The music model takes your own recordings as a starting point and makes tracks from 45 seconds to five minutes.",
+     "summary": "Google released Lyria 4, a music model that writes a timestamped plan of a song before it produces any audio. The plan covers the sections, tempo, instruments, styling and lyrics, so a user can ask for a change in one part and keep the rest. People can upload a drum beat, guitar loop, vocal take or hummed melody and have the model build around it. Tracks run from 45 seconds to five minutes, up from a three-minute limit before, according to The Verge. It is rolling out in Google Flow Music, the Gemini API, Google AI Studio and, for eligible Google AI Ultra subscribers, the Gemini app. Business customers get it in private preview through the API.",
+     "eli5": "Older music AI made a whole song in one go, and you had to start over to change it. This one draws up a plan first, so you can fix just the chorus.",
+     "why_it_matters": "Developers can call it from the Gemini API today. Being able to change one part without regenerating the rest brings the tool closer to how musicians work, which is how Google pitches it.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Lyria 4: Evolving music generation into co-production",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google's Lyria 4 lays out a song's structure before generating it",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 4,
+     "id": "2026-12-15-google-s-lyria-4-plans-a-whole-song-before-generating-it-and",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Nvidia releases Nemotron 3.5 Decision, an open 8B model that picks an option instead of writing text",
+     "one_liner": "It is built to take small, frequent choices off the hands of large models: which tool to call, which model to use, whether an action is safe.",
+     "summary": "Nvidia released Nemotron 3.5 Decision, an open-weight model of about 8.5 billion parameters that scores a set of options and returns a probability for each one. It does not generate text, so it can answer many small questions inside an AI agent quickly. It reads up to 131,072 tokens and handles up to 256 options per question, VentureBeat reports. Nvidia's Joey Conway told VentureBeat that roughly 20% of the decisions in an agent loop are simple enough for such a model. The weights are on Hugging Face, cleared for commercial use, with a recipe for fine-tuning on your own examples. The model card warns that its scores are not calibrated probabilities of being right and that it does not replace dedicated safety models, VentureBeat adds.",
+     "eli5": "Some questions only need a pick from a list, not an essay. This small model just picks, and gives each option a score.",
+     "why_it_matters": "Agents can make hundreds of small choices per task, and using a large model for each one is slow and costly. An open model that you can run and tune yourself gives builders another option next to the closed decision models from Google and others.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "decision-model",
+      "open-weight-model",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NVIDIA Nemotron 3.5 Decision brings fast, accurate decisions to AI agents",
+       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+       "name": "NVIDIA",
+       "kind": "original"
+      },
+      {
+       "title": "NVIDIA-Nemotron-3.5-Decision-8B-BF16 model card",
+       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+       "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+       "name": "VentureBeat",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+       "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-15T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 5,
+     "id": "2026-12-15-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-that",
+     "date": "2026-12-15"
+    },
+    {
      "title": "Claude Enterprise gets Auto, a router that picks Haiku, Sonnet or Opus and the effort level for each new chat",
      "one_liner": "Anthropic says its tests came out roughly cost neutral, with some organizations paying slightly more.",
      "summary": "Anthropic has put a model router called Auto into beta for Claude Enterprise. It reads the first message of a new chat and chooses Haiku 5.5, Sonnet 5.5 or Opus 5.5, along with an effort level. The chat then generally stays on that model, because switching midway means processing the whole conversation again, while cached input costs about 5% to 10% of the normal input price. There is no extra fee, and each chat is billed at the rate of the model chosen. Anthropic says overall cost in its tests was roughly unchanged, but organizations that used to default to Sonnet or Haiku tended to pay slightly more. Admins must turn it on, and it then becomes the default in the model picker. It is not yet available to organizations with zero data retention, a HIPAA-ready setup or their own encryption keys.",
@@ -9116,7 +9220,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-15-claude-enterprise-gets-auto-a-router-that-picks-haiku-sonnet",
      "date": "2026-12-15"
     },
@@ -9165,8 +9269,145 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-15-perplexity-finds-a-strong-model-that-delegates-to-a-cheap-on",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Gemini's background computer use becomes free on the Mac in the US, India, Japan and South Korea",
+     "one_liner": "Until now it needed a paid Google AI plan. The Mac app also connects to Apple Mail, Messages, Notes, Calendar and Reminders.",
+     "summary": "Google made computer use in the Gemini app for Mac free, after requiring a paid subscription when it launched in November, 9to5Google reports. Gemini clicks, types and scrolls in a background window, so the user keeps their own screen and cursor. It works in English in the US, India, Japan and South Korea. The Mac app can now also read from Apple Calendar, Mail, Messages, Notes and Reminders, starting in the US, and it asks for confirmation before it sends or saves anything. On Windows, Gemini gains a small chat window opened with Alt+G and can work with local folders in a sandbox. The Decoder notes that the change came a day after OpenAI launched Skydive, its own computer control feature.",
+     "eli5": "Gemini can now do chores on your Mac in the background, like filling in forms, and you no longer have to pay for it in four countries.",
+     "why_it_matters": "Making it free lets many more people try handing desktop tasks to an agent, one day after a rival launched its own version.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "computer-use",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
+       "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+       "name": "9to5Google",
+       "kind": "press"
+      },
+      {
+       "title": "Google opens background Computer Use to free Gemini Mac users",
+       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T17:36:19Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 8,
+     "id": "2026-12-15-gemini-s-background-computer-use-becomes-free-on-the-mac-in",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "OpenAI shows a model steering an exploit while it runs, and tells defenders to rethink which bugs are hard to attack",
+     "one_liner": "In its NGINX test, GPT-6 Cyber got code execution in every run, while a fixed exploit for the same bug failed in every run.",
+     "summary": "OpenAI described an attack method it calls dynamic weird machine programming, in which a model reads the memory of the live target and changes the exploit as it goes. Its test used an NGINX HTTP/2 flaw that the Japanese security firm Ikotas Labs found with Codex. On a Linux server under heavy load, a conventional exploit stopped every time, and the version steered by GPT-6 Cyber reached code execution every time. OpenAI says some bugs that teams treated as too difficult to exploit may now be reliably exploitable. It advises defenders to use AI-assisted testing when they rank vulnerabilities and to revise severity scores where the evidence supports it. The flaw is tracked as CVE-2026-123007, and F5 fixed it in NGINX Open Source 1.31.9 and 1.30.7.",
+     "eli5": "A break-in tool used to follow a fixed script and failed if the lock was slightly different. Now an AI can look at the lock and adjust while it works.",
+     "why_it_matters": "Security teams often put off fixes for bugs that look hard to exploit. OpenAI's result suggests that this reasoning needs a second look, and anyone running an affected NGINX version should upgrade.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Dynamic Weird Machine Programming",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 9,
+     "id": "2026-12-15-openai-shows-a-model-steering-an-exploit-while-it-runs-and-t",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Anthropic says about 43,000 AI agents run at once inside the company, eight for every employee",
+     "one_liner": "Work that would take a person a week or more grew from 4% to about 70% of the agents' output between March and October.",
+     "summary": "Anthropic published data on how it uses Claude agents in its own work. In October its most-used internal agent platform had about 43,000 agents running at any one time, against about 5,300 employees. The share of agents working on projects in teams of 10 or more rose from 1% in March to 72% in October. Sessions with no clear specification grew from 5% to 41% of those in which agents worked successfully with people. Anthropic reports that larger teams reach a given result many times faster for only a little more computing power, though smaller teams can catch up if given enough time. In a test modeled on early drug research, 100 agents matched the predicted antibody design quality of 10 agents in about half the time. All the figures are the company's own.",
+     "eli5": "Anthropic now has far more AI helpers than people. They work in big teams, and the main benefit of a bigger team is that it finishes sooner.",
+     "why_it_matters": "It puts numbers on how an AI lab runs large groups of agents. For teams building such systems, the useful finding is that adding agents mainly buys speed.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Evidence from scaling agents at Anthropic",
+       "url": "https://www.anthropic.com/institute/scaling-agents",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+       "name": "Tom's Hardware",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-15T15:52:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 10,
+     "id": "2026-12-15-anthropic-says-about-43-000-ai-agents-run-at-once-inside-the",
      "date": "2026-12-15"
     },
     {
@@ -9222,7 +9463,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-15-openai-posts-an-ai-written-proof-of-beal-s-conjecture-with-a",
      "date": "2026-12-15"
     },
@@ -9268,7 +9509,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-15-cloudflare-signs-a-seven-year-deal-worth-more-than-8-6-billi",
      "date": "2026-12-15"
     },
@@ -9315,8 +9556,59 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 8,
+     "rank": 13,
      "id": "2026-12-15-g20-leaders-in-miami-find-early-agreement-on-the-need-for-ai",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "The New York Times licenses its articles to Google for AI answers and model training",
+     "one_liner": "The multiyear deal lets Google show summaries and short excerpts. The Times is still suing OpenAI, Microsoft and Perplexity.",
+     "summary": "The New York Times Company announced an AI content agreement with Google that expands their existing commercial partnership. A person familiar with the deal told TheWrap that Google can show real-time summaries and short excerpts of Times content across its AI products and can use the text to train its models. The financial terms were not disclosed. It is the second AI licensing agreement for the Times, after one with Amazon last year, The Verge notes. Google told TheWrap that more than 400 publications are in its paid news AI program. The Times continues its copyright lawsuits against OpenAI, Microsoft, Perplexity and the company behind Grok.",
+     "eli5": "Google will pay the newspaper to use its articles in AI answers and to teach its AI. The paper is taking some other AI companies to court for using them without permission.",
+     "why_it_matters": "The Times both sues AI companies and sells to them. This deal shows that it will license training rights when it judges that the terms recognize the value of its work.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The New York Times and Google Expand Relationship to Include A.I. Content Agreement",
+       "url": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/",
+       "name": "The New York Times Company",
+       "kind": "original"
+      },
+      {
+       "title": "New York Times Strikes AI Content Licensing Deal With Google",
+       "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+       "name": "TheWrap",
+       "kind": "press"
+      },
+      {
+       "title": "The New York Times reaches AI licensing deal with Google",
+       "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-15T13:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-16",
+     "rank": 14,
+     "id": "2026-12-15-the-new-york-times-licenses-its-articles-to-google-for-ai-an",
      "date": "2026-12-15"
     },
     {
@@ -9361,7 +9653,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-15-uk-prime-minister-says-a-dangerous-ai-incident-could-be-week",
      "date": "2026-12-15"
     },
@@ -9415,7 +9707,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-15-nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-the-ft",
      "date": "2026-12-15"
     },
@@ -9456,7 +9748,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 11,
+     "rank": 17,
      "id": "2026-12-15-perplexity-raises-money-at-a-35-billion-valuation-with-backi",
      "date": "2026-12-15"
     },
@@ -9495,7 +9787,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 12,
+     "rank": 18,
      "id": "2026-12-15-oracle-says-its-ai-build-out-is-fully-funded-through-fiscal",
      "date": "2026-12-15"
     },
@@ -9540,7 +9832,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 13,
+     "rank": 19,
      "id": "2026-12-15-clickhouse-raises-500-million-at-a-25-billion-valuation-to-b",
      "date": "2026-12-15"
     },
@@ -9580,7 +9872,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 14,
+     "rank": 20,
      "id": "2026-12-15-wired-shows-google-s-nano-banana-3-letting-a-reporter-drag-t",
      "date": "2026-12-15"
     },
@@ -9620,15 +9912,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-15",
-     "rank": 15,
+     "rank": 21,
      "id": "2026-12-15-trump-s-pick-for-national-cyber-director-disclosed-anthropic",
      "date": "2026-12-15"
     }
    ],
    "stats": {
-    "items": 15,
-    "stories": 15,
-    "published": 15,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
