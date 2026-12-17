@@ -3,14 +3,14 @@
   {
    "date": "2026-12-17",
    "file": "2026-12.json",
-   "count": 5,
+   "count": 13,
    "spotlight": 0,
    "lead": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks"
   },
   {
    "date": "2026-12-16",
    "file": "2026-12.json",
-   "count": 28,
+   "count": 30,
    "spotlight": 1,
    "lead": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs, asking a court to halt high-risk models until outside monitors clear them"
   },
@@ -499,5 +499,5 @@
   }
  ],
  "latest": "2026-12-17",
- "updated": "2026-12-17T01:20:27Z"
+ "updated": "2026-12-17T13:23:32Z"
 }

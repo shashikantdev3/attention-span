@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:20:28Z",
+ "updated_at": "2026-12-17T13:24:07Z",
  "services": [
   {
    "id": "azure",
@@ -153,16 +153,16 @@
    "added": "2026-12-14T18:50:15Z",
    "service": "azure",
    "title": "Azure Storage fails in multiple regions, taking virtual machines and databases with it",
-   "what": "Part of Azure's storage went offline across multiple regions, so storage operations failed or slowed and services built on it, including virtual machines and databases, were disrupted. Some Microsoft 365 features, Fabric and Power BI were also hit. In India, the aviation minister said IndiGo cancelled 282 flights after its check-in systems went down for about six hours.",
+   "what": "Part of Azure's storage went offline across multiple regions, so storage operations failed or slowed and services built on it, including virtual machines and databases, were disrupted. Some Microsoft 365 features, Fabric and Power BI were also hit. Microsoft says over 99.9% of affected data access was back by 04:30 UTC on December 14 and the rest by 11:55 UTC. In India, the aviation minister said IndiGo cancelled 282 flights after its check-in systems went down for about six hours.",
    "started": "2026-12-13T17:20:00Z",
    "ended": "2026-12-14T04:30:00Z",
    "cause": "fault",
    "impact": "critical",
-   "cause_note": "Microsoft's early finding is that a software agent that manages storage servers kept crashing, with signs of memory corruption. What set it off is still being investigated. It found no evidence of a cyberattack.",
+   "cause_note": "Microsoft's preliminary review says one of its own authorized security scans triggered a hidden software defect that made the agent managing its servers stop, which took storage servers offline. It found no malicious activity. A permanent fix is due by April 2027.",
    "story": "2026-12-14-an-azure-storage-failure-disrupts-microsoft-s-cloud-in-many",
    "sources": [
     {
-     "title": "Azure Storage experiencing issues across multiple regions",
+     "title": "Preliminary Post Incident Review: Azure Storage and dependent services",
      "url": "https://azure.status.microsoft/en-us/status/history/",
      "name": "Azure status history (YG6T-SK8)",
      "kind": "official"
@@ -182,7 +182,7 @@
    ],
    "todo": "",
    "feed_id": null,
-   "updated": "2026-12-14T18:50:15Z"
+   "updated": "2026-12-17T13:24:07Z"
   },
   {
    "id": "2026-12-13-other-redis-is-broken-into-through-stolen-gith",

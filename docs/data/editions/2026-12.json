@@ -9930,7 +9930,7 @@
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "generated_at": "2026-12-17T01:20:27Z",
+   "generated_at": "2026-12-17T13:23:32Z",
    "stories": [
     {
      "title": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs, asking a court to halt high-risk models until outside monitors clear them",
@@ -10295,6 +10295,46 @@
      "date": "2026-12-16"
     },
     {
+     "title": "House Democrats publish an AI Bill of Rights that calls for review of frontier models before release",
+     "one_liner": "Hakeem Jeffries, set to become speaker, says the House will vote on a resolution early in the new Congress. The plan names priorities, not specific bills.",
+     "summary": "Hakeem Jeffries, the incoming House speaker, released an AI Bill of Rights that sets out what Democrats want to do about AI once they control the chamber. It was written by a House Democratic commission he created in 2025 and has 10 pillars, including AI safety, civil rights, worker protections, data center rules and cybersecurity. CNBC reports that it calls for review of frontier models before they are deployed, independent audits and immediate disclosure of serious security incidents. It rejects the industry self-regulation that President Trump favors. Data centers should be built only where communities want them, it says, and fees on AI systems could help lower payroll taxes or support Social Security. The document does not endorse specific bills. Jeffries said the House will vote on a resolution early in the next Congress.",
+     "eli5": "The party about to run one half of the US Congress wrote a wish list for AI rules. It wants powerful AI checked before people can use it.",
+     "why_it_matters": "Companies that build frontier models now have a written outline of what the next House majority wants. It is a set of goals, and turning it into law would also need the Senate and the president, who has argued for voluntary pledges instead.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+       "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T17:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 8,
+     "id": "2026-12-16-house-democrats-publish-an-ai-bill-of-rights-that-calls-for",
+     "date": "2026-12-16"
+    },
+    {
      "title": "Perplexity releases Hydra 1 Flash, an open-weight model whose copies work as a team on web research",
      "one_liner": "Up to 16 copies share a message board. Perplexity says four of them score well above one on its own research test, and finish sooner.",
      "summary": "Perplexity published the weights of Hydra 1 Flash, a 321-billion-parameter model for web research, under the MIT license. It was trained further from the open GLM-5.3-Flash model using reinforcement learning. Several copies can search the web, run code and coordinate through a shared message board. On Perplexity's WANDR benchmark, going from one copy to four raised the average score from 65.5% to 80.6% and cut the modeled time from 97 to 69.3 minutes. The company says a single copy matches Claude Opus 5.5 on that test at a lower cost per task. The model card also cites tests by Vals AI, where it scored 55.77% on a legal research benchmark at $0.09 per task. A command-line tool to run it is on GitHub under the Apache 2.0 license.",
@@ -10337,7 +10377,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-16-perplexity-releases-hydra-1-flash-an-open-weight-model-whose",
      "date": "2026-12-16"
     },
@@ -10390,7 +10430,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-16-beijing-says-trump-told-xi-the-us-is-willing-to-export-more",
      "date": "2026-12-16"
     },
@@ -10431,7 +10471,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-16-moonshot-s-open-weight-kimi-k3-1-pro-is-now-available-in-git",
      "date": "2026-12-16"
     },
@@ -10483,7 +10523,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-16-anthropic-is-in-talks-to-borrow-about-17-billion-to-buy-nvid",
      "date": "2026-12-16"
     },
@@ -10529,8 +10569,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-16-a-tsinghua-researcher-uses-openai-s-codex-to-devise-a-new-th",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Databricks raises $4 billion at a $236 billion valuation and will open-source the layer that teaches its agents a company's terms",
+     "one_liner": "The data company says its revenue run-rate passed $8 billion, up more than 70% from a year earlier.",
+     "summary": "Databricks said it is raising $4 billion at a $236 billion valuation, in a round led by TPG with Clearlake, J.P. Morgan Asset Management and T. Rowe Price as co-leads. It also said its annual revenue run-rate passed $8 billion in its third quarter, growing more than 70% from a year earlier. The money will go into two products. Genie is its always-on agent for office work. Unity Ontology is a governed layer that gives agents the context of a business. Databricks says it is open-sourcing Unity Ontology as part of Unity Catalog. The company says more than 20,000 organizations use its platform.",
+     "eli5": "A company that stores and studies data for other companies got $4 billion from investors. It wants its AI helpers to understand how each business works, and it is sharing part of that recipe.",
+     "why_it_matters": "Teams that build agents on company data can look at Unity Ontology without buying the whole platform, once the code is out. The growth figures are the company's own.",
+     "topic": "data-bi",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "semantic-model",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year",
+       "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+       "name": "Databricks",
+       "kind": "original"
+      },
+      {
+       "title": "Databricks raises $4 billion at $236 billion valuation as revenue surges",
+       "url": "https://finance.yahoo.com/technology/ai/articles/databricks-raises-4-billion-236-141030693.html",
+       "name": "Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T14:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 14,
+     "id": "2026-12-16-databricks-raises-4-billion-at-a-236-billion-valuation-and-w",
      "date": "2026-12-16"
     },
     {
@@ -10581,7 +10667,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-16-replit-buys-the-open-source-coding-agent-cline-and-cline-s-p",
      "date": "2026-12-16"
     },
@@ -10635,7 +10721,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-16-openai-s-jalape-o-chip-posts-up-to-17-times-the-performance",
      "date": "2026-12-16"
     },
@@ -10697,7 +10783,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-16-andrew-ng-hugging-face-s-ceo-and-other-ai-figures-sign-a-let",
      "date": "2026-12-16"
     },
@@ -10748,7 +10834,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-16-the-pentagon-asks-congress-for-about-50-billion-for-ai-compu",
      "date": "2026-12-16"
     },
@@ -10801,7 +10887,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-16-anthropic-openai-and-meta-expose-a-moscow-firm-that-used-ai",
      "date": "2026-12-16"
     },
@@ -10840,7 +10926,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-16-samsung-raises-its-texas-chip-investment-to-as-much-as-133-b",
      "date": "2026-12-16"
     },
@@ -10893,7 +10979,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 19,
+     "rank": 21,
      "id": "2026-12-16-a-late-november-hack-at-ai-data-supplier-mercor-was-behind-g",
      "date": "2026-12-16"
     },
@@ -10930,7 +11016,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 20,
+     "rank": 22,
      "id": "2026-12-16-anthropic-estimates-ai-has-added-0-3-to-1-percentage-point-a",
      "date": "2026-12-16"
     },
@@ -10975,7 +11061,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 21,
+     "rank": 23,
      "id": "2026-12-16-allstate-says-it-now-believes-ai-driven-cyberattacks-were-be",
      "date": "2026-12-16"
     },
@@ -11022,7 +11108,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 22,
+     "rank": 24,
      "id": "2026-12-16-metr-finds-ai-agents-are-getting-better-at-hiding-a-side-tas",
      "date": "2026-12-16"
     },
@@ -11062,7 +11148,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 23,
+     "rank": 25,
      "id": "2026-12-16-new-york-s-attorney-general-is-investigating-what-nvidia-s-b",
      "date": "2026-12-16"
     },
@@ -11107,7 +11193,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 24,
+     "rank": 26,
      "id": "2026-12-16-tsmc-picks-brazos-county-texas-for-a-22-6-billion-chip-campu",
      "date": "2026-12-16"
     },
@@ -11153,7 +11239,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 25,
+     "rank": 27,
      "id": "2026-12-16-eu-court-sides-with-nvidia-and-annuls-the-decision-to-review",
      "date": "2026-12-16"
     },
@@ -11192,7 +11278,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 26,
+     "rank": 28,
      "id": "2026-12-16-microsoft-s-copilot-passes-80-million-weekly-business-users",
      "date": "2026-12-16"
     },
@@ -11233,7 +11319,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 27,
+     "rank": 29,
      "id": "2026-12-16-anthropic-asks-lawmakers-to-require-independent-evaluators-i",
      "date": "2026-12-16"
     },
@@ -11278,15 +11364,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 28,
+     "rank": 30,
      "id": "2026-12-16-meta-launches-its-muse-ai-agent-in-india-with-upi-payments-z",
      "date": "2026-12-16"
     }
    ],
    "stats": {
-    "items": 28,
-    "stories": 28,
-    "published": 28,
+    "items": 30,
+    "stories": 30,
+    "published": 30,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -11296,7 +11382,7 @@
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "generated_at": "2026-12-17T01:20:27Z",
+   "generated_at": "2026-12-17T13:23:32Z",
    "stories": [
     {
      "title": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks",
@@ -11347,6 +11433,95 @@
      "date": "2026-12-17"
     },
     {
+     "title": "A State Department cable warned in June of industrial-scale smuggling of Nvidia chips to China through Taiwan, CBS News reports",
+     "one_liner": "The cable documents at least $1.2 billion in smuggled chips and hardware over 18 months. Commerce Secretary Howard Lutnick faces senators over chip exports today.",
+     "summary": "US officials in Taiwan warned in June that Nvidia chips were reaching China through what they called a systemic, industrial-scale diversion network, CBS News reports. CBS reviewed the six-page cable, which is marked sensitive but unclassified. It documents at least $1.2 billion in chips and hardware moved through networks in and around Taiwan over 18 months, and officials suspected the true total was billions higher. The chips included Blackwell Ultra processors, which have never been legal to export to China. State officials proposed dozens of companies for the US trade blacklist and cut the list to 12, and a source told CBS that the Commerce Department acted on none of them. Commerce pointed to 18 people charged in six investigations, and Secretary Howard Lutnick has called the allegations against his department false. He is due to testify to the Senate Banking Committee today.",
+     "eli5": "America does not allow its best AI chips to be sold to China. A government memo says smugglers were sneaking them in anyway, and that warnings were not acted on.",
+     "why_it_matters": "The cable suggests that export limits on paper did not stop large volumes of top chips from moving. It also gives senators a dated warning to ask Lutnick about, months before the department blacklisted Megaspeed in November.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
+       "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+       "name": "CBS News",
+       "kind": "press"
+      },
+      {
+       "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+       "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T22:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 2,
+     "id": "2026-12-17-a-state-department-cable-warned-in-june-of-industrial-scale",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "one_liner": "They are added to the six companies that signed in September. Trump did not say whether the same year-end deadlines apply to them.",
+     "summary": "Microsoft and Amazon have joined the White House accord on AI safety, which Google, Anthropic, Meta, OpenAI, Nvidia and Elon Musk, for SpaceX's AI unit, signed on September 29. The pact is voluntary. It asks companies to watch advanced models for safety risks during training and use, set up internal teams to fix problems, bring in independent auditors and give a board committee oversight. The first signatories agreed to publish plans for their internal controls by December 31 and to have minimum standards in place by January 31. President Trump did not say whether the two newcomers will follow that timetable, CNBC reports. Amazon said it will work on industry standards through the Frontier Model Forum. Microsoft's Brad Smith, who confirmed the company had been added, called on December 8 for Congress to pass AI safety legislation in the first half of 2027.",
+     "eli5": "Two more giant tech companies promised to check their AI for dangers. It is a promise, not a law.",
+     "why_it_matters": "The accord now covers the two large cloud companies that were missing from it. Because it is voluntary, the plans the first signatories owe by December 31 will be an early sign of how much it changes.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+       "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T01:22:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 3,
+     "id": "2026-12-17-microsoft-and-amazon-join-trump-s-voluntary-ai-safety-pact",
+     "date": "2026-12-17"
+    },
+    {
      "title": "Google's Gemini Live Duplex 1 can watch, listen and talk at the same time, and interrupt you",
      "one_liner": "Developers can try it now in AI Studio and through the API. A second model, Gemini Live 1, also powers the Gemini mobile app.",
      "summary": "Google released two models for live voice and video conversation. Gemini Live Duplex 1 sees, listens and speaks at once, so a quick \"yeah\" from the user does not stop it, and it can cut in to point out a mistake. It is tuned mainly for English. Gemini Live 1 is meant for voice agents in production, covers more than 70 languages and gets smoother at talking while it calls tools. Both are in Google AI Studio and the Live Interactions API, and Gemini Live 1 is in the Gemini app on mobile. Google says the Duplex model ranks first and Gemini Live 1 third on the Artificial Analysis speech-to-speech index. Repeated input that is cached costs 95% less on both. 9to5Google notes that they replace Gemini 4 Live, announced only two weeks earlier.",
@@ -11388,7 +11563,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-12-17-google-s-gemini-live-duplex-1-can-watch-listen-and-talk-at-t",
      "date": "2026-12-17"
     },
@@ -11440,8 +11615,265 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-17-meta-releases-muse-video-2-which-makes-and-edits-30-second-c",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Anthropic opens Sign in with Claude to any developer and releases a Rust SDK for its API",
+     "one_liner": "Apps can let people log in with a Claude account, but that does not let the app use Claude on their behalf or bill them. Both features are in beta.",
+     "summary": "Anthropic added two things for developers on December 16. Sign in with Claude lets an app, website or connector offer login with a Claude account, and developers can now set it up in the Claude Console without asking for access. An app can be tried with up to 10 test users before it goes to Anthropic for review. The app receives an ID token and, if the person approves, a name and email address. Signing in does not let the app use Claude for that person or charge them. Some people in Claude Enterprise organizations cannot use it. The second release is an official Rust SDK in public beta, with typed requests, streaming, structured outputs, retries and OpenTelemetry tracing, installed with cargo add anthropic. Anthropic warns that minor versions can include breaking changes until 1.0.",
+     "eli5": "You can now use your Claude account as a key to log in to other apps. And people who write programs in a language called Rust get an official kit for talking to Claude.",
+     "why_it_matters": "Builders get one more login option beside the usual ones, but should not expect it to pass on a user's Claude plan. Rust teams can drop unofficial clients, as long as they pin a version during the beta.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude Platform release notes, December 16, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Sign in with Claude",
+       "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T19:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 6,
+     "id": "2026-12-17-anthropic-opens-sign-in-with-claude-to-any-developer-and-rel",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "The US Justice Department takes an emergency alert system offline after a break-in tied to the AI-powered hacking wave",
+     "one_liner": "A security firm says phone numbers and text messages were stolen from a federal alerting system. The department says the matter is under investigation.",
+     "summary": "Hackers broke into an emergency alert system at the Justice Department over the past week, CNBC reports, citing a department spokesperson and a person familiar with the matter. The system sends crisis alerts to staff. The spokesperson said it has been taken offline, that an investigation is under way and that there is no significant disruption to services. Gambit Security, an Israeli firm, says phone numbers and text communications were stolen from a federal alerting system that it did not name. The break-in is part of a wave of attacks on a flaw in Microsoft's IIS web server software that was disclosed on December 9. Around 80 government agencies were hit in that wave, CNBC reports, citing earlier coverage.",
+     "eli5": "Burglars got into the system that texts emergency warnings to people who work at the Justice Department. It has been switched off while they investigate.",
+     "why_it_matters": "The new part is a named victim and a report of stolen staff contact data, not just planted backdoors. Phone numbers and message histories can help attackers write convincing fake messages, so the risk can outlast the patch.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Justice Department breached as part of AI-powered hacking wave",
+       "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T21:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 7,
+     "id": "2026-12-17-the-us-justice-department-takes-an-emergency-alert-system-of",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Cohere's Parse 5.1 reads documents in 80 languages, up from nine, at $1 per 1,000 pages",
+     "one_liner": "Cohere says it beats other dedicated parsers on average across 12 tests, while Claude Opus 5.5 still scores higher.",
+     "summary": "Cohere released Parse 5.1, a model that turns documents into clean, structured text for search and agents. It handles 80 languages, up from nine in Parse 5.0, with Hindi, Chinese, Russian and Turkish among the additions. It costs $1 per 1,000 pages on Cohere's API. By Cohere's own tests it averages 78.5 across 12 benchmarks, ahead of the other dedicated parsers it tried but behind Claude Opus 5.5 at 82.3. Cohere says it processes 8.7 pages a second on one Nvidia H100 chip, against 2.3 for the previous version. It is also offered on Microsoft Foundry and Amazon SageMaker, and for private deployment. Parse 5.0 will be deprecated on February 15, 2027.",
+     "eli5": "This is an AI that reads scanned papers and PDFs and types them out neatly. It now understands 80 languages and is cheaper to run than a big general AI.",
+     "why_it_matters": "Many AI search projects fail on messy PDFs before a language model ever sees them. A fixed price per page makes large archives easier to budget, but the scores are the vendor's own, so test it on your own documents.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "rag",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Parse 5.1: faster, smarter enterprise parsing in 80 languages",
+       "url": "https://cohere.com/blog/parse-5-1",
+       "name": "Cohere",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T21:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 8,
+     "id": "2026-12-17-cohere-s-parse-5-1-reads-documents-in-80-languages-up-from-n",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Microsoft says its own security scan set off Sunday's Azure storage failure, by triggering a hidden bug on its servers",
+     "one_liner": "The preliminary review finds no malicious activity. A permanent fix is due by April 2027.",
+     "summary": "Microsoft has explained what started the Azure Storage failure that disrupted its cloud in multiple regions from December 13. Its preliminary review says a hidden software defect made the agent that manages its servers stop unexpectedly on some machines. An internal, authorized security scan triggered the defect. Azure takes a server offline when that agent stops, until the server is confirmed healthy, so storage went down with it. Microsoft says more than 99.9% of affected data access was back by 04:30 UTC on December 14 and the rest by 11:55 UTC. It found no evidence of malicious activity and says customer data was not at risk of loss. Future scans will roll out gradually, and a permanent fix for the agent is expected by April 2027. A final review is still to come.",
+     "eli5": "Microsoft was checking its own computers for security problems. The check tripped over a hidden bug, and many of the computers switched themselves off to be safe.",
+     "why_it_matters": "When the outage was first reported, what set it off was unknown. The answer is a routine safety check that reached many regions at once, which is a reason to roll out internal scans in stages just like software updates.",
+     "topic": "microsoft",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Preliminary Post Incident Review: Azure Storage and dependent services (YG6T-SK8)",
+       "url": "https://azure.status.microsoft/en-us/status/history/",
+       "name": "Microsoft Azure",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T02:25:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 9,
+     "id": "2026-12-17-microsoft-says-its-own-security-scan-set-off-sunday-s-azure",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Citizen Lab finds signs that spyware maker Candiru used AI to help build a tool that hacks WeChat on Android without a click",
+     "one_liner": "A booby-trapped friend request was enough. Tencent has fixed the flaws, and the researchers say they cannot be certain how much AI was involved.",
+     "summary": "Citizen Lab, a research group at the University of Toronto, published a report on a tool from the Israeli spyware company Candiru that could take over WeChat on Android phones. It worked through a friend request, and the target did not have to tap anything. The attack chained two server bugs and four app bugs. Logs show it was sent to phone numbers in Israel, Finland, China and Yemen. The look of the control panel and its very wordy logging raise the possibility that AI helped write it, the report says. Citizen Lab calls this the first public signal that well-known mercenary spyware companies are using large language models, but says it cannot be certain how far AI helped find or chain the bugs. It told WeChat on October 1, and fixes followed on the servers and in the 8.0.80 versions of the app.",
+     "eli5": "A company that sells spying tools found a way into people's chat apps with just a friend request. Clues suggest an AI helped write the tool. The hole is now closed.",
+     "why_it_matters": "Citizen Lab expects AI to lower the barrier to building attacks like this one. It used AI on the defending side too, to make sense of WeChat's scrambled code. People who use WeChat should install the latest update.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "vibe-coding"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "BADFRIEND: A Look at Candiru's In-the-Wild Zero-Click Exploit Against Android WeChat Users",
+       "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+       "name": "Citizen Lab",
+       "kind": "original"
+      },
+      {
+       "title": "Vibecoding comes to the mercenary spyware business",
+       "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+       "name": "CyberScoop",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T12:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 10,
+     "id": "2026-12-17-citizen-lab-finds-signs-that-spyware-maker-candiru-used-ai-t",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "The Fed's top bank supervisor warns that the way AI data centers are financed is a risk to financial stability",
+     "one_liner": "Michelle Bowman points to off-balance-sheet debt and circular deals that make it hard to see who would take the losses.",
+     "summary": "Michelle Bowman, the Federal Reserve's vice chair for supervision, said the data center build-out poses risks to the economic outlook and to financial stability. In a speech at the Yale CEO Summit in New York on December 16, she said these projects rely more and more on outside money, including off-balance-sheet liabilities, circular financing deals and complex structures. That makes it harder for lenders and investors to know who ultimately carries the risk, she said. She added that returns seem to depend on only a few large firms. The largest US bank holding companies have some exposure, as do life insurers, pension funds, private credit and mutual funds. Her speech used the term superintelligence, or SI, where most people would say AI.",
+     "eli5": "Building giant computer centers for AI takes a lot of borrowed money. A top bank watchdog says the loans are so tangled that it is hard to tell who would lose out if things go wrong.",
+     "why_it_matters": "Bowman oversees how the Fed supervises banks, so her concern can shape the questions examiners ask lenders. She gave no dollar figures for the exposure, which leaves the size of the problem open.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+       "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+       "name": "Federal Reserve",
+       "kind": "original"
+      },
+      {
+       "title": "AI boom could trigger financial crisis, warns Fed rate-setter",
+       "url": "https://www.aol.com/articles/ai-boom-could-trigger-financial-193409000.html",
+       "name": "The Telegraph via AOL",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T19:34:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 11,
+     "id": "2026-12-17-the-fed-s-top-bank-supervisor-warns-that-the-way-ai-data-cen",
      "date": "2026-12-17"
     },
     {
@@ -11478,7 +11910,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 4,
+     "rank": 12,
      "id": "2026-12-17-jensen-huang-told-a-classified-house-hearing-about-more-rela",
      "date": "2026-12-17"
     },
@@ -11518,15 +11950,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 5,
+     "rank": 13,
      "id": "2026-12-17-cyera-which-controls-what-data-ai-agents-may-touch-raises-1",
      "date": "2026-12-17"
     }
    ],
    "stats": {
-    "items": 5,
-    "stories": 5,
-    "published": 5,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

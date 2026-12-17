@@ -662,3 +662,10 @@
 2026-12-17  https://x.com/tomekkorbak/status/2133281816329269304 | linked by Techmeme, sworn statements
 2026-12-17  https://x.com/demishassabis/status/2133243450736730354 | linked by Techmeme, Gemini Titanium
 2026-12-17  https://x.com/ClaudeDevs/status/2133242571098869865 | linked by Techmeme
+2026-12-17  https://x.com/ArtificialAnlys/status/2133378294016098713 | Models refusing a harmless prompt
+2026-12-17  https://x.com/alexandr_wang/status/2133325072886898842 | Muse Video 2 and Muse Image 2
+2026-12-17  https://x.com/EpochAIResearch/status/2133324137750003761 | Huge inference budgets on open Erdos problems
+2026-12-17  https://x.com/cohere/status/2133306489943281975 | Cohere Parse 5.1
+2026-12-17  https://x.com/ClaudeDevs/status/2133275978743087178 | Rust SDK for the Claude API
+2026-12-17  https://x.com/LangChain/status/2133256911893983259 | raven-1, a model that grades agent runs
+2026-12-17  https://x.com/arena/status/2133252852521083123 | Models naming other labs in their reasoning
