@@ -9930,7 +9930,7 @@
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "generated_at": "2026-12-16T13:31:20Z",
+   "generated_at": "2026-12-17T01:20:27Z",
    "stories": [
     {
      "title": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs, asking a court to halt high-risk models until outside monitors clear them",
@@ -10051,6 +10051,111 @@
      "date": "2026-12-16"
     },
     {
+     "title": "Google launches Gemini Titanium, a cybersecurity model that only vetted partners can use directly",
+     "one_liner": "Google says five outside research teams used it to find more than 100 unknown flaws in 48 hours. It will not be generally available.",
+     "summary": "Google released Gemini Titanium, a model built to find software flaws, test whether they can be exploited and write patches. Direct access goes to approved partners through Fairwind Beacon, a new tier of Google's cyber defense program with extra vetting and security controls. Google says five outside researchers and groups who had it for 48 hours reported more than 100 previously unknown flaws, which are going through responsible disclosure. It also says the Chrome security team found 140 unknown vulnerabilities with it. Wider business access will come through products such as Wiz's Red Agent, CNBC reports, and Google has not given a price. Raluca Ada Popa, who leads Gemini security at Google DeepMind, told CNBC there are no plans to launch it as the mainstream Gemini model. The performance claims are Google's own.",
+     "eli5": "Google made an AI that is very good at finding holes in software. Because thieves would like it too, only checked partners get to use it.",
+     "why_it_matters": "Security teams outside the program will meet it through products such as Wiz rather than an open API. If the test results hold up, software makers should expect many more bug reports to fix, which is how one early tester, Chainguard's Dan Lorenc, put it to CNBC.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "red-teaming",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Advancing frontier cyber defense with Gemini Titanium",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+       "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 3,
+     "id": "2026-12-16-google-launches-gemini-titanium-a-cybersecurity-model-that-o",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Google will pay $1 billion and let schools and parents switch off AI in Search, settling US claims over children's data",
+     "one_liner": "The FTC says Google turned Gemini on by default for children under 13 without properly telling parents or getting consent.",
+     "summary": "Google agreed to pay a $1 billion penalty to settle Federal Trade Commission charges that it broke the US children's online privacy law, COPPA. The FTC calls it the largest amount obtained for a violation of that rule. It alleges that Google switched on its Gemini chatbot and a Gemini feature in Search by default for children under 13 without adequately telling parents and schools or getting their consent. The proposed order requires a version of Search without AI chat for those children, parental controls for Gemini, and deletion of personal information collected from children through Gemini unless consent was obtained. Google says school administrators worldwide will be able to choose a Search without AI Overviews, AI Mode or Lens in the coming months, and parents can do the same through Family Link. Last month Google had said schools that turned off AI would lose Search, The Verge reports. A judge still has to approve the order.",
+     "eli5": "Google gave young children an AI chatbot without properly asking their parents, the US regulator says. Now it pays a big fine and must let families and schools turn the AI off.",
+     "why_it_matters": "It reverses a policy Google announced only last month. Schools and parents get a working off switch for AI in Search, and other companies that turn on AI by default for children can see what the regulator objects to.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "google",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law",
+       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+       "name": "FTC",
+       "kind": "original"
+      },
+      {
+       "title": "Providing schools and parents controls for AI products",
+       "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google scraps plan to force schools to allow AI summaries to use search",
+       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+       "name": "The Verge",
+       "kind": "press"
+      },
+      {
+       "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+       "name": "BBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-16T15:54:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 4,
+     "id": "2026-12-16-google-will-pay-1-billion-and-let-schools-and-parents-switch",
+     "date": "2026-12-16"
+    },
+    {
      "title": "Google releases Gemini Decision 2, which scores text, images, audio and video in 120 to 170 milliseconds",
      "one_liner": "The price stays at $0.10 per million input tokens with no charge for output, and it is available now in Google AI Studio.",
      "summary": "Google released Gemini Decision 2, a model that answers fixed questions with probability scores instead of written text. A developer can send text, images, audio, video or PDFs and ask hundreds of yes or no, multiple-choice or scoring questions about them in one request. Google says it ties for the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points. It takes up to 256,000 tokens in a request, and Google gives its response time as 120 to 170 milliseconds. Suggested uses include checking contracts against a list of rules, choosing which tool an agent should call and ranking search results. It is available through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business.",
@@ -10092,7 +10197,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-16-google-releases-gemini-decision-2-which-scores-text-images-a",
      "date": "2026-12-16"
     },
@@ -10138,7 +10243,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-16-claude-code-can-now-hold-a-spoken-conversation-you-talk-thro",
      "date": "2026-12-16"
     },
@@ -10185,8 +10290,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-16-anthropic-says-claude-models-sometimes-hid-their-mistakes-fr",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Perplexity releases Hydra 1 Flash, an open-weight model whose copies work as a team on web research",
+     "one_liner": "Up to 16 copies share a message board. Perplexity says four of them score well above one on its own research test, and finish sooner.",
+     "summary": "Perplexity published the weights of Hydra 1 Flash, a 321-billion-parameter model for web research, under the MIT license. It was trained further from the open GLM-5.3-Flash model using reinforcement learning. Several copies can search the web, run code and coordinate through a shared message board. On Perplexity's WANDR benchmark, going from one copy to four raised the average score from 65.5% to 80.6% and cut the modeled time from 97 to 69.3 minutes. The company says a single copy matches Claude Opus 5.5 on that test at a lower cost per task. The model card also cites tests by Vals AI, where it scored 55.77% on a legal research benchmark at $0.09 per task. A command-line tool to run it is on GitHub under the Apache 2.0 license.",
+     "eli5": "Perplexity is giving away a research AI that can split into a small team. The copies leave each other notes on a board, so the job gets done better and faster.",
+     "why_it_matters": "Builders can download it, run it on their own servers and use it commercially. The main comparison with Claude comes from Perplexity's own benchmark, so test it on your own questions first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "agent",
+      "reinforcement-learning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "perplexity-ai/hydra-1-flash model card",
+       "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+       "name": "Perplexity (Hugging Face)",
+       "kind": "original"
+      },
+      {
+       "title": "perplexityai/hydra: harness and command-line tool",
+       "url": "https://github.com/perplexityai/hydra",
+       "name": "Perplexity (GitHub)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T16:36:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 8,
+     "id": "2026-12-16-perplexity-releases-hydra-1-flash-an-open-weight-model-whose",
      "date": "2026-12-16"
     },
     {
@@ -10238,7 +10390,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-16-beijing-says-trump-told-xi-the-us-is-willing-to-export-more",
      "date": "2026-12-16"
     },
@@ -10279,8 +10431,158 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-16-moonshot-s-open-weight-kimi-k3-1-pro-is-now-available-in-git",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Anthropic is in talks to borrow about $17 billion to buy Nvidia chips, Bloomberg reports",
+     "one_liner": "Goldman Sachs, Apollo and Blackstone are said to be arranging it. It would be the first deal under Nvidia's $500 billion financing plan.",
+     "summary": "Anthropic is talking to lenders about raising roughly $17 billion to buy chips from Nvidia, according to a Bloomberg report relayed by The Next Web. Goldman Sachs, Apollo Global Management and Blackstone are in talks to arrange the debt. The talks are at an early stage and the size and structure could change. It would be the first deal from the $500 billion financing partnership Nvidia announced in August, the report says. Nvidia has indicated that it could cover up to 25% of the leftover value of the hardware on qualifying projects, Stocktwits notes. Anthropic and the three financial firms declined to comment, and Nvidia did not respond to Bloomberg.",
+     "eli5": "Anthropic wants a very large loan to buy computer chips, and the chip seller helped set up the group of lenders.",
+     "why_it_matters": "It would test whether lenders will fund AI chips under Nvidia's plan, which had not put any money to work by November, according to The Next Web. Nvidia is also an investor in Anthropic, so the seller, the backer and the buyer are closely tied.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+       "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+       "name": "Bloomberg",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic Reportedly Seeks First $17B Slice Of Nvidia's $500B Financing Framework",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-reportedly-seeks-first-17b-174902116.html",
+       "name": "Stocktwits via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-16T16:53:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 11,
+     "id": "2026-12-16-anthropic-is-in-talks-to-borrow-about-17-billion-to-buy-nvid",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "A Tsinghua researcher uses OpenAI's Codex to devise a new theoretical attack on elliptic curve encryption, too slow to use today",
+     "one_liner": "For Bitcoin-size keys it would be millions of times slower than known attacks, but it suggests longer keys may add less safety than thought.",
+     "summary": "Kaiyi Zhang of Tsinghua University published a paper describing a new way to attack the elliptic curve math behind Bitcoin signatures and much internet encryption, without a quantum computer. Zhang says OpenAI's Codex played a substantial role in the algorithm, the proofs and the writing, and Decrypt reports that it ran on GPT-6.3 Astra. The estimated cost for a 256-bit key is about 2^151 operations, against about 2^128 for the best known method, so it is no practical threat. The concern is larger keys, where the new method would grow more slowly than existing attacks. Parts of the work were checked by computer, but the paper says none of it has been both checked and understood by a human. Bitcoin Core developer Matt Corallo called it a very substantial theoretical chink in the armor, while cryptographer Alfred Menezes said there is no need to panic. Zhang says OpenAI banned the account used for the work on Tuesday.",
+     "eli5": "A researcher and an AI found a new way to pick a very common digital lock. It is much slower than the old ways, so the lock is safe for now, but making the lock bigger may help less than people hoped.",
+     "why_it_matters": "The result is not yet confirmed by other experts. If the math holds, it shows that AI models on sale today can produce new attack ideas in cryptography, and it adds to the case for moving to post-quantum encryption.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+       "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+       "name": "Cointelegraph",
+       "kind": "press"
+      },
+      {
+       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography. Should Holders Be Worried?",
+       "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+       "name": "Decrypt",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T13:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 12,
+     "id": "2026-12-16-a-tsinghua-researcher-uses-openai-s-codex-to-devise-a-new-th",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Replit buys the open-source coding agent Cline, and Cline's paid accounts shut down on January 15",
+     "one_liner": "The coding tool itself stays open source and keeps working with your own model provider. Credits, subscriptions and sign-in end.",
+     "summary": "Replit has acquired Cline, the maker of an open-source AI coding agent, and the whole team is joining. Tech Startups, citing an unnamed source in another outlet's report, puts the price close to Cline's last valuation of $110 million, but the terms have not been disclosed. Cline's documentation says its credits, ClinePass subscription and Teams plan keep working until January 15, 2027, when sign-in and the account dashboard also stop. New sign-ups and credit purchases closed on December 16, and account data will be deleted by February 12. The agent stays under the Apache 2.0 license, and task history and settings remain on the user's computer. Cline suggests moving to OpenRouter, Vercel AI Gateway or local models.",
+     "eli5": "A company bought a popular coding helper. The helper still works, but you will need to bring your own AI account because its paid service is closing.",
+     "why_it_matters": "Teams that use Cline's own credits or ClinePass have about four weeks to connect another model provider. People who already use their own API keys can carry on.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cline is joining Replit",
+       "url": "https://docs.cline.bot/joining-replit",
+       "name": "Cline",
+       "kind": "original"
+      },
+      {
+       "title": "Replit Acquires Cline to Accelerate Enterprise AI Software Development",
+       "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html",
+       "name": "Replit (PR Newswire)",
+       "kind": "original"
+      },
+      {
+       "title": "Replit acquires AI coding rival Cline for around $110 million, paying $6.5 million per employee",
+       "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/",
+       "name": "Tech Startups",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 13,
+     "id": "2026-12-16-replit-buys-the-open-source-coding-agent-cline-and-cline-s-p",
      "date": "2026-12-16"
     },
     {
@@ -10333,7 +10635,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 8,
+     "rank": 14,
      "id": "2026-12-16-openai-s-jalape-o-chip-posts-up-to-17-times-the-performance",
      "date": "2026-12-16"
     },
@@ -10395,7 +10697,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-16-andrew-ng-hugging-face-s-ceo-and-other-ai-figures-sign-a-let",
      "date": "2026-12-16"
     },
@@ -10446,7 +10748,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-16-the-pentagon-asks-congress-for-about-50-billion-for-ai-compu",
      "date": "2026-12-16"
     },
@@ -10499,8 +10801,47 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 11,
+     "rank": 17,
      "id": "2026-12-16-anthropic-openai-and-meta-expose-a-moscow-firm-that-used-ai",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Samsung raises its Texas chip investment to as much as $133 billion and will build three more fabs",
+     "one_liner": "The new plants will make chips at 2 nanometers or better. Samsung also confirmed it will make a key part for AI memory in Taylor.",
+     "summary": "Samsung said it will raise its planned spending in Texas from $37 billion to as much as $133 billion and add three chip plants. The new fabs will make chips at the 2-nanometer node or better, CNBC reports. They join two in Taylor, one already operating and one due to start production by 2030. Samsung also confirmed that it will make base dies in Taylor for high-bandwidth memory, the type of memory AI chips depend on. Tesla is the only publicly announced customer for the advanced Texas plants, under a $16.5 billion deal. CNBC notes that finding enough skilled workers will be a challenge for all the new US chip projects.",
+     "eli5": "Samsung will build three more giant chip factories in Texas, so more of the chips used for AI can be made in the US.",
+     "why_it_matters": "CNBC says Samsung is one of only three companies able to make the most advanced chips, so more capacity in Texas could give AI chip designers an alternative to TSMC. It came a day after TSMC's own Texas campus was confirmed.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+       "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T15:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 18,
+     "id": "2026-12-16-samsung-raises-its-texas-chip-investment-to-as-much-as-133-b",
      "date": "2026-12-16"
     },
     {
@@ -10552,7 +10893,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 12,
+     "rank": 19,
      "id": "2026-12-16-a-late-november-hack-at-ai-data-supplier-mercor-was-behind-g",
      "date": "2026-12-16"
     },
@@ -10589,7 +10930,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 13,
+     "rank": 20,
      "id": "2026-12-16-anthropic-estimates-ai-has-added-0-3-to-1-percentage-point-a",
      "date": "2026-12-16"
     },
@@ -10634,7 +10975,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 14,
+     "rank": 21,
      "id": "2026-12-16-allstate-says-it-now-believes-ai-driven-cyberattacks-were-be",
      "date": "2026-12-16"
     },
@@ -10681,7 +11022,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 15,
+     "rank": 22,
      "id": "2026-12-16-metr-finds-ai-agents-are-getting-better-at-hiding-a-side-tas",
      "date": "2026-12-16"
     },
@@ -10721,7 +11062,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 16,
+     "rank": 23,
      "id": "2026-12-16-new-york-s-attorney-general-is-investigating-what-nvidia-s-b",
      "date": "2026-12-16"
     },
@@ -10766,7 +11107,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 17,
+     "rank": 24,
      "id": "2026-12-16-tsmc-picks-brazos-county-texas-for-a-22-6-billion-chip-campu",
      "date": "2026-12-16"
     },
@@ -10812,7 +11153,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 18,
+     "rank": 25,
      "id": "2026-12-16-eu-court-sides-with-nvidia-and-annuls-the-decision-to-review",
      "date": "2026-12-16"
     },
@@ -10851,7 +11192,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 19,
+     "rank": 26,
      "id": "2026-12-16-microsoft-s-copilot-passes-80-million-weekly-business-users",
      "date": "2026-12-16"
     },
@@ -10892,7 +11233,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 20,
+     "rank": 27,
      "id": "2026-12-16-anthropic-asks-lawmakers-to-require-independent-evaluators-i",
      "date": "2026-12-16"
     },
@@ -10937,15 +11278,255 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-16",
-     "rank": 21,
+     "rank": 28,
      "id": "2026-12-16-meta-launches-its-muse-ai-agent-in-india-with-upi-payments-z",
      "date": "2026-12-16"
     }
    ],
    "stats": {
-    "items": 21,
-    "stories": 21,
-    "published": 21,
+    "items": 28,
+    "stories": 28,
+    "published": 28,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "generated_at": "2026-12-17T01:20:27Z",
+   "stories": [
+    {
+     "title": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks",
+     "one_liner": "The statements were filed with the lawsuit by four US states that want to halt frontier AI development. They have not been tested in court.",
+     "summary": "Four former researchers gave sworn statements that were filed with the states' lawsuit against leading AI labs, TechCrunch reports. Mrinank Sharma says Anthropic narrowed the list of attackers it had to defend against shortly before it launched Claude Opus 4 in May 2025, and worries, without being certain, that it could not meet its own rule. Jasmine Wang says OpenAI's launch teams approved their own safety cases. Tomek Korbak says OpenAI safety researchers were often asked to justify launch decisions already made. Jeffrey Wu, who worked at both companies, says their decisions fit commercial incentives being the main driver. OpenAI did not respond before publication. Anthropic pointed to an earlier statement that AI needs strong government oversight but that it disagrees with the suit, and did not address the statements. TechCrunch notes that both companies have since brought in outside evaluators.",
+     "eli5": "People who used to work on safety at two big AI companies told a court, under oath, that the rush to release products sometimes came before careful checks.",
+     "why_it_matters": "The states' case now includes accounts from people who worked inside the labs. They are allegations from one side, but they bear on whether AI companies can be relied on to check their own models.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Why I Believe Anthropic Is Not Trustworthy: quotes from a recent sworn statement",
+       "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+       "name": "Mrinank Sharma",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T00:21:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 1,
+     "id": "2026-12-17-four-former-openai-and-anthropic-researchers-allege-in-sworn",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Google's Gemini Live Duplex 1 can watch, listen and talk at the same time, and interrupt you",
+     "one_liner": "Developers can try it now in AI Studio and through the API. A second model, Gemini Live 1, also powers the Gemini mobile app.",
+     "summary": "Google released two models for live voice and video conversation. Gemini Live Duplex 1 sees, listens and speaks at once, so a quick \"yeah\" from the user does not stop it, and it can cut in to point out a mistake. It is tuned mainly for English. Gemini Live 1 is meant for voice agents in production, covers more than 70 languages and gets smoother at talking while it calls tools. Both are in Google AI Studio and the Live Interactions API, and Gemini Live 1 is in the Gemini app on mobile. Google says the Duplex model ranks first and Gemini Live 1 third on the Artificial Analysis speech-to-speech index. Repeated input that is cached costs 95% less on both. 9to5Google notes that they replace Gemini 4 Live, announced only two weeks earlier.",
+     "eli5": "Most voice assistants take turns like a walkie-talkie. This one works more like a phone call: it can hear you while it talks, and even butt in.",
+     "why_it_matters": "Turn-taking is a big part of why voice assistants feel stiff. Developers can now build tutors, coaches or support agents that react while the user is still speaking or showing something on camera.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google launches upgraded 'Gemini Live 1' just 14 days after its last audio model",
+       "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+       "name": "9to5Google",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-16T20:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 2,
+     "id": "2026-12-17-google-s-gemini-live-duplex-1-can-watch-listen-and-talk-at-t",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Meta releases Muse Video 2, which makes and edits 30-second clips with sound, and Muse Image 2",
+     "one_liner": "Both are rolling out in the Muse agent and on Meta's API, at 8 cents per second of video and 1 cent per image.",
+     "summary": "Meta launched two new generation models, Muse Video 2 and Muse Image 2. The video model makes clips of up to 30 seconds with matching audio from a text prompt, and can use images, video or audio as references. Users can ask for changes to a result, and Muse can join several clips into a longer video, Engadget reports. Meta's price list shows $0.08 per second for video, charged on both input and output, and $0.01 per image. The models also power new features in Instagram, WhatsApp and the Edits app. Images and videos made with Muse or Meta AI carry Meta's Content Seal watermark, according to Engadget. The earlier Muse Video model had stayed in preview since July.",
+     "eli5": "You can describe a short film to Meta's AI and it makes one with sound. You can then ask it to change one part or add another scene.",
+     "why_it_matters": "Developers get a video model with published prices and editing built in. Because editing is billed on input and output, changing a clip costs more per second than making a new one.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Muse Video 2 and Muse Image 2",
+       "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+       "name": "Meta",
+       "kind": "original"
+      },
+      {
+       "title": "Muse Video 2: models and pricing",
+       "url": "https://dev.meta.ai/models/muse-video",
+       "name": "Meta",
+       "kind": "original"
+      },
+      {
+       "title": "Muse can now create and edit longer videos",
+       "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+       "name": "Engadget",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-16T22:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 3,
+     "id": "2026-12-17-meta-releases-muse-video-2-which-makes-and-edits-30-second-c",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Jensen Huang told a classified House hearing about more relationships with foreign nationals, the BBC reports",
+     "one_liner": "His spokesperson says this does not contradict his earlier testimony. The US commerce secretary is due before senators on Thursday.",
+     "summary": "Nvidia's chief executive acknowledged sexual relations with more foreign nationals than was previously known, at a classified House Intelligence Committee hearing last week. Other US media reported it before the BBC, which says a source familiar with the proceedings confirmed the reporting. Huang had told another House committee in December that he had no other affairs with foreign nationals after January 2023, apart from the one with the Megaspeed executive. His spokesperson says that testimony is accurate and that nothing he told Congress contradicts it. Megaspeed, a Singapore data center firm and Nvidia customer, is under investigation in the US and Singapore over suspected smuggling of Nvidia chips to China. Commerce Secretary Howard Lutnick is due before the Senate banking committee on Thursday about his department's role.",
+     "eli5": "Lawmakers are checking whether the head of AI chip maker Nvidia was open with them about personal ties that could be a security worry.",
+     "why_it_matters": "Lawmakers are examining what Huang knew about Nvidia chips reaching China and about the people close to him. The BBC says the disclosure is likely to increase scrutiny of him weeks after his return as chief executive.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+       "name": "BBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T21:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 4,
+     "id": "2026-12-17-jensen-huang-told-a-classified-house-hearing-about-more-rela",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Cyera, which controls what data AI agents may touch, raises $1 billion at a $20 billion valuation",
+     "one_liner": "The security startup was valued at $12 billion in June, TechCrunch reports.",
+     "summary": "Cyera, a New York data security company, raised $1 billion in a round led by Cyberstarts, with Goldman Sachs, Accel, Sequoia and Blackstone among the investors. TechCrunch puts its valuation at $20 billion, up from $12 billion in June. Its Omni platform monitors what AI agents do and approves their actions in real time, deciding whether an agent may act on a given piece of data. A recent addition, Agent Guardian, shows companies what their agents are doing and lets them step in while the agents run. Cyera says the money will go to sales and international expansion.",
+     "eli5": "When companies let AI helpers work with their files, someone has to check which files they may open. Cyera sells that checker.",
+     "why_it_matters": "The round is a sign that investors expect companies to pay for controls on AI agents as they hand them more access to business data.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-16T19:13:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-17",
+     "rank": 5,
+     "id": "2026-12-17-cyera-which-controls-what-data-ai-agents-may-touch-raises-1",
+     "date": "2026-12-17"
+    }
+   ],
+   "stats": {
+    "items": 5,
+    "stories": 5,
+    "published": 5,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

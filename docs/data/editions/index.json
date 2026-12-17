@@ -1,9 +1,16 @@
 {
  "editions": [
   {
+   "date": "2026-12-17",
+   "file": "2026-12.json",
+   "count": 5,
+   "spotlight": 0,
+   "lead": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks"
+  },
+  {
    "date": "2026-12-16",
    "file": "2026-12.json",
-   "count": 21,
+   "count": 28,
    "spotlight": 1,
    "lead": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs, asking a court to halt high-risk models until outside monitors clear them"
   },
@@ -491,6 +498,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-16",
- "updated": "2026-12-16T13:31:42Z"
+ "latest": "2026-12-17",
+ "updated": "2026-12-17T01:20:27Z"
 }

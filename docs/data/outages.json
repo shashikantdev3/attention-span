@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:13:04Z",
+ "updated_at": "2026-12-17T01:20:28Z",
  "services": [
   {
    "id": "azure",
@@ -183,6 +183,33 @@
    "todo": "",
    "feed_id": null,
    "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-12-13-other-redis-is-broken-into-through-stolen-gith",
+   "added": "2026-12-17T01:20:28Z",
+   "service": "other",
+   "name": "Redis",
+   "title": "Redis is broken into through stolen GitHub tokens, and backups of 26 customer databases are taken",
+   "what": "An attacker got into Redis development systems and used stolen GitHub tokens to run malicious workflows in its repositories. Some credentials were exposed and 8.4 MB of backups from 26 entry-level customer databases were taken. Redis says it has found no tampering with its packages or container images so far, and that its review continues.",
+   "started": "2026-12-13T00:00:00Z",
+   "ended": "2026-12-14T23:59:00Z",
+   "day_only": true,
+   "time_note": "Redis gives dates, not exact times; it revoked the stolen tokens on 14 December and is still reviewing its releases",
+   "cause": "breach",
+   "cause_note": "Redis says the attacker first got into a service it uses to manage software test results, then used a compromised access key to read stored credentials.",
+   "impact": "major",
+   "todo": "If you install Redis from packages.redis.io, remove the old signing key and set up the new one before your next install or update. Redis says it has contacted the owners of the 26 databases.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Security Incident: Update on Redis development systems and software releases",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "name": "Redis",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-17T01:20:28Z"
   },
   {
    "id": "2026-12-10-github-pull-request-reviews-and-comments-fail-a",
