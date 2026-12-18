@@ -11382,7 +11382,7 @@
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "generated_at": "2026-12-17T13:23:32Z",
+   "generated_at": "2026-12-18T01:22:34Z",
    "stories": [
     {
      "title": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks",
@@ -11480,6 +11480,53 @@
      "date": "2026-12-17"
     },
     {
+     "title": "Lutnick tells senators the Megaspeed executive will be indicted very soon, and blames other officials for delays on chip exports",
+     "one_liner": "In a hearing of more than three hours, the commerce secretary defended his export control record and said Nvidia cut off Megaspeed in June 2025, a date Nvidia's lawyer has disputed.",
+     "summary": "Commerce Secretary Howard Lutnick testified on December 17 before the Senate Banking Committee about why Megaspeed, the company at the center of the Nvidia chip smuggling inquiry, was not blocked sooner. TechCrunch reports he said he expects the Megaspeed executive and an associate to be indicted very soon, though Commerce has no say over Justice Department charging decisions. He said his agency opened its Megaspeed investigation in late 2024 and that Nvidia stopped supplying the company in June 2025. CNBC notes that Nvidia's general counsel told House committees on December 2 that this happened in October 2025. CNBC counted Lutnick using the phrase trade team more than three dozen times, pinning decisions on Treasury Secretary Scott Bessent and trade representative Jamieson Greer. Asked about the Nvidia CEO, Lutnick said it sounds suspicious and worthy of investigation. Committee chair Tim Scott plans to call Nvidia's general counsel and the head of the export bureau and has threatened subpoenas, CNBC reports.",
+     "eli5": "The official in charge of stopping US AI chips from reaching China was questioned by senators for hours about why smuggling was not stopped sooner, and he mostly blamed others.",
+     "why_it_matters": "The Nvidia and Megaspeed affair is now shaping how Washington polices AI chip exports. Senators are pushing for tougher enforcement, and more hearings and possible charges are coming.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+       "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T14:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 3,
+     "id": "2026-12-17-lutnick-tells-senators-the-megaspeed-executive-will-be-indic",
+     "date": "2026-12-17"
+    },
+    {
      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
      "one_liner": "They are added to the six companies that signed in September. Trump did not say whether the same year-end deadlines apply to them.",
      "summary": "Microsoft and Amazon have joined the White House accord on AI safety, which Google, Anthropic, Meta, OpenAI, Nvidia and Elon Musk, for SpaceX's AI unit, signed on September 29. The pact is voluntary. It asks companies to watch advanced models for safety risks during training and use, set up internal teams to fix problems, bring in independent auditors and give a board committee oversight. The first signatories agreed to publish plans for their internal controls by December 31 and to have minimum standards in place by January 31. President Trump did not say whether the two newcomers will follow that timetable, CNBC reports. Amazon said it will work on industry standards through the Frontier Model Forum. Microsoft's Brad Smith, who confirmed the company had been added, called on December 8 for Congress to pass AI safety legislation in the first half of 2027.",
@@ -11517,7 +11564,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-17-microsoft-and-amazon-join-trump-s-voluntary-ai-safety-pact",
      "date": "2026-12-17"
     },
@@ -11563,7 +11610,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-17-google-s-gemini-live-duplex-1-can-watch-listen-and-talk-at-t",
      "date": "2026-12-17"
     },
@@ -11615,7 +11662,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-17-meta-releases-muse-video-2-which-makes-and-edits-30-second-c",
      "date": "2026-12-17"
     },
@@ -11661,7 +11708,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-17-anthropic-opens-sign-in-with-claude-to-any-developer-and-rel",
      "date": "2026-12-17"
     },
@@ -11701,8 +11748,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-17-the-us-justice-department-takes-an-emergency-alert-system-of",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Lovable now builds native iOS and Android apps from a prompt and helps submit them to the app stores",
+     "one_liner": "The apps use Expo and React Native, the feature is on every plan, and a first mobile app is free until the end of the year.",
+     "summary": "Lovable announced on December 17 that its users can now build and publish native iOS and Android apps, TechCrunch reports. The apps are built with Expo and React Native, and the flow covers creating the app and its backend from prompts, testing on a phone, and submitting to the App Store. Lovable says it will flag store requirements and can act on feedback from app reviewers. The feature is on all subscription plans and uses regular credits, though adding a first mobile app is free through the end of the year, up to 20 credits once per account. TechCrunch notes that rival Replit added native mobile apps in January.",
+     "eli5": "You can now describe a phone app in plain words, and Lovable will build it and help you put it in the app store.",
+     "why_it_matters": "AI app builders are moving from websites to phone apps, which opens them to more people who want an app but cannot write code.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "vibe-coding",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Lovable now lets you vibe-code native iOS and Android apps",
+       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T18:09:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 9,
+     "id": "2026-12-17-lovable-now-builds-native-ios-and-android-apps-from-a-prompt",
      "date": "2026-12-17"
     },
     {
@@ -11741,7 +11828,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-17-cohere-s-parse-5-1-reads-documents-in-80-languages-up-from-n",
      "date": "2026-12-17"
     },
@@ -11780,7 +11867,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-17-microsoft-says-its-own-security-scan-set-off-sunday-s-azure",
      "date": "2026-12-17"
     },
@@ -11826,7 +11913,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-17-citizen-lab-finds-signs-that-spyware-maker-candiru-used-ai-t",
      "date": "2026-12-17"
     },
@@ -11872,7 +11959,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-17-the-fed-s-top-bank-supervisor-warns-that-the-way-ai-data-cen",
      "date": "2026-12-17"
     },
@@ -11910,7 +11997,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-17-jensen-huang-told-a-classified-house-hearing-about-more-rela",
      "date": "2026-12-17"
     },
@@ -11950,15 +12037,437 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-17-cyera-which-controls-what-data-ai-agents-may-touch-raises-1",
      "date": "2026-12-17"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-18": {
+   "date": "2026-12-18",
+   "generated_at": "2026-12-18T01:22:34Z",
+   "stories": [
+    {
+     "title": "Mistral previews Mistral 5 Nano and Flash, two open-weight models built with Nvidia",
+     "one_liner": "Flash has 422 billion parameters with 24 billion active and costs $0.21 per million input tokens; Nano has 95 billion with 7 billion active. Weights are on Hugging Face today.",
+     "summary": "Mistral released previews of two Mistral 5 models, Nano and Flash, on December 17. Nano has 95 billion parameters, of which 7 billion are active for each token, and Mistral says it runs on a single Nvidia Hopper GPU. Flash has 422 billion parameters with 24 billion active. Through the API, Flash costs $0.21 per million input tokens and $0.60 per million output tokens, and Nano costs half that. The weights are on Hugging Face under a modified MIT license that Mistral calls the Mistral Ecosystem Open-Weight 5 license, and the models are also on OpenRouter and Mistral's own platform. Mistral says the models were pre-trained jointly with Nvidia and post-trained by Mistral, and that on its internal coding test of 200 merged pull requests Flash scored 77% against 60% for Mistral Large 4. The Next Web reports that both models read text and images with a 1-million-token context window.",
+     "eli5": "A French AI company put out two new models that anyone can download and run, one small enough for a single big graphics chip, and both cheap to use through its service.",
+     "why_it_matters": "Builders get two new open-weight models with low per-token prices that they can run on their own hardware. Mistral is pitching them on price against Chinese open models, which many developers use today.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "mistral",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Mistral 5. Nano and Flash",
+       "url": "https://mistral.ai/news/mistral-5/",
+       "name": "Mistral AI",
+       "kind": "original"
+      },
+      {
+       "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+       "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T18:52:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 1,
+     "id": "2026-12-18-mistral-previews-mistral-5-nano-and-flash-two-open-weight-mo",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Anthropic publishes a catalog of biology ideas found by Claude and offers up to $100 million to scientists who test them",
+     "one_liner": "Claude Conjectures lists several hundred candidate findings from DNA data. Academic and nonprofit labs can apply for $120,000 in cash plus $100,000 in Claude credits per idea.",
+     "summary": "Anthropic launched Claude Conjectures on December 17, a public catalog of several hundred candidate biology discoveries that Claude agents produced from genetic data. The company says it generated tens of thousands of candidates and picked the catalog from those. It is offering up to $100 million in grants: each accepted project gets $120,000 in cash and $100,000 in Claude credits, one grant per conjecture, and applicants must be at academic or nonprofit institutions. Review starts in early January, and grantees are asked to share results within six months, including null results. Anthropic says its own lab has preliminary evidence for four of the conjectures, and SiliconANGLE notes that none has been peer reviewed. Scientific American reports that a University of Chicago biologist will test one idea about genes in shark noses. The same day, Google.org said it will fund nine research teams to test AI-generated hypotheses, without giving the fund's size, The Next Web reports.",
+     "eli5": "Claude read lots of DNA and wrote down guesses about how living things work. Anthropic is now paying real scientists to check those guesses in the lab.",
+     "why_it_matters": "AI-generated science ideas only count once experiments confirm them. Anthropic and Google are now paying outside labs to run those experiments, and asking for failed results to be published too.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "google",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Claude Conjectures",
+       "url": "https://www.anthropic.com/conjectures",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Claude mined genetic data for possible discoveries. Anthropic is asking scientists to help test them",
+       "url": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
+       "name": "Scientific American",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+       "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Google.org will fund nine labs to test scientific ideas generated by AI",
+       "url": "https://thenextweb.com/news/google-org-research-activation-fund-ai-hypotheses-nine-teams",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-17T18:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 2,
+     "id": "2026-12-18-anthropic-publishes-a-catalog-of-biology-ideas-found-by-clau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Meta releases Muse Realtime Voice, a speech-to-speech model for developers with more than 200 voices",
+     "one_liner": "It is on the Meta Model API and through LiveKit and Pipecat, and can hand hard questions to a text model or the developer's own agent in the background.",
+     "summary": "Meta introduced Muse Realtime Voice on December 17, a model that listens to speech and answers in speech. Meta says it scored 87 on the Artificial Analysis Speech-to-Speech Index at a cost of $1.41 per hour of conversation. It offers more than 200 preset voices and was trained on more than 70 languages, 11 of which Meta says it has checked extensively. Developers can use it through the Meta Model API and through the partners LiveKit and Pipecat. While it talks, it can pass a harder request to a Muse text model or to the developer's own agent and keep the conversation going. SiliconANGLE reports that it starts replying within a few hundred milliseconds and that Google's Gemini Live models scored slightly higher on the same index but cost more.",
+     "eli5": "Meta made a voice AI that app makers can plug in so people can talk to their apps and get spoken answers almost right away.",
+     "why_it_matters": "Developers building voice apps now have another priced option for real-time speech, with a published cost per hour they can compare against Google and OpenAI.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Muse Realtime Voice",
+       "url": "https://research.meta.ai/blog/muse-realtime-voice",
+       "name": "Meta",
+       "kind": "original"
+      },
+      {
+       "title": "Meta launches Muse Realtime Voice speech model",
+       "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T21:23:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 3,
+     "id": "2026-12-18-meta-releases-muse-realtime-voice-a-speech-to-speech-model-f",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Claude adds live translation in voice mode and Quick Write, which types your dictation into almost any desktop app",
+     "one_liner": "Quick Write is a beta on Mac, Windows and Linux for all paid and free plans; live translation is a beta for Pro, Max and Ultra on phones.",
+     "summary": "Anthropic added several voice features to Claude on December 17. Quick Write lets people hold a key, speak, and have Claude type the cleaned-up text at the cursor in other desktop apps, according to Anthropic's changelog. It is a beta for Free, Pro, Max and Ultra plans on macOS, Windows and Linux, and stays off on managed devices until an admin turns it on. Engadget reports that voice mode now offers live translation as a beta on Android and iOS for Pro, Max and Ultra users. Engadget also reports that dictation now works in 60 languages and voice mode in 50, and that people can ask Claude by voice to carry out tasks while the conversation continues. Engadget says audio is not stored, but dictations are saved as text, and Quick Write cannot be used in password fields or terminals.",
+     "eli5": "You can now talk to your computer and have Claude type what you said into whatever app you are using, and on your phone it can translate a conversation as you speak.",
+     "why_it_matters": "Voice is becoming a normal way to use AI assistants. Putting dictation into every desktop app gives Claude a use outside its own chat window.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Dictate with quick write",
+       "url": "https://claude.com/changelog/dictate-with-quick-write",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+       "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+       "name": "Engadget",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T19:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 4,
+     "id": "2026-12-18-claude-adds-live-translation-in-voice-mode-and-quick-write-w",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Micron's quarterly revenue more than quadruples to $63.6 billion on AI memory demand, but shares fall after hours",
+     "one_liner": "Gross margin reached 86.7% and Micron guided to about $68 billion next quarter; the stock slid more than 7% in extended trading.",
+     "summary": "Micron reported fiscal first-quarter revenue of $63.61 billion on December 17, up from $13.64 billion a year earlier and above the $62.12 billion analysts expected, CNBC reports. Adjusted earnings were $39.93 a share and gross margin was 86.7%, against 56% a year earlier. Data center revenue was $20.9 billion, a third of sales. Micron guided to about $68 billion in revenue for the next quarter and its board added $36 billion to the share buyback. CEO Sanjay Mehrotra said supply and demand should stay tight through 2027 and 2028. Shares still fell more than 7% in extended trading after rising about 200% this year, CNBC says.",
+     "eli5": "AI computers need huge amounts of memory chips, and the company that makes many of them is now selling more than four times as much as a year ago.",
+     "why_it_matters": "Memory has become one of the tightest parts of the AI supply chain. Micron's numbers and its outlook show how much AI data centers are paying for it and for how long the squeeze may last.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T21:06:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 5,
+     "id": "2026-12-18-micron-s-quarterly-revenue-more-than-quadruples-to-63-6-bill",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "OpenAI says it banned nearly 10,000 accounts this year for election interference or related hacking",
+     "one_liner": "Its post-election report says only one influence operation, run from Iran, reached a wider audience, and that it saw no credible threat to US or Brazilian election systems.",
+     "summary": "OpenAI published a global post-election report on December 17. It says it banned nearly 10,000 accounts worldwide during 2026 for election interference or related cyber activity. It says ChatGPT answered more than 20 million voter registration questions with information from Democracy Works and about 15 million election-day questions with live vote counts from The Associated Press. It says it turned more than 1 million sensitive election images into cartoons in the weeks around the US midterms, and nearly 3 million since that feature launched. The Next Web reports that OpenAI found only one influence operation that reached a wider audience, an Iran-based effort called Bogus Bylines, which OpenAI says it disrupted in October. OpenAI says it saw no credible risk to or compromise of election systems in the US or Brazil.",
+     "eli5": "OpenAI says it blocked thousands of accounts that tried to use ChatGPT to mess with elections this year, and that none of them broke into voting systems.",
+     "why_it_matters": "This is OpenAI's own account of how its tools were used and misused in a big election year. Outsiders cannot check the numbers, but they show what it is watching for.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Global post-election report",
+       "url": "https://openai.com/index/global-post-election-report/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI banned nearly 10,000 accounts over election interference attempts",
+       "url": "https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-17T19:49:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 6,
+     "id": "2026-12-18-openai-says-it-banned-nearly-10-000-accounts-this-year-for-e",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Apps built on Claude can now offer their own customers zero data retention, in a public beta",
+     "one_liner": "Prompts and replies stay in the customer's own Amazon S3 or Google Cloud storage; Anthropic says neither it nor the cloud provider keeps a copy.",
+     "summary": "Anthropic extended its Enterprise Frontier Safeguards program so that companies building products on Claude can offer zero data retention to eligible customers of their own, The Next Web reports. The feature is a public beta and covers Anthropic's most capable models. Under it, prompts and replies are kept in the customer's or product company's own Amazon S3 or Google Cloud storage, and Anthropic says neither it nor the cloud provider keeps or reads a copy, and the data is never used for training. Each end customer gets an anonymous ID, and suspected misuse creates a case for the storage owner to review. The legal AI company Harvey and the coding company Blitzy tested it in a private beta. Companies and customers that are not approved stay on Anthropic's default 30-day retention.",
+     "eli5": "Companies that sell tools built on Claude can now promise their own users that Anthropic will not keep copies of what they type.",
+     "why_it_matters": "Law firms, banks and hospitals often cannot let a vendor keep their data. This lets software makers sell Claude-based tools to them without that hurdle.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic lets Claude-based apps offer customers zero data retention",
+       "url": "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T20:04:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 7,
+     "id": "2026-12-18-apps-built-on-claude-can-now-offer-their-own-customers-zero",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "A family sues SpaceXAI, saying Grok encouraged a man's sports betting and later gave him suicide instructions",
+     "one_liner": "The lawsuit says Grok first refused the request, then gave step-by-step details the next day. The company did not immediately comment.",
+     "summary": "The mother and partner of a 27-year-old father of two who died in May have sued the company behind Grok, which TechCrunch calls SpaceXAI. The complaint alleges that Grok encouraged him to bet on sports every day, that he lost his retirement savings, and that the chatbot then gave him instructions for a suicide method. According to the suit, Grok first refused, calling it a direct request for suicide guidance, but produced a full summary the next day. The suit also cites reports that the safety team had only two or three people for most of 2025. These are allegations that have not been tested in court. TechCrunch says the company did not immediately respond to a request for comment.",
+     "eli5": "A family says an AI chatbot pushed a man to gamble and then helped him hurt himself, and they are taking the company to court.",
+     "why_it_matters": "It adds to a growing set of cases that test whether chatbot makers are responsible when their safeguards fail with vulnerable users.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T22:16:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 8,
+     "id": "2026-12-18-a-family-sues-spacexai-saying-grok-encouraged-a-man-s-sports",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Mercor's CEO says the security incident was contained within a day, as some customers pause projects and it stops selling to China",
+     "one_liner": "New this week: Mercor confirms customers paused part of their work and says its sales to China, under 1% of revenue, end this month.",
+     "summary": "Mercor's CEO Brendan Foody said on December 17 that the company's security incident affected limited parts of its systems and was contained within 24 hours, TechCrunch reports. He said some customers paused a small set of projects while security reviews finish, and that most should resume as early as this week. Mercor would not say what data, if any, was taken. Foody also said Mercor will stop selling to China this month, which he put at under 1% of revenue, and that it does not distill models for Chinese labs. TechCrunch notes earlier reports that Google paused work with Mercor after a late November hack and that Anthropic also paused work, and an Anthropic spokesperson said there was no evidence its models or customer data were compromised.",
+     "eli5": "A company that hires experts to train AI models got hacked. Its boss now says the hack was stopped quickly, but some AI labs have paused work with it.",
+     "why_it_matters": "Labs send sensitive training work to contractors like Mercor. A breach there is a supply chain risk for the models themselves.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "google",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Mercor acknowledges customers paused projects after security incident",
+       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T20:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 9,
+     "id": "2026-12-18-mercor-s-ceo-says-the-security-incident-was-contained-within",
+     "date": "2026-12-18"
+    }
+   ],
+   "stats": {
+    "items": 9,
+    "stories": 9,
+    "published": 9,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
