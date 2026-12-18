@@ -669,3 +669,5 @@
 2026-12-17  https://x.com/ClaudeDevs/status/2133275978743087178 | Rust SDK for the Claude API
 2026-12-17  https://x.com/LangChain/status/2133256911893983259 | raven-1, a model that grades agent runs
 2026-12-17  https://x.com/arena/status/2133252852521083123 | Models naming other labs in their reasoning
+2026-12-18  https://x.com/AravSrinivas/status/2133618590335094924 | Srinivas on how Perplexity uses its own coding agent
+2026-12-18  https://x.com/perplexity_ai/status/2133618005741645871 | Perplexity launches Perplexity for Engineering

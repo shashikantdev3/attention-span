@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T01:23:55Z",
+ "updated_at": "2026-12-18T18:43:24Z",
  "services": [
   {
    "id": "azure",
@@ -62,6 +62,31 @@
   "unknown": "Cause not disclosed"
  },
  "entries": [
+  {
+   "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
+   "added": "2026-12-18T18:43:24Z",
+   "service": "claude",
+   "feed_id": "claude:2bh29nlrjdcv",
+   "title": "Errors on Claude Fable 5.2 and Claude Mythos 5.2",
+   "what": "Requests to Claude Fable 5.2 and Claude Mythos 5.2 returned elevated errors on claude.ai, the Claude API, Claude Code and Claude Cowork for about 19 minutes. Anthropic deployed a fix and later marked the incident resolved.",
+   "started": "2026-12-18T15:08:00Z",
+   "ended": "2026-12-18T15:27:00Z",
+   "cause": "unknown",
+   "cause_note": "The status page does not say what caused the errors.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+     "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
+     "name": "Claude status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-18T18:43:24Z"
+  },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
    "added": "2026-12-14T18:50:15Z",

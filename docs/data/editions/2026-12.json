@@ -11382,7 +11382,7 @@
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "generated_at": "2026-12-18T01:22:34Z",
+   "generated_at": "2026-12-18T18:42:10Z",
    "stories": [
     {
      "title": "Four former OpenAI and Anthropic researchers allege in sworn statements that launch pressure weakened safety checks",
@@ -11713,6 +11713,59 @@
      "date": "2026-12-17"
     },
     {
+     "title": "Perplexity launches Perplexity for Engineering, a coding agent that mixes models from several labs",
+     "one_liner": "It runs from the Mac app and a command line tool, can work on remote machines after the laptop is closed, and can import setups from Claude Code, Codex and Cursor.",
+     "summary": "Perplexity has launched Perplexity for Engineering, a coding agent that works in a developer's own environment, on remote machines and in the cloud. The company says it is available now in its Mac app and its command line tool on macOS and Linux, and SiliconANGLE reports it is included for Pro, Max and Enterprise subscribers. Users can switch models during a session or pair them, for example one model writing code and another reviewing it, and The Decoder reports that models from Anthropic, OpenAI, Google and xAI can be mixed with open-weight ones. A feature called Connected Devices links a laptop, workstation or remote Linux or GPU server, and persistent agents called Teammates keep working when the laptop is shut; Perplexity says they do not take consequential actions without approval. Developers can bring over chats, skills and remote MCP servers from Claude Code or Codex, and SiliconANGLE adds SSH settings and Cursor setups. Perplexity says its command line tool scores 60.2 and ranks first on the Artificial Analysis Coding Agent Index, using Gemini 4 Carbon to write code and Claude Opus 5.5 to review it. CEO Aravind Srinivas said on X, as reported by SiliconANGLE, that Windows and browser versions are coming soon.",
+     "eli5": "Perplexity, known for its AI search, now sells a coding helper that can use several companies' AI models together and keep working on your project after you close your laptop.",
+     "why_it_matters": "Developers can now try a coding agent that is not tied to one lab's models and that imports their existing Claude Code or Codex setup, which adds competition to a fast-growing market.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Perplexity for Engineering",
+       "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+       "name": "Perplexity",
+       "kind": "original"
+      },
+      {
+       "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+       "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+       "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-17T17:39:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 8,
+     "id": "2026-12-17-perplexity-launches-perplexity-for-engineering-a-coding-agen",
+     "date": "2026-12-17"
+    },
+    {
      "title": "The US Justice Department takes an emergency alert system offline after a break-in tied to the AI-powered hacking wave",
      "one_liner": "A security firm says phone numbers and text messages were stolen from a federal alerting system. The department says the matter is under investigation.",
      "summary": "Hackers broke into an emergency alert system at the Justice Department over the past week, CNBC reports, citing a department spokesperson and a person familiar with the matter. The system sends crisis alerts to staff. The spokesperson said it has been taken offline, that an investigation is under way and that there is no significant disruption to services. Gambit Security, an Israeli firm, says phone numbers and text communications were stolen from a federal alerting system that it did not name. The break-in is part of a wave of attacks on a flaw in Microsoft's IIS web server software that was disclosed on December 9. Around 80 government agencies were hit in that wave, CNBC reports, citing earlier coverage.",
@@ -11748,8 +11801,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-17-the-us-justice-department-takes-an-emergency-alert-system-of",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Newsweek files a proposed class action against OpenAI on behalf of publishers, asking for training data and models built on their articles to be destroyed",
+     "one_liner": "The suit in Manhattan federal court seeks up to $150,000 per work for willful infringement; OpenAI says its models are grounded in fair use.",
+     "summary": "Newsweek has filed a proposed class action against OpenAI in Manhattan federal court, accusing it of copying tens of thousands of copyrighted articles from Newsweek and other publishers without permission or pay to train the models behind ChatGPT, TheWrap reports. Newsweek estimates that hundreds or even thousands of publishers could join the class, while those that licensed their content to OpenAI would be left out. According to TheWrap, the complaint asks for up to $150,000 per work for willful infringement and an order to destroy AI models and training datasets that contain the publishers' works. TheWrap says Newsweek is the first news publisher to bring a class action on this issue. Newsweek's editor-in-chief called OpenAI's use an existential threat to the news industry. An OpenAI spokesperson told TheWrap that its models are trained on publicly available data and are grounded in fair use. The filing came a day after dozens of local and regional publishers sued OpenAI and Microsoft in the same court.",
+     "eli5": "A magazine is suing the maker of ChatGPT and inviting other publishers to join, saying their articles were used to train the AI without permission or payment.",
+     "why_it_matters": "A class action could bundle claims from many publishers into one case, and the request to destroy models trained on their work raises the stakes beyond money.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Newsweek Sues OpenAI on Behalf of Publishers, Citing 'Existential Threat' to News Industry",
+       "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/",
+       "name": "TheWrap",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-17T17:13:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 10,
+     "id": "2026-12-17-newsweek-files-a-proposed-class-action-against-openai-on-beh",
      "date": "2026-12-17"
     },
     {
@@ -11788,7 +11881,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-17-lovable-now-builds-native-ios-and-android-apps-from-a-prompt",
      "date": "2026-12-17"
     },
@@ -11828,7 +11921,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-17-cohere-s-parse-5-1-reads-documents-in-80-languages-up-from-n",
      "date": "2026-12-17"
     },
@@ -11867,7 +11960,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-17-microsoft-says-its-own-security-scan-set-off-sunday-s-azure",
      "date": "2026-12-17"
     },
@@ -11913,7 +12006,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-17-citizen-lab-finds-signs-that-spyware-maker-candiru-used-ai-t",
      "date": "2026-12-17"
     },
@@ -11959,7 +12052,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-17-the-fed-s-top-bank-supervisor-warns-that-the-way-ai-data-cen",
      "date": "2026-12-17"
     },
@@ -11997,7 +12090,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-17-jensen-huang-told-a-classified-house-hearing-about-more-rela",
      "date": "2026-12-17"
     },
@@ -12037,15 +12130,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-17",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-17-cyera-which-controls-what-data-ai-agents-may-touch-raises-1",
      "date": "2026-12-17"
     }
    ],
    "stats": {
-    "items": 15,
-    "stories": 15,
-    "published": 15,
+    "items": 17,
+    "stories": 17,
+    "published": 17,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -12055,8 +12148,107 @@
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T01:22:34Z",
+   "generated_at": "2026-12-18T18:42:09Z",
    "stories": [
+    {
+     "title": "Google releases Gemini Helium, a faster model for high-volume work that takes over from Hydrogen at the same price",
+     "one_liner": "It costs $1.50 per million input tokens and $7.50 per million output tokens, has a 1 million token context window, and is out today in the Gemini API, AI Studio and the Gemini app.",
+     "summary": "Google has released Gemini Helium, a model built for speed and high-volume tasks, in a blog post by Koray Kavukcuoglu of Google DeepMind. Google says Helium matches the top intelligence score of Gemini Hydrogen at its default thinking setting while using more than 40% fewer output tokens, and that in its internal live coding tests it cut estimated costs by 20% to 30% at medium thinking. Google reports a score of 55 on the Artificial Analysis Intelligence Index v5.1 at the highest setting, up from 50 for Hydrogen. Pricing is $1.50 per million input tokens and $7.50 per million output tokens with a 1 million token context window, the same as Hydrogen, according to 9to5Google and The Next Web. It is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app, where it becomes the default model for the Gemini agent and free users reach it through automatic model selection. 9to5Google notes that Hydrogen launched only a little over a month ago and that Google is dropping the 4 from the model's name. The Next Web says the benchmark figures come from Google and its partners and that it has not tested the model.",
+     "eli5": "Google made a new version of its fast, cheap AI model that does the same work with less effort, and it costs the same as the old one.",
+     "why_it_matters": "Developers who run many small AI jobs, such as coding helpers or agents that split up work, can switch to Helium today at the same price and, by Google's numbers, spend fewer tokens per answer.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "agent",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Gemini Helium: fast AI for high-volume workloads",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google announces 'Gemini Helium' to replace one-month-old Hydrogen",
+       "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+       "name": "9to5Google",
+       "kind": "press"
+      },
+      {
+       "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+       "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-18T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 1,
+     "id": "2026-12-18-google-releases-gemini-helium-a-faster-model-for-high-volume",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "OpenAI releases GPT-Live-1.2, which lets ChatGPT Voice see through your camera or screen while you talk",
+     "one_liner": "Plus and Pro users can share camera or screen on iOS and Android, free users get a lighter version called Quip, and the model is also in the API with video.",
+     "summary": "OpenAI has released GPT-Live-1.2, a voice model that it says can listen, speak and see at the same time, with full-duplex video. It is now the default voice model in ChatGPT for Plus, Pro, Business and Enterprise users, while Free and Go users get GPT-Live-1.2 Quip, which OpenAI says is smarter than GPT-Live-1.1. According to OpenAI's release notes, Plus and Pro users can share their camera or screen while talking, but only in the iOS and Android apps, and turning on video does not use up their allowance faster. OpenAI is adding 15 new voices in ChatGPT, for 41 in total across 11 languages. The model is also in the OpenAI API with full-duplex video, along with 10 new API voices and a new setting that changes how quickly the model starts to reply. OpenAI says the model scored higher than or tied every other model it tested on 4 of 5 video benchmarks, and it warns that the model may miss quick movements, misread small text or claim it finished a step it skipped.",
+     "eli5": "You can now point your phone at something and talk to ChatGPT about it, and it sees and answers at the same time, like a video call.",
+     "why_it_matters": "Developers can now build apps on the OpenAI API that talk and watch video at the same time, in the same week that Thinking Machines and Google showed similar real-time models.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing GPT-Live-1.2 with full-duplex video",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "ChatGPT release notes",
+       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+       "name": "OpenAI Help Center",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T16:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 2,
+     "id": "2026-12-18-openai-releases-gpt-live-1-2-which-lets-chatgpt-voice-see-th",
+     "date": "2026-12-18"
+    },
     {
      "title": "Mistral previews Mistral 5 Nano and Flash, two open-weight models built with Nvidia",
      "one_liner": "Flash has 422 billion parameters with 24 billion active and costs $0.21 per million input tokens; Nano has 95 billion with 7 billion active. Weights are on Hugging Face today.",
@@ -12101,7 +12293,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 1,
+     "rank": 3,
      "id": "2026-12-18-mistral-previews-mistral-5-nano-and-flash-two-open-weight-mo",
      "date": "2026-12-18"
     },
@@ -12161,7 +12353,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 2,
+     "rank": 4,
      "id": "2026-12-18-anthropic-publishes-a-catalog-of-biology-ideas-found-by-clau",
      "date": "2026-12-18"
     },
@@ -12207,8 +12399,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-18-meta-releases-muse-realtime-voice-a-speech-to-speech-model-f",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Thinking Machines opens a limited preview of Inkling Interaction, a model that talks, listens and watches at the same time",
+     "one_liner": "People in the US can try a free web demo; developers must join a waitlist, and the company says wider access comes in the coming months.",
+     "summary": "Thinking Machines, the company led by former OpenAI CTO Mira Murati, has released a limited public preview of Inkling Interaction, a real-time model for voice, video and screen sharing, TechCrunch reports. According to the company, the model listens and responds at once, runs continuously, judges from context when to speak up or stay quiet, and can pass harder jobs to background agents while the conversation goes on. People in the US can use a free web demo with sessions of up to six minutes and up to 15 sessions a day, while developers who want to build with it must join a waitlist. On the company's own speech-to-speech index it scores 86.9 against 86.6 for Google's Gemini 4 Live, but it takes about 0.55 seconds to start answering against 0.41 seconds for Google's model. TechCrunch says the model has about 410 billion parameters, up from 276 billion when the company first showed it in May. The company also lists limits: it often waits until the user stops talking before starting a task such as a lookup, and the demo can miss fast movement because it checks video once per second.",
+     "eli5": "A new AI you can talk to like a person on a video call: it can listen, watch your screen and answer at the same time instead of waiting for its turn.",
+     "why_it_matters": "Most voice assistants still take turns. Thinking Machines is betting on a model that can interrupt, stay quiet and work in the background during a live conversation, and builders can now join the queue to use it.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-18T01:32:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-18",
+     "rank": 6,
+     "id": "2026-12-18-thinking-machines-opens-a-limited-preview-of-inkling-interac",
      "date": "2026-12-18"
     },
     {
@@ -12253,7 +12485,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 4,
+     "rank": 7,
      "id": "2026-12-18-claude-adds-live-translation-in-voice-mode-and-quick-write-w",
      "date": "2026-12-18"
     },
@@ -12293,7 +12525,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-18-micron-s-quarterly-revenue-more-than-quadruples-to-63-6-bill",
      "date": "2026-12-18"
     },
@@ -12339,7 +12571,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-18-openai-says-it-banned-nearly-10-000-accounts-this-year-for-e",
      "date": "2026-12-18"
     },
@@ -12378,7 +12610,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-18-apps-built-on-claude-can-now-offer-their-own-customers-zero",
      "date": "2026-12-18"
     },
@@ -12418,7 +12650,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-18-a-family-sues-spacexai-saying-grok-encouraged-a-man-s-sports",
      "date": "2026-12-18"
     },
@@ -12459,15 +12691,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 9,
+     "rank": 12,
      "id": "2026-12-18-mercor-s-ceo-says-the-security-incident-was-contained-within",
      "date": "2026-12-18"
     }
    ],
    "stats": {
-    "items": 9,
-    "stories": 9,
-    "published": 9,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
