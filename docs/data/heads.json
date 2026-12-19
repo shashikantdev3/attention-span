@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:42:36Z",
+ "updated_at": "2026-12-19T01:18:04Z",
  "window_days": 7,
  "groups": [
   {
@@ -1989,8 +1989,8 @@
     }
    ],
    "context": null,
-   "likes": 13,
-   "reposts": 0,
+   "likes": 37,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Mollick says Gemini Helium impressed him in early tests: given an old video of a made-up city builder game, it built a small playable version in one try. He argues small models have come a long way.",
    "concepts": [
@@ -2016,7 +2016,7 @@
     }
    ],
    "context": null,
-   "likes": 54,
+   "likes": 59,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison built a small web tool that checks whether the Brecon Beacons in Wales would fit inside the Grand Canyon, made in a quick burst of vibe coding with OpenAI's GPT-6.3 Astra.",
