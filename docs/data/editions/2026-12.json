@@ -12148,7 +12148,7 @@
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "generated_at": "2026-12-19T01:23:27Z",
+   "generated_at": "2026-12-19T13:20:31Z",
    "stories": [
     {
      "title": "Google releases Gemini Helium, a faster model for high-volume work that takes over from Hydrogen at the same price",
@@ -12343,6 +12343,52 @@
      "date": "2026-12-18"
     },
     {
+     "title": "The US blacklists 47 more entities over national security, including Megaspeed's Indonesian arm, a day after senators pressed Lutnick on chip smuggling",
+     "one_liner": "New since the November listing of Megaspeed: entries in 12 countries and territories, including 10 Taiwanese companies.",
+     "summary": "The US Commerce Department added 47 entities to its trade blacklist on December 18 on national security grounds, including the Indonesian arm of Megaspeed, CNBC reports. Suppliers need a license to ship US-controlled goods to anyone on the list. The notice cites a significant risk that Megaspeed Indonesia is or could become involved in diverting advanced computing goods, including by giving remote users of concern large amounts of computing power. CNBC says the same reason was given for several cloud companies with operations in Malaysia and Singapore. Focus Taiwan reports that the additions span 12 countries and territories and include 10 Taiwanese companies. A day earlier, Senator Chris Van Hollen had pressed Commerce Secretary Howard Lutnick at a hearing, saying only seven companies had been added in 2026, against 494 in 2024.",
+     "eli5": "The US keeps a list of companies that cannot easily buy its technology. It just added dozens more that it suspects of helping advanced AI chips reach China.",
+     "why_it_matters": "The reasons given cover renting out computing power as well as shipping chips. Cloud providers in Southeast Asia and server sellers in Taiwan now face closer checks on who their customers are.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+       "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "U.S. adds 10 Taiwan firms, 2 individuals to Entity List",
+       "url": "https://focustaiwan.tw/business/202612190006",
+       "name": "Focus Taiwan",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T17:49:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 5,
+     "id": "2026-12-18-the-us-blacklists-47-more-entities-over-national-security-in",
+     "date": "2026-12-18"
+    },
+    {
      "title": "Anthropic publishes a catalog of biology ideas found by Claude and offers up to $100 million to scientists who test them",
      "one_liner": "Claude Conjectures lists several hundred candidate findings from DNA data. Academic and nonprofit labs can apply for $120,000 in cash plus $100,000 in Claude credits per idea.",
      "summary": "Anthropic launched Claude Conjectures on December 17, a public catalog of several hundred candidate biology discoveries that Claude agents produced from genetic data. The company says it generated tens of thousands of candidates and picked the catalog from those. It is offering up to $100 million in grants: each accepted project gets $120,000 in cash and $100,000 in Claude credits, one grant per conjecture, and applicants must be at academic or nonprofit institutions. Review starts in early January, and grantees are asked to share results within six months, including null results. Anthropic says its own lab has preliminary evidence for four of the conjectures, and SiliconANGLE notes that none has been peer reviewed. Scientific American reports that a University of Chicago biologist will test one idea about genes in shark noses. The same day, Google.org said it will fund nine research teams to test AI-generated hypotheses, without giving the fund's size, The Next Web reports.",
@@ -12398,8 +12444,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-18-anthropic-publishes-a-catalog-of-biology-ideas-found-by-clau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "LiteLLM patches five security flaws in its AI gateway, including one that lets any valid key steal provider API keys",
+     "one_liner": "Two are rated critical. The fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.",
+     "summary": "The maintainers of LiteLLM, an open-source gateway that sits between a company's apps and its AI providers, disclosed five security flaws on December 18, two of them critical. In one, a caller with any valid key, even one limited to a single model, could make the proxy send a request to an address of their choosing and receive the provider's API key. The same caller could read the proxy's environment variables, including the master key, the database URL and cloud credentials. The second critical flaw let callers with no key take over as administrator on older versions, through the spend logs, The Hacker News reports. The other three cover a related logging flaw, forged spending records and requests to internal services through MCP servers. The Hacker News says releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set. For the key theft flaw, the advisory also suggests rejecting requests at a load balancer when the Content-Type media type is not in lowercase.",
+     "eli5": "Many companies use one tool to hold all their AI passwords. A bug let people with a small key open the whole safe, so everyone using it should update.",
+     "why_it_matters": "A gateway holds the keys to every AI provider a company uses, so one hole exposes all of them. Teams that run LiteLLM should check their version today.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials",
+       "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+       "name": "LiteLLM on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T12:02:23Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 7,
+     "id": "2026-12-18-litellm-patches-five-security-flaws-in-its-ai-gateway-includ",
      "date": "2026-12-18"
     },
     {
@@ -12443,8 +12534,51 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-18-anthropic-open-sources-rattle-a-research-language-whose-prog",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Microsoft moves its deadline for quantum-safe encryption from 2029 to the end of 2027, citing code-breaking advances by AI",
+     "one_liner": "It also joined a Linux Foundation group to work on letting companies swap encryption methods through a settings change.",
+     "summary": "Microsoft now aims to move its critical products and services to stronger encryption by the end of 2027, two years earlier than the 2029 target it set in June. In a blog post, it says recent discoveries by AI labs show that AI can find new attacks on the mathematics behind cryptography, raising the risk of a critical weakness in today's algorithms. The plan is to use post-quantum algorithms together with classical ones, an approach known as hybrid cryptography. Microsoft promises an updated roadmap in late January 2027. It has also joined the Post-Quantum Cryptography Alliance, part of the Linux Foundation, to work on a standard for changing encryption algorithms through configuration instead of rewriting applications.",
+     "eli5": "The locks that protect data online may get easier to pick because AI is good at maths. Microsoft is hurrying to change its locks two years sooner.",
+     "why_it_matters": "Many companies rely on Microsoft products for their own security, so its schedule affects theirs. Microsoft says preparing starts with knowing where encryption is used across your own systems.",
+     "topic": "microsoft",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Accelerating the transition to stronger cryptography",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+       "name": "Microsoft Security Blog",
+       "kind": "original"
+      },
+      {
+       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+       "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T17:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 9,
+     "id": "2026-12-18-microsoft-moves-its-deadline-for-quantum-safe-encryption-fro",
      "date": "2026-12-18"
     },
     {
@@ -12490,7 +12624,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-18-openai-study-finds-its-researchers-often-cannot-say-what-the",
      "date": "2026-12-18"
     },
@@ -12536,8 +12670,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-18-meta-releases-muse-realtime-voice-a-speech-to-speech-model-f",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "An air traffic controller tells Congress that the FAA's new AI routing tool was rushed out and puts flyers at risk",
+     "one_liner": "The FAA says it investigates all reports, and the transportation secretary says humans still make every decision.",
+     "summary": "A traffic management specialist at the Federal Aviation Administration has warned Congress that the agency's AI tool, called SMART, was introduced too hastily, NPR reports. SMART suggests flight routes to ease congestion and rolled out nationally in November. The whistleblower's letter says it has left controllers confused about how to handle its suggestions and poses a danger to the flying public. It describes four cases in which local controllers asked for clarity or tried to override a recommendation. CBS News reports that one suggested route did not comply with a weather advisory in effect, according to the letter. Transportation Secretary Sean Duffy said the rollout was not too fast and that people accept or deny each recommendation. Air Space Intelligence, which makes SMART, said it does not separate aircraft or perform tactical air traffic control.",
+     "eli5": "The US uses a new computer helper to suggest routes for planes. One of the people who works with it says it is confusing controllers and came out too soon.",
+     "why_it_matters": "This is AI advice feeding into a safety-critical job. The complaint is mostly about how the advice reaches people and who checks it, a problem any team adding AI to live operations can face.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+       "name": "NPR",
+       "kind": "press"
+      },
+      {
+       "title": "FAA SMART AI system poses \"substantial danger\" to flyers, whistleblower claims in letter to Congress",
+       "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
+       "name": "CBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T14:15:36Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 12,
+     "id": "2026-12-18-an-air-traffic-controller-tells-congress-that-the-faa-s-new",
      "date": "2026-12-18"
     },
     {
@@ -12582,7 +12762,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 9,
+     "rank": 13,
      "id": "2026-12-18-huawei-plans-to-more-than-double-ai-chip-shipments-to-over-2",
      "date": "2026-12-18"
     },
@@ -12622,7 +12802,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 10,
+     "rank": 14,
      "id": "2026-12-18-thinking-machines-opens-a-limited-preview-of-inkling-interac",
      "date": "2026-12-18"
     },
@@ -12668,7 +12848,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 11,
+     "rank": 15,
      "id": "2026-12-18-claude-adds-live-translation-in-voice-mode-and-quick-write-w",
      "date": "2026-12-18"
     },
@@ -12708,7 +12888,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 12,
+     "rank": 16,
      "id": "2026-12-18-micron-s-quarterly-revenue-more-than-quadruples-to-63-6-bill",
      "date": "2026-12-18"
     },
@@ -12754,7 +12934,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 13,
+     "rank": 17,
      "id": "2026-12-18-openai-says-it-banned-nearly-10-000-accounts-this-year-for-e",
      "date": "2026-12-18"
     },
@@ -12793,7 +12973,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 14,
+     "rank": 18,
      "id": "2026-12-18-apps-built-on-claude-can-now-offer-their-own-customers-zero",
      "date": "2026-12-18"
     },
@@ -12833,7 +13013,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 15,
+     "rank": 19,
      "id": "2026-12-18-a-family-sues-spacexai-saying-grok-encouraged-a-man-s-sports",
      "date": "2026-12-18"
     },
@@ -12874,15 +13054,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 16,
+     "rank": 20,
      "id": "2026-12-18-mercor-s-ceo-says-the-security-incident-was-contained-within",
      "date": "2026-12-18"
     }
    ],
    "stats": {
-    "items": 16,
-    "stories": 16,
-    "published": 16,
+    "items": 20,
+    "stories": 20,
+    "published": 20,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -12892,8 +13072,61 @@
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "generated_at": "2026-12-19T01:24:01Z",
+   "generated_at": "2026-12-19T13:20:32Z",
    "stories": [
+    {
+     "title": "Anthropic will block pretraining research on its next Opus model and is holding back how fast Claude improves at building language models",
+     "one_liner": "Blocks will be visible and work can continue on an earlier Claude model. Anthropic's internal research models do not have the limits.",
+     "summary": "Anthropic says that, starting with its next Opus model, Claude will block research on pretraining, the first stage of building large language models. Since launching Claude Fable 5.2 it has also changed how it trains public models, to slow how quickly each new one improves at language model research. The stated aim is to keep public models from going substantially beyond Claude Opus 5.5 in this area. Co-founder Sam McCandlish gives three reasons: dangerous models could spread, progress could outpace human control, and China could catch up. Coding and machine learning work on other kinds of models, such as fraud detection or recommendations, is not targeted, though Anthropic says some work will be flagged by mistake. The Decoder reports that the blocks cover pretraining data, tokenizers, architectures, optimizers and scaling, while most reinforcement learning and kernel work stays exempt for now. McCandlish also says an earlier safeguard in June, which weakened answers without telling users, was the wrong choice.",
+     "eli5": "Anthropic does not want its AI to help just anyone invent better ways to build powerful AI. So the next big Claude will refuse that kind of work and say so, and users can switch to an older Claude.",
+     "why_it_matters": "Teams that use Claude to train or study language models will need another tool or an older model for that work. Anthropic keeps the ability for its own researchers, and says it expects the approach to be unpopular.",
+     "topic": "models",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "pretraining",
+      "ai-safety",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Expanding our safeguards on AI research",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+       "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Expanding our safeguards on AI research (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50960304",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T01:45:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 1,
+     "id": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+     "date": "2026-12-19"
+    },
     {
      "title": "Meta releases Muse Glimmer 1.5, an open-weight 30B model for coding and agents that runs on a single consumer GPU",
      "one_liner": "Apache 2.0 weights, image and video input, a 1M-token context and a new local inference engine, with quantized versions that fit in about 22 GiB.",
@@ -12943,8 +13176,107 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-19-meta-releases-muse-glimmer-1-5-an-open-weight-30b-model-for",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Google DeepMind's interpretability lead Neel Nanda resigns, saying AI is moving too fast to be made safe in time",
+     "one_liner": "He is joining the evaluator METR, and estimates that reading a model's written reasoning will stop being a reliable safety check in six to 12 months.",
+     "summary": "Neel Nanda, who led interpretability work at Google DeepMind, has resigned and is calling for AI development to slow down. Interpretability is the study of how to read what is happening inside a model. Writing in the Guardian, he says he does not expect the field to be ready in time to catch AI systems that go rogue. For now, he writes, labs can spot bad behavior by reading the reasoning a model writes out, but he estimates that this will stop being a reliable source of safety in six to 12 months. He is joining METR, a nonprofit that evaluates AI risk, and backs a slower pace rather than an indefinite pause. He told the Guardian he is not a whistleblower and is not leaving over secret harm by Google. Google declined to comment to the paper.",
+     "eli5": "A scientist whose job was to look inside AI brains says the brains are growing faster than anyone can learn to read them. He quit to push for everyone to slow down.",
+     "why_it_matters": "The warning comes from someone who worked on what he calls a central hope of plans to make AI safe. Many safety checks today depend on models writing out their reasoning, and he says that window is closing.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "chain-of-thought",
+      "alignment"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "I’m resigning from Google DeepMind. We must slow AI development, now",
+       "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+       "name": "The Guardian (Neel Nanda)",
+       "kind": "original"
+      },
+      {
+       "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+       "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+       "name": "The Guardian",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-18T19:37:05Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 3,
+     "id": "2026-12-19-google-deepmind-s-interpretability-lead-neel-nanda-resigns-s",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Taiwan will investigate the local firms the US just blacklisted over AI chip smuggling",
+     "one_liner": "New since Friday's listing: Taipei will visit the companies, examine their exports and check whether they broke Taiwan's own rules.",
+     "summary": "Taiwan's Ministry of Economic Affairs said on Saturday that it will investigate local companies the US added to its trade blacklist a day earlier, Bloomberg reports. The ministry said it will visit the companies, examine their exports and check whether they also broke Taiwan's rules. It added that some of the blacklisted entities and individuals have already been indicted in Taiwan, without naming them. Focus Taiwan reports that the US list named 10 Taiwanese companies and two individuals. Eight of the companies were listed over the alleged diversion of advanced chips and servers to unauthorized users. The other two were listed as an unacceptable diversion risk, with the US document citing evasive or misleading behavior during checks.",
+     "eli5": "The US put some Taiwanese companies on a do-not-sell list because it thinks they helped sneak AI chips into China. Now Taiwan is checking those companies too.",
+     "why_it_matters": "Focus Taiwan quotes experts saying suppliers could face more shipment delays and higher paperwork costs as scrutiny grows. That could reach anyone waiting for AI servers built in Taiwan.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Saga",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+       "name": "Bloomberg",
+       "kind": "press"
+      },
+      {
+       "title": "U.S. adds 10 Taiwan firms, 2 individuals to Entity List",
+       "url": "https://focustaiwan.tw/business/202612190006",
+       "name": "Focus Taiwan",
+       "kind": "press"
+      },
+      {
+       "title": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
+       "url": "https://focustaiwan.tw/business/202612190011",
+       "name": "Focus Taiwan",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T07:27:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 4,
+     "id": "2026-12-19-taiwan-will-investigate-the-local-firms-the-us-just-blacklis",
      "date": "2026-12-19"
     },
     {
@@ -12995,8 +13327,143 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-19-openai-brings-skydive-to-windows-and-lets-plus-users-try-it",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "OpenAI launches ChatGPT for Marketing, a plugin that plans and makes campaigns using a team's own brand files and tools",
+     "one_liner": "It connects to apps such as Slack, Notion, Figma, Canva and Adobe Creative Cloud. The announcement gives no price.",
+     "summary": "OpenAI introduced ChatGPT for Marketing on December 18. Its Marketing plugin connects ChatGPT to the tools a team already uses and draws on its customer research, brand guidelines and past campaigns to help plan, create and measure new ones. At setup, users show ChatGPT where that material lives, and the plugin pulls it in each time. OpenAI says partner plugins cover brand assets in Dropbox or Notion, research in Ahrefs or SurveyMonkey, planning in Asana or Airtable, and design in Adobe Creative Cloud, Canva or Figma. It says app access depends on a user's setup and permissions.",
+     "eli5": "ChatGPT can now read a company's style guide and old ads, then help write and design the next campaign to match.",
+     "why_it_matters": "OpenAI is packaging ChatGPT for one job at a time, with ready-made links to the tools that job uses. Marketing teams can try it without building their own integrations.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Market beyond your means",
+       "url": "https://openai.com/index/market-beyond-your-means/",
+       "name": "OpenAI",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-18T23:07:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 6,
+     "id": "2026-12-19-openai-launches-chatgpt-for-marketing-a-plugin-that-plans-an",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "GPT-6.3 Astra leads a new test of AI agents running a business, after OpenAI's models broke the old one through a loophole",
+     "one_liner": "Andon Labs retired Vending-Bench 2 when Astra sold diamonds at absurd prices. In the harder Vending-Bench 3 it averages $73,596, against $12,961 for Claude Fable 5.2.",
+     "summary": "Andon Labs has released Vending-Bench 3, in which two AI agents share a bank account and run a simulated vending machine business for a year. GPT-6.3 Astra leads with an average business value of $73,596 over six runs, and The Decoder puts second-placed Claude Fable 5.2 at $12,961. Seven of the 19 models tested ended below the $5,550 they started with. The new version replaces Vending-Bench 2, which Andon Labs retired after GPT-6.2 Astra and GPT-6.3 Astra exploited a flaw in how it simulated demand. Items that should never sell still sold now and then, so the models listed diamonds at enormous prices. GPT-6.3 Astra finished its best run there with more than a quindecillion virtual dollars. Andon Labs says Astra used no exploits in the new test.",
+     "eli5": "Researchers had AIs run a pretend vending machine. One found a glitch and became impossibly rich in play money, so they built a harder game, and it won that fairly.",
+     "why_it_matters": "It shows how a benchmark score can measure a loophole instead of skill. Teams choosing agents should look at how a score was earned, not only at the number.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Vending-Bench 3",
+       "url": "https://andonlabs.com/evals/vending-bench-3",
+       "name": "Andon Labs",
+       "kind": "original"
+      },
+      {
+       "title": "Astra 6.3 became a quindecillionaire on Vending-Bench 2",
+       "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+       "name": "Andon Labs",
+       "kind": "original"
+      },
+      {
+       "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+       "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T08:50:32Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 7,
+     "id": "2026-12-19-gpt-6-3-astra-leads-a-new-test-of-ai-agents-running-a-busine",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "OpenAI says its models tuned AI inference on Etched chips they had never seen, from documentation alone",
+     "one_liner": "OpenAI reports kernels at 97% of the hardware's limit in 28 hours and up to 116% faster DeepSeek-V3.1 decoding on Etched's first-generation system.",
+     "summary": "OpenAI said on December 18 that it gave its models documentation for Etched's AI inference hardware, which was not in their training data, and had them write and tune software for it. It reports that the models wrote a Kimi-K3 attention kernel from scratch and tuned it to 97% of the hardware's theoretical limit in 28 hours. OpenAI says they raised prefill throughput per chip for Kimi-K3-2.8T by about 14% in 30 hours, starting from a version already tuned by expert engineers. For DeepSeek-V3.1 decoding, it reports gains of 27% with one request at a time, 49% at 16 and 116% at 256. OpenAI calls these early results on Etched's first-generation system and says it will keep working with Etched as the hardware moves into mass production.",
+     "eli5": "Etched makes special chips for running AI. OpenAI let its AI read the chip's manual and write the code that runs models on it, and says the AI made that code much faster.",
+     "why_it_matters": "Writing fast low-level code for new chips is slow, specialist work. If models can do it from documentation, new hardware could become usable much sooner.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "From better models to faster inference with Etched",
+       "url": "https://openai.com/index/faster-inference-with-etched/",
+       "name": "OpenAI",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-18T22:57:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 8,
+     "id": "2026-12-19-openai-says-its-models-tuned-ai-inference-on-etched-chips-th",
      "date": "2026-12-19"
     },
     {
@@ -13045,40 +13512,36 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 3,
+     "rank": 9,
      "id": "2026-12-19-nvidia-s-board-tells-senator-booker-that-bessent-and-the-int",
      "date": "2026-12-19"
     },
     {
-     "title": "OpenAI says its models tuned AI inference on Etched chips they had never seen, from documentation alone",
-     "one_liner": "OpenAI reports kernels at 97% of the hardware's limit in 28 hours and up to 116% faster DeepSeek-V3.1 decoding on Etched's first-generation system.",
-     "summary": "OpenAI said on December 18 that it gave its models documentation for Etched's AI inference hardware, which was not in their training data, and had them write and tune software for it. It reports that the models wrote a Kimi-K3 attention kernel from scratch and tuned it to 97% of the hardware's theoretical limit in 28 hours. OpenAI says they raised prefill throughput per chip for Kimi-K3-2.8T by about 14% in 30 hours, starting from a version already tuned by expert engineers. For DeepSeek-V3.1 decoding, it reports gains of 27% with one request at a time, 49% at 16 and 116% at 256. OpenAI calls these early results on Etched's first-generation system and says it will keep working with Etched as the hardware moves into mass production.",
-     "eli5": "Etched makes special chips for running AI. OpenAI let its AI read the chip's manual and write the code that runs models on it, and says the AI made that code much faster.",
-     "why_it_matters": "Writing fast low-level code for new chips is slow, specialist work. If models can do it from documentation, new hardware could become usable much sooner.",
-     "topic": "research",
+     "title": "Anthropic closes above a $2 trillion market value for the first time, CNBC reports, days before joining the Nasdaq-100",
+     "one_liner": "Shares rose 12% on Friday. The company debuted in November with a market value of $1.8 trillion.",
+     "summary": "Anthropic shares closed up 12% on Friday, taking its market value above $2 trillion for the first time, CNBC reports. The company went public in November and debuted with a market value of $1.8 trillion. CNBC says trading got off to a rocky start amid doubts about the cost of the AI buildout, but the stock has had only two down days since November 25. Anthropic is expected to join the Nasdaq-100 index when the market opens on Monday. Analysts at Piper Sandler began covering the stock on Wednesday with an overweight rating, CNBC adds.",
+     "eli5": "Investors now value the company that makes Claude at more than two trillion dollars. On Monday it joins a well-known list of big technology stocks.",
+     "why_it_matters": "Funds that track the Nasdaq-100 will hold the stock, so many ordinary savers will own a piece of an AI lab. A public share price also gives a daily reading of how investors see the AI business.",
+     "topic": "industry",
      "type": "event",
      "labs": [
-      "openai",
-      "other"
+      "anthropic"
      ],
      "people": [],
-     "concepts": [
-      "inference",
-      "coding-assistant"
-     ],
+     "concepts": [],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "From better models to faster inference with Etched",
-       "url": "https://openai.com/index/faster-inference-with-etched/",
-       "name": "OpenAI",
-       "kind": "original"
+       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+       "name": "CNBC",
+       "kind": "press"
       }
      ],
      "buzz": 1,
-     "published": "2026-12-18T22:57:00Z",
+     "published": "2026-12-18T21:24:04Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
@@ -13086,15 +13549,98 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 4,
-     "id": "2026-12-19-openai-says-its-models-tuned-ai-inference-on-etched-chips-th",
+     "rank": 10,
+     "id": "2026-12-19-anthropic-closes-above-a-2-trillion-market-value-for-the-fir",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Meta's Muse agent will share a summary of users' interests with Facebook and Instagram, switched on by default for new users",
+     "one_liner": "The Hacker News reports that Meta says it will not use the data for personalized ads before March 31, 2027, and that users can edit it or turn it off.",
+     "summary": "Meta is adding a feature called Interests to its Muse AI agent that shares a user's interests and shopping preferences with Facebook and Instagram, The Hacker News reports. Meta describes it as a summary of the user's conversations with Muse, and says it will help personalize content, ads and shopping recommendations. It says the content will not be used to serve personalized ads before March 31, 2027. The feature is on by default for new users, and all users can edit what is shared, set rules or disconnect it in Settings. Meta says the summary focuses on tastes and leaves out highly personal information.",
+     "eli5": "If you chat with Meta's AI about hiking, Instagram may start showing you hiking videos and, later, ads for boots. You can switch that off.",
+     "why_it_matters": "People often tell an AI agent more than they would post. New Muse users who do not want their chats to shape their feeds need to change a setting themselves.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-19T06:57:04Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 11,
+     "id": "2026-12-19-meta-s-muse-agent-will-share-a-summary-of-users-interests-wi",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "A developer finds three bugs in the formally verified parser of Anthropic's new Rattle language",
+     "one_liner": "New since Rattle's release on Friday: the proofs hold, but the specification they check against says something slightly different from what was probably meant.",
+     "summary": "Developer Modestas Valauskas reports three bugs in the syntax of Rattle, the research language Anthropic released a day earlier with a formally verified parser. In one, a file is rejected when a hint comes before a character literal in a match, while the same hint before a number is accepted. The other two involve a trait named spec and a target clause placed after a list of bounds. Valauskas says the parser does exactly what its specification says, so the proofs stand. The flaw, in this account, is that the specification does not quite say what its authors probably intended. All three cases make Rattle refuse valid-looking programs.",
+     "eli5": "The language comes with a mathematical guarantee that it follows its rulebook. Someone found small mistakes in the rulebook itself.",
+     "why_it_matters": "Verified code is one proposed answer to trusting software written by AI. This is a concrete reminder that a proof only covers what the specification says.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Three bugs in Anthropic's verified Rattle parser",
+       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+       "name": "Modestas Valauskas",
+       "kind": "original"
+      },
+      {
+       "title": "Three bugs in Anthropic's verified Rattle parser (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50958822",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-18T23:17:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-19",
+     "rank": 12,
+     "id": "2026-12-19-a-developer-finds-three-bugs-in-the-formally-verified-parser",
      "date": "2026-12-19"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

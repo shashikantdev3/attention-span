@@ -3,14 +3,14 @@
   {
    "date": "2026-12-19",
    "file": "2026-12.json",
-   "count": 4,
+   "count": 12,
    "spotlight": 0,
-   "lead": "Meta releases Muse Glimmer 1.5, an open-weight 30B model for coding and agents that runs on a single consumer GPU"
+   "lead": "Anthropic will block pretraining research on its next Opus model and is holding back how fast Claude improves at building language models"
   },
   {
    "date": "2026-12-18",
    "file": "2026-12.json",
-   "count": 16,
+   "count": 20,
    "spotlight": 0,
    "lead": "Google releases Gemini Helium, a faster model for high-volume work that takes over from Hydrogen at the same price"
   },
@@ -513,5 +513,5 @@
   }
  ],
  "latest": "2026-12-19",
- "updated": "2026-12-19T01:24:01Z"
+ "updated": "2026-12-19T13:20:50Z"
 }

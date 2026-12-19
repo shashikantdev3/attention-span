@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiteLLM patches five security flaws in its AI gateway, including one that lets any valid key steal provider API keys | Attention Span</title>
+<meta name="description" content="Two are rated critical. The fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-18-litellm-patches-five-security-flaws-in-its-ai-gateway-includ.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="LiteLLM patches five security flaws in its AI gateway, including one that lets any valid key steal provider API keys">
+<meta property="og:description" content="Two are rated critical. The fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-18-litellm-patches-five-security-flaws-in-its-ai-gateway-includ.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "LiteLLM patches five security flaws in its AI gateway, including one that lets any valid key steal provider AP", "description": "Two are rated critical. The fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.", "datePublished": "2026-12-18T12:02:23Z", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-18-litellm-patches-five-security-flaws-in-its-ai-gateway-includ.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv", "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-18.html">Friday, 18 December 2026</a>, Dev tools,
+2 sources</p>
+<h1>LiteLLM patches five security flaws in its AI gateway, including one that lets any valid key steal provider API keys</h1>
+<p class="one-liner">Two are rated critical. The fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.</p>
+<p>The maintainers of LiteLLM, an open-source gateway that sits between a company&#x27;s apps and its AI providers, disclosed five security flaws on December 18, two of them critical. In one, a caller with any valid key, even one limited to a single model, could make the proxy send a request to an address of their choosing and receive the provider&#x27;s API key. The same caller could read the proxy&#x27;s environment variables, including the master key, the database URL and cloud credentials. The second critical flaw let callers with no key take over as administrator on older versions, through the spend logs, The Hacker News reports. The other three cover a related logging flaw, forged spending records and requests to internal services through MCP servers. The Hacker News says releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set. For the key theft flaw, the advisory also suggests rejecting requests at a load balancer when the Content-Type media type is not in lowercase.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Many companies use one tool to hold all their AI passwords. A bug let people with a small key open the whole safe, so everyone using it should update.</p></div>
+<div class="why"><h4>Why it matters</h4><p>A gateway holds the keys to every AI provider a company uses, so one hole exposes all of them. Teams that run LiteLLM should check their version today.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv" rel="noopener">LiteLLM on GitHub: Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy&#x27;s credentials</a> <span class="kind">original</span></li><li><a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" rel="noopener">The Hacker News: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</a> <span class="kind">press</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><a class="chip concept" href="../c/mcp.html">Model Context Protocol (MCP)</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-18/2026-12-18-litellm-patches-five-security-flaws-in-its-ai-gateway-includ">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

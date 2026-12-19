@@ -671,3 +671,10 @@
 2026-12-17  https://x.com/arena/status/2133252852521083123 | Models naming other labs in their reasoning
 2026-12-18  https://x.com/AravSrinivas/status/2133618590335094924 | Srinivas on how Perplexity uses its own coding agent
 2026-12-18  https://x.com/perplexity_ai/status/2133618005741645871 | Perplexity launches Perplexity for Engineering
+2026-12-19  https://x.com/thinkymachines/status/2134054258844795086 | on agents fine-tuning models
+2026-12-19  https://x.com/alexandr_wang/status/2134033542409601057 | on Muse Glimmer 1.5
+2026-12-19  https://x.com/OpenAI/status/2134016302587035725 | on human oversight of agent research
+2026-12-19  https://x.com/NeelNanda5/status/2134011578966216936 | on leaving Google DeepMind
+2026-12-19  https://x.com/DrJimFan/status/2134010475092566277 | on a humanoid foundation model
+2026-12-19  https://x.com/ClaudeDevs/status/2134007389573517371 | on self-hosted managed agents
+2026-12-19  https://x.com/EpochAIResearch/status/2133993589546140079 | on signs of distillation

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:18:04Z",
+ "updated_at": "2026-12-19T13:20:50Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,162 @@
  ],
  "posts": [
   {
+   "id": "x-2134054258844795086",
+   "platform": "x",
+   "url": "https://x.com/thinkymachines/status/2134054258844795086",
+   "posted_at": "2026-12-18T22:32:38Z",
+   "date_only": false,
+   "text": "Agents let more people tinker, but are they any good? We’re releasing TinkerBench, a benchmark that measures how well agents fine-tune models on Tinker.\n\nThe best agents improve a model by 28%, and the fine-tuned model runs at about 1% of a frontier model's cost.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Agents let more people tinker, but are they any good? We’re releasing TinkerBench, a benchmark that measures how well agents fine-tune models on Tinker.<br><br>The best agents improve a model by 28%, and the fine-tuned model runs at about 1% of a frontier model&#39;s cost.…</p>&mdash; Thinking Machines (@thinkymachines) <a href=\"https://x.com/thinkymachines/status/2134054258844795086?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-thinking-machines",
+   "note": "on agents fine-tuning models",
+   "meaning": "Thinking Machines releases TinkerBench, a benchmark of how well AI agents fine-tune models on its Tinker service. It says the best agents improve a model by 28%, and the tuned model runs at about 1% of a frontier model's cost.",
+   "concepts": [
+    "fine-tuning",
+    "benchmark",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134033542409601057",
+   "platform": "x",
+   "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+   "posted_at": "2026-12-18T21:10:19Z",
+   "date_only": false,
+   "text": "🚨 OPEN MODEL ALERT 🚨 \n\n1/ muse glimmer 1.5 is here as our next open model!\n\nsame 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">🚨 OPEN MODEL ALERT 🚨 <br><br>1/ muse glimmer 1.5 is here as our next open model!<br><br>same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. <a href=\"https://t.co/6WOxDPBeVE\">pic.twitter.com/6WOxDPBeVE</a></p>&mdash; Alexandr Wang (@alexandr_wang) <a href=\"https://x.com/alexandr_wang/status/2134033542409601057?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "alexandr-wang",
+   "note": "on Muse Glimmer 1.5",
+   "meaning": "Alexandr Wang announces Muse Glimmer 1.5, Meta's next open model. He says it keeps the 30b architecture of version 1.0, handles bigger coding jobs, and still runs on a supported Mac or a PC with a single consumer GPU.",
+   "concepts": [
+    "open-weight-model",
+    "coding-assistant"
+   ],
+   "story": "2026-12-19-meta-releases-muse-glimmer-1-5-an-open-weight-30b-model-for",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134016302587035725",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2134016302587035725",
+   "posted_at": "2026-12-18T20:01:49Z",
+   "date_only": false,
+   "text": "We believe in the importance of preserving human understanding as we develop frontier AI.\n\nEven today, it's not always easy for researchers to determine what choices Codex made.\n\nWe're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We believe in the importance of preserving human understanding as we develop frontier AI.<br><br>Even today, it&#39;s not always easy for researchers to determine what choices Codex made.<br><br>We&#39;re sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on…</p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2134016302587035725?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "on human oversight of agent research",
+   "meaning": "OpenAI says it is not always easy for its own researchers to determine what choices Codex made. It shares early findings on human oversight of AI-assisted research and argues that preserving human understanding matters.",
+   "concepts": [
+    "ai-safety",
+    "agent"
+   ],
+   "story": "2026-12-18-openai-study-finds-its-researchers-often-cannot-say-what-the",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134011578966216936",
+   "platform": "x",
+   "url": "https://x.com/NeelNanda5/status/2134011578966216936",
+   "posted_at": "2026-12-18T19:43:03Z",
+   "date_only": false,
+   "text": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time</p>&mdash; Neel Nanda (@NeelNanda5) <a href=\"https://x.com/NeelNanda5/status/2134011578966216936?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "neel-nanda",
+   "note": "on leaving Google DeepMind",
+   "meaning": "Neel Nanda says he has resigned from Google after running its interpretability team for 3 years. He argues the field is not on track to solve AI safety in time, and that AI development must slow down.",
+   "concepts": [
+    "ai-safety",
+    "alignment"
+   ],
+   "story": "2026-12-19-google-deepmind-s-interpretability-lead-neel-nanda-resigns-s",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134010475092566277",
+   "platform": "x",
+   "url": "https://x.com/DrJimFan/status/2134010475092566277",
+   "posted_at": "2026-12-18T19:38:39Z",
+   "date_only": false,
+   "text": "All I want for Christmas is a humanoid robot that generalizes. 🎄\n\nMeet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild. We’re going to OPEN-source everything, just in time for you to unleash SOTA humanoids in your backyard!… https://t.co/qpvyv4T6t8",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">All I want for Christmas is a humanoid robot that generalizes. 🎄<br><br>Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild. We’re going to OPEN-source everything, just in time for you to unleash SOTA humanoids in your backyard!… <a href=\"https://t.co/qpvyv4T6t8\">https://t.co/qpvyv4T6t8</a></p>&mdash; Jim Fan (@DrJimFan) <a href=\"https://x.com/DrJimFan/status/2134010475092566277?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "jim-fan",
+   "note": "on a humanoid foundation model",
+   "meaning": "Jim Fan introduces SuperSonic, a single foundation model for humanoid robots that he says works without extra training in new settings. He says everything will be open-sourced.",
+   "concepts": [
+    "physical-ai",
+    "foundation-model",
+    "zero-shot"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134007389573517371",
+   "platform": "x",
+   "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
+   "posted_at": "2026-12-18T19:26:24Z",
+   "date_only": false,
+   "text": "Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:\n\n- Session history stays on your infra\n- Tools run in your sandboxes\n- Model calls go to the Claude API or your cloud provider\n\nWatch the Agents Forum talks: https://t.co/g7CRq0lmyu",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:<br><br>- Session history stays on your infra<br>- Tools run in your sandboxes<br>- Model calls go to the Claude API or your cloud provider<br><br>Watch the Agents Forum talks: <a href=\"https://t.co/g7CRq0lmyu\">https://t.co/g7CRq0lmyu</a></p>&mdash; ClaudeDevs (@ClaudeDevs) <a href=\"https://x.com/ClaudeDevs/status/2134007389573517371?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-claudedevs",
+   "note": "on self-hosted managed agents",
+   "meaning": "Anthropic describes self-hosted Claude Managed Agents, which run in a customer's own cloud or data center. Session history and tools stay there, while model calls go to the Claude API or a cloud provider.",
+   "concepts": [
+    "agent",
+    "agent-sandbox"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "x-2133993589546140079",
+   "platform": "x",
+   "url": "https://x.com/EpochAIResearch/status/2133993589546140079",
+   "posted_at": "2026-12-18T18:31:34Z",
+   "date_only": false,
+   "text": "Can models' outputs corroborate allegations of model distillation? We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Can models&#39; outputs corroborate allegations of model distillation? We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones. <a href=\"https://t.co/9Ek9yC5rz3\">pic.twitter.com/9Ek9yC5rz3</a></p>&mdash; Epoch AI (@EpochAIResearch) <a href=\"https://x.com/EpochAIResearch/status/2133993589546140079?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-epochai",
+   "note": "on signs of distillation",
+   "meaning": "Epoch AI compared the writing patterns of 131 AI models. It says statistical similarities suggest several prominent Chinese models learned from American ones, a practice known as distillation.",
+   "concepts": [
+    "distillation",
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-19"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n4xizh5p5s2t",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1989,8 +2145,8 @@
     }
    ],
    "context": null,
-   "likes": 37,
-   "reposts": 2,
+   "likes": 46,
+   "reposts": 3,
    "via": "feed",
    "meaning": "Mollick says Gemini Helium impressed him in early tests: given an old video of a made-up city builder game, it built a small playable version in one try. He argues small models have come a long way.",
    "concepts": [
@@ -2016,7 +2172,7 @@
     }
    ],
    "context": null,
-   "likes": 59,
+   "likes": 61,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison built a small web tool that checks whether the Brecon Beacons in Wales would fit inside the Grand Canyon, made in a quick burst of vibe coding with OpenAI's GPT-6.3 Astra.",
@@ -2898,7 +3054,7 @@
     }
    ],
    "context": null,
-   "likes": 1,
+   "likes": 2,
    "reposts": 0,
    "via": "feed",
    "meaning": "Russo explains that sales rows without a valid customer key all land in the same blank row. His article and video show how that row works in Direct Lake and how to find the real problems.",
@@ -3428,7 +3584,7 @@
    "links": [],
    "context": null,
    "likes": 96,
-   "reposts": 6,
+   "reposts": 7,
    "via": "feed",
    "meaning": "Mollick is surprised there is so little discussion of how AI's gains will be split among the labs, the companies that deploy it and the workers who find new ways to use it, given how central that fight was in earlier industrial revolutions.",
    "concepts": [],
