@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:20:50Z",
+ "updated_at": "2026-12-20T01:19:28Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,144 @@
  ],
  "posts": [
   {
+   "id": "x-2134316631728025785",
+   "platform": "x",
+   "url": "https://x.com/saranormous/status/2134316631728025785",
+   "posted_at": "2026-12-19T15:55:13Z",
+   "date_only": false,
+   "text": "impressive that the NYT, WSJ etc. are managing to publish their 30th speculative piece on Jensen’s personal life…but have completely missed covering the Friday evening ladder-pulling from Ant (no more ai for ai research, only for us internally) that has been almost universally…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">impressive that the NYT, WSJ etc. are managing to publish their 30th speculative piece on Jensen’s personal life…but have completely missed covering the Friday evening ladder-pulling from Ant (no more ai for ai research, only for us internally) that has been almost universally…</p>&mdash; sarah guo (@saranormous) <a href=\"https://x.com/saranormous/status/2134316631728025785?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sarah-guo",
+   "note": "Guo on Anthropic's pretraining block",
+   "meaning": "Guo criticizes the New York Times, WSJ and others for missing Anthropic's Friday evening announcement. She calls it ladder-pulling: no AI help for outside AI research, while Anthropic keeps it internally.",
+   "concepts": [
+    "pretraining"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4zrcw3apu26",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zrcw3apu26",
+   "posted_at": "2026-12-19T14:55:45Z",
+   "text": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?",
+   "links": [],
+   "context": null,
+   "likes": 52,
+   "reposts": 6,
+   "via": "feed",
+   "meaning": "Lambert argues that Anthropic is controlling knowledge in an authoritarian way in order to stop authoritarian countries from building AI, and questions whether that makes sense.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134295429923676256",
+   "platform": "x",
+   "url": "https://x.com/ylecun/status/2134295429923676256",
+   "posted_at": "2026-12-19T14:30:58Z",
+   "date_only": false,
+   "text": "\"Time to declaude\" \n💯",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">&quot;Time to declaude&quot; <br>💯</p>&mdash; Yann LeCun (@ylecun) <a href=\"https://x.com/ylecun/status/2134295429923676256?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "yann-lecun",
+   "note": "LeCun on Anthropic's pretraining block, covered by OfficeChai",
+   "meaning": "LeCun gives full marks to the phrase \"Time to declaude\", a call to stop using Claude that spread after Anthropic said its next Opus model will block pretraining research.",
+   "concepts": [
+    "pretraining"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n4zppt6f462w",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zppt6f462w",
+   "posted_at": "2026-12-19T14:27:10Z",
+   "text": "Anthropic’s guardrails against open science will rapidly increase AI risk\nDear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.\nwww.interconnects.ai/p/anthropics...",
+   "links": [
+    {
+     "text": "www.interconnects.ai/p/anthropics...",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+   },
+   "likes": 188,
+   "reposts": 33,
+   "via": "feed",
+   "meaning": "Lambert argues that Anthropic's limits on open science will raise AI risk, not lower it. His point is that knowledge is no safer in one company's hands, and that Anthropic cannot solve safety alone.",
+   "concepts": [
+    "ai-safety",
+    "pretraining"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134197705660416199",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2134197705660416199",
+   "posted_at": "2026-12-19T08:02:39Z",
+   "date_only": false,
+   "text": "I like Claude but given it’s downgraded me in the past from using Fable for the most mundane of tasks I expect Ant will do this more frequent \n\nAnthropic offers no transparency and it’s brand is “trust us we know what’s best for you”\n\nAs an engineer it doesn’t sit well with me https://t.co/Odl3toWH6C",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I like Claude but given it’s downgraded me in the past from using Fable for the most mundane of tasks I expect Ant will do this more frequent <br><br>Anthropic offers no transparency and it’s brand is “trust us we know what’s best for you”<br><br>As an engineer it doesn’t sit well with me <a href=\"https://t.co/Odl3toWH6C\">https://t.co/Odl3toWH6C</a></p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2134197705660416199?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "Orosz on Claude downgrades and trust",
+   "meaning": "Orosz likes Claude but says it has switched him away from Fable on the most mundane tasks. He expects more of this, and says Anthropic offers no transparency and asks users to trust it.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134178008927748568",
+   "platform": "x",
+   "url": "https://x.com/ClementDelangue/status/2134178008927748568",
+   "posted_at": "2026-12-19T06:44:23Z",
+   "date_only": false,
+   "text": "Sorry to be blunt Sam but I believe it’s a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You’re hurting legitimate research and businesses while bad guys are bypassing your safeguards…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Sorry to be blunt Sam but I believe it’s a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You’re hurting legitimate research and businesses while bad guys are bypassing your safeguards…</p>&mdash; clem 🤗 (@ClementDelangue) <a href=\"https://x.com/ClementDelangue/status/2134178008927748568?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "clem-delangue",
+   "note": "Hugging Face CEO on Anthropic's pretraining block",
+   "meaning": "Delangue tells Anthropic's Sam McCandlish that the decision is very bad and makes the world less safe by concentrating power in fewer hands. He argues it hurts legitimate research while bad actors get around the safeguards.",
+   "concepts": [
+    "pretraining",
+    "ai-safety"
+   ],
+   "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
    "id": "x-2134054258844795086",
    "platform": "x",
    "url": "https://x.com/thinkymachines/status/2134054258844795086",
@@ -1997,6 +2135,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-19"
+  },
+  {
+   "id": "x-2134052365368012944",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2134052365368012944",
+   "posted_at": "2026-12-18T22:25:07Z",
+   "date_only": false,
+   "text": "To recap where we are at right now: \n\n- Massive agent swarms are sufficiently fast and competent, and there is enough pressure to use them all the time for everything to avoid falling behind, that researchers at OpenAI only were able to correctly answer multiple choice questions… https://t.co/9YTpyXjYpY",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">To recap where we are at right now: <br><br>- Massive agent swarms are sufficiently fast and competent, and there is enough pressure to use them all the time for everything to avoid falling behind, that researchers at OpenAI only were able to correctly answer multiple choice questions… <a href=\"https://t.co/9YTpyXjYpY\">https://t.co/9YTpyXjYpY</a> <a href=\"https://t.co/fNFAo07SeL\">pic.twitter.com/fNFAo07SeL</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2134052365368012944?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Calvin on agent swarms and OpenAI researchers",
+   "meaning": "Calvin argues that AI agent swarms are now so fast and capable, and the pressure to use them so strong, that OpenAI researchers could correctly answer only some multiple choice questions. The embedded preview cuts off there.",
+   "concepts": [
+    "agent"
+   ],
+   "story": "2026-12-18-openai-study-finds-its-researchers-often-cannot-say-what-the",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
   },
   {
    "id": "x-2134033542409601057",
@@ -2145,7 +2304,7 @@
     }
    ],
    "context": null,
-   "likes": 46,
+   "likes": 56,
    "reposts": 3,
    "via": "feed",
    "meaning": "Mollick says Gemini Helium impressed him in early tests: given an old video of a made-up city builder game, it built a small playable version in one try. He argues small models have come a long way.",
@@ -2172,7 +2331,7 @@
     }
    ],
    "context": null,
-   "likes": 61,
+   "likes": 63,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison built a small web tool that checks whether the Brecon Beacons in Wales would fit inside the Grand Canyon, made in a quick burst of vibe coding with OpenAI's GPT-6.3 Astra.",
@@ -2264,7 +2423,7 @@
    "text": "The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations\n\nI think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs",
    "links": [],
    "context": null,
-   "likes": 126,
+   "likes": 128,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that the old \"data is the new oil\" idea still misleads organizations. He thinks many companies overrate their own data as a competitive advantage in the age of LLMs.",
@@ -2329,8 +2488,8 @@
    "text": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning. That includes voice, but also video (GPT-6.3 does lip reading) & finding online traces\n\nNot what anyone wanted, what is a path forward?",
    "links": [],
    "context": null,
-   "likes": 140,
-   "reposts": 22,
+   "likes": 144,
+   "reposts": 23,
    "via": "feed",
    "meaning": "Mollick argues that conventional ideas of privacy are dead: recording was already everywhere, and language models can now search it for meaning, including voice, lip reading from video and traces left online.",
    "concepts": [
@@ -2648,8 +2807,8 @@
    "text": "Scientists using AI report saving an average of 8 hours a week.\n\n2/3 say AI lets them tackle research questions that were previously impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data).",
    "links": [],
    "context": null,
-   "likes": 115,
-   "reposts": 13,
+   "likes": 116,
+   "reposts": 16,
    "via": "feed",
    "meaning": "Mollick shares survey results: scientists using AI report saving 8 hours a week on average, yet more of them say it pushes them toward safer research than riskier research. He suspects data availability is the reason.",
    "concepts": [],
@@ -2934,7 +3093,7 @@
    "links": [],
    "context": null,
    "likes": 121,
-   "reposts": 15,
+   "reposts": 16,
    "via": "feed",
    "meaning": "Mollick points to a Stanford survey of 1,853 US chatbot users: 79% say they saved time, 44% saved money, and 83% call AI positive for them. He stresses that people gain a lot from AI outside work.",
    "concepts": [

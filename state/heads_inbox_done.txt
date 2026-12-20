@@ -678,3 +678,8 @@
 2026-12-19  https://x.com/DrJimFan/status/2134010475092566277 | on a humanoid foundation model
 2026-12-19  https://x.com/ClaudeDevs/status/2134007389573517371 | on self-hosted managed agents
 2026-12-19  https://x.com/EpochAIResearch/status/2133993589546140079 | on signs of distillation
+2026-12-20  https://x.com/saranormous/status/2134316631728025785 | Guo on Anthropic's pretraining block
+2026-12-20  https://x.com/ylecun/status/2134295429923676256 | LeCun on Anthropic's pretraining block, covered by OfficeChai
+2026-12-20  https://x.com/GergelyOrosz/status/2134197705660416199 | linked in press coverage roundup
+2026-12-20  https://x.com/ClementDelangue/status/2134178008927748568 | Hugging Face CEO on Anthropic's pretraining block
+2026-12-20  https://x.com/_NathanCalvin/status/2134052365368012944 | linked in press coverage roundup

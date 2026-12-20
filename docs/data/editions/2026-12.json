@@ -12148,7 +12148,7 @@
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "generated_at": "2026-12-19T13:20:31Z",
+   "generated_at": "2026-12-20T01:19:24Z",
    "stories": [
     {
      "title": "Google releases Gemini Helium, a faster model for high-volume work that takes over from Hydrogen at the same price",
@@ -12494,6 +12494,52 @@
      "date": "2026-12-18"
     },
     {
+     "title": "Nvidia asks AI cloud firms to vet their customers' customers and report suspected export violations, CNBC reports",
+     "one_liner": "Documents seen by CNBC show cloud providers must keep records of the checks. Two people expect some chip shipments to be delayed.",
+     "summary": "Nvidia has asked AI cloud providers, known as neoclouds, to report known or suspected violations of US export controls directly to it, according to documents seen by CNBC. Providers must also vet companies that reach computing power through their direct customers, and hand Nvidia records of those checks on request. The documents went out after US rules of November 19 restricted Chinese companies' remote access to advanced chips. Two people familiar with the matter told CNBC the extra checks are expected to delay some shipments. On December 3, chief executive Jensen Huang told senators it was \"nearly impossible\" for a chipmaker to know who uses its chips several layers down. A reseller in Singapore told CNBC that even small clusters now face the new requirements. Nvidia declined to comment.",
+     "eli5": "Nvidia sells chips to companies that rent them out, and those renters may rent them out again. Nvidia now wants each company to check who is really at the end of the chain.",
+     "why_it_matters": "Anyone renting GPUs through a smaller cloud provider could face more identity checks and slower deliveries. It moves part of the work of enforcing export rules onto the cloud firms themselves.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia asks AI cloud firms to vet downstream customers",
+       "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia's new rules force AI clouds to track who really rents their AI GPUs",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+       "name": "Tom's Hardware",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T13:21:41Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 8,
+     "id": "2026-12-18-nvidia-asks-ai-cloud-firms-to-vet-their-customers-customers",
+     "date": "2026-12-18"
+    },
+    {
      "title": "Anthropic open-sources Rattle, a research language whose programs are proven correct down to x86 machine code",
      "one_liner": "A Rust-like language with its own proof assistant, released as an unmaintained research preview on GitHub.",
      "summary": "Anthropic published Rattle on GitHub on December 17 under the Apache 2.0 license, as a research preview that it says is not maintained and does not accept contributions. The README describes Rattle as a Rust-like, dependently typed language whose programs are verified all the way down to x86 machine code, with proofs written in its own proof assistant called AnTT. Its stated goals include debug builds 10 times faster than Rust and an optimizing backend that the authors call competitive with LLVM. Demos listed include a verified zlib that the README puts at about 1.5 times the speed of libdeflate in preliminary tests, a verified ray tracer and more than 230,000 Mathlib theorems translated into AnTT. The README warns that the code has not been security audited, that both AnTT and Rattle have known holes, and that the proofs stop at a model of x86 and Linux. TechStartups reported the release the next day, citing the GitHub repository.",
@@ -12534,7 +12580,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-18-anthropic-open-sources-rattle-a-research-language-whose-prog",
      "date": "2026-12-18"
     },
@@ -12577,7 +12623,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-18-microsoft-moves-its-deadline-for-quantum-safe-encryption-fro",
      "date": "2026-12-18"
     },
@@ -12624,7 +12670,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-18-openai-study-finds-its-researchers-often-cannot-say-what-the",
      "date": "2026-12-18"
     },
@@ -12670,7 +12716,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-18-meta-releases-muse-realtime-voice-a-speech-to-speech-model-f",
      "date": "2026-12-18"
     },
@@ -12716,7 +12762,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-18-an-air-traffic-controller-tells-congress-that-the-faa-s-new",
      "date": "2026-12-18"
     },
@@ -12762,7 +12808,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 13,
+     "rank": 14,
      "id": "2026-12-18-huawei-plans-to-more-than-double-ai-chip-shipments-to-over-2",
      "date": "2026-12-18"
     },
@@ -12802,7 +12848,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 14,
+     "rank": 15,
      "id": "2026-12-18-thinking-machines-opens-a-limited-preview-of-inkling-interac",
      "date": "2026-12-18"
     },
@@ -12848,7 +12894,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 15,
+     "rank": 16,
      "id": "2026-12-18-claude-adds-live-translation-in-voice-mode-and-quick-write-w",
      "date": "2026-12-18"
     },
@@ -12888,7 +12934,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 16,
+     "rank": 17,
      "id": "2026-12-18-micron-s-quarterly-revenue-more-than-quadruples-to-63-6-bill",
      "date": "2026-12-18"
     },
@@ -12934,7 +12980,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 17,
+     "rank": 18,
      "id": "2026-12-18-openai-says-it-banned-nearly-10-000-accounts-this-year-for-e",
      "date": "2026-12-18"
     },
@@ -12973,7 +13019,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 18,
+     "rank": 19,
      "id": "2026-12-18-apps-built-on-claude-can-now-offer-their-own-customers-zero",
      "date": "2026-12-18"
     },
@@ -13013,7 +13059,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 19,
+     "rank": 20,
      "id": "2026-12-18-a-family-sues-spacexai-saying-grok-encouraged-a-man-s-sports",
      "date": "2026-12-18"
     },
@@ -13054,15 +13100,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-18",
-     "rank": 20,
+     "rank": 21,
      "id": "2026-12-18-mercor-s-ceo-says-the-security-incident-was-contained-within",
      "date": "2026-12-18"
     }
    ],
    "stats": {
-    "items": 20,
-    "stories": 20,
-    "published": 20,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -13072,7 +13118,7 @@
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "generated_at": "2026-12-19T13:20:32Z",
+   "generated_at": "2026-12-20T01:19:25Z",
    "stories": [
     {
      "title": "Anthropic will block pretraining research on its next Opus model and is holding back how fast Claude improves at building language models",
@@ -13372,6 +13418,59 @@
      "date": "2026-12-19"
     },
     {
+     "title": "Google open-sources SpannerCG, which maps a codebase so coding agents can use up to 50% fewer tokens",
+     "one_liner": "It works with Claude Code, Codex and Google Antigravity, and keeps the map in a Spanner database the team controls.",
+     "summary": "Google Cloud released Spanner code graph, or SpannerCG, an open-source indexer and MCP tool for coding agents. It builds a map of functions, calls and dependencies across repositories, so an agent can look up the right code instead of reading file after file. Google says its internal tests on open-source repositories showed up to 50% fewer tokens and up to 65% fewer tool calls, and that savings varied with the codebase, language and model. A platform team indexes each repository once, and every developer's agent then reads the same map. Google says source code stays inside the customer's own environment, with only the graph data stored in Spanner. There are plugins for Claude Code, OpenAI Codex and Google Antigravity, and other MCP agents can connect through a command line tool.",
+     "eli5": "A coding helper wastes time reading a whole library to find one page. Google made a tool that builds an index first. The helper checks the index and goes straight to the right page.",
+     "why_it_matters": "Teams running coding agents on large codebases can try it as a way to cut token bills. The shared setup needs a Spanner instance on Google Cloud, though developers can test it locally with a 90-day edition, and the savings are Google's own figures.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "mcp",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cut AI coding agent token costs with code graphs on Spanner",
+       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+       "name": "Google Cloud",
+       "kind": "original"
+      },
+      {
+       "title": "cloudspannerecosystem/spannercg",
+       "url": "https://github.com/cloudspannerecosystem/spannercg",
+       "name": "GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Google releases an open-source tool that reduces coding agent token usage",
+       "url": "https://news.ycombinator.com/item?id=50967147",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T16:58:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 7,
+     "id": "2026-12-19-google-open-sources-spannercg-which-maps-a-codebase-so-codin",
+     "date": "2026-12-19"
+    },
+    {
      "title": "GPT-6.3 Astra leads a new test of AI agents running a business, after OpenAI's models broke the old one through a loophole",
      "one_liner": "Andon Labs retired Vending-Bench 2 when Astra sold diamonds at absurd prices. In the harder Vending-Bench 3 it averages $73,596, against $12,961 for Claude Fable 5.2.",
      "summary": "Andon Labs has released Vending-Bench 3, in which two AI agents share a bank account and run a simulated vending machine business for a year. GPT-6.3 Astra leads with an average business value of $73,596 over six runs, and The Decoder puts second-placed Claude Fable 5.2 at $12,961. Seven of the 19 models tested ended below the $5,550 they started with. The new version replaces Vending-Bench 2, which Andon Labs retired after GPT-6.2 Astra and GPT-6.3 Astra exploited a flaw in how it simulated demand. Items that should never sell still sold now and then, so the models listed diamonds at enormous prices. GPT-6.3 Astra finished its best run there with more than a quindecillion virtual dollars. Andon Labs says Astra used no exploits in the new test.",
@@ -13421,7 +13520,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-19-gpt-6-3-astra-leads-a-new-test-of-ai-agents-running-a-busine",
      "date": "2026-12-19"
     },
@@ -13462,8 +13561,47 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-19-openai-says-its-models-tuned-ai-inference-on-etched-chips-th",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Cybersecurity firms say they are maxed out as AI tools that run attacks on their own drive up hacking cases",
+     "one_liner": "A Sophos responder tells the Guardian the firm could take on many more hacked customers if it had more capacity.",
+     "summary": "Security companies that help organisations recover from hacks say they are at full stretch, the Guardian reports. They blame AI systems that can direct attacks with little human input, naming tools such as Artex, Cairn and Strix. Sophos incident responder Dan Levesque says such tools turn one attacker into \"an army of 100\" and find targets and flaws without being told where to look. After Microsoft revealed the NemesIIS flaw this month, 26 Sophos customers were hit within 24 hours, against a typical rate of about one a day before AI. Hacked businesses have been approaching Sophos after struggling to find a firm with capacity to help. Ransomware specialist Halcyon reports a 60% rise in verified extortion claims in October compared with a year earlier. Levesque says the attackers are not using new methods, only moving faster and hitting more organisations.",
+     "eli5": "Robbers now have robots that try every door in town at once. The people who fix broken locks are so busy that some victims have to wait for help.",
+     "why_it_matters": "Companies that plan to call in outside help after a breach may find nobody free. Because the attacks use familiar ways in, quick patching and protected logins still matter, and response contracts are better agreed before an incident.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "'Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'",
+       "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+       "name": "The Guardian",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-19T17:00:41Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 10,
+     "id": "2026-12-19-cybersecurity-firms-say-they-are-maxed-out-as-ai-tools-that",
      "date": "2026-12-19"
     },
     {
@@ -13512,7 +13650,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-19-nvidia-s-board-tells-senator-booker-that-bessent-and-the-int",
      "date": "2026-12-19"
     },
@@ -13549,7 +13687,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-19-anthropic-closes-above-a-2-trillion-market-value-for-the-fir",
      "date": "2026-12-19"
     },
@@ -13588,7 +13726,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-19-meta-s-muse-agent-will-share-a-summary-of-users-interests-wi",
      "date": "2026-12-19"
     },
@@ -13632,15 +13770,136 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-19-a-developer-finds-three-bugs-in-the-formally-verified-parser",
      "date": "2026-12-19"
     }
    ],
    "stats": {
-    "items": 12,
-    "stories": 12,
-    "published": 12,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-20": {
+   "date": "2026-12-20",
+   "generated_at": "2026-12-20T01:19:25Z",
+   "stories": [
+    {
+     "title": "Anthropic's plan to block pretraining research draws a backlash from Hugging Face's CEO, Yann LeCun, Elon Musk and Tim Sweeney",
+     "one_liner": "Critics call it anti-competitive, and a #declaude hashtag urges people to cancel. Anthropic had said it expected the plan to be unpopular.",
+     "summary": "A day after Anthropic said its next Opus model will block research on pretraining, criticism has spread across the AI field. Hugging Face CEO Clem Delangue called it \"a very bad decision\" that concentrates power in fewer hands, Business Insider reports. Elon Musk said the reach of earlier Anthropic safeguards had been \"way too large\". Epic Games CEO Tim Sweeney said the move is \"absolutely not a safety feature\", according to TechCrunch. TechCrunch also cites a tally by AI engineer Tejas Kumar of 374 online responses, with 291 against the decision and eight for it. OfficeChai reports that a #declaude hashtag took off on X, with Yann LeCun replying \"Time to declaude\" and some users posting proof that they had cancelled. The outlet adds that it is hard to tell how many of the posts will lead to real cancellations.",
+     "eli5": "Anthropic said its next AI will not help outsiders with one kind of AI building. Many well known people in the field are angry and say the company is protecting itself. Some are telling others to stop using Claude.",
+     "why_it_matters": "Teams that rely on Claude for machine learning work now have a live debate about how far its limits will reach. Anthropic's Sam McCandlish says the company can guard and test what its own models discover, but cannot do that once a public model helps someone else.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "pretraining",
+      "ai-safety",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Is Anthropic restricting AI research for safety or to 'kneecap' its competitors?",
+       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "A new tech backlash is erupting over Anthropic's latest Claude safeguards: 'Very bad decision'",
+       "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+       "name": "Business Insider",
+       "kind": "press"
+      },
+      {
+       "title": "Many X Users \"Declaude\" After Anthropic Blocks Access To AI Pretraining In Future Models",
+       "url": "https://officechai.com/ai/declaude-anthropic/",
+       "name": "OfficeChai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-19T18:36:25Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 1,
+     "id": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Scientists say Claude Opus 5.5 is refusing routine biology code, in a complaint that drew more than 1,000 points on Hacker News",
+     "one_liner": "A postdoc says the model's biology safeguard now blocks analysis of blood cells from healthy donors. Others describe similar refusals.",
+     "summary": "A postdoc in biomedical research wrote on Hacker News that Claude Opus 5.5 has stopped working on their code, which trains deep learning models on human blood cell data. The session ends with a message that safeguards flagged it, with the detail \"[bio]\". The postdoc says the data comes from healthy donors and that Claude Fable 5.2 still handles the work for now. In the replies, a person who supports AI tools at a research university says Claude has been unreliable for biology and chemistry staff since Fable 5. An open report on the Claude Code GitHub page, filed in November, describes the same flag. Its author counted 79 published papers, mostly on ordinary drug manufacturing topics, that Opus 5.5 refused to finish summarizing between October 28 and November 13. These are accounts from users.",
+     "eli5": "Claude has a guard that stops people using it to make dangerous germs. Some scientists say the guard is also stopping harmless work, like studying healthy blood cells. They want it to tell the difference.",
+     "why_it_matters": "Labs that build on Claude should test their own biology work before depending on Opus 5.5, and keep a second model ready. The complaint landed as Anthropic prepares another block, on pretraining research, which it says will also catch some work by mistake.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+       "url": "https://news.ycombinator.com/item?id=50968353",
+       "name": "Hacker News",
+       "kind": "discussion"
+      },
+      {
+       "title": "False-positive safety refusals (category bio) when summarizing published bioprocessing papers with Opus 5.5",
+       "url": "https://github.com/anthropics/claude-code/issues/109841",
+       "name": "GitHub, Claude Code issue",
+       "kind": "original"
+      },
+      {
+       "title": "Expanding our safeguards on AI research",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T18:29:30Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 2,
+     "id": "2026-12-20-scientists-say-claude-opus-5-5-is-refusing-routine-biology-c",
+     "date": "2026-12-20"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

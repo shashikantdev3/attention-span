@@ -1,16 +1,23 @@
 {
  "editions": [
   {
+   "date": "2026-12-20",
+   "file": "2026-12.json",
+   "count": 2,
+   "spotlight": 0,
+   "lead": "Anthropic's plan to block pretraining research draws a backlash from Hugging Face's CEO, Yann LeCun, Elon Musk and Tim Sweeney"
+  },
+  {
    "date": "2026-12-19",
    "file": "2026-12.json",
-   "count": 12,
+   "count": 14,
    "spotlight": 0,
    "lead": "Anthropic will block pretraining research on its next Opus model and is holding back how fast Claude improves at building language models"
   },
   {
    "date": "2026-12-18",
    "file": "2026-12.json",
-   "count": 20,
+   "count": 21,
    "spotlight": 0,
    "lead": "Google releases Gemini Helium, a faster model for high-volume work that takes over from Hydrogen at the same price"
   },
@@ -512,6 +519,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-19",
- "updated": "2026-12-19T13:20:50Z"
+ "latest": "2026-12-20",
+ "updated": "2026-12-20T01:19:50Z"
 }
