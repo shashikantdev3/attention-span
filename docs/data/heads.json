@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:19:28Z",
+ "updated_at": "2026-12-20T13:21:54Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,112 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n52utakoss2y",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
+   "posted_at": "2026-12-20T01:31:14Z",
+   "text": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
+   "links": [],
+   "context": null,
+   "likes": 63,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick suspects many families now have a story of an LLM catching a relative's significant medical issue. He expects the next common stories to be about agents saving money, such as by spotting a scam.",
+   "concepts": [
+    "llm",
+    "personal-agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134459705598894566",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2134459705598894566",
+   "posted_at": "2026-12-20T01:23:44Z",
+   "date_only": false,
+   "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:https://t.co/pm80XGnt8h",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:<a href=\"https://t.co/pm80XGnt8h\">https://t.co/pm80XGnt8h</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2134459705598894566?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman shares OpenAI's paper on the Birch and Swinnerton-Dyer rank conjecture",
+   "meaning": "Altman links to OpenAI's paper on the rank conjecture of Birch and Swinnerton-Dyer, a long-open problem about elliptic curves. He adds no comment beyond the subject.",
+   "concepts": [
+    "reasoning-model"
+   ],
+   "story": "2026-12-20-openai-says-an-internal-model-proved-the-rank-part-of-the-bi",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134458685774876774",
+   "platform": "x",
+   "url": "https://x.com/danintheory/status/2134458685774876774",
+   "posted_at": "2026-12-20T01:19:41Z",
+   "date_only": false,
+   "text": "We made a millennial update to our math repo.https://t.co/L9PlM2pi8K",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We made a millennial update to our math repo.<a href=\"https://t.co/L9PlM2pi8K\">https://t.co/L9PlM2pi8K</a></p>&mdash; Dan Roberts (@danintheory) <a href=\"https://x.com/danintheory/status/2134458685774876774?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "dan-roberts",
+   "note": "OpenAI's Dan Roberts announces the update to the company's math repository",
+   "meaning": "Roberts says OpenAI has made a \"millennial update\" to its public math repository, a pun on the Millennium Prize problems.",
+   "concepts": [
+    "reasoning-model"
+   ],
+   "story": "2026-12-20-openai-says-an-internal-model-proved-the-rank-part-of-the-bi",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134419454968971293",
+   "platform": "x",
+   "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+   "posted_at": "2026-12-19T22:43:48Z",
+   "date_only": false,
+   "text": "Open research helps everyone build safer AI agents.\n\nNVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them.\n\nSee the research: https://t.co/XN5aXhRQWm",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Open research helps everyone build safer AI agents.<br><br>NVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them.<br><br>See the research: <a href=\"https://t.co/XN5aXhRQWm\">https://t.co/XN5aXhRQWm</a> <a href=\"https://t.co/LMj6fHJ5Aw\">pic.twitter.com/LMj6fHJ5Aw</a></p>&mdash; NVIDIA AI (@NVIDIAAI) <a href=\"https://x.com/NVIDIAAI/status/2134419454968971293?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-nvidiaai",
+   "note": "Nvidia open-sources NOCA, a computer-use agent framework",
+   "meaning": "Nvidia introduces NOCA, an open framework that explores five controls outside the model to help agents stay within scope. Developers can test and improve them.",
+   "concepts": [
+    "computer-use",
+    "agent-sandbox",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134323421626404967",
+   "platform": "x",
+   "url": "https://x.com/natolambert/status/2134323421626404967",
+   "posted_at": "2026-12-19T16:22:12Z",
+   "date_only": false,
+   "text": "Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community, and my values.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Farewell, Claude. It was nice knowing you when your parent company wasn&#39;t actively degrading my experience, my community, and my values. <a href=\"https://t.co/YmCK2gfpKs\">pic.twitter.com/YmCK2gfpKs</a></p>&mdash; Nathan Lambert (@natolambert) <a href=\"https://x.com/natolambert/status/2134323421626404967?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-lambert",
+   "note": "Nathan Lambert on Anthropic's plan to block pretraining research",
+   "meaning": "Lambert says goodbye to Claude. He argues that its maker is actively degrading his experience, his community and his values.",
+   "concepts": [],
+   "story": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
    "id": "x-2134316631728025785",
    "platform": "x",
    "url": "https://x.com/saranormous/status/2134316631728025785",
@@ -2005,7 +2111,7 @@
    "text": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?",
    "links": [],
    "context": null,
-   "likes": 52,
+   "likes": 56,
    "reposts": 6,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic is controlling knowledge in an authoritarian way in order to stop authoritarian countries from building AI, and questions whether that makes sense.",
@@ -2013,6 +2119,27 @@
     "ai-governance"
    ],
    "story": "2026-12-19-anthropic-will-block-pretraining-research-on-its-next-opus-m",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "x-2134301548859559999",
+   "platform": "x",
+   "url": "https://x.com/natolambert/status/2134301548859559999",
+   "posted_at": "2026-12-19T14:55:17Z",
+   "date_only": false,
+   "text": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Anthropic&#39;s taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that? <a href=\"https://t.co/6wv9OLf5Na\">pic.twitter.com/6wv9OLf5Na</a></p>&mdash; Nathan Lambert (@natolambert) <a href=\"https://x.com/natolambert/status/2134301548859559999?ref_src=twsrc%5Etfw\">December 19, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-lambert",
+   "note": "Nathan Lambert on Anthropic's plan to block pretraining research",
+   "meaning": "Lambert argues that Anthropic is taking authoritarian-style actions to control knowledge in order to stop authoritarian countries from building AI, and questions whether that makes sense.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-20"
@@ -2057,8 +2184,8 @@
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
     "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
    },
-   "likes": 188,
-   "reposts": 33,
+   "likes": 212,
+   "reposts": 39,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic's limits on open science will raise AI risk, not lower it. His point is that knowledge is no safer in one company's hands, and that Anthropic cannot solve safety alone.",
    "concepts": [
@@ -2304,7 +2431,7 @@
     }
    ],
    "context": null,
-   "likes": 56,
+   "likes": 57,
    "reposts": 3,
    "via": "feed",
    "meaning": "Mollick says Gemini Helium impressed him in early tests: given an old video of a made-up city builder game, it built a small playable version in one try. He argues small models have come a long way.",
@@ -2331,7 +2458,7 @@
     }
    ],
    "context": null,
-   "likes": 63,
+   "likes": 64,
    "reposts": 4,
    "via": "feed",
    "meaning": "Willison built a small web tool that checks whether the Brecon Beacons in Wales would fit inside the Grand Canyon, made in a quick burst of vibe coding with OpenAI's GPT-6.3 Astra.",
@@ -3092,7 +3219,7 @@
    "text": "I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI outside of work.\n\nIn a Stanford survey of 1,853 US chatbot users, 79% say they saved time & 44% saved money. Overall, 83% say AI has been positive for them and 7% negative.",
    "links": [],
    "context": null,
-   "likes": 121,
+   "likes": 122,
    "reposts": 16,
    "via": "feed",
    "meaning": "Mollick points to a Stanford survey of 1,853 US chatbot users: 79% say they saved time, 44% saved money, and 83% call AI positive for them. He stresses that people gain a lot from AI outside work.",

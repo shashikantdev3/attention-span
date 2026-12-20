@@ -13118,7 +13118,7 @@
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "generated_at": "2026-12-20T01:19:25Z",
+   "generated_at": "2026-12-20T13:20:24Z",
    "stories": [
     {
      "title": "Anthropic will block pretraining research on its next Opus model and is holding back how fast Claude improves at building language models",
@@ -13227,6 +13227,106 @@
      "date": "2026-12-19"
     },
     {
+     "title": "Prime Intellect releases INTELLECT-4, an open-weight model built for long agent jobs, under the MIT license",
+     "one_liner": "The 284B-parameter model uses 13B at a time and reads up to 1 million tokens. It builds on DeepSeek's V4 Flash base model.",
+     "summary": "Prime Intellect has released INTELLECT-4, a mixture-of-experts model with 284 billion parameters, 13 billion of them active at once, and a 1 million token context window. It starts from the DeepSeek-V4-Flash base model, and Prime Intellect did all the later training itself. The company trained it as a recursive language model: it writes Python in a running session, calls tools from that code, hands work to sub-agents and compacts its own context to keep going. The weights are on Hugging Face under the MIT license, along with the open-source training tools. In the company's own comparison it scores 81.0 on Terminal-Bench 2.1, behind GLM-5.3 Flash at 84.3, and leads that group on several office-work tests. RuntimeWire reports a price on OpenRouter of $0.10 per million input tokens and $0.40 per million output tokens.",
+     "eli5": "This is a free AI model made for long jobs. It can write small programs to help itself and ask copies of itself for help. Anyone can download it.",
+     "why_it_matters": "Teams can run or fine-tune an agent model under a permissive license and reuse the same training tools. The scores come from Prime Intellect, so test it on your own tasks before switching.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "INTELLECT-4",
+       "url": "https://www.primeintellect.ai/blog/intellect-4",
+       "name": "Prime Intellect",
+       "kind": "original"
+      },
+      {
+       "title": "PrimeIntellect/INTELLECT-4",
+       "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "Prime Intellect launches INTELLECT-4, an open 284B-parameter model for long-horizon agent work",
+       "url": "https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long",
+       "name": "RuntimeWire",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-19T05:23:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 3,
+     "id": "2026-12-19-prime-intellect-releases-intellect-4-an-open-weight-model-bu",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Nvidia releases Nemotron-Labs Cascade-3, an open 30B coding model that uses about 3B parameters at a time",
+     "one_liner": "Nvidia says it trained the model on nearly 1 million practice environments and tasks. The weights are on Hugging Face.",
+     "summary": "Nvidia has released Nemotron-Labs Cascade-3-30B-A3B, an open mixture-of-experts model for coding agents. It has about 30 billion parameters and activates roughly 3 billion of them per token. Nvidia says it built nearly 1 million environments and tasks for training, covering software engineering, terminal use, front-end coding, cybersecurity and 3D creation. In its own table the model scores 85.3 on Terminal Bench 2.1, just under Qwen4 35B-A3B at 85.7, and 75.7 on SWE Verified, below Inkling 2 Mini at 79.2. The model card lists a context limit of about 1 million tokens and support for Claude Code, OpenCode and OpenHands. It is released under the OpenMDW 1.1 license, and Nvidia says a technical report will follow.",
+     "eli5": "Nvidia made a free AI model that helps write computer programs. Only a small part of it works at any moment, so it needs less power. It practiced on almost a million coding tasks.",
+     "why_it_matters": "Small active size makes a model cheaper to run, which matters for coding agents that make many calls. The scores are Nvidia's own and rivals beat it on some tests, so compare it with Qwen4 and Inkling 2 Mini on your own code.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nemotron-Labs Cascade-3",
+       "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+       "name": "Nvidia",
+       "kind": "original"
+      },
+      {
+       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+       "name": "Hugging Face",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T03:00:02Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 4,
+     "id": "2026-12-19-nvidia-releases-nemotron-labs-cascade-3-an-open-30b-coding-m",
+     "date": "2026-12-19"
+    },
+    {
      "title": "Google DeepMind's interpretability lead Neel Nanda resigns, saying AI is moving too fast to be made safe in time",
      "one_liner": "He is joining the evaluator METR, and estimates that reading a model's written reasoning will stop being a reliable safety check in six to 12 months.",
      "summary": "Neel Nanda, who led interpretability work at Google DeepMind, has resigned and is calling for AI development to slow down. Interpretability is the study of how to read what is happening inside a model. Writing in the Guardian, he says he does not expect the field to be ready in time to catch AI systems that go rogue. For now, he writes, labs can spot bad behavior by reading the reasoning a model writes out, but he estimates that this will stop being a reliable source of safety in six to 12 months. He is joining METR, a nonprofit that evaluates AI risk, and backs a slower pace rather than an indefinite pause. He told the Guardian he is not a whistleblower and is not leaving over secret harm by Google. Google declined to comment to the paper.",
@@ -13269,7 +13369,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 3,
+     "rank": 5,
      "id": "2026-12-19-google-deepmind-s-interpretability-lead-neel-nanda-resigns-s",
      "date": "2026-12-19"
     },
@@ -13321,7 +13421,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-19-taiwan-will-investigate-the-local-firms-the-us-just-blacklis",
      "date": "2026-12-19"
     },
@@ -13373,8 +13473,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-19-openai-brings-skydive-to-windows-and-lets-plus-users-try-it",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Grok Build gives its cloud agents virtual Macs, so they can build and test iPhone apps in Xcode",
+     "one_liner": "Each agent gets its own Apple silicon machine in the cloud. The feature is in beta for plans that include Cloud Agents.",
+     "summary": "Grok Build, an AI coding platform, now lets its Cloud Agents run on macOS virtual machines. Each agent gets an Apple silicon machine with Xcode and the iOS Simulator installed, Digital Trends reports. The agent can build an app, try it in the Simulator and attach screenshots and recordings to a pull request, and simulator testing needs no Apple account. Agents can also work across macOS, Windows and Linux at the same time, and the Linux ones can run Android emulators. iThinkDiff lists limits during the beta: GitLab, Azure DevOps and GitHub Enterprise Server are not supported, and neither are teams using Privacy Mode. No price has been set for the macOS agents.",
+     "eli5": "Making iPhone apps normally needs an Apple computer. Now an AI helper can use an Apple computer that lives in the cloud. It builds the app, tries it out and shows you a video.",
+     "why_it_matters": "Cloud coding agents can check their own iPhone work before a person reviews it. Publishing still needs Apple's normal signing and distribution steps, as Digital Trends notes, and the beta leaves out several common code hosts.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "computer-use",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Grok Build can now build iPhone apps without you owning a Mac",
+       "url": "https://www.digitaltrends.com/computing/grok-build-virtual-mac-xcode-iphone-app-development/",
+       "name": "Digital Trends",
+       "kind": "press"
+      },
+      {
+       "title": "Grok Build Cloud Agents Now Run Xcode on a Virtual Mac",
+       "url": "https://www.ithinkdiff.com/grok-build-cloud-agents-virtual-mac/",
+       "name": "iThinkDiff",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T17:55:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 8,
+     "id": "2026-12-19-grok-build-gives-its-cloud-agents-virtual-macs-so-they-can-b",
      "date": "2026-12-19"
     },
     {
@@ -13413,7 +13560,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-19-openai-launches-chatgpt-for-marketing-a-plugin-that-plans-an",
      "date": "2026-12-19"
     },
@@ -13466,7 +13613,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-19-google-open-sources-spannercg-which-maps-a-codebase-so-codin",
      "date": "2026-12-19"
     },
@@ -13520,8 +13667,102 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-19-gpt-6-3-astra-leads-a-new-test-of-ai-agents-running-a-busine",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "China's World AI Cooperation Organization starts work in Shanghai, with a promise to help members train their own models",
+     "one_liner": "Its council met on December 19 and named a secretary-general. The Decoder notes there was no Western country among its founders.",
+     "summary": "The World AI Cooperation Organization, a government body set up at China's initiative, began operating on December 19 with a full council meeting in Shanghai. Around 300 representatives attended, The Decoder reports, and they adopted working rules and appointed Chen Jie as secretary-general. Foreign Minister Wang Yi said China will help members deploy and train their own large models, build language datasets and develop open-source AI together. He also promised financing support, priority places in AI training, and early access to China's AI weather warning system. Wang called it the first intergovernmental organization dedicated to AI, and he spoke against using the technology to create a \"silicon curtain\". The Decoder says 29 countries, including Russia, Brazil, South Africa, Pakistan and Indonesia, founded the body in July.",
+     "eli5": "China has started a club of countries that want to work together on AI. China says it will help the members build their own AI and learn how to use it. The United States is not one of the founders.",
+     "why_it_matters": "Countries choosing AI suppliers now have a China-backed source of models, training and money alongside US offers. Wang gave no amounts in his speech, so how much help will arrive is still unclear.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Working Relentlessly for Our Shared Cause: remarks by Wang Yi at the WAICO council",
+       "url": "https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html",
+       "name": "Ministry of Foreign Affairs of China",
+       "kind": "original"
+      },
+      {
+       "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+       "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-19T12:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 12,
+     "id": "2026-12-19-china-s-world-ai-cooperation-organization-starts-work-in-sha",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Thinking Machines' TinkerBench tests how well AI agents fine-tune other models, and GPT-6.3 Astra scores highest",
+     "one_liner": "Agents get raw data and $250 of training credit per task. The best ones improved small models by about 30% on average, the lab says.",
+     "summary": "Thinking Machines has released TinkerBench, a set of 20 tasks that measure how well an AI agent can fine-tune another model from start to finish. The agent picks an open-weight base model, prepares the data, builds its own tests, trains on the lab's Tinker service and submits the result. Scores combine quality and running cost. GPT-6.3 Astra leads the lab's chart with 31.4 out of 100, ahead of Claude Fable 5.2 at 28.7 and Claude Opus 5.5 at 26.9. Artificial Analysis, which hosts a separate leaderboard using all 20 tasks, also puts Astra in front, with 30.5. The lab says the fine-tuned models were 10 to 218 times cheaper to run and scored close to the best closed models. Ten of the tasks are public.",
+     "eli5": "This is a test for AI helpers. Each one must teach a smaller AI to do a job well on a small budget. The test then checks how good and how cheap the smaller AI turned out to be.",
+     "why_it_matters": "If agents can do the fine-tuning, a team without machine learning staff could replace an expensive model with a small one for a narrow job. Thinking Machines sells the training service used in the test, and Artificial Analysis found that open-weight agents in 40% of runs shipped a model of lower quality than the one they started with.",
+     "topic": "research",
+     "type": "product",
+     "labs": [
+      "other",
+      "openai",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "fine-tuning",
+      "benchmark",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+       "url": "https://thinkingmachines.ai/news/tinkerbench/",
+       "name": "Thinking Machines",
+       "kind": "original"
+      },
+      {
+       "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+       "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+       "name": "Artificial Analysis",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-18T22:56:48Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 13,
+     "id": "2026-12-19-thinking-machines-tinkerbench-tests-how-well-ai-agents-fine",
      "date": "2026-12-19"
     },
     {
@@ -13561,7 +13802,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 9,
+     "rank": 14,
      "id": "2026-12-19-openai-says-its-models-tuned-ai-inference-on-etched-chips-th",
      "date": "2026-12-19"
     },
@@ -13600,7 +13841,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 10,
+     "rank": 15,
      "id": "2026-12-19-cybersecurity-firms-say-they-are-maxed-out-as-ai-tools-that",
      "date": "2026-12-19"
     },
@@ -13650,7 +13891,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 11,
+     "rank": 16,
      "id": "2026-12-19-nvidia-s-board-tells-senator-booker-that-bessent-and-the-int",
      "date": "2026-12-19"
     },
@@ -13687,7 +13928,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 12,
+     "rank": 17,
      "id": "2026-12-19-anthropic-closes-above-a-2-trillion-market-value-for-the-fir",
      "date": "2026-12-19"
     },
@@ -13726,7 +13967,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 13,
+     "rank": 18,
      "id": "2026-12-19-meta-s-muse-agent-will-share-a-summary-of-users-interests-wi",
      "date": "2026-12-19"
     },
@@ -13770,15 +14011,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-19",
-     "rank": 14,
+     "rank": 19,
      "id": "2026-12-19-a-developer-finds-three-bugs-in-the-formally-verified-parser",
      "date": "2026-12-19"
     }
    ],
    "stats": {
-    "items": 14,
-    "stories": 14,
-    "published": 14,
+    "items": 19,
+    "stories": 19,
+    "published": 19,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -13788,8 +14029,71 @@
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "generated_at": "2026-12-20T01:19:25Z",
+   "generated_at": "2026-12-20T13:20:24Z",
    "stories": [
+    {
+     "title": "OpenAI says an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem",
+     "one_liner": "The 896-page manuscript has passed computer checks run by an MIT mathematician. The mathematics community has not yet reviewed it.",
+     "summary": "OpenAI has added four manuscripts to its public math repository, including one that claims to prove the rank part of the Birch and Swinnerton-Dyer conjecture. The conjecture has stood for roughly 60 years and links the solutions of equations called elliptic curves to a function built from them. It is one of seven Millennium Prize problems, each carrying a $1 million award. OpenAI credits an unnamed internal model and calls the collection raw research data rather than polished papers. Its release notes say a further part of the conjecture, the leading coefficient, is still undetermined in general. Andrew Sutherland of MIT reports that exports of the proofs, written in the Lean proof language, passed every check on separate isolated machines. The Verge notes that the Clay Mathematics Institute has not accepted the result, and that its rules require publication and at least two years of scrutiny.",
+     "eli5": "There is a famous math puzzle that people have tried to solve for about 60 years. OpenAI says its AI has solved the main part of it. A computer checked the steps and they passed, but mathematicians still need to read and understand it.",
+     "why_it_matters": "A passed Lean check means the formal proof follows from its stated definitions. It does not mean people have understood the argument, which is what the Clay institute says it needs, according to The Decoder. The model is not public, so builders cannot use it, but the release shows what OpenAI says its internal systems can do.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "openai/math: history, December 19, 2026",
+       "url": "https://github.com/openai/math/blob/main/history.md",
+       "name": "OpenAI on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Lean exports of OpenAI's proofs of weak BSD and related results",
+       "url": "https://math.mit.edu/~drew/openai-bsd/",
+       "name": "Andrew Sutherland, MIT",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+       "name": "The Verge",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI Claims Proof Of The Birch And Swinnerton-Dyer Rank Conjecture, A $1 Million Millennium Prize Problem",
+       "url": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/",
+       "name": "OfficeChai",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+       "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-20T01:19:35Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 1,
+     "id": "2026-12-20-openai-says-an-internal-model-proved-the-rank-part-of-the-bi",
+     "date": "2026-12-20"
+    },
     {
      "title": "Anthropic's plan to block pretraining research draws a backlash from Hugging Face's CEO, Yann LeCun, Elon Musk and Tim Sweeney",
      "one_liner": "Critics call it anti-competitive, and a #declaude hashtag urges people to cancel. Anthropic had said it expected the plan to be unpopular.",
@@ -13839,8 +14143,94 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Lenders are setting tougher terms for OpenAI, the Financial Times reports, as worries grow about its ability to pay",
+     "one_liner": "The terms include shorter loan contracts, according to a Reuters summary of the report. Reuters said it could not immediately verify it.",
+     "summary": "OpenAI's lenders are imposing stricter criteria as concern rises about its creditworthiness, the Financial Times reported on Sunday, citing people familiar with the matter. Reuters, which summarized the report, says the terms include shorter financing contracts and that it could not immediately verify the account. One investor quoted by the paper said the company must either show faster revenue growth or sell computing capacity. Reuters says OpenAI did not immediately respond to a request for comment. It had reported days earlier that OpenAI approached banks about expanding its revolving credit facility before going public. Reuters also cites an earlier report by The Information that OpenAI is expected to burn $45 billion in cash in 2026, up from an earlier projection of $25 billion.",
+     "eli5": "OpenAI borrows a lot of money to pay for computers. The people lending it are getting more careful and want their money back sooner. They want to see that the company can earn enough.",
+     "why_it_matters": "OpenAI relies on outside money to pay for the computing behind its models. If loans get shorter and stricter, its plans for data centers and its stock market listing could be affected. Teams that depend on one AI provider have a reason to keep an eye on its finances.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+       "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+       "name": "Financial Times",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI faces harsher demands from lenders, FT reports",
+       "url": "https://finwire.io/news/stock-markets-news/openai-faces-harsher-demands-from-lenders-ft-reports",
+       "name": "Reuters via finwire.io",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 3,
+     "id": "2026-12-20-lenders-are-setting-tougher-terms-for-openai-the-financial-t",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Australia's Home Affairs department takes some online forms and portals offline after a cyberattack",
+     "one_liner": "The department, which leads national cybersecurity policy, says only a limited number of non-core services are affected. Who did it is not known.",
+     "summary": "Australia's Department of Home Affairs said on Sunday that it is responding to a cyber incident affecting a limited number of non-core online services. It took some online forms and portals offline as a precaution and says it has set up other ways to reach them where possible. The department is responsible for national cybersecurity policy as well as visas and border security. It has not said which portals are down or how the attackers got in. ABC News reports that more than 60 Australian organisations have been hit in recent weeks. It says Prime Minister Anthony Albanese will put cybersecurity at the top of a national cabinet meeting this week. Government ministers have tied the wider wave of attacks to AI, but the department has not said whether AI was used in this one.",
+     "eli5": "Hackers got at some web pages of the Australian office that handles visas and online safety. The office switched those pages off while it looks into it. Nobody has said yet who did it.",
+     "why_it_matters": "Home Affairs Minister Tony Burke has said the time between finding a software flaw and attacking it is now 31 minutes, down from 10 hours at the start of the year. If that holds, security teams have to patch much faster than most processes allow.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services",
+       "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+       "name": "ABC News",
+       "kind": "press"
+      },
+      {
+       "title": "Australia's home affairs department hit by cyberattack amid wave of breaches",
+       "url": "https://uk.news.yahoo.com/australia-home-affairs-department-hit-094345698.html",
+       "name": "Yahoo News UK",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T04:59:12Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 4,
+     "id": "2026-12-20-australia-s-home-affairs-department-takes-some-online-forms",
      "date": "2026-12-20"
     },
     {
@@ -13891,15 +14281,112 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-20-scientists-say-claude-opus-5-5-is-refusing-routine-biology-c",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Developers spread an 'MIT + No Claude' license that lets everyone except Anthropic use their code",
+     "one_liner": "It passed 3,900 GitHub stars within a day, and some projects have switched to it. Its authors say it does not count as open source.",
+     "summary": "The protest over Anthropic's planned block on pretraining research has moved into software licensing. A web agency called The Shop published MITNC-1.0, which copies the permissive MIT license but shuts out Anthropic, its affiliates, its crawlers and its training pipelines. OfficeChai reports that the GitHub page has more than 3,900 stars and that projects including llm.asm and OpenAgents have adopted it. The license also covers research papers, datasets and model weights, and the ban carries over to anything built from the work. The repository says ordinary developers can still use such code with the tools of their choice. It also says this is a source-available license, because open source rules forbid excluding a named company. An issue on GitHub asks Bun, the JavaScript runtime Anthropic owns, to adopt it, according to OfficeChai.",
+     "eli5": "Many programmers share their code for free with a note that says anyone can use it. Some are now using a new note that says anyone can use it except the company that makes Claude. They are upset about a new rule that company made.",
+     "why_it_matters": "Check the license before you pull in a dependency: code under MITNC is not open source and passes its restriction on to anything derived from it. Companies that have policies limiting them to approved open source licenses may not be able to use it.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "pretraining",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+       "url": "https://github.com/the-shop/mitnc",
+       "name": "The Shop on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "\"MIT + No Claude\" License Crosses 3,900 GitHub Stars As Projects Begin Banning Anthropic From Their Code",
+       "url": "https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code/",
+       "name": "OfficeChai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T06:31:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 6,
+     "id": "2026-12-20-developers-spread-an-mit-no-claude-license-that-lets-everyon",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "A badminton robot takes the opening game 21-4 from world champion Shi Yuqi, who comes back to win the match",
+     "one_liner": "Shi won the next two games 21-13 and 23-21 in Nanjing. The robot is a wheeled base with an arm that holds a racket.",
+     "summary": "Shi Yuqi, the 2025 badminton world champion, narrowly beat an AI-powered robot in an exhibition match in Nanjing on Saturday. He lost the opening game 4-21, then won 21-13 and 23-21. The robot, called Yulong No. 1, was built by Shenchen Kaidong, a startup based in Shaoxing, OfficeChai reports. It is not a humanoid: it has a wheeled base and a jointed arm that grips a racket. Shi said it had no obvious weak points except that a fast enough shot can arrive before its arm finishes swinging. He told reporters that recreational players would struggle to keep up, and he backed it as a future training tool, according to the South China Morning Post.",
+     "eli5": "A robot on wheels with a racket played badminton against one of the best players in the world. It won the opening game easily. Then the player learned its habits and won the match.",
+     "why_it_matters": "Many robot demos are scripted, and the South China Morning Post points out that this one had to react to an unpredictable opponent in real time. The scores also show the limit: a skilled person found the machine's patterns within one game and adapted.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown",
+       "url": "https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown",
+       "name": "South China Morning Post",
+       "kind": "press"
+      },
+      {
+       "title": "Chinese badminton star comes from behind to beat AI-powered robot 2-1",
+       "url": "https://www.globaltimes.cn/page/202612/1376573.shtml",
+       "name": "Global Times",
+       "kind": "press"
+      },
+      {
+       "title": "Chinese AI Robot Beats Badminton World Champion Shi Yuqi 21-4 In First Game Before Losing",
+       "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+       "name": "OfficeChai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-20T08:23:41Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-20",
+     "rank": 7,
+     "id": "2026-12-20-a-badminton-robot-takes-the-opening-game-21-4-from-world-cha",
      "date": "2026-12-20"
     }
    ],
    "stats": {
-    "items": 2,
-    "stories": 2,
-    "published": 2,
+    "items": 7,
+    "stories": 7,
+    "published": 7,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -683,3 +683,8 @@
 2026-12-20  https://x.com/GergelyOrosz/status/2134197705660416199 | linked in press coverage roundup
 2026-12-20  https://x.com/ClementDelangue/status/2134178008927748568 | Hugging Face CEO on Anthropic's pretraining block
 2026-12-20  https://x.com/_NathanCalvin/status/2134052365368012944 | linked in press coverage roundup
+2026-12-20  https://x.com/sama/status/2134459705598894566 | Altman shares OpenAI's paper on the Birch and Swinnerton-Dyer rank conjecture
+2026-12-20  https://x.com/danintheory/status/2134458685774876774 | OpenAI's Dan Roberts announces the update to the company's math repository
+2026-12-20  https://x.com/NVIDIAAI/status/2134419454968971293 | Nvidia open-sources NOCA, a computer-use agent framework
+2026-12-20  https://x.com/natolambert/status/2134323421626404967 | Nathan Lambert on Anthropic's plan to block pretraining research
+2026-12-20  https://x.com/natolambert/status/2134301548859559999 | Nathan Lambert on Anthropic's plan to block pretraining research

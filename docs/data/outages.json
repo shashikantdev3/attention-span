@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:19:36Z",
+ "updated_at": "2026-12-20T13:21:53Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,30 @@
  },
  "entries": [
   {
+   "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
+   "added": "2026-12-20T13:21:53Z",
+   "service": "openai",
+   "title": "Errors hit OpenAI's Live and Realtime APIs, and other API calls slow down",
+   "what": "Creating Live sessions and Realtime calls failed at elevated rates, and some Moderations API requests returned errors. Some Embeddings and Chat Completions requests also took longer than usual. OpenAI put a mitigation in place about 15 minutes after its first notice, said errors and delays had improved, and declared all affected services normal after monitoring.",
+   "started": "2026-12-20T01:03:17Z",
+   "ended": "2026-12-20T03:45:50Z",
+   "cause": "unknown",
+   "cause_note": "OpenAI has not said what caused it.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "feed_id": "openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
+   "sources": [
+    {
+     "title": "Elevated errors and latency across several APIs",
+     "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+     "name": "OpenAI status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-20T13:21:53Z"
+  },
+  {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
    "added": "2026-12-18T18:43:24Z",
    "service": "claude",
@@ -93,7 +117,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems are all down. On December 18 the company said it would likely stay offline through at least the end of Saturday, December 19, and it has given no restoration time.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems are all down. On December 19 the company said it would likely stay offline through at least the end of Sunday, December 20. It has given no restoration time.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "unknown",
@@ -122,7 +146,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-20T01:19:36Z"
+   "updated": "2026-12-20T13:21:53Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
