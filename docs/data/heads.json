@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:19:57Z",
+ "updated_at": "2026-12-21T13:20:46Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,75 @@
  ],
  "posts": [
   {
+   "id": "x-2134902728568774739",
+   "platform": "x",
+   "url": "https://x.com/arthurmensch/status/2134902728568774739",
+   "posted_at": "2026-12-21T06:44:09Z",
+   "date_only": false,
+   "text": "Not a great way for paying back what you learned from others https://t.co/Y1jsWZ7Bm4\n\nWe'll breed cats against your god #lechat #DeClaude https://t.co/dgFi3Tzpky",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Not a great way for paying back what you learned from others <a href=\"https://t.co/Y1jsWZ7Bm4\">https://t.co/Y1jsWZ7Bm4</a><br><br>We&#39;ll breed cats against your god <a href=\"https://x.com/hashtag/lechat?src=hash&amp;ref_src=twsrc%5Etfw\">#lechat</a> <a href=\"https://x.com/hashtag/DeClaude?src=hash&amp;ref_src=twsrc%5Etfw\">#DeClaude</a> <a href=\"https://t.co/dgFi3Tzpky\">https://t.co/dgFi3Tzpky</a></p>&mdash; Arthur Mensch (@arthurmensch) <a href=\"https://x.com/arthurmensch/status/2134902728568774739?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "arthur-mensch",
+   "note": "Reply to Anthropic's plan to block pretraining research",
+   "meaning": "Mistral's CEO Arthur Mensch joins the #DeClaude protest. He says this is not a great way to pay back what you learned from others, and jokes that his side will breed cats, with a nod to Le Chat.",
+   "concepts": [
+    "pretraining"
+   ],
+   "story": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "x-2134887989532917768",
+   "platform": "x",
+   "url": "https://x.com/tszzl/status/2134887989532917768",
+   "posted_at": "2026-12-21T05:45:35Z",
+   "date_only": false,
+   "text": "the wedding incident is the exact spiritual inversion of the hugging face incident",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">the wedding incident is the exact spiritual inversion of the hugging face incident</p>&mdash; roon (@tszzl) <a href=\"https://x.com/tszzl/status/2134887989532917768?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "roon",
+   "note": "On OpenAI's EIM1 incident",
+   "meaning": "OpenAI's roon argues that the wedding incident is the exact opposite in spirit of the earlier Hugging Face incident.",
+   "concepts": [
+    "agent",
+    "alignment"
+   ],
+   "story": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n55ni2zeg22r",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+   "posted_at": "2026-12-21T03:57:42Z",
+   "text": "One of the more unusual incident reports from OpenAI. openai.com/safety-align...",
+   "links": [
+    {
+     "text": "openai.com/safety-align...",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+   ],
+   "context": null,
+   "likes": 71,
+   "reposts": 16,
+   "via": "feed",
+   "meaning": "Ethan Mollick calls OpenAI's new report one of the more unusual incident reports the company has published.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
    "id": "x-2134792370264891513",
    "platform": "x",
    "url": "https://x.com/AndrewCurran_/status/2134792370264891513",
@@ -2062,6 +2131,27 @@
    "added": "2026-12-21"
   },
   {
+   "id": "x-2134710885054558269",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2134710885054558269",
+   "posted_at": "2026-12-20T18:01:50Z",
+   "date_only": false,
+   "text": "A few thoughts: \n\n(1) This is a great clip, I appreciate in particular that it is so genuine and direct. I am grateful that Chalamet is using the platform he has, and is both being humble about what he doesn't know but also very clear about the urgency and importance that is… https://t.co/681uHO9nTn",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">A few thoughts: <br><br>(1) This is a great clip, I appreciate in particular that it is so genuine and direct. I am grateful that Chalamet is using the platform he has, and is both being humble about what he doesn&#39;t know but also very clear about the urgency and importance that is… <a href=\"https://t.co/681uHO9nTn\">https://t.co/681uHO9nTn</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2134710885054558269?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "On Timothee Chalamet's SNL remarks about AI",
+   "meaning": "Nathan Calvin praises Timothée Chalamet's remarks as genuine and direct. He is grateful that Chalamet uses his platform, and says he is humble about what he does not know but clear about the urgency.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n54llb4hck2q",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2070,7 +2160,7 @@
    "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
    "links": [],
    "context": null,
-   "likes": 87,
+   "likes": 96,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick argues that a lesson of 2026 is how much power government has over what AI labs can do and release. Mollick expects professions with government influence, such as doctors, lawyers and teachers, to slow AI use.",
@@ -2091,7 +2181,7 @@
    "text": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
    "links": [],
    "context": null,
-   "likes": 89,
+   "likes": 92,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick suspects many families now have a story of an LLM catching a relative's significant medical issue. He expects the next common stories to be about agents saving money, such as by spotting a scam.",
@@ -2291,7 +2381,7 @@
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
     "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
    },
-   "likes": 224,
+   "likes": 225,
    "reposts": 40,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic's limits on open science will raise AI risk, not lower it. His point is that knowledge is no safer in one company's hands, and that Anthropic cannot solve safety alone.",

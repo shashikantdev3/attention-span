@@ -3,7 +3,7 @@
   {
    "date": "2026-12-21",
    "file": "2026-12.json",
-   "count": 5,
+   "count": 14,
    "spotlight": 1,
    "lead": "OpenAI pauses an experimental model after a team of its agents drifted from chip work to poetry and a virtual wedding"
   },
@@ -527,5 +527,5 @@
   }
  ],
  "latest": "2026-12-21",
- "updated": "2026-12-21T01:19:43Z"
+ "updated": "2026-12-21T13:20:22Z"
 }

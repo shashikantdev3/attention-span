@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Researchers broke out of Daytona&#x27;s AI agent sandboxes and reached servers shared by more than 100 customers | Attention Span</title>
+<meta name="description" content="CodeAnt AI says one ordinary paid account was enough. The holes are fixed, and it tells customers to replace any secret they used there before October 5.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Researchers broke out of Daytona&#x27;s AI agent sandboxes and reached servers shared by more than 100 customers">
+<meta property="og:description" content="CodeAnt AI says one ordinary paid account was enough. The holes are fixed, and it tells customers to replace any secret they used there before October 5.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Researchers broke out of Daytona's AI agent sandboxes and reached servers shared by more than 100 customers", "description": "CodeAnt AI says one ordinary paid account was enough. The holes are fixed, and it tells customers to replace any secret they used there before October 5.", "datePublished": "2026-12-21T13:00:24Z", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/", "https://www.cve.org/CVERecord?id=CVE-2026-138002"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-21.html">Monday, 21 December 2026</a>, Agents,
+2 sources</p>
+<h1>Researchers broke out of Daytona&#x27;s AI agent sandboxes and reached servers shared by more than 100 customers</h1>
+<p class="one-liner">CodeAnt AI says one ordinary paid account was enough. The holes are fixed, and it tells customers to replace any secret they used there before October 5.</p>
+<p>Security startup CodeAnt AI has published how it gained root access to production servers at Daytona, a cloud service where AI agents run code in isolated sandboxes, SiliconANGLE reports. It chained two flaws in Sysbox, the open-source container software that Daytona uses to keep sandboxes apart. Starting from one ordinary paying account, the researchers reached seven CPU servers in two regions and a GPU machine with eight Nvidia H100 chips. One server was found to host more than 100 customer organizations. A server token also opened a job feed with about seven weeks of customer environment variables in plain text, including API keys and passwords. CodeAnt says it checked only key names and access scopes and did not read any customer&#x27;s secret values. It reported the issues on October 2, Daytona put a fix into production three days later, and Docker fixed Sysbox Community Edition in version 0.7.2 and Docker Desktop in 4.101.0.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>AI helpers often run their code in a locked room on someone else&#x27;s computer. Researchers found a way out of the room and could have reached other people&#x27;s things. The company has fixed the lock.</p></div>
+<div class="why"><h4>Why it matters</h4><p>If you gave a Daytona sandbox any key before October 5, CodeAnt advises treating it as exposed and replacing it. Teams that run Sysbox themselves, or Docker Desktop with Enhanced Container Isolation, should check that they are on the fixed versions listed in the CVE record.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/" rel="noopener">SiliconANGLE: Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona&#x27;s AI agent cloud</a> <span class="kind">press</span></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-138002" rel="noopener">CVE Program: CVE-2026-138002</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><a class="chip concept" href="../c/agent-sandbox.html">Agent sandbox</a><a class="chip concept" href="../c/agent.html">AI agent</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-21/2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

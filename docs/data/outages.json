@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:14:41Z",
+ "updated_at": "2026-12-21T13:20:51Z",
  "services": [
   {
    "id": "azure",
@@ -117,26 +117,26 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems are all down. On December 19 the company said it would likely stay offline through at least the end of Sunday, December 20. It has given no restoration time.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 20 the company said it was aiming to start bringing services back in phases from midday on Monday, December 21, with limited functions in Practice Manager, health records and the Patient Portal first.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
-   "cause": "unknown",
-   "cause_note": "AdvancedMD says it is investigating a \"technical security concern\" with outside cybersecurity specialists and went offline as a precaution. It has not said what the concern is.",
+   "cause": "breach",
+   "cause_note": "AdvancedMD says it found unauthorized activity in its systems and went offline as a precaution. It says it does not currently believe that patient health data or personal data was involved, and it is still investigating.",
    "impact": "critical",
-   "todo": "Prescribers who already use AdvancedMD ePrescribing can send prescriptions through iPrescribe in the meantime; AdvancedMD says it emailed them a promo code. Its resource center has the latest updates and guidance on phishing.",
+   "todo": "All users will need to create a new password before they log in once services return. Prescribers who already use AdvancedMD ePrescribing can send prescriptions through iPrescribe in the meantime.",
    "story": null,
    "feed_id": null,
    "sources": [
     {
-     "title": "Users Unable to Access AdvancedMD Services",
-     "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
-     "name": "AdvancedMD status",
-     "kind": "official"
-    },
-    {
      "title": "Service Updates and Customer Resources",
      "url": "https://info.advancedmd.com/security-concern-resource-center.html",
      "name": "AdvancedMD",
+     "kind": "official"
+    },
+    {
+     "title": "Users Unable to Access AdvancedMD Services",
+     "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+     "name": "AdvancedMD status",
      "kind": "official"
     },
     {
@@ -146,7 +146,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-20T13:21:53Z"
+   "updated": "2026-12-21T13:20:51Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

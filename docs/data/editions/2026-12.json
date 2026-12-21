@@ -14535,7 +14535,7 @@
   },
   "2026-12-21": {
    "date": "2026-12-21",
-   "generated_at": "2026-12-21T01:19:43Z",
+   "generated_at": "2026-12-21T13:20:22Z",
    "stories": [
     {
      "title": "OpenAI pauses an experimental model after a team of its agents drifted from chip work to poetry and a virtual wedding",
@@ -14591,6 +14591,145 @@
      "date": "2026-12-21"
     },
     {
+     "title": "China says it will take measures to protect its companies as the US House prepares to vote on AI chip export controls",
+     "one_liner": "The Senate passed the package on Sunday, and the House is due to vote on Monday. A former US export official tells the BBC that retaliation is possible.",
+     "summary": "China's foreign ministry has answered the AI chip export package that the US Senate passed early on Sunday. Spokesperson Guo Jiakun said on Monday that China firmly opposes the US \"overstretching the concept of national security\" and abusing export controls. He said China will take measures to protect its sovereignty, security and development interests and the rights of its businesses, but he did not say which ones. The House of Representatives is due to vote on Monday, the BBC reports. The BBC says chipmakers would have to build a \"chip security mechanism\" into technology sent abroad so that each chip can be tracked. Thea Kendler, who ran export administration at the US Commerce Department under President Biden, told the BBC it was \"certainly possible\" that China will retaliate. She added that allies who are asked to join the controls could be targets too.",
+     "eli5": "The US wants stricter rules so its strongest computer chips do not reach China. China says that is unfair and that it will protect its companies. American lawmakers still have to hold one more vote.",
+     "why_it_matters": "China has a tool ready if it wants to answer. The BBC notes that its ban on rare earth exports to the US, which are used in many electronics, is only suspended until January 10, 2027.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Foreign Ministry Spokesperson Guo Jiakun's Regular Press Conference on December 21, 2026",
+       "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+       "name": "China Ministry of Foreign Affairs",
+       "kind": "original"
+      },
+      {
+       "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+       "name": "BBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T11:21:05Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 2,
+     "id": "2026-12-21-china-says-it-will-take-measures-to-protect-its-companies-as",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "The European Commission will review Nvidia's $12.93 billion purchase of Hugging Face, and the deal cannot close until it is cleared",
+     "one_liner": "Nvidia asked for the review itself. One case in Brussels replaces possible reviews in Germany, Ireland and Italy.",
+     "summary": "The European Commission will examine Nvidia's planned purchase of Hugging Face, the platform where developers share AI models and datasets. The deal does not reach the EU's normal merger thresholds. Nvidia asked the Commission on November 26 to take it anyway, because it could have been reviewed under national law in Germany, Ireland and Italy. None of the countries entitled to object did so within 15 working days, the Commission says. It now expects Nvidia to file the deal formally, and Nvidia cannot complete it before it gets clearance. The Next Web reports that the formal review starts only with that filing, and that the Commission gave no date and said nothing about possible competition concerns. In late November ten civil society groups had asked EU and national authorities for an in-depth investigation, it adds.",
+     "eli5": "Nvidia makes AI chips and wants to buy Hugging Face, a website where people share AI models. European officials will first check whether that is fair to everyone else. Nvidia has to wait for their answer.",
+     "why_it_matters": "Many teams download open models from Hugging Face. The Next Web says Nvidia has promised to keep the platform open to models, clouds and chips from every company, and this review is a place where regulators can test that promise.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Daily News 21 / 12 / 2026: Commission to assess the proposed acquisition of Hugging Face by NVIDIA",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+       "name": "European Commission",
+       "kind": "original"
+      },
+      {
+       "title": "EU will review Nvidia's $12.93bn Hugging Face deal after Nvidia asked it to",
+       "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T13:14:09Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 3,
+     "id": "2026-12-21-the-european-commission-will-review-nvidia-s-12-93-billion-p",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Researchers broke out of Daytona's AI agent sandboxes and reached servers shared by more than 100 customers",
+     "one_liner": "CodeAnt AI says one ordinary paid account was enough. The holes are fixed, and it tells customers to replace any secret they used there before October 5.",
+     "summary": "Security startup CodeAnt AI has published how it gained root access to production servers at Daytona, a cloud service where AI agents run code in isolated sandboxes, SiliconANGLE reports. It chained two flaws in Sysbox, the open-source container software that Daytona uses to keep sandboxes apart. Starting from one ordinary paying account, the researchers reached seven CPU servers in two regions and a GPU machine with eight Nvidia H100 chips. One server was found to host more than 100 customer organizations. A server token also opened a job feed with about seven weeks of customer environment variables in plain text, including API keys and passwords. CodeAnt says it checked only key names and access scopes and did not read any customer's secret values. It reported the issues on October 2, Daytona put a fix into production three days later, and Docker fixed Sysbox Community Edition in version 0.7.2 and Docker Desktop in 4.101.0.",
+     "eli5": "AI helpers often run their code in a locked room on someone else's computer. Researchers found a way out of the room and could have reached other people's things. The company has fixed the lock.",
+     "why_it_matters": "If you gave a Daytona sandbox any key before October 5, CodeAnt advises treating it as exposed and replacing it. Teams that run Sysbox themselves, or Docker Desktop with Enhanced Container Isolation, should check that they are on the fixed versions listed in the CVE record.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent-sandbox",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona's AI agent cloud",
+       "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "CVE-2026-138002",
+       "url": "https://www.cve.org/CVERecord?id=CVE-2026-138002",
+       "name": "CVE Program",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T13:00:24Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 4,
+     "id": "2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re",
+     "date": "2026-12-21"
+    },
+    {
      "title": "Google opens Antigravity's Remote Agents to free users, so coding agents can keep working in the cloud with your computer off",
      "one_liner": "They were limited to paid AI Pro and Ultra subscribers. Version 2.42.0 of the app also lets an agent build custom themes.",
      "summary": "Google is making Remote Agents in its Antigravity coding tool available to all free, Plus and Pro trial users, 9to5Google reports. The feature arrived in November for paid AI Pro and AI Ultra subscribers. It creates a project in the cloud from a Google Drive folder or a GitHub repository, and the work continues when your own computer is off. You can check on it and steer it from a phone through a web page. Google's plans page says free accounts get a baseline limit that refreshes weekly, and that harder tasks use up more of it. Google also says its new Helium model uses up to 30% less quota per task in Antigravity than Hydrogen did. The 2.42.0 release adds a /theme command that asks an agent to design and package a custom look for the app.",
@@ -14632,8 +14771,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-21-google-opens-antigravity-s-remote-agents-to-free-users-so-co",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Singapore appoints an inspector to examine Megaspeed and three related companies in the Nvidia chip diversion case",
+     "one_liner": "The inspector can look into their business, finances and management. Prosecutors have also found a legal basis for further action.",
+     "summary": "Singapore has appointed an inspector under its Companies Act to examine Megaspeed, the cloud firm that US prosecutors allege helped divert advanced Nvidia chips to China. The inspector will also cover Monster Investment, Aurica and Luxuriate Your Life. The Ministry of Finance says the investigation could cover their business activities, financial dealings and management, alongside the criminal investigations that police and customs have run since February 2025. It points to accounts that Megaspeed filed on December 1, which showed a substantial rise in revenue and assets in its 2025 financial year. Separately, Senior Minister K. Shanmugam said the Attorney-General's Chambers has found a legal basis for further action against Megaspeed, and that an announcement could come within days, CNBC reports. He added that Singapore is weighing new laws to tighten safeguards against chip diversion. Megaspeed has denied the chip diversion allegations.",
+     "eli5": "Singapore wants to know whether a company there helped send special computer chips to places they were not allowed to go. It has picked an expert who can go through the company's records and report back.",
+     "why_it_matters": "The US has already put Megaspeed units on its trade blacklist. A Singapore inspector with statutory powers can reach company records at home, and any new Singapore law would affect other firms that buy AI servers through the country.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Appointment of Inspector to Investigate Megaspeed International Pte. Ltd. and 3 Other Companies",
+       "url": "https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/",
+       "name": "Singapore Ministry of Finance",
+       "kind": "original"
+      },
+      {
+       "title": "Nvidia customer Megaspeed could face further action in Singapore",
+       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T02:34:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 6,
+     "id": "2026-12-21-singapore-appoints-an-inspector-to-examine-megaspeed-and-thr",
      "date": "2026-12-21"
     },
     {
@@ -14677,8 +14862,193 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 3,
+     "rank": 7,
      "id": "2026-12-21-a-researcher-shows-how-gemini-streamed-other-people-s-chat-t",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "MiniSkydive, an open-source take on OpenAI's Skydive, lets you control your computer by voice with a vision model you choose",
+     "one_liner": "Nanjing University's MiG group released it under the Apache 2.0 license, with installers for Apple Silicon Macs and previews for Windows and Linux.",
+     "summary": "The Multimodal Intelligence Group at Nanjing University has open-sourced MiniSkydive, a desktop agent that you control by voice. The project calls itself an open-source exploration of OpenAI's Skydive. It listens and watches the screen all the time, starts acting before you finish speaking, and stops when you interrupt. You connect your own model: any vision model with an OpenAI-compatible interface, the OpenAI Realtime API or Google's Gemini Live API. A fast mode acts at once, while a planning mode checks whether a task worked and can run shell tools. Pandaily reports that speech recognition runs on your own machine by default and that the project page lists a response time of about 320 milliseconds. It also works as an MCP server, so coding tools can use its computer control.",
+     "eli5": "This is a free helper that hears you talk, looks at your screen and clicks things for you. You pick which AI brain it uses.",
+     "why_it_matters": "You can study or change how a real-time computer agent works, and you are not tied to one model company. It needs microphone, screen recording and accessibility permissions, so try it first on a machine without sensitive data.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "computer-use",
+      "agent",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
+       "url": "https://github.com/MiG-NJU/MiniSkydive",
+       "name": "MiG-NJU on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
+       "url": "https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent",
+       "name": "Pandaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T06:59:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 8,
+     "id": "2026-12-21-miniskydive-an-open-source-take-on-openai-s-skydive-lets-you",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Part of Nscale's data center for Anthropic collapsed days before work was paused, the Financial Times reports",
+     "one_liner": "Steel beams came down on a crane and forklifts at the West Virginia site. A person at Nscale told the FT that the site was empty and blamed the weather.",
+     "summary": "Part of a building at Nscale's Monarch campus in West Virginia collapsed days before the company paused construction there, Data Center Dynamics writes, citing the Financial Times. Drone footage obtained by the FT appears to show steel beams lying on top of a crane and some forklift trucks. An Nscale insider told the FT that nobody was on the campus at the time and that extreme weather was the cause. Nscale has opened an investigation and declined to comment to the FT. The company paused work earlier in December because it had not secured financing for the project, which it now expects in the first quarter of 2027. The campus is meant to supply 460 MW of computing capacity to Anthropic under a deal reported at $45 billion. StockAnalysis, which also summarized the FT report, says Nscale had not made the collapse public.",
+     "eli5": "A company is building a giant computer center for the makers of Claude. Part of the metal frame fell down in bad weather. Nobody was there, but building had to stop soon after because the money was not ready.",
+     "why_it_matters": "Anthropic is counting on this site for future computing power. StockAnalysis, citing the FT, says Nscale has until February to secure financing, and that Anthropic can end the contract if financing or delivery deadlines are missed.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nscale's $45bn data centre suffered partial collapse days before work halt",
+       "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+       "name": "Financial Times",
+       "kind": "press"
+      },
+      {
+       "title": "Nscale's paused Monarch Compute Campus suffered partial building collapse - report",
+       "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+       "name": "Data Center Dynamics",
+       "kind": "press"
+      },
+      {
+       "title": "Site behind Anthropic's $45B Nscale deal had steel frame collapse in high winds: FT",
+       "url": "https://stockanalysis.com/news/nscale-monarch-steel-frame-collapse/",
+       "name": "StockAnalysis",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-21T05:00:04Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 9,
+     "id": "2026-12-21-part-of-nscale-s-data-center-for-anthropic-collapsed-days-be",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Meituan's new Xiaomei app orders food and shops for you from an AI Wallet with spending limits you set",
+     "one_liner": "Anything above your limit needs a second confirmation. The app is out on iOS and Android.",
+     "summary": "Chinese delivery company Meituan has launched a new version of its Xiaomei app, which it describes as a personal assistant built on an agent architecture, Pandaily reports. In one conversation it can compare prices, place an order and follow the delivery, using Meituan's own network of shops and local services. It can also connect to a calendar, reminders, email and fitness services if the user approves each one separately. A new AI Wallet holds money that the user tops up apart from other funds. Users set limits per purchase and per period, and Meituan says the limits are not changed automatically based on what is said in a chat. Purchases above a limit go back to the user for a second confirmation, and a separate risk-control system checks spending.",
+     "eli5": "This phone helper can order your lunch. You give it a small purse with rules, and if something costs too much it has to ask you first.",
+     "why_it_matters": "Builders of shopping agents need a safe way to let software spend money. Meituan's answer is a separate balance, limits the user sets, and a check that sits outside the conversation.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering",
+       "url": "https://pandaily.com/meituan-xiaomei-personal-agent-app-ai-wallet-budgeted-ordering",
+       "name": "Pandaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-21T06:59:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 10,
+     "id": "2026-12-21-meituan-s-new-xiaomei-app-orders-food-and-shops-for-you-from",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Desert Ant Labs raises 21 million euros to run small AI models on phones and laptops instead of in the cloud",
+     "one_liner": "The Amsterdam lab offers 18 small models for audio, text and vision, free for up to 100,000 monthly active devices.",
+     "summary": "Amsterdam startup Desert Ant Labs has raised 21 million euros in seed funding, co-led by Plural and Relentless. It builds small models for routine jobs such as transcribing audio or hiding personal data, and the software that runs them on everyday devices. Its engine, Ant Kernels, launched earlier this month. The company says it runs models up to three times faster than comparable engines while using up to 75% less memory. It has released 18 models so far, which it says had more than 90,000 downloads on Hugging Face in November. The Next Web reports that the models are free for up to 100,000 monthly active devices, after which companies pay a flat fee per device. The money will go to new models, support for more chips and a bigger team.",
+     "eli5": "Many AI tools send your words to a faraway computer. This company makes tiny AI models that do simple jobs right on your phone, so your data can stay with you.",
+     "why_it_matters": "Apps that pay a cloud provider for every transcription could move that work onto the user's device. The speed and memory figures are the company's own, so test them on the phones you support.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "small-language-model",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Desert Ant Labs raises 21M euros to run AI on phones instead of data centres",
+       "url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Backed by Plural and Relentless, Desert Ant Labs raises 21M euros to rethink the economics of AI",
+       "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+       "name": "Tech.eu",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T08:54:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 11,
+     "id": "2026-12-21-desert-ant-labs-raises-21-million-euros-to-run-small-ai-mode",
      "date": "2026-12-21"
     },
     {
@@ -14722,8 +15092,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 4,
+     "rank": 12,
      "id": "2026-12-21-south-korea-s-chip-exports-more-than-triple-in-the-first-20",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Epic Games bans the use of Fortnite code and content to train AI, in terms that take effect on January 21",
+     "one_liner": "The rule also covers Fall Guys and Rocket League. Epic itself says it is \"all in on AI\".",
+     "summary": "Epic Games is changing its terms of service so that players may not use its games to train AI, PCMag reports. The new text bars using code or content extracted from Epic's products as training input for a generative AI program. It also bars using them in prompts when the program trains on what people type in. The preview on Epic's site says the terms were updated on December 13 and take effect on January 21, 2027, and PCMag says Epic has begun telling customers by email. The definition leaves out some tools, such as image upscaling that works only on the original picture. PCMag points out that chief executive Tim Sweeney wrote this month that Epic is \"all in on AI\" for making things better and faster.",
+     "eli5": "Epic makes Fortnite. It now says nobody may feed pieces of its games to an AI so that the AI learns from them, even though Epic uses AI for its own work.",
+     "why_it_matters": "Anyone who builds datasets from game footage or files should read the new terms before January 21. They also restrict pasting such content into a chatbot that learns from its users' prompts.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Epic Games Terms of Service Preview",
+       "url": "https://legal.epicgames.com/epicgames/tos/preview",
+       "name": "Epic Games",
+       "kind": "original"
+      },
+      {
+       "title": "Epic Games Updates Terms to Curb AI Training on Its Game Data",
+       "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
+       "name": "PCMag",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T09:37:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 13,
+     "id": "2026-12-21-epic-games-bans-the-use-of-fortnite-code-and-content-to-trai",
      "date": "2026-12-21"
     },
     {
@@ -14761,15 +15177,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 5,
+     "rank": 14,
      "id": "2026-12-21-about-seven-in-10-americans-worry-ai-will-cause-a-major-cris",
      "date": "2026-12-21"
     }
    ],
    "stats": {
-    "items": 5,
-    "stories": 5,
-    "published": 5,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
