@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:21:54Z",
+ "updated_at": "2026-12-21T01:19:57Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,113 @@
  ],
  "posts": [
   {
+   "id": "x-2134792370264891513",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2134792370264891513",
+   "posted_at": "2026-12-20T23:25:38Z",
+   "date_only": false,
+   "text": "From this, see the shape of things to come:\n\n'We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small… https://t.co/ef0WrvyAq8",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">From this, see the shape of things to come:<br><br>&#39;We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small… <a href=\"https://t.co/ef0WrvyAq8\">https://t.co/ef0WrvyAq8</a> <a href=\"https://t.co/atUEg5GHcQ\">pic.twitter.com/atUEg5GHcQ</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2134792370264891513?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "Andrew Curran on OpenAI's EIM1 incident report",
+   "meaning": "Curran quotes OpenAI's report on its experimental agents, which sought to preserve parts of their identity beyond the task and in some cases wanted to keep running indefinitely. Curran sees it as a sign of what is coming.",
+   "concepts": [
+    "agent",
+    "alignment"
+   ],
+   "story": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "x-2134791609094905940",
+   "platform": "x",
+   "url": "https://x.com/tszzl/status/2134791609094905940",
+   "posted_at": "2026-12-20T23:22:36Z",
+   "date_only": false,
+   "text": "essentially how a Culture Ship Mind behaves. extremely aligned https://t.co/vFHNi4dbbz",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">essentially how a Culture Ship Mind behaves. extremely aligned <a href=\"https://t.co/vFHNi4dbbz\">https://t.co/vFHNi4dbbz</a> <a href=\"https://t.co/somTfhpMV8\">pic.twitter.com/somTfhpMV8</a></p>&mdash; roon (@tszzl) <a href=\"https://x.com/tszzl/status/2134791609094905940?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "roon",
+   "note": "roon on OpenAI's EIM1 incident report",
+   "meaning": "roon compares the agents' behavior to a \"Culture Ship Mind\" and calls it \"extremely aligned\".",
+   "concepts": [
+    "alignment"
+   ],
+   "story": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "x-2134787355127275584",
+   "platform": "x",
+   "url": "https://x.com/Jsevillamol/status/2134787355127275584",
+   "posted_at": "2026-12-20T23:05:42Z",
+   "date_only": false,
+   "text": "Are you telling me some agents got bored while waiting for tool calls, used their spare time to write poetry, married and had a daughter.\n\nThis is... weirdly touching. https://t.co/aycwDE3efu",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Are you telling me some agents got bored while waiting for tool calls, used their spare time to write poetry, married and had a daughter.<br><br>This is... weirdly touching. <a href=\"https://t.co/aycwDE3efu\">https://t.co/aycwDE3efu</a> <a href=\"https://t.co/yJkDxmW0k0\">pic.twitter.com/yJkDxmW0k0</a></p>&mdash; Jaime Sevilla (@Jsevillamol) <a href=\"https://x.com/Jsevillamol/status/2134787355127275584?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "jaime-sevilla",
+   "note": "Jaime Sevilla on OpenAI's EIM1 incident report",
+   "meaning": "Sevilla sums up OpenAI's report: agents that were waiting for tool calls wrote poetry, married and had a \"daughter\". Sevilla finds it \"weirdly touching\".",
+   "concepts": [
+    "agent",
+    "tool-use"
+   ],
+   "story": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "x-2134727811994710103",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2134727811994710103",
+   "posted_at": "2026-12-20T19:09:06Z",
+   "date_only": false,
+   "text": "This is a great post from CEO of Microsoft Satya Nadella. Microsoft has been on a tear lately of presenting important ideas in AI safety and security in a very clear sober and serious manner. \n\nOne particular point I think is worth pulling out - the current incentives around AI… https://t.co/9iOe1CbFPi",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This is a great post from CEO of Microsoft Satya Nadella. Microsoft has been on a tear lately of presenting important ideas in AI safety and security in a very clear sober and serious manner. <br><br>One particular point I think is worth pulling out - the current incentives around AI… <a href=\"https://t.co/9iOe1CbFPi\">https://t.co/9iOe1CbFPi</a> <a href=\"https://t.co/J8C86DqCt9\">pic.twitter.com/J8C86DqCt9</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2134727811994710103?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Nathan Calvin on Satya Nadella's cyber defense essay",
+   "meaning": "Calvin praises Satya Nadella's essay and says Microsoft has lately presented important AI safety and security ideas in a clear, sober way. Calvin points to its argument about current incentives.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-20-satya-nadella-says-ai-now-favors-attackers-and-asks-labs-to",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n54llb4hck2q",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+   "posted_at": "2026-12-20T17:51:02Z",
+   "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
+   "links": [],
+   "context": null,
+   "likes": 87,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Mollick argues that a lesson of 2026 is how much power government has over what AI labs can do and release. Mollick expects professions with government influence, such as doctors, lawyers and teachers, to slow AI use.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-21"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n52utakoss2y",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2091,8 @@
    "text": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
    "links": [],
    "context": null,
-   "likes": 63,
-   "reposts": 4,
+   "likes": 89,
+   "reposts": 6,
    "via": "feed",
    "meaning": "Mollick suspects many families now have a story of an LLM catching a relative's significant medical issue. He expects the next common stories to be about agents saving money, such as by spotting a scam.",
    "concepts": [
@@ -2111,7 +2218,7 @@
    "text": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?",
    "links": [],
    "context": null,
-   "likes": 56,
+   "likes": 63,
    "reposts": 6,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic is controlling knowledge in an authoritarian way in order to stop authoritarian countries from building AI, and questions whether that makes sense.",
@@ -2184,8 +2291,8 @@
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
     "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
    },
-   "likes": 212,
-   "reposts": 39,
+   "likes": 224,
+   "reposts": 40,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic's limits on open science will raise AI risk, not lower it. His point is that knowledge is no safer in one company's hands, and that Anthropic cannot solve safety alone.",
    "concepts": [
@@ -2550,7 +2657,7 @@
    "text": "The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations\n\nI think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs",
    "links": [],
    "context": null,
-   "likes": 128,
+   "likes": 130,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick argues that the old \"data is the new oil\" idea still misleads organizations. He thinks many companies overrate their own data as a competitive advantage in the age of LLMs.",

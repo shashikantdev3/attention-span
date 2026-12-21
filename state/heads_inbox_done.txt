@@ -688,3 +688,7 @@
 2026-12-20  https://x.com/NVIDIAAI/status/2134419454968971293 | Nvidia open-sources NOCA, a computer-use agent framework
 2026-12-20  https://x.com/natolambert/status/2134323421626404967 | Nathan Lambert on Anthropic's plan to block pretraining research
 2026-12-20  https://x.com/natolambert/status/2134301548859559999 | Nathan Lambert on Anthropic's plan to block pretraining research
+2026-12-21  https://x.com/tszzl/status/2134791609094905940 | roon on OpenAI's EIM1 incident report
+2026-12-21  https://x.com/Jsevillamol/status/2134787355127275584 | Jaime Sevilla on OpenAI's EIM1 incident report
+2026-12-21  https://x.com/_NathanCalvin/status/2134727811994710103 | Nathan Calvin on Satya Nadella's cyber defense essay
+2026-12-21  https://x.com/AndrewCurran_/status/2134792370264891513 | Andrew Curran on OpenAI's EIM1 incident report

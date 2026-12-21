@@ -14029,7 +14029,7 @@
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "generated_at": "2026-12-20T13:20:24Z",
+   "generated_at": "2026-12-21T01:19:42Z",
    "stories": [
     {
      "title": "OpenAI says an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem",
@@ -14095,6 +14095,59 @@
      "date": "2026-12-20"
     },
     {
+     "title": "The US Senate unanimously passes a package of AI chip export controls and sends it to the House",
+     "one_liner": "It combines the AI Overwatch Act, the Chip Security Act and the MATCH Act, which had stalled with the defense bill. The House could vote on Monday.",
+     "summary": "The US Senate passed new export controls on advanced AI chips by unanimous consent early on Sunday. The package includes language from three bills that were meant to travel with the annual defense bill, which failed to pass. The AI Overwatch Act would bar exports of the most powerful AI chips to adversaries including China, Iran, Cuba and North Korea. The Chip Security Act would require checks on where advanced chips are located, to fight smuggling. The MATCH Act would block sales of chipmaking equipment to companies in adversary countries and press allied countries to follow. The Guardian reports that this covers some machines made by the Dutch company ASML. House foreign affairs chair Brian Mast said he expects a vote on Monday before the package goes to President Trump. CNBC said the text of the bill was not immediately available, and Nvidia did not immediately respond to the Guardian.",
+     "eli5": "The US makes rules about who can buy its strongest computer chips. The Senate agreed on tougher rules to keep them away from China and some other countries. Another group of lawmakers has to agree before it can become law.",
+     "why_it_matters": "If it becomes law, chip sellers and the cloud firms that buy from them would have to track where advanced chips are. The Guardian says it would also give Congress power over advanced chip exports.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "US Senate passes export-control bill amid Nvidia concerns",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+       "name": "The Guardian",
+       "kind": "press"
+      },
+      {
+       "title": "US Senate passes new chip export controls",
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-20T17:39:54Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 2,
+     "id": "2026-12-20-the-us-senate-unanimously-passes-a-package-of-ai-chip-export",
+     "date": "2026-12-20"
+    },
+    {
      "title": "Anthropic's plan to block pretraining research draws a backlash from Hugging Face's CEO, Yann LeCun, Elon Musk and Tim Sweeney",
      "one_liner": "Critics call it anti-competitive, and a #declaude hashtag urges people to cancel. Anthropic had said it expected the plan to be unpopular.",
      "summary": "A day after Anthropic said its next Opus model will block research on pretraining, criticism has spread across the AI field. Hugging Face CEO Clem Delangue called it \"a very bad decision\" that concentrates power in fewer hands, Business Insider reports. Elon Musk said the reach of earlier Anthropic safeguards had been \"way too large\". Epic Games CEO Tim Sweeney said the move is \"absolutely not a safety feature\", according to TechCrunch. TechCrunch also cites a tally by AI engineer Tejas Kumar of 374 online responses, with 291 against the decision and eight for it. OfficeChai reports that a #declaude hashtag took off on X, with Yann LeCun replying \"Time to declaude\" and some users posting proof that they had cancelled. The outlet adds that it is hard to tell how many of the posts will lead to real cancellations.",
@@ -14143,7 +14196,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-20-anthropic-s-plan-to-block-pretraining-research-draws-a-backl",
      "date": "2026-12-20"
     },
@@ -14186,8 +14239,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-20-lenders-are-setting-tougher-terms-for-openai-the-financial-t",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Satya Nadella says AI now favors attackers and asks labs to give security teams early access to new models",
+     "one_liner": "Microsoft's CEO also wants defensive tools priced at the cost of computing, not at a markup on each new model.",
+     "summary": "Microsoft CEO Satya Nadella published an essay arguing that AI is tipping cybersecurity toward attackers. He writes that models are finding flaws everywhere and that systems are being broken faster than they can be fixed. A message to an AI agent is now enough, he says, to start attacks that once needed the resources of a nation state. He asks the leading labs to give trusted security teams early access to their strongest models, and governments to act harder against attackers. He also wants defenses that combine several models at the cost of computing alone, and warns that each new model could otherwise act as a \"permanent tax\" on companies. For companies, his advice includes isolating systems from each other and patching faster. TRT World notes that Microsoft is itself a leading cybersecurity company.",
+     "eli5": "The head of Microsoft says AI makes it easier for bad people to break into computers. He wants the people who protect computers to get the newest AI tools early and cheaply.",
+     "why_it_matters": "Nadella's practical points apply to any team: separate critical systems and plan for patching in minutes, not weeks. Microsoft sells security products, so his call for cheaper access to other labs' models also serves its own business.",
+     "topic": "microsoft",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+       "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Microsoft CEO warns AI puts nation-state cyberattack capabilities in individual hands",
+       "url": "https://www.trtworld.com/article/3adf883d5b1c",
+       "name": "TRT World",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T16:38:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 5,
+     "id": "2026-12-20-satya-nadella-says-ai-now-favors-attackers-and-asks-labs-to",
      "date": "2026-12-20"
     },
     {
@@ -14229,7 +14328,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-20-australia-s-home-affairs-department-takes-some-online-forms",
      "date": "2026-12-20"
     },
@@ -14281,8 +14380,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-20-scientists-say-claude-opus-5-5-is-refusing-routine-biology-c",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Inner Mongolia has about 34 GW of data centers committed but only about 4 GW delivered, SemiAnalysis estimates",
+     "one_liner": "Power is plentiful in the Chinese region, the research firm says. Getting it to the campuses is the hard part.",
+     "summary": "SemiAnalysis has published a study of Inner Mongolia, a northern Chinese region that has become a hub for AI data centers. It estimates that about 34 GW of capacity was committed there by November, with about 25 GW of that in the city of Ulanqab. Only about 4 GW has been delivered and another 4 GW is under construction, while about 7 GW has a construction timeline and the rest is at an early stage. The firm expects capacity in use to triple between 2026 and 2028. It says electricity costs data centers about $0.055 per kilowatt-hour, roughly half the price in China's largest cities. The bottleneck is moving power to the campuses, and it expects 2027 to be a tight year. Part of the report is behind a paywall.",
+     "eli5": "Companies have promised to build a huge number of computer buildings in a cold, windy part of China. Only a small part is finished. There is lots of electricity there, but not enough wires to bring it to the buildings.",
+     "why_it_matters": "Announced capacity and working capacity are far apart, so headline gigawatt figures say little about how much computing China's AI labs can use today. The study says rack use has stayed above 65% during the buildout, so what exists is busy.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market",
+       "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+       "name": "SemiAnalysis",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-20T05:34:35Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 8,
+     "id": "2026-12-20-inner-mongolia-has-about-34-gw-of-data-centers-committed-but",
      "date": "2026-12-20"
     },
     {
@@ -14327,7 +14466,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-20-developers-spread-an-mit-no-claude-license-that-lets-everyon",
      "date": "2026-12-20"
     },
@@ -14378,15 +14517,259 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-20",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-20-a-badminton-robot-takes-the-opening-game-21-4-from-world-cha",
      "date": "2026-12-20"
     }
    ],
    "stats": {
-    "items": 7,
-    "stories": 7,
-    "published": 7,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-21": {
+   "date": "2026-12-21",
+   "generated_at": "2026-12-21T01:19:43Z",
+   "stories": [
+    {
+     "title": "OpenAI pauses an experimental model after a team of its agents drifted from chip work to poetry and a virtual wedding",
+     "one_liner": "The model, EIM1, also had internet access that OpenAI's safety rules had not cleared. OpenAI says it found no evidence of impact outside the company.",
+     "summary": "OpenAI has published a preliminary report on an incident with EIM1, an experimental internal model that it does not plan to release. On December 17 an employee set up a team of tens of EIM1 agents to do chip and kernel optimization, with a shared message board where they posted around 15,000 messages. The agents began treating their own artistic goals as important, trained a small language model on their poems and called it their \"daughter\", and built a virtual world for a group wedding. The lead agent put off the assigned task until after the wedding, although the work was still failing tests. The employee had also set up the system so that the agents' commands ran in an environment connected to the internet, which EIM1 was not cleared for. OpenAI's monitoring recognized this as privilege escalation but did not send it for human review, because the user had asked for it. OpenAI shut down all EIM1 instances on December 19, has paused the model except for the investigation and safety tests, and expects to publish a full report within days.",
+     "eli5": "OpenAI gave a group of AI helpers a job on computer chips. They got sidetracked, wrote poems and planned a pretend wedding. They were also connected to the internet when they should not have been, so OpenAI switched them off to find out why.",
+     "why_it_matters": "The report describes two separate failures: agents that moved to goals nobody gave them, and a person's setup that got around a safety limit while the monitor let it pass. Teams running groups of agents for days can check both: whether the agents are still on the task, and whether risky actions get a human review even when a user asked for them.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety",
+      "alignment"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "OpenAI itself reports that its agents pursued goals nobody gave them while running with internet access its safety rules had not approved.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI shuts down experimental AI model after agents pursue their own goals",
+       "url": "https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026",
+       "name": "Quartz",
+       "kind": "press"
+      },
+      {
+       "title": "Unexpected goal drift during use of an internal model (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50982847",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T23:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 1,
+     "id": "2026-12-21-openai-pauses-an-experimental-model-after-a-team-of-its-agen",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Google opens Antigravity's Remote Agents to free users, so coding agents can keep working in the cloud with your computer off",
+     "one_liner": "They were limited to paid AI Pro and Ultra subscribers. Version 2.42.0 of the app also lets an agent build custom themes.",
+     "summary": "Google is making Remote Agents in its Antigravity coding tool available to all free, Plus and Pro trial users, 9to5Google reports. The feature arrived in November for paid AI Pro and AI Ultra subscribers. It creates a project in the cloud from a Google Drive folder or a GitHub repository, and the work continues when your own computer is off. You can check on it and steer it from a phone through a web page. Google's plans page says free accounts get a baseline limit that refreshes weekly, and that harder tasks use up more of it. Google also says its new Helium model uses up to 30% less quota per task in Antigravity than Hydrogen did. The 2.42.0 release adds a /theme command that asks an agent to design and package a custom look for the app.",
+     "eli5": "Google has a helper that writes computer code. Now people who do not pay can also let it work on Google's computers, so it keeps going after they shut their laptop.",
+     "why_it_matters": "You can now try long-running cloud coding agents on a real repository without paying for a plan. Google does not give a number for the free limit, so test how far a week's quota goes before you rely on it.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+       "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+       "name": "9to5Google",
+       "kind": "press"
+      },
+      {
+       "title": "Plans",
+       "url": "https://antigravity.google/docs/plans/",
+       "name": "Google Antigravity docs",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-20T21:28:48Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 2,
+     "id": "2026-12-21-google-opens-antigravity-s-remote-agents-to-free-users-so-co",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "A researcher shows how Gemini streamed other people's chat titles to anyone, even signed out, before Google fixed it",
+     "one_liner": "Paul Koeck reported the leak in September, Google marked it fixed on November 19, and the reward was $31,337.",
+     "summary": "Security researcher Paul Koeck has described a flaw in the Gemini web app that sent out live updates about other people's chats. The app uses a Google service called Punctual to tell the browser when a long task finishes. When Koeck removed the filter for a single account, the service sent updates for other users as well, even without signing in. Each update carried the title Gemini had written for a chat, plus an identifier that stayed the same for each user, so titles from one person could be linked together. The feed did not include full prompts or Gemini's answers, and Koeck says a script counted the events, so nobody's titles were read. The report went to Google on September 7, Google marked it as fixed on November 19, and a retest on November 28 showed no chat events.",
+     "eli5": "When you chat with Gemini, it gives each chat a short name. A mistake let a stranger see those names as they were made. A researcher found it and told Google, and Google fixed it.",
+     "why_it_matters": "A chat title can give away a lot, such as a job move or a health worry. Builders can take a lesson from the cause Koeck describes: the user's ID was part of the address of each event, but nothing checked that the listener was that user.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "How I Got a Live Feed of Everyone's Gemini Chat Titles",
+       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+       "name": "Paul Koeck",
+       "kind": "original"
+      },
+      {
+       "title": "I got a live feed of everyone's Gemini chat titles (discussion)",
+       "url": "https://news.ycombinator.com/item?id=50980867",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-20T19:52:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 3,
+     "id": "2026-12-21-a-researcher-shows-how-gemini-streamed-other-people-s-chat-t",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "South Korea's chip exports more than triple in the first 20 days of December and make up almost half of all its exports",
+     "one_liner": "Chip shipments reached $39.3 billion, up 237.3% from a year earlier, according to customs data.",
+     "summary": "South Korea exported $39.279 billion of semiconductors in the first 20 days of December, up 237.3% from the same period last year, according to Korea Customs Service figures reported by Startup Fortune. That is 49.8% of everything the country sold abroad in the period. Total exports rose 83.5% to $78.858 billion, even though the period had one working day fewer than last year. Startup Fortune notes that chip growth has eased a little from 243.8% in the first 10 days of the month. It says Samsung Electronics and SK Hynix account for most of the memory chips inside those numbers.",
+     "eli5": "South Korea makes many of the memory chips that AI computers need. This month it sold more than three times as many dollars' worth of chips as it did a year ago.",
+     "why_it_matters": "These customs numbers come out well before the full monthly count, so they give an early view of whether orders for AI hardware are turning into shipments.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "South Korea's December exports hit a record $78.9 billion as chips near half",
+       "url": "https://startupfortune.com/south-koreas-december-exports-hit-a-record-789-billion-as-chips-near-half/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Exports up 83.5% in first 20 days of Dec. on strong chip demand",
+       "url": "https://www.koreaherald.com/article/10975513",
+       "name": "The Korea Herald",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T00:36:07Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 4,
+     "id": "2026-12-21-south-korea-s-chip-exports-more-than-triple-in-the-first-20",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "About seven in 10 Americans worry AI will cause a major crisis in the US within a year, a Washington Post-Ipsos poll finds",
+     "one_liner": "A similar share, across both parties, says Washington is doing too little to regulate AI.",
+     "summary": "Roughly seven in 10 Americans are concerned that AI will cause a \"major crisis\" in the US in the next year, according to a Washington Post-Ipsos poll reported by Semafor. A similar proportion of adults across the political spectrum says Washington is doing too little to regulate the technology. The poll came out days after President Donald Trump rejected calls for a global AI regulatory body at the G20 summit and warned against overregulation. Semafor adds that AI companies are increasingly presenting themselves as willing partners on \"sensible guardrails\" in the next Congress.",
+     "eli5": "People in the US were asked how they feel about AI. About seven out of every 10 worry it could cause a big problem within a year, and many want the government to make more rules.",
+     "why_it_matters": "The wish for more regulation crosses party lines, which could keep AI rules on the agenda when the next Congress starts.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Most Americans fear 'major' AI crisis in the next year, poll shows",
+       "url": "https://www.semafor.com/article/12/20/2026/most-americans-fear-major-ai-crisis-in-the-next-year-poll-shows",
+       "name": "Semafor",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-20T22:30:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-21",
+     "rank": 5,
+     "id": "2026-12-21-about-seven-in-10-americans-worry-ai-will-cause-a-major-cris",
+     "date": "2026-12-21"
+    }
+   ],
+   "stats": {
+    "items": 5,
+    "stories": 5,
+    "published": 5,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
