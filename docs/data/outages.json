@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T13:20:51Z",
+ "updated_at": "2026-12-22T01:19:08Z",
  "services": [
   {
    "id": "azure",
@@ -117,7 +117,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 20 the company said it was aiming to start bringing services back in phases from midday on Monday, December 21, with limited functions in Practice Manager, health records and the Patient Portal first.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. The company had aimed to start bringing services back in phases from midday on Monday, December 21, but that day it said the work to restore the platform securely was taking longer than expected and delayed that target. It says it does not yet have a confirmed timeline for restoring all services.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -146,7 +146,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-21T13:20:51Z"
+   "updated": "2026-12-22T01:19:08Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

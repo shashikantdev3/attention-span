@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T13:20:46Z",
+ "updated_at": "2026-12-22T01:18:20Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,111 @@
  ],
  "posts": [
   {
+   "id": "bsky-simonwillison.net-3n57q5663m22m",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+   "posted_at": "2026-12-21T23:50:37Z",
+   "text": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
+   "links": [
+    {
+     "text": "simonwillison.net/2026/Dec/21/...",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
+   },
+   "likes": 22,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
+   "concepts": [
+    "llm",
+    "ai-safety"
+   ],
+   "story": "2026-12-22-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-the-sam",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n57la77pm227",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+   "posted_at": "2026-12-21T22:22:50Z",
+   "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
+   "links": [],
+   "context": null,
+   "likes": 128,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Mollick argues AI writing is still weak, because models do not grasp what their readers already know. He says labs call this solvable, but it has barely improved this year.",
+   "concepts": [
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n57ges5ets2u",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u",
+   "posted_at": "2026-12-21T20:55:55Z",
+   "text": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
+   "links": [],
+   "context": null,
+   "likes": 40,
+   "reposts": 2,
+   "via": "feed",
+   "meaning": "Mollick says Google, OpenAI and Anthropic are all shipping very good models at a faster and faster pace.",
+   "concepts": [
+    "foundation-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n57c6jhk4c2r",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
+   "posted_at": "2026-12-21T19:40:50Z",
+   "text": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. open.substack.com/pub/oneusefu...",
+   "links": [
+    {
+     "text": "open.substack.com/pub/oneusefu...",
+     "url": "https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    "title": "Machines I Built in My Sleep",
+    "text": "Led by Opus 5.6, things are changing fast"
+   },
+   "likes": 109,
+   "reposts": 8,
+   "via": "feed",
+   "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
+   "concepts": [
+    "llm"
+   ],
+   "story": "2026-12-22-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-the-sam",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
    "id": "x-2134902728568774739",
    "platform": "x",
    "url": "https://x.com/arthurmensch/status/2134902728568774739",
@@ -2032,8 +2137,8 @@
     }
    ],
    "context": null,
-   "likes": 71,
-   "reposts": 16,
+   "likes": 95,
+   "reposts": 25,
    "via": "feed",
    "meaning": "Ethan Mollick calls OpenAI's new report one of the more unusual incident reports the company has published.",
    "concepts": [
@@ -2160,8 +2265,8 @@
    "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
    "links": [],
    "context": null,
-   "likes": 96,
-   "reposts": 9,
+   "likes": 108,
+   "reposts": 10,
    "via": "feed",
    "meaning": "Mollick argues that a lesson of 2026 is how much power government has over what AI labs can do and release. Mollick expects professions with government influence, such as doctors, lawyers and teachers, to slow AI use.",
    "concepts": [

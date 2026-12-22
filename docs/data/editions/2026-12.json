@@ -15192,6 +15192,128 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T01:16:59Z",
+   "stories": [
+    {
+     "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work",
+     "one_liner": "Both models are out in the Claude apps and the API today. Sonnet 5.6 becomes the free default, and paid plans get up to double their usage until January 3.",
+     "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, and says Opus 5.6 is a substantial step up from Opus 5.5 at the same price. API prices stay at $4 and $20 per million input and output tokens for Opus and $2 and $10 for Sonnet, and both models are on the Claude Platform, AWS, Google Cloud and Microsoft Foundry. Sonnet 5.6 is now the default model on the free plan of claude.ai. In Anthropic's own table, Opus 5.6 scores 57.6% on the FrontierCode 2.0 coding test and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5. Anthropic says Opus 5.6 meets its CB-2 biology risk threshold when unprotected, so biology requests its classifiers block are sent to an older model, and new classifiers send most cryptography and number theory research on both models to the 5.5 versions. Opus 5.6 also launches with the pretraining research block Anthropic announced last week, which routes that work to Opus 5.5 and is not on Sonnet 5.6. Eligible paid plans get up to twice their usual usage limits from December 21 to January 3.",
+     "eli5": "Anthropic made its two main Claude helpers smarter without raising the price. But for a few risky subjects, like germs and code breaking, the new helper hands your question to an older, weaker one.",
+     "why_it_matters": "Builders can switch to claude-opus-5-6 and claude-sonnet-5-6 today at unchanged token prices. Anthropic notes that Sonnet 5.6 costs about 10% more in Claude Code at default settings, and that the safety blocks can also catch some work that looks unrelated, so teams in biology, cryptography or model training should test their own tasks before moving over.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "ai-safety",
+      "benchmark"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A new flagship model pair from a leading lab that developers can use today, launched with new safety blocks that reroute some research topics to older models.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "url": "https://www.anthropic.com/news/claude-opus-5-6",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+       "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+       "name": "9to5Mac",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+       "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-21T19:43:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 1,
+     "id": "2026-12-22-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-the-sam",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "The US House passes the AI chip export control package 331 to 0 and sends it to President Trump",
+     "one_liner": "A day after the Senate cleared it, the House approved the package on its last day in session. The White House did not say whether Trump will sign it.",
+     "summary": "The US House of Representatives voted 331 to 0 on Monday to pass a package of AI chip export controls that the Senate approved early on Sunday, CNBC, NBC News and ABC News report. ABC says 101 members did not vote, and CNBC says the vote came on the House's last day in session for this Congress. The package bundles the AI Overwatch Act, the Chip Security Act and the MATCH Act, provisions that had been in the defense bill before it stalled. CNBC reports the AI Overwatch Act would write the bans on selling the most powerful AI chips to China, Iran, Cuba and North Korea into law and let Congress review export licenses, the Chip Security Act would require ways to detect chips that are diverted, and the MATCH Act would block sales of chipmaking equipment to firms in adversary countries. ABC reports the White House did not answer questions about whether Trump will sign it. NBC reports that the European Union said it regrets the approval of the MATCH Act, which could hit sales by the Dutch firm ASML.",
+     "eli5": "Both halves of the US Congress agreed on new rules to stop top AI chips and chip-making machines from reaching rival countries. Now the President has to decide whether to sign them.",
+     "why_it_matters": "If signed, these limits would move from presidential orders into law, giving Congress a say over chip export licenses and adding tracking rules for advanced AI chips. Nvidia, ASML and cloud providers that rent chips abroad are the companies most exposed, and the EU reaction points to friction with allies over the equipment rules.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+       "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "House passes AI chip export restrictions, sending bill to Trump's desk",
+       "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+       "name": "NBC News",
+       "kind": "press"
+      },
+      {
+       "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+       "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+       "name": "ABC News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-21T19:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 2,
+     "id": "2026-12-22-the-us-house-passes-the-ai-chip-export-control-package-331-t",
+     "date": "2026-12-22"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }

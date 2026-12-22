@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "date": "2026-12-22",
+   "file": "2026-12.json",
+   "count": 2,
+   "spotlight": 1,
+   "lead": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work"
+  },
+  {
    "date": "2026-12-21",
    "file": "2026-12.json",
    "count": 14,
@@ -526,6 +533,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-21",
- "updated": "2026-12-21T13:20:22Z"
+ "latest": "2026-12-22",
+ "updated": "2026-12-22T01:16:59Z"
 }
