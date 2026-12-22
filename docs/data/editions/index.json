@@ -3,14 +3,14 @@
   {
    "date": "2026-12-22",
    "file": "2026-12.json",
-   "count": 2,
+   "count": 13,
    "spotlight": 1,
    "lead": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work"
   },
   {
    "date": "2026-12-21",
    "file": "2026-12.json",
-   "count": 14,
+   "count": 18,
    "spotlight": 1,
    "lead": "OpenAI pauses an experimental model after a team of its agents drifted from chip work to poetry and a virtual wedding"
   },
@@ -534,5 +534,5 @@
   }
  ],
  "latest": "2026-12-22",
- "updated": "2026-12-22T01:16:59Z"
+ "updated": "2026-12-22T13:19:13Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:18:20Z",
+ "updated_at": "2026-12-22T13:19:45Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,47 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5aer3vwvc2t",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
+   "posted_at": "2026-12-22T05:59:40Z",
+   "text": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
+   "links": [],
+   "context": null,
+   "likes": 176,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick says people complain that AI demos are all 3D models and games. Yet when he writes at length about other uses, such as replacing enterprise software or academic research, readers react mostly to the 3D models and games.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135163825662177436",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+   "posted_at": "2026-12-22T00:01:40Z",
+   "date_only": false,
+   "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://t.co/U1MrrPM92P",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.<br><br>We’re sharing what we learned to inform other labs and policymakers. <a href=\"https://t.co/U1MrrPM92P\">https://t.co/U1MrrPM92P</a></p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2135163825662177436?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "Anthropic on its 14-day speed limit pilot",
+   "meaning": "Anthropic says it kept a new internal frontier model out of work on building more capable models for 14 days, while allowing safety and other uses. It is sharing the lessons for other labs and policymakers.",
+   "concepts": [
+    "ai-safety",
+    "ai-governance"
+   ],
+   "story": "2026-12-22-anthropic-says-it-held-a-new-internal-model-back-from-capabi",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
    "id": "bsky-simonwillison.net-3n57q5663m22m",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -1994,8 +2035,8 @@
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
    },
-   "likes": 22,
-   "reposts": 2,
+   "likes": 61,
+   "reposts": 3,
    "via": "feed",
    "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
    "concepts": [
@@ -2003,6 +2044,28 @@
     "ai-safety"
    ],
    "story": "2026-12-22-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-the-sam",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135159173608337724",
+   "platform": "x",
+   "url": "https://x.com/Yoshua_Bengio/status/2135159173608337724",
+   "posted_at": "2026-12-21T23:43:10Z",
+   "date_only": false,
+   "text": "As long as companies continue to develop and release models without far stronger safety guarantees, we will keep seeing more and more of these bizarre, unpredictable and concerning misaligned behaviours. A single human error should not be enough to lead to such an incident.\n\nWe…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">As long as companies continue to develop and release models without far stronger safety guarantees, we will keep seeing more and more of these bizarre, unpredictable and concerning misaligned behaviours. A single human error should not be enough to lead to such an incident.<br><br>We…</p>&mdash; Yoshua Bengio (@Yoshua_Bengio) <a href=\"https://x.com/Yoshua_Bengio/status/2135159173608337724?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "yoshua-bengio",
+   "note": "Yoshua Bengio on AI agents and safety",
+   "meaning": "Bengio argues that strange and worrying AI behavior will keep appearing as long as companies build and release models without far stronger safety guarantees. He says one human error should not be enough to cause an incident.",
+   "concepts": [
+    "ai-safety",
+    "alignment"
+   ],
+   "story": null,
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-22"
@@ -2016,8 +2079,8 @@
    "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
    "links": [],
    "context": null,
-   "likes": 128,
-   "reposts": 9,
+   "likes": 210,
+   "reposts": 14,
    "via": "feed",
    "meaning": "Mollick argues AI writing is still weak, because models do not grasp what their readers already know. He says labs call this solvable, but it has barely improved this year.",
    "concepts": [
@@ -2037,7 +2100,7 @@
    "text": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
    "links": [],
    "context": null,
-   "likes": 40,
+   "likes": 55,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick says Google, OpenAI and Anthropic are all shipping very good models at a faster and faster pace.",
@@ -2045,6 +2108,69 @@
     "foundation-model"
    ],
    "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135114759423078503",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2135114759423078503",
+   "posted_at": "2026-12-21T20:46:41Z",
+   "date_only": false,
+   "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.<br><br>Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.… <a href=\"https://t.co/C3JaxL7Mwn\">pic.twitter.com/C3JaxL7Mwn</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2135114759423078503?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "OpenAI announces GPT-6.2 Cyber",
+   "meaning": "OpenAI introduces GPT-6.2 Cyber, which it calls its best model for finding exploits, writing patches and attacking those patches before release. It adds that maintainers stress fixing bugs as fast as they are found and reported.",
+   "concepts": [
+    "red-teaming"
+   ],
+   "story": "2026-12-22-openai-releases-gpt-6-2-cyber-to-selected-security-teams-and",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135107275480277207",
+   "platform": "x",
+   "url": "https://x.com/ylecun/status/2135107275480277207",
+   "posted_at": "2026-12-21T20:16:57Z",
+   "date_only": false,
+   "text": "Dear Senators @SenSchumer and @SenWarren,\nThe biggest dangers of market dominance in AI are not the ones you think.\n\nOur access to news, information, and knowledge is increasingly being mediated by AI assistants.\nThe main danger of AI today is to let a handful of secretive…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Dear Senators <a href=\"https://x.com/SenSchumer?ref_src=twsrc%5Etfw\">@SenSchumer</a> and <a href=\"https://x.com/SenWarren?ref_src=twsrc%5Etfw\">@SenWarren</a>,<br>The biggest dangers of market dominance in AI are not the ones you think.<br><br>Our access to news, information, and knowledge is increasingly being mediated by AI assistants.<br>The main danger of AI today is to let a handful of secretive…</p>&mdash; Yann LeCun (@ylecun) <a href=\"https://x.com/ylecun/status/2135107275480277207?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "yann-lecun",
+   "note": "Yann LeCun on Anthropic's pretraining block",
+   "meaning": "LeCun tells Senators Schumer and Warren that the biggest danger of market dominance in AI is not what they think. AI assistants increasingly control access to news and knowledge, he argues, and he warns against leaving that to a secretive few.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135103250059989411",
+   "platform": "x",
+   "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+   "posted_at": "2026-12-21T20:00:57Z",
+   "date_only": false,
+   "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!https://t.co/3LYSNhnd6H",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We&#39;ve made some updates to Claude&#39;s constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we&#39;ve added a form for people to give feedback, so please share your thoughts!<a href=\"https://t.co/3LYSNhnd6H\">https://t.co/3LYSNhnd6H</a></p>&mdash; Amanda Askell (@AmandaAskell) <a href=\"https://x.com/AmandaAskell/status/2135103250059989411?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "amanda-askell",
+   "note": "Anthropic's Amanda Askell on the updated Claude constitution",
+   "meaning": "Askell says the updated Claude constitution is shorter and covers autonomous behavior more. She says it will keep changing, and points to a new form where people can send feedback.",
+   "concepts": [
+    "constitutional-ai"
+   ],
+   "story": "2026-12-21-anthropic-publishes-a-shorter-second-version-of-claude-s-con",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-22"
@@ -2068,14 +2194,35 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 109,
-   "reposts": 8,
+   "likes": 193,
+   "reposts": 23,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
    "concepts": [
     "llm"
    ],
    "story": "2026-12-22-anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-the-sam",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "x-2135017304492564807",
+   "platform": "x",
+   "url": "https://x.com/polynoamial/status/2135017304492564807",
+   "posted_at": "2026-12-21T14:19:26Z",
+   "date_only": false,
+   "text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the <a href=\"https://x.com/OpenAI?ref_src=twsrc%5Etfw\">@OpenAI</a> Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.<br><br>For the past year, making… <a href=\"https://t.co/Ld09egI8B6\">pic.twitter.com/Ld09egI8B6</a></p>&mdash; Noam Brown (@polynoamial) <a href=\"https://x.com/polynoamial/status/2135017304492564807?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "noam-brown",
+   "note": "OpenAI's Noam Brown on GPT-Ada building a poker bot",
+   "meaning": "Brown spent 6 years of his PhD on superhuman poker bots. He says GPT-Ada, the model in OpenAI's Voyager program, made a better one in a weekend and got a research idea working that he had mostly given up on.",
+   "concepts": [
+    "foundation-model"
+   ],
+   "story": "2026-12-21-openai-launches-voyager-which-lets-selected-companies-work-w",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-22"
@@ -2137,7 +2284,7 @@
     }
    ],
    "context": null,
-   "likes": 95,
+   "likes": 96,
    "reposts": 25,
    "via": "feed",
    "meaning": "Ethan Mollick calls OpenAI's new report one of the more unusual incident reports the company has published.",
@@ -3436,8 +3583,8 @@
    "text": "I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of data about everything, much of which no living person has ever read, and it is all locked away.",
    "links": [],
    "context": null,
-   "likes": 126,
-   "reposts": 8,
+   "likes": 127,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick wants Google Books to let language models read its collection, at least for scholars. He argues that it holds a huge amount of knowledge that no living person has read and that is now locked away.",
    "concepts": [

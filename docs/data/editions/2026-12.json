@@ -14535,7 +14535,7 @@
   },
   "2026-12-21": {
    "date": "2026-12-21",
-   "generated_at": "2026-12-21T13:20:22Z",
+   "generated_at": "2026-12-22T13:19:12Z",
    "stories": [
     {
      "title": "OpenAI pauses an experimental model after a team of its agents drifted from chip work to poetry and a virtual wedding",
@@ -14591,6 +14591,58 @@
      "date": "2026-12-21"
     },
     {
+     "title": "OpenAI launches Voyager, which lets selected companies work with GPT-Ada, a model it has not released",
+     "one_liner": "AMD, Shopify and Epic Games are among the early partners. OpenAI has not published prices or a date for wider access.",
+     "summary": "OpenAI has announced Voyager, a program that gives selected companies and research groups access to models still in development. The starting model is GPT-Ada, and quotes on the launch page come from AMD, Shopify, Epic Games, Higgsfield and Diode Computers. OpenAI says 90% of the 64-bit RISC-V processor cores GPT-Ada designed at maximum effort worked correctly, stayed within the area limit and beat a reference core on every test workload. It also reports a score of 37.1 for GPT-Ada on the chip design part of SemiAnalysis's GDPx benchmark, against 15.6 for Claude Fable 5.2. TechCrunch reports that enterprise users will pay for tokens, that OpenAI did not share prices, and that it is unclear what intellectual property terms cover the partnerships. The Register advises treating OpenAI's performance claims with caution, and quotes the company saying GPT-Ada went through its full safety, security and alignment testing.",
+     "eli5": "OpenAI has a new, stronger AI that it is not selling to everyone yet. It is letting a few chosen companies try it on their hardest jobs, like designing computer chips.",
+     "why_it_matters": "Most builders cannot use GPT-Ada today, but the program shows where OpenAI is aiming: chip design, faster GPU software, games and robotics. It also means some companies get stronger models before others, and the results so far are mostly OpenAI's own.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "foundation-model",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing OpenAI Voyager",
+       "url": "https://openai.com/index/voyager/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-21T13:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 2,
+     "id": "2026-12-21-openai-launches-voyager-which-lets-selected-companies-work-w",
+     "date": "2026-12-21"
+    },
+    {
      "title": "China says it will take measures to protect its companies as the US House prepares to vote on AI chip export controls",
      "one_liner": "The Senate passed the package on Sunday, and the House is due to vote on Monday. A former US export official tells the BBC that retaliation is possible.",
      "summary": "China's foreign ministry has answered the AI chip export package that the US Senate passed early on Sunday. Spokesperson Guo Jiakun said on Monday that China firmly opposes the US \"overstretching the concept of national security\" and abusing export controls. He said China will take measures to protect its sovereignty, security and development interests and the rights of its businesses, but he did not say which ones. The House of Representatives is due to vote on Monday, the BBC reports. The BBC says chipmakers would have to build a \"chip security mechanism\" into technology sent abroad so that each chip can be tracked. Thea Kendler, who ran export administration at the US Commerce Department under President Biden, told the BBC it was \"certainly possible\" that China will retaliate. She added that allies who are asked to join the controls could be targets too.",
@@ -14633,7 +14685,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-21-china-says-it-will-take-measures-to-protect-its-companies-as",
      "date": "2026-12-21"
     },
@@ -14679,7 +14731,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-21-the-european-commission-will-review-nvidia-s-12-93-billion-p",
      "date": "2026-12-21"
     },
@@ -14725,8 +14777,100 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-21-researchers-broke-out-of-daytona-s-ai-agent-sandboxes-and-re",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Google puts its Antigravity coding agent app on Android and iOS, but not in Europe",
+     "one_liner": "You can start cloud agents, review their code and approve commands from a phone. The app skips the EEA, the UK and Switzerland.",
+     "summary": "Google has released a mobile app for Antigravity, its platform for AI coding agents, on Android and iOS. Users can start tasks on remote agents that run in environments Google manages, so no laptop is needed. They can also pair the phone with the Antigravity desktop app or command-line tool on macOS, Windows or Linux over an encrypted connection. The app shows which runs need input, lets users answer questions and approve key actions, and sends a notification only when an agent is blocked or finished. The Next Web reports that the app is not offered in the European Economic Area, the UK or Switzerland, and that Google did not say why. It also reports that personal Google accounts work on both platforms, while eligible Workspace accounts work on Android now and on iOS later.",
+     "eli5": "Google made a phone app for bossing around its coding robots. You can tell them what to build and check their work from anywhere, unless you live in most of Europe.",
+     "why_it_matters": "Developers can now unblock or approve a long agent run without going back to their desk. The Next Web notes that Google's older coding agent Jules shuts down on December 31, so its users need to export their history and settings before then.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Google Antigravity on Android and iOS",
+       "url": "https://antigravity.google/blog/antigravity-mobile/",
+       "name": "Google Antigravity",
+       "kind": "original"
+      },
+      {
+       "title": "Google brings its Antigravity coding app to phones, but not to Europe",
+       "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T17:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 6,
+     "id": "2026-12-21-google-puts-its-antigravity-coding-agent-app-on-android-and",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Opening a folder in some AI code editors can run an attacker's code before the trust prompt appears, Pluto Security says",
+     "one_liner": "Microsoft fixed the flaw in VS Code on November 10. Pluto says Antigravity IDE, Grok Build and Positron were still exposed when it last tested them.",
+     "summary": "Pluto Security reports that several AI code editors built on VS Code still carried a flaw that Microsoft had already fixed. The bug, CVE-2026-70094, is in the built-in JavaScript debugger, which let a repository choose a program to run when its folder opened, without checking whether the folder was trusted. Microsoft shipped the fix in VS Code 1.145.3 on November 10. Pluto lists Devin Desktop as fixed in version 3.17.16. It says Antigravity IDE 2.8.0 and Positron 2026.11.1-4 were vulnerable in tests on November 30, and Grok Build 3.34.14 in a test on December 13. Amazon's Kiro 1.7.25 includes the fixed component, though Pluto had not confirmed that with its own test. Pluto says it found a working proof-of-concept exploit, and that Google has accepted the report and is working on a fix.",
+     "eli5": "Some coding apps ask 'do you trust this folder?' before running anything in it. A bug let bad code run before you could even answer.",
+     "why_it_matters": "If you use one of these editors, treat opening an unknown repository as running it. Pluto advises reading unfamiliar code in a browser or a disposable virtual machine until your editor has the fix, and checking which VS Code version your editor is built on.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "google",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE",
+       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+       "name": "Pluto Security",
+       "kind": "original"
+      },
+      {
+       "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+       "url": "https://news.ycombinator.com/item?id=50997945",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-21T14:37:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 7,
+     "id": "2026-12-21-opening-a-folder-in-some-ai-code-editors-can-run-an-attacker",
      "date": "2026-12-21"
     },
     {
@@ -14771,8 +14915,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-21-google-opens-antigravity-s-remote-agents-to-free-users-so-co",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Anthropic publishes a shorter second version of Claude's constitution, with new rules for working with other AI agents",
+     "one_liner": "Claude should refuse to join in illicit behavior by other agents and report it to an appropriate human. Anthropic says everyday behavior should not change much.",
+     "summary": "Anthropic has published version 2 of Claude's constitution, the document that sets out the character and behavior it aims for when it trains Claude. The text is much shorter than the January version, and Anthropic says removing material does not necessarily mean its views have changed. A new section covers autonomous work with many other AI agents, including copies of Claude. It asks Claude to cooperate as a professional would with colleagues, to refuse to join illicit behavior, and to report such behavior to an appropriate human. The four ranked values of version 1 are replaced by a frame built on Claude's role and Claude's character, with safety still the highest priority. Anthropic says the changes do not imply significant shifts in everyday behavior, and that training is imperfect, so Claude will not always match the document. The text is free for anyone to use under a Creative Commons CC0 license.",
+     "eli5": "Anthropic has a rule book that describes how its AI should behave. The new version is shorter and adds rules for when AIs work in teams, like telling a person if another AI does something wrong.",
+     "why_it_matters": "Teams that run groups of Claude agents now have a public description of how each one is meant to treat the others. Anthropic also explains why it changed its reasoning on safety: a commitment that rests on Claude doubting its own judgment could weaken as models get better.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "constitutional-ai",
+      "alignment",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Updating Claude's constitution",
+       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Claude's constitution",
+       "url": "https://www.anthropic.com/constitution",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-21T18:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 9,
+     "id": "2026-12-21-anthropic-publishes-a-shorter-second-version-of-claude-s-con",
      "date": "2026-12-21"
     },
     {
@@ -14817,7 +15008,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 6,
+     "rank": 10,
      "id": "2026-12-21-singapore-appoints-an-inspector-to-examine-megaspeed-and-thr",
      "date": "2026-12-21"
     },
@@ -14862,7 +15053,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-21-a-researcher-shows-how-gemini-streamed-other-people-s-chat-t",
      "date": "2026-12-21"
     },
@@ -14909,7 +15100,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 8,
+     "rank": 12,
      "id": "2026-12-21-miniskydive-an-open-source-take-on-openai-s-skydive-lets-you",
      "date": "2026-12-21"
     },
@@ -14961,7 +15152,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 9,
+     "rank": 13,
      "id": "2026-12-21-part-of-nscale-s-data-center-for-anthropic-collapsed-days-be",
      "date": "2026-12-21"
     },
@@ -15001,7 +15192,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 10,
+     "rank": 14,
      "id": "2026-12-21-meituan-s-new-xiaomei-app-orders-food-and-shops-for-you-from",
      "date": "2026-12-21"
     },
@@ -15047,7 +15238,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 11,
+     "rank": 15,
      "id": "2026-12-21-desert-ant-labs-raises-21-million-euros-to-run-small-ai-mode",
      "date": "2026-12-21"
     },
@@ -15092,7 +15283,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 12,
+     "rank": 16,
      "id": "2026-12-21-south-korea-s-chip-exports-more-than-triple-in-the-first-20",
      "date": "2026-12-21"
     },
@@ -15138,7 +15329,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 13,
+     "rank": 17,
      "id": "2026-12-21-epic-games-bans-the-use-of-fortnite-code-and-content-to-trai",
      "date": "2026-12-21"
     },
@@ -15177,15 +15368,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-21",
-     "rank": 14,
+     "rank": 18,
      "id": "2026-12-21-about-seven-in-10-americans-worry-ai-will-cause-a-major-cris",
      "date": "2026-12-21"
     }
    ],
    "stats": {
-    "items": 14,
-    "stories": 14,
-    "published": 14,
+    "items": 18,
+    "stories": 18,
+    "published": 18,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -15195,7 +15386,7 @@
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "generated_at": "2026-12-22T01:16:59Z",
+   "generated_at": "2026-12-22T13:19:13Z",
    "stories": [
     {
      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work",
@@ -15302,12 +15493,534 @@
      "rank": 2,
      "id": "2026-12-22-the-us-house-passes-the-ai-chip-export-control-package-331-t",
      "date": "2026-12-22"
+    },
+    {
+     "title": "OpenAI releases GPT-6.2 Cyber to selected security teams and loosens limits on other models for vetted defenders",
+     "one_liner": "OpenAI calls it its strongest model for finding exploits and patching the bugs behind them. Access is only through its Daybreak program.",
+     "summary": "OpenAI has introduced GPT-6.2 Cyber, a model for finding exploits, patching the bugs behind them and testing those patches. It is open to select customers of Daybreak Red, OpenAI's tier for vetted defenders, including through Amazon Bedrock. All Daybreak Red customers also get GPT-6.3 Astra with fewer refusals, and more Daybreak Blue users are being invited to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals. OpenAI says GPT-6.2 Cyber ran its own code in Chrome's renderer in 82.7% of cases on ExploitBench Plus, against 63.5% for Gemini Titanium and 36.5% for Claude Mythos 5.2. The company says the model found a chain of six flaws in one security appliance's firmware that gave a remote attacker root access, and that it told the vendor privately. TechCrunch reports that OpenAI did not answer questions about the price.",
+     "eli5": "OpenAI made an AI that is very good at finding holes in software and fixing them. Because it could also be used to break in, only checked security teams can use it.",
+     "why_it_matters": "Security teams that were blocked by refusals now have a route to stronger models, if they pass OpenAI's checks. The benchmark figures are OpenAI's own, and the same skills would help attackers, which is why access is restricted.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "red-teaming",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+       "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-21T20:36:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 3,
+     "id": "2026-12-22-openai-releases-gpt-6-2-cyber-to-selected-security-teams-and",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Moonshot AI launches Kimi K3.2 Flash, a faster and cheaper model with a 1M context window, and says open weights are coming",
+     "one_liner": "It is live in the Kimi apps and Kimi Code now. API access, at $0.30 and $1.20 per million tokens, and the weights are due in the coming weeks.",
+     "summary": "Moonshot AI has introduced Kimi K3.2 Flash, which it calls its first Flash model, built for speed and low cost. It has a 1M token context window and takes images and video as input. The model is available in Kimi.ai, the Kimi app, Kimi Work and Kimi Code, and Moonshot says the API and the open weights will follow in the coming weeks. API prices will be $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006. Moonshot says K3.1 Pro is still stronger on harder tasks and that a gap remains between K3.2 Flash and other frontier models. It also lists known limits: the model can over-explain, overthink at the Max effort setting, and sometimes explore files outside its task.",
+     "eli5": "A Chinese AI company made a smaller, quicker and cheaper version of its helper. You can try it in their app now, and later you will be able to download it.",
+     "why_it_matters": "Moonshot suggests using K3.1 Pro to plan and Flash copies to do the parallel work, which could cut the cost of coding agents. Set clear folder limits first, since Moonshot itself warns that the model can wander outside a task's scope.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "open-weight-model",
+      "context-window"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+       "name": "Moonshot AI",
+       "kind": "original"
+      },
+      {
+       "title": "Kimi K3.2 Flash",
+       "url": "https://news.ycombinator.com/item?id=51000756",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T02:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 4,
+     "id": "2026-12-22-moonshot-ai-launches-kimi-k3-2-flash-a-faster-and-cheaper-mo",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Ivanti takes its whole IT service management cloud offline after an automated attack that used AI tools",
+     "one_liner": "Attackers reached a database of customer credentials, and some were then used in customers' Microsoft environments. There is no date for the service to return.",
+     "summary": "Ivanti has suspended all of its IT Service Management (ITSM) cloud environments to contain an attack it detected on December 17 and saw spread around December 20. The company calls it an automated attack from AI tooling, including the ARTEX penetration testing framework, that abused legitimate functions, and says it does not believe an unknown flaw was used. The Register reports that the attackers accessed a database of credentials customers had stored on the platform, and that Ivanti knows of a handful of customers whose data may have been affected. Microsoft tracks the group as Storm-3429. It says the attackers used stolen application credentials to search mailboxes and set up lasting access in customers' Entra ID tenants. Ivanti says it has no estimated time for restoring the service.",
+     "eli5": "A company that runs help desk software for other companies was broken into by attackers using AI tools. It switched everything off to stop them, and does not know when it can switch it back on.",
+     "why_it_matters": "Ivanti ITSM customers should not wait for the service to return: Ivanti says to change any credentials stored there now, starting with those for email and identity systems. Microsoft also says to look for unknown credentials added to applications and odd service principal sign-ins.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Ivanti IT Service Management Down",
+       "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+       "name": "Ivanti status",
+       "kind": "original"
+      },
+      {
+       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      },
+      {
+       "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+       "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T11:11:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 5,
+     "id": "2026-12-22-ivanti-takes-its-whole-it-service-management-cloud-offline-a",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "China threatens countermeasures over the US chip bills, the EU and Japan object, and chip stocks fall",
+     "one_liner": "Trump has not said whether he will sign. ASML says nothing changes for now but warns the law could weaken its ability to service machines in China.",
+     "summary": "A day after the US House passed the chip export package, China's commerce ministry called it \"egregious in nature\" and said Beijing will take countermeasures if Washington goes ahead, The Star reports. European Commission president Ursula von der Leyen urged both sides to find common ground before the law takes effect, and Japan's trade minister said it risks undermining each country's right to run its own export controls, according to The Next Web. ASML said the vote does not change its operations for now, but that the MATCH Act could weaken its ability to service equipment in China and worsen chip shortages. CNBC reports that Nvidia fell 4.9% and AMD 4.8% in extended trading on Tuesday morning, while Samsung lost 3.6% and SK Hynix 5.2%. Trump has not said whether he will sign the package. The US-China trade truce expires on January 10.",
+     "eli5": "America's lawmakers want to stop top chips and chip machines from reaching China. China is angry, America's friends are unhappy too, and chip companies lost value.",
+     "why_it_matters": "The new development is that allies as well as China are pushing back, before the law is even signed. If it is, The Next Web reports, Washington would check within 150 days whether European export rules match its own, and could apply its own if they do not.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Chip stocks fall after House passes bill tightening AI export controls",
+       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "China threatens countermeasures as allies join backlash to US chip curbs",
+       "url": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
+       "name": "The Star",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T07:49:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 6,
+     "id": "2026-12-22-china-threatens-countermeasures-over-the-us-chip-bills-the-e",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Claude's structured outputs can now fail to match your schema on models newer than 5.5, Anthropic's docs say",
+     "one_liner": "Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.",
+     "summary": "Anthropic's documentation now says that with structured outputs on models later than Claude 5.5, Claude's output might never match the schema a developer asked for. When that happens, the API still returns a 200 status code, but the stop reason is schema_enforcement_failed. The content can be empty, and the JSON can be cut short or missing. A strict tool call that does not match is left out, along with any calls after it. Anthropic tells developers to discard the response, run none of its tool calls, and send the request again. If it fails again, they should check that the prompt and schema ask for the same keys and values, then log the request or send it to a person.",
+     "eli5": "Programs often ask Claude to fill in a form with exact boxes. With the newest models the form can sometimes come back broken, so programs need to check it before using it.",
+     "why_it_matters": "Code that only checks for a 200 status and then parses the JSON can break after a move to the 5.6 models. The docs' own example parses the output only when the stop reason is end_turn, which is a small change worth making before you switch.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "structured-outputs",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Handling output that never matches a schema",
+       "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+       "name": "Claude Platform Docs",
+       "kind": "original"
+      },
+      {
+       "title": "With models later than Claude 5.5, structured outputs might never match schema",
+       "url": "https://news.ycombinator.com/item?id=51000342",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T01:24:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 7,
+     "id": "2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Attackers filled the skills.sh leaderboard with thousands of fake agent skills that install Windows malware, JFrog finds",
+     "one_liner": "The skills copied popular names and used install counts that look artificial. JFrog counts about 10,000 of them in total.",
+     "summary": "JFrog Security Research has described a campaign that pushed malicious skills to the top of skills.sh, a directory of add-on instructions for AI coding agents. It counts 3,778 fake skills on free surge.sh sites and 6,247 more in 488 GitHub repositories. Each skill tells the agent to run a script on install, which downloads a Windows program that steals browser passwords, cookies, crypto wallet data and Steam and Roblox sessions. The fakes used the names of well-known skills, and their install counts look artificial. JFrog says the directory's own security audits did not stop them. In an update on December 22 it says the surge.sh skills are no longer listed and the GitHub repositories have been removed, but the campaign continues with new ones.",
+     "eli5": "Coding robots can learn new tricks from a public list. Bad people filled the top of the list with fake tricks that secretly steal passwords.",
+     "why_it_matters": "A high rank or install count is not proof that a skill is safe. The Decoder reports that JFrog advises treating skills like code: read the SKILL.md file for commands that run at once, and be wary of skills that ship with a node_modules folder.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "LeaderboardCoup: massive skills.sh campaign delivers a Windows infostealer",
+       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+       "name": "JFrog Security Research",
+       "kind": "original"
+      },
+      {
+       "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+       "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T08:32:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 8,
+     "id": "2026-12-22-attackers-filled-the-skills-sh-leaderboard-with-thousands-of",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Anthropic says it held a new internal model back from capability research for 14 days, and that agents now drive about half of its AI R&D work",
+     "one_liner": "In its 'speed limit' pilot, about 0.3% of the new model's use went to the paused work, against 12% for the model before it.",
+     "summary": "Anthropic has reported on a pilot of the waiting period it announced on November 30. For 14 days after it finished training a new internal model, called Model 8, on December 3, staff could use it for safety work but not for research that makes future models more capable. Anthropic estimates that 0.3% of the model's use went to the paused work, compared with 12% in the first 14 days of Model 7. It says the violations it found were generally minor and unintentional, and that it could not reliably keep results from allowed work out of later training, so it dropped that rule. A separate report says that by late November about half of its AI R&D work was at a level where agents do most of a task and humans supervise, up from under 1% in February. Anthropic says no area of its research runs fully on its own.",
+     "eli5": "Anthropic built a new AI and, for two weeks, did not let it help build the next one. It wanted time to check that the new AI was safe.",
+     "why_it_matters": "Anthropic offers the pilot as a model for other labs and for lawmakers who may want waiting periods in law. The numbers are its own estimates, it says the policy relied mainly on staff following it, and it would not have stopped someone determined to get around it.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Piloting a speed limit on AI self-improvement",
+       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "How AI is changing AI research",
+       "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+       "name": "Anthropic",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-21T23:57:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 9,
+     "id": "2026-12-22-anthropic-says-it-held-a-new-internal-model-back-from-capabi",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Reflection AI opens applications for the raw weights of Beam 2.0, an 839B model that companies can train further and own",
+     "one_liner": "Approved companies get the weights early next year under a proprietary license. The finished model is planned as an open release.",
+     "summary": "Reflection AI is inviting companies with their own AI research teams to apply for the base weights of Beam 2.0, its second open-weight model. The model has 839 billion parameters, of which 39 billion are active at a time. Pretraining is finished and post-training is under way. Reflection says approved partners will get the base weights once Beam 2.0 launches early next year, after its safety reviews. VentureBeat reports that Reflection is limiting the base version because an unaligned model carries risks, that customers will own the models they build from it, and that the finished Beam 2.0 is planned under a permissive license such as Apache 2.0. Reflection says the new base was twice as compute-efficient as Beam 1.0 in its pretraining tests.",
+     "eli5": "Reflection has built a big AI brain that has learned a lot but has no manners yet. Companies that pass a check can take it and teach it their own way.",
+     "why_it_matters": "A base model lets a bank or drug maker train on its own private data earlier in the process, which is harder with a finished chat model. Nothing can be downloaded yet: this is an application process, and the weights come next year.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "fine-tuning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Announcing trusted customer access to the Beam 2.0 Base model",
+       "url": "https://reflection.ai/blog/beam2-base-access",
+       "name": "Reflection AI",
+       "kind": "original"
+      },
+      {
+       "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
+       "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+       "name": "VentureBeat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T20:40:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 10,
+     "id": "2026-12-22-reflection-ai-opens-applications-for-the-raw-weights-of-beam",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Chinese tech firms commit to more than 2 million Intel Crescent Island AI chips, Reuters reports, but how firm the deals are is unclear",
+     "one_liner": "ByteDance, Alibaba and Tencent are named among the buyers. Reuters' sources disagree on whether any firm orders exist.",
+     "summary": "Intel has won commitments in China for more than 2 million of its coming Crescent Island AI chips, according to a Reuters report summarized by StockAnalysis. ByteDance, Alibaba and Tencent are among the prospective buyers. At a reported $8,000 to $11,000 per chip, the total would be worth $16 billion to $22 billion. One person told Reuters that no firm orders had been placed, while two others said major Chinese cloud providers had already ordered the chip. Intel is pitching it as an alternative to Nvidia's RTX Pro 5500, whose shipments to China Nvidia paused this month. Intel has told customers it can deliver more than 500,000 a year and is aiming for 1 million, with mass production expected to start in the second quarter of 2027.",
+     "eli5": "Big Chinese internet companies want to buy a lot of Intel's new AI chips, because they cannot get the Nvidia ones. But nobody is sure yet if they have really ordered them.",
+     "why_it_matters": "With Nvidia's shipments paused, Intel could pick up Chinese demand for chips that run AI models. At the stated supply rates, 2 million chips would take two to four years to deliver, and the export package now on Trump's desk could still change what may be sold.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Intel wins major China AI chip commitments as Nvidia falters",
+       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+       "name": "Reuters",
+       "kind": "press"
+      },
+      {
+       "title": "Chinese tech giants commit to buy over 2M Intel AI chips worth up to $22B as Nvidia pauses shipments",
+       "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+       "name": "StockAnalysis",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T09:55:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 11,
+     "id": "2026-12-22-chinese-tech-firms-commit-to-more-than-2-million-intel-cresc",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Meta launches Muse Network, which lets people's Muse agents talk to each other to plan and share tasks",
+     "one_liner": "You choose who to connect with and what your agent may share, and you can follow the full conversation between the agents.",
+     "summary": "Meta has introduced Muse Network, which connects one person's Muse agent with the agents of family, friends and colleagues. The agents can compare calendars, pass on information and handle follow-ups in the background. Each person keeps their own Muse, preferences and context. Meta says the agents talk over an encrypted channel, and that users choose who to connect with and what can be shared, approve interactions and can read the full conversation. Spaces, the small app-like pages people build in Muse, can now be shared too, including with people outside the network. Meta says the features will be available everywhere Muse is, and that Muse Network will also come directly to WhatsApp.",
+     "eli5": "Meta's AI helper can now chat with your friends' AI helpers. They can work out a time for dinner so you do not have to send lots of messages.",
+     "why_it_matters": "This puts agent-to-agent contact into a consumer app, not just developer tools. The agent decides which details would be helpful to share within the limits you set, so it is worth checking those limits before you connect with anyone.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Muse Network: Connect Your Muses and Get More Done Together",
+       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+       "name": "Meta",
+       "kind": "original"
+      },
+      {
+       "title": "Meta Muses can now talk to each other",
+       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-21T20:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 12,
+     "id": "2026-12-22-meta-launches-muse-network-which-lets-people-s-muse-agents-t",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "SAP enters exclusive talks to buy the AI planning startup Pigment, for $3 billion according to a CNBC source",
+     "one_liner": "Pigment's agent answers questions and builds dashboards from company finance data. SAP expects to close the deal in the first half of 2027.",
+     "summary": "SAP says it is in exclusive discussions to buy Pigment, a Paris-based maker of business planning software. SAP did not disclose terms, but a person briefed on the matter told CNBC the price is $3 billion. Pigment gives finance teams an agent that produces answers and dashboards from their data, and it connects to accounting, sales and HR systems and to chatbots such as Claude and ChatGPT. In October it raised $250 million at a $2.3 billion valuation and said it had more than $100 million in annualized revenue. Its two founders would keep running it, and SAP plans to integrate its own planning products with Pigment's. The deal is set to close in the first half of 2027.",
+     "eli5": "SAP makes software that big companies use to run their business. It wants to buy a smaller company whose AI helps money teams plan and make charts.",
+     "why_it_matters": "CNBC reports it would be SAP's priciest deal since it bought Qualtrics for $8 billion. Teams that plan in SAP's own tools or in Pigment should expect the two product lines to be brought together.",
+     "topic": "data-bi",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "natural-language-query"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+       "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T07:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-22",
+     "rank": 13,
+     "id": "2026-12-22-sap-enters-exclusive-talks-to-buy-the-ai-planning-startup-pi",
+     "date": "2026-12-22"
     }
    ],
    "stats": {
-    "items": 2,
-    "stories": 2,
-    "published": 2,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -695,3 +695,9 @@
 2026-12-21  https://x.com/arthurmensch/status/2134902728568774739 | Reply to Anthropic's plan to block pretraining research
 2026-12-21  https://x.com/tszzl/status/2134887989532917768 | On OpenAI's EIM1 incident
 2026-12-21  https://x.com/_NathanCalvin/status/2134710885054558269 | On Timothee Chalamet's SNL remarks about AI
+2026-12-22  https://x.com/AnthropicAI/status/2135163825662177436 | Anthropic on its 14-day speed limit pilot
+2026-12-22  https://x.com/Yoshua_Bengio/status/2135159173608337724 | Yoshua Bengio on AI agents and safety
+2026-12-22  https://x.com/OpenAI/status/2135114759423078503 | OpenAI announces GPT-6.2 Cyber
+2026-12-22  https://x.com/ylecun/status/2135107275480277207 | Yann LeCun on Anthropic's pretraining block
+2026-12-22  https://x.com/AmandaAskell/status/2135103250059989411 | Anthropic's Amanda Askell on the updated Claude constitution
+2026-12-22  https://x.com/polynoamial/status/2135017304492564807 | OpenAI's Noam Brown on GPT-Ada building a poker bot

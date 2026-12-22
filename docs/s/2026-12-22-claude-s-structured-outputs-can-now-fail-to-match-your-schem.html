@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude&#x27;s structured outputs can now fail to match your schema on models newer than 5.5, Anthropic&#x27;s docs say | Attention Span</title>
+<meta name="description" content="Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Claude&#x27;s structured outputs can now fail to match your schema on models newer than 5.5, Anthropic&#x27;s docs say">
+<meta property="og:description" content="Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Claude's structured outputs can now fail to match your schema on models newer than 5.5, Anthropic's docs say", "description": "Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.", "datePublished": "2026-12-22T01:24:00Z", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-22.html">Tuesday, 22 December 2026</a>, Dev tools,
+1 source</p>
+<h1>Claude&#x27;s structured outputs can now fail to match your schema on models newer than 5.5, Anthropic&#x27;s docs say</h1>
+<p class="one-liner">Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.</p>
+<p>Anthropic&#x27;s documentation now says that with structured outputs on models later than Claude 5.5, Claude&#x27;s output might never match the schema a developer asked for. When that happens, the API still returns a 200 status code, but the stop reason is schema_enforcement_failed. The content can be empty, and the JSON can be cut short or missing. A strict tool call that does not match is left out, along with any calls after it. Anthropic tells developers to discard the response, run none of its tool calls, and send the request again. If it fails again, they should check that the prompt and schema ask for the same keys and values, then log the request or send it to a person.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Programs often ask Claude to fill in a form with exact boxes. With the newest models the form can sometimes come back broken, so programs need to check it before using it.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Code that only checks for a 200 status and then parses the JSON can break after a move to the 5.6 models. The docs&#x27; own example parses the output only when the stop reason is end_turn, which is a small change worth making before you switch.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches" rel="noopener">Claude Platform Docs: Handling output that never matches a schema</a> <span class="kind">original</span></li><li><a href="https://news.ycombinator.com/item?id=51000342" rel="noopener">Hacker News: With models later than Claude 5.5, structured outputs might never match schema</a> <span class="kind">discussion</span></li></ol></div>
+<div class="tags"><span class="chip">Anthropic</span><a class="chip concept" href="../c/structured-outputs.html">Structured outputs</a><a class="chip concept" href="../c/tool-use.html">Tool use (function calling)</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-22/2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

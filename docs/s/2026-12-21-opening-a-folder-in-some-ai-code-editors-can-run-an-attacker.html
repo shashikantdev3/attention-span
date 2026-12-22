@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening a folder in some AI code editors can run an attacker&#x27;s code before the trust prompt appears, Pluto Security says | Attention Span</title>
+<meta name="description" content="Microsoft fixed the flaw in VS Code on November 10. Pluto says Antigravity IDE, Grok Build and Positron were still exposed when it last tested them.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-21-opening-a-folder-in-some-ai-code-editors-can-run-an-attacker.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Opening a folder in some AI code editors can run an attacker&#x27;s code before the trust prompt appears, Pluto Security says">
+<meta property="og:description" content="Microsoft fixed the flaw in VS Code on November 10. Pluto says Antigravity IDE, Grok Build and Positron were still exposed when it last tested them.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-21-opening-a-folder-in-some-ai-code-editors-can-run-an-attacker.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Opening a folder in some AI code editors can run an attacker's code before the trust prompt appears, Pluto Sec", "description": "Microsoft fixed the flaw in VS Code on November 10. Pluto says Antigravity IDE, Grok Build and Positron were still exposed when it last tested them.", "datePublished": "2026-12-21T14:37:00Z", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-21-opening-a-folder-in-some-ai-code-editors-can-run-an-attacker.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://pluto.security/blog/ai-ides-zero-click-rce/"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-21.html">Monday, 21 December 2026</a>, Dev tools,
+1 source</p>
+<h1>Opening a folder in some AI code editors can run an attacker&#x27;s code before the trust prompt appears, Pluto Security says</h1>
+<p class="one-liner">Microsoft fixed the flaw in VS Code on November 10. Pluto says Antigravity IDE, Grok Build and Positron were still exposed when it last tested them.</p>
+<p>Pluto Security reports that several AI code editors built on VS Code still carried a flaw that Microsoft had already fixed. The bug, CVE-2026-70094, is in the built-in JavaScript debugger, which let a repository choose a program to run when its folder opened, without checking whether the folder was trusted. Microsoft shipped the fix in VS Code 1.145.3 on November 10. Pluto lists Devin Desktop as fixed in version 3.17.16. It says Antigravity IDE 2.8.0 and Positron 2026.11.1-4 were vulnerable in tests on November 30, and Grok Build 3.34.14 in a test on December 13. Amazon&#x27;s Kiro 1.7.25 includes the fixed component, though Pluto had not confirmed that with its own test. Pluto says it found a working proof-of-concept exploit, and that Google has accepted the report and is working on a fix.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Some coding apps ask &#x27;do you trust this folder?&#x27; before running anything in it. A bug let bad code run before you could even answer.</p></div>
+<div class="why"><h4>Why it matters</h4><p>If you use one of these editors, treat opening an unknown repository as running it. Pluto advises reading unfamiliar code in a browser or a disposable virtual machine until your editor has the fix, and checking which VS Code version your editor is built on.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://pluto.security/blog/ai-ides-zero-click-rce/" rel="noopener">Pluto Security: Exploited&amp;Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE</a> <span class="kind">original</span></li><li><a href="https://news.ycombinator.com/item?id=50997945" rel="noopener">Hacker News: Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open</a> <span class="kind">discussion</span></li></ol></div>
+<div class="tags"><span class="chip">Google and DeepMind</span><span class="chip">Others</span><a class="chip concept" href="../c/coding-assistant.html">AI coding assistant</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-21/2026-12-21-opening-a-folder-in-some-ai-code-editors-can-run-an-attacker">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

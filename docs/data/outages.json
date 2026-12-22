@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:19:08Z",
+ "updated_at": "2026-12-22T13:20:14Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,82 @@
  },
  "entries": [
   {
+   "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
+   "added": "2026-12-22T13:19:44Z",
+   "service": "other",
+   "name": "Xbox",
+   "title": "Xbox sign-in fails, locking players out of games and apps",
+   "what": "Players could not sign in to their Xbox profiles, or were disconnected while signed in. Microsoft's Xbox status page lists a major outage under account and profile, and says most games, apps and social features that need sign-in will not be available. It affects consoles, cloud gaming, Windows and mobile.",
+   "started": "2026-12-22T10:30:00Z",
+   "ended": null,
+   "cause": "unknown",
+   "cause_note": "Microsoft has not said what caused it.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "time_note": "The start is approximate, from when reports to Downdetector rose.",
+   "sources": [
+    {
+     "title": "Xbox status",
+     "url": "https://support.xbox.com/en-US/xbox-live-status",
+     "name": "Xbox status",
+     "kind": "official"
+    },
+    {
+     "title": "Major Xbox outage stops some gamers from logging in and playing games",
+     "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+     "name": "BBC",
+     "kind": "press"
+    },
+    {
+     "title": "Xbox Network is down in a major outage today; sign-in, app, and online games aren't working right now",
+     "url": "https://windowsreport.com/xbox-network-is-down-in-a-major-outage-today-sign-in-app-and-online-games-not-working-right-now/",
+     "name": "Windows Report",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-22T13:19:44Z"
+  },
+  {
+   "id": "2026-12-21-other-ivanti-switches-off-its-whole-it-service",
+   "added": "2026-12-22T13:19:44Z",
+   "service": "other",
+   "name": "Ivanti",
+   "title": "Ivanti switches off its whole IT service management cloud after a break-in",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. The Register reports that attackers accessed a database of credentials that customers had stored on the platform. Ivanti says it has no estimated time for restoring the service.",
+   "started": "2026-12-21T03:22:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "Ivanti says it was an automated attack from AI tooling, including the ARTEX framework, that abused legitimate functions, and that it does not believe an unknown flaw was used.",
+   "impact": "critical",
+   "todo": "Change any credentials and secrets you stored in Ivanti ITSM now, starting with those for email and identity systems. Microsoft says to check applications for unknown credentials and to look for unusual service principal sign-ins.",
+   "story": "2026-12-22-ivanti-takes-its-whole-it-service-management-cloud-offline-a",
+   "feed_id": null,
+   "time_note": "The start is Ivanti's first status post about the suspension.",
+   "sources": [
+    {
+     "title": "Ivanti IT Service Management Down",
+     "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+     "name": "Ivanti status",
+     "kind": "official"
+    },
+    {
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "name": "BleepingComputer",
+     "kind": "press"
+    },
+    {
+     "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "name": "The Register",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-22T13:19:44Z"
+  },
+  {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
    "added": "2026-12-20T13:21:53Z",
    "service": "openai",
@@ -85,6 +161,39 @@
     }
    ],
    "updated": "2026-12-20T13:21:53Z"
+  },
+  {
+   "id": "2026-12-20-other-portugal-s-state-bank-cgd-suspends-its-w",
+   "added": "2026-12-22T13:20:14Z",
+   "service": "other",
+   "name": "Caixa Geral de Depósitos",
+   "title": "Portugal's state bank CGD suspends its website and app after a cyberattack",
+   "what": "Caixa Geral de Depósitos (CGD) suspended its website, app and online banking as a precaution after a cyberattack. On the evening of December 21 the bank said its public website was back and that other services were returning step by step. Cash machines and card payments kept working.",
+   "started": "2026-12-20T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "cause_note": "CGD says its own security systems detected a cyberattack on Sunday, December 20, and that it has found no sign so far that customer data or accounts were compromised.",
+   "impact": "major",
+   "todo": "Portugal's National Cybersecurity Centre warns people to watch for fraud attempts that use the attack as a pretext.",
+   "story": null,
+   "feed_id": null,
+   "day_only": true,
+   "time_note": "The bank dates the attack to Sunday, but Tek Notícias reports that access had been failing since Friday.",
+   "sources": [
+    {
+     "title": "Site da CGD volta a estar disponível após ciberataque",
+     "url": "https://www.dn.pt/sociedade/site-da-cgd-volta-a-estar-disponvel-aps-ciberataque-est-em-curso-reposio-dos-outros-servios-diz-banco",
+     "name": "Diário de Notícias",
+     "kind": "press"
+    },
+    {
+     "title": "Caixa Geral de Depósitos confirma ciberataque após três dias de instabilidade no site, app e homebanking",
+     "url": "https://tek.sapo.pt/noticias/internet/artigos/caixa-geral-de-depositos-site-app-e-homebanking-continuam-em-baixo-apos-tres-dias-instabilidade-ainda-sem-previsao-de-resolucao/",
+     "name": "Tek Notícias",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-22T13:20:14Z"
   },
   {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
@@ -117,7 +226,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. The company had aimed to start bringing services back in phases from midday on Monday, December 21, but that day it said the work to restore the platform securely was taking longer than expected and delayed that target. It says it does not yet have a confirmed timeline for restoring all services.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. The company missed its target of starting a phased return at midday on Monday, December 21. That evening it said it did not expect the platform to be working on Tuesday, December 22, and it has not given a new date.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -146,7 +255,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-22T01:19:08Z"
+   "updated": "2026-12-22T13:19:44Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
