@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:20:14Z",
+ "updated_at": "2026-12-23T01:20:44Z",
  "services": [
   {
    "id": "azure",
@@ -68,16 +68,16 @@
    "service": "other",
    "name": "Xbox",
    "title": "Xbox sign-in fails, locking players out of games and apps",
-   "what": "Players could not sign in to their Xbox profiles, or were disconnected while signed in. Microsoft's Xbox status page lists a major outage under account and profile, and says most games, apps and social features that need sign-in will not be available. It affects consoles, cloud gaming, Windows and mobile.",
+   "what": "Players could not sign in to their Xbox profiles, or were disconnected while signed in. Most games, apps and social features that need sign-in stopped working. It affected consoles, cloud gaming, Windows and mobile. Xbox support later said that sign-in and other online services had recovered.",
    "started": "2026-12-22T10:30:00Z",
-   "ended": null,
+   "ended": "2026-12-22T17:21:00Z",
    "cause": "unknown",
    "cause_note": "Microsoft has not said what caused it.",
    "impact": "major",
    "todo": "",
    "story": null,
    "feed_id": null,
-   "time_note": "The start is approximate, from when reports to Downdetector rose.",
+   "time_note": "Both times are approximate: the start is when reports to Downdetector rose, and the end is when the BBC reported that service was back.",
    "sources": [
     {
      "title": "Xbox status",
@@ -98,7 +98,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-22T13:19:44Z"
+   "updated": "2026-12-23T01:20:44Z"
   },
   {
    "id": "2026-12-21-other-ivanti-switches-off-its-whole-it-service",
@@ -168,7 +168,7 @@
    "service": "other",
    "name": "Caixa Geral de Depósitos",
    "title": "Portugal's state bank CGD suspends its website and app after a cyberattack",
-   "what": "Caixa Geral de Depósitos (CGD) suspended its website, app and online banking as a precaution after a cyberattack. On the evening of December 21 the bank said its public website was back and that other services were returning step by step. Cash machines and card payments kept working.",
+   "what": "Caixa Geral de Depósitos (CGD) suspended its website, app and online banking as a precaution after a cyberattack. On December 22 the bank said its public website was back, that most operations could be done in its branches, and that other services were returning step by step. Cash machines and card payments kept working.",
    "started": "2026-12-20T00:00:00Z",
    "ended": null,
    "cause": "attack",
@@ -191,9 +191,15 @@
      "url": "https://tek.sapo.pt/noticias/internet/artigos/caixa-geral-de-depositos-site-app-e-homebanking-continuam-em-baixo-apos-tres-dias-instabilidade-ainda-sem-previsao-de-resolucao/",
      "name": "Tek Notícias",
      "kind": "press"
+    },
+    {
+     "title": "CGD prossegue reposição dos serviços e garante que património dos clientes \"não foi afetado\"",
+     "url": "https://jornaleconomico.sapo.pt/noticias/cgd-prossegue-reposicao-dos-servicos-e-garante-que-patrimonio-dos-clientes-nao-foi-afetado/",
+     "name": "Jornal Económico",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-22T13:20:14Z"
+   "updated": "2026-12-23T01:20:44Z"
   },
   {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
@@ -226,13 +232,13 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. The company missed its target of starting a phased return at midday on Monday, December 21. That evening it said it did not expect the platform to be working on Tuesday, December 22, and it has not given a new date.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On the evening of December 22 the company said it had begun a phased return, with limited functions back in Practice Manager and the health records system. E-prescribing is still unavailable, and there is no date yet for full service.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
    "cause_note": "AdvancedMD says it found unauthorized activity in its systems and went offline as a precaution. It says it does not currently believe that patient health data or personal data was involved, and it is still investigating.",
    "impact": "critical",
-   "todo": "All users will need to create a new password before they log in once services return. Prescribers who already use AdvancedMD ePrescribing can send prescriptions through iPrescribe in the meantime.",
+   "todo": "All users need to create a new password before they log in. Prescribers who already use AdvancedMD ePrescribing can send prescriptions through iPrescribe in the meantime. Check AdvancedMD's resource page to see which features are back.",
    "story": null,
    "feed_id": null,
    "sources": [
@@ -255,7 +261,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-22T13:19:44Z"
+   "updated": "2026-12-23T01:20:44Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

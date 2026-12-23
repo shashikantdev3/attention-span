@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude&#x27;s API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta | Attention Span</title>
+<meta name="description" content="If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Claude&#x27;s API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta">
+<meta property="og:description" content="If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Claude's API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta", "description": "If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.", "datePublished": "2026-12-22T18:33:11Z", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://platform.claude.com/docs/en/build-with-claude/resumption", "https://platform.claude.com/docs/en/release-notes/overview", "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-23.html">Wednesday, 23 December 2026</a>, Dev tools,
+2 sources</p>
+<h1>Claude&#x27;s API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta</h1>
+<p class="one-liner">If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.</p>
+<p>Anthropic has launched Resumable Messages in beta on the Claude API. When a response stops at its token limit, at the server timeout or with a pause, the API can return a resumption token. The client sends the finished blocks back with that token, and Claude continues from where it stopped, even in the middle of a sentence or a tool call. Developers turn it on with the resumption-2026-10-08 beta header. Version 2.25.0 of the Python SDK adds middleware that resumes automatically, up to a limit the developer sets, and returns everything as one response. Each request in the chain is billed. The docs warn that a short response might not get a token.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Sometimes an AI runs out of room in the middle of a sentence. Now it can put in a bookmark and keep going from the same spot.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Apps that write long documents or make big tool calls can drop their own workarounds for cut-off answers. Set a limit on automatic resumes, because every extra request costs money.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://platform.claude.com/docs/en/build-with-claude/resumption" rel="noopener">Claude Docs: Resumable Messages</a> <span class="kind">original</span></li><li><a href="https://platform.claude.com/docs/en/release-notes/overview" rel="noopener">Claude Docs: Claude Platform release notes</a> <span class="kind">original</span></li><li><a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0" rel="noopener">GitHub: anthropic-sdk-python v2.25.0</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Anthropic</span><a class="chip concept" href="../c/tokens.html">Tokens</a><a class="chip concept" href="../c/tool-use.html">Tool use (function calling)</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-23/2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

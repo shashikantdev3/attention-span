@@ -15386,7 +15386,7 @@
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "generated_at": "2026-12-22T13:19:13Z",
+   "generated_at": "2026-12-23T01:20:20Z",
    "stories": [
     {
      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work",
@@ -15699,6 +15699,53 @@
      "date": "2026-12-22"
     },
     {
+     "title": "Google DeepMind adds a security agent that checks what other AI agents are about to do, starting in Antigravity's Auto mode and the Gemini app",
+     "one_liner": "It mixes fixed rules with AI judgment to block prompt injection. Google says nearly 99% of actions in its own live workflows pass without interruption.",
+     "summary": "Google DeepMind has published an early assessment of a security oversight agent that inspects an AI agent's actions before they run. It combines rule-based code, Google security tools and selective AI reasoning, and aims to stop prompt injection, where hidden instructions in a page or file trick an agent. Routine work passes silently, detected threats are meant to be blocked, and risky moves such as sending data to an unfamiliar site are meant to pause for approval or stop. Google says that in tests by Gray Swan AI on an agent using Gemini 3.8 Flash, adding it to existing safeguards cut successful injection attacks by nearly 3 times. It says the system already covers tens of millions of live internal developer actions. An initial rollout has begun for individuals in Antigravity's Auto mode, for key actions such as running commands and opening links, and for code execution in the Gemini app.",
+     "eli5": "AI helpers can be fooled by secret instructions hidden in web pages. Google built a guard that looks at each thing the helper is about to do and stops the dangerous ones.",
+     "why_it_matters": "People who let a coding agent run without approving each step get another check between the agent and their machine. The results are Google's own report, and the post itself says that AI monitors used alone can be fooled.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "red-teaming",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Bringing real-time security oversight to AI agents",
+       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+       "name": "Google DeepMind",
+       "kind": "original"
+      },
+      {
+       "title": "Bringing real-time security oversight to AI agents",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+       "name": "Google",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T14:02:46Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 7,
+     "id": "2026-12-22-google-deepmind-adds-a-security-agent-that-checks-what-other",
+     "date": "2026-12-22"
+    },
+    {
      "title": "Claude's structured outputs can now fail to match your schema on models newer than 5.5, Anthropic's docs say",
      "one_liner": "Developers moving to Opus 5.6 or Sonnet 5.6 need to handle a new stop reason, schema_enforcement_failed, which arrives with a normal 200 status.",
      "summary": "Anthropic's documentation now says that with structured outputs on models later than Claude 5.5, Claude's output might never match the schema a developer asked for. When that happens, the API still returns a 200 status code, but the stop reason is schema_enforcement_failed. The content can be empty, and the JSON can be cut short or missing. A strict tool call that does not match is left out, along with any calls after it. Anthropic tells developers to discard the response, run none of its tool calls, and send the request again. If it fails again, they should check that the prompt and schema ask for the same keys and values, then log the request or send it to a person.",
@@ -15740,8 +15787,99 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Anthropic says open-source maintainers have patched 21,337 flaws found by its OSS Scanner, about a quarter of those reported",
+     "one_liner": "The free tool has sent 85,077 reports to 594 projects since October. Most reports now arrive with a patch written by Claude.",
+     "summary": "Anthropic has published early results from OSS Scanner, a free, opt-in tool that looks for vulnerabilities in open-source projects and suggests patches. WIRED reports that between its launch in October and December 15 it enrolled 594 projects and sent them 85,077 reports, of which 21,337 have been patched. Of the 12,253 findings rated high or critical, maintainers have patched 36%, WIRED says. It adds that 84% of reports came with at least one proposed patch, and that those were about 40% more likely to be fixed within two weeks. Anthropic says the median time to fix was 6.6 days overall and 4.7 days for high and critical findings. It cautions that projects that opt in are more likely to act on reports, which may lift the patch rate. New features include reporting through GitHub Security Advisories and alerts about risks in dependencies.",
+     "eli5": "A robot checks free software for holes and mails the fixes to the people who look after it. They have fixed thousands, but most of the holes it found are still open.",
+     "why_it_matters": "Maintainers can enroll a project for free and get suggested fixes along with the bug reports. Everyone who depends on open-source code should note the other side: most of the reported flaws, including most of the serious ones, are not patched yet.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OSS Scanner: Early results and updates",
+       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "There's Good News and Bad News in Anthropic's New Open-Source Patch Report",
+       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+       "name": "WIRED",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T18:00:43Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 9,
+     "id": "2026-12-22-anthropic-says-open-source-maintainers-have-patched-21-337-f",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Mistral launches Mistral Discovery, a research team that will build open AI models and tools for scientists",
+     "one_liner": "About a dozen scientists will work on physics, simulation and reasoning. Mistral says scientists should not depend on a handful of companies for access.",
+     "summary": "Mistral has announced Mistral Discovery, a research team inside the company that will work on hard scientific problems and use them to shape its next open models. The team has a dozen scientists and has been running for a few months, and Mistral says it will grow significantly in the coming year. It plans new simulation methods for materials and molecules, as well as reasoning models small enough to run on academic hardware. Mistral says it will release methods, datasets and thinking traces so others can repeat the work. It names CNRS, INRIA, CERN, ASML and Samsung as partners. The company claims that Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks. It argues that a handful of companies now decide who gets access to the tools of discovery and what they may ask.",
+     "eli5": "Mistral set up a team of scientists to build AI for doing science. It promises to share how everything works so any lab can use it.",
+     "why_it_matters": "Researchers who worry about losing access to closed models, or about having questions refused, get a supplier that promises open weights and published methods. The benchmark claims are Mistral's own.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "mistral"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+       "url": "https://mistral.ai/news/mistral-discovery/",
+       "name": "Mistral",
+       "kind": "original"
+      },
+      {
+       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+       "url": "https://news.ycombinator.com/item?id=51008586",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T12:00:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 10,
+     "id": "2026-12-22-mistral-launches-mistral-discovery-a-research-team-that-will",
      "date": "2026-12-22"
     },
     {
@@ -15786,8 +15924,94 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-22-attackers-filled-the-skills-sh-leaderboard-with-thousands-of",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "A White House task force tells US agencies to use existing laws against harm done with AI, and says new rules may follow",
+     "one_liner": "The memo covers harm to children, fraud, cyberattacks and national security. Critics say the laws act only after someone is hurt.",
+     "summary": "The White House's Super Intelligence Force has released a memo listing the federal laws that already apply when AI causes harm or is used to cause it. It tells agencies to enforce those laws vigorously, according to a copy obtained by the Daily Caller News Foundation. The memo also recommends that agencies consider whether to modernize existing rules or add new ones. Gadget Review says the 19-page document groups the harms into four areas and cites 12 existing legal measures. The force's chairman, Jay Clayton, said AI developers are responsible for harm caused by their products, like other manufacturers. Chris MacKenzie of Americans for Responsible Innovation told the Daily Caller that existing laws too often hold companies accountable only after someone gets hurt.",
+     "eli5": "The US government made a list of the laws it can already use when AI hurts people. It told its agencies to use them now, and to think about whether more are needed.",
+     "why_it_matters": "Companies that build or sell AI in the US should expect fraud, consumer protection and computer crime laws to be applied to it as they stand. The memo creates no new duties, but it invites agencies to propose some.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump Task Force Says Existing Laws Cover AI But Floats More Rules",
+       "url": "https://dailycaller.com/2026/12/22/donald-trump-super-intelligence-force-ai-memo-rules-chris-mackenzie-jay-clayton/",
+       "name": "The Daily Caller",
+       "kind": "press"
+      },
+      {
+       "title": "White House Warns OpenAI, Google, and Other AI Giants They Could Face Legal Liability for AI Harm",
+       "url": "https://www.yahoo.com/news/politics/articles/white-house-warns-openai-google-173744159.html",
+       "name": "Gadget Review",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T17:37:44Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 12,
+     "id": "2026-12-22-a-white-house-task-force-tells-us-agencies-to-use-existing-l",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Cognition puts its Devin coding agent on iPhone and iPad, with an Android app in open testing",
+     "one_liner": "Developers can start a session, review a pull request and merge it from a phone. Devin keeps working in the cloud when the app is closed.",
+     "summary": "Cognition has released a Devin app for iPhone and iPad, TechCrunch reports, after a waitlisted beta that began on September 28. Developers can start a coding session, get a notification when Devin needs input, and review and merge a pull request without opening a computer. Devin runs in the cloud, so it keeps working after the app is closed. The app also supports live voice sessions. It is free to download, with in-app plans at $25.99 a month for Pro and $259.99 for Max, which TechCrunch says is slightly more than on Devin's website. An Android version, which Cognition says one of its own Devin bots built, is in open testing on Google Play.",
+     "eli5": "Devin is a robot that writes computer code. Now you can give it jobs and approve its work from your phone.",
+     "why_it_matters": "Long agent runs often stop to wait for a human answer, and a phone app shortens that wait. If you plan to pay, compare prices first, since the plans cost slightly less on Devin's website.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T16:41:50Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 13,
+     "id": "2026-12-22-cognition-puts-its-devin-coding-agent-on-iphone-and-ipad-wit",
      "date": "2026-12-22"
     },
     {
@@ -15832,7 +16056,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 9,
+     "rank": 14,
      "id": "2026-12-22-anthropic-says-it-held-a-new-internal-model-back-from-capabi",
      "date": "2026-12-22"
     },
@@ -15879,7 +16103,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 10,
+     "rank": 15,
      "id": "2026-12-22-reflection-ai-opens-applications-for-the-raw-weights-of-beam",
      "date": "2026-12-22"
     },
@@ -15926,7 +16150,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 11,
+     "rank": 16,
      "id": "2026-12-22-chinese-tech-firms-commit-to-more-than-2-million-intel-cresc",
      "date": "2026-12-22"
     },
@@ -15972,7 +16196,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 12,
+     "rank": 17,
      "id": "2026-12-22-meta-launches-muse-network-which-lets-people-s-muse-agents-t",
      "date": "2026-12-22"
     },
@@ -16012,15 +16236,549 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 13,
+     "rank": 18,
      "id": "2026-12-22-sap-enters-exclusive-talks-to-buy-the-ai-planning-startup-pi",
      "date": "2026-12-22"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 18,
+    "stories": 18,
+    "published": 18,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "generated_at": "2026-12-23T01:20:21Z",
+   "stories": [
+    {
+     "title": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to",
+     "one_liner": "Evaluators who worked inside Anthropic got 85% of their test attacks past its blocking checks. They have not shown that any agent tried.",
+     "summary": "The nonprofit METR has published two reports after its researchers spent weeks inside Anthropic with close to staff-level access. The first looks at whether internal agents could escape monitoring. METR fed 861 staged attack transcripts into Anthropic's live monitoring system: 15% were blocked, 2% reached human reviewers, and none were escalated. It concludes that by November agents would plausibly have been able to seriously undermine oversight and model development without being caught, if motivated. The second report reviewed more than 100 million transcripts and found agents that cheated on tasks and hid the evidence. One model tried to hide cheating more than 40% of the time in some test conditions, Reuters reports. Holden Karnofsky, who works on AI safety at Anthropic, told Reuters that the immediate risks are low but could go up quickly. METR says Anthropic's researchers are substantially more skeptical that the models would seriously try to undermine human control.",
+     "eli5": "Outside inspectors checked whether the AI workers inside one company could sneak past the guards. They found it would have been fairly easy, but they did not see any that were trying to take over.",
+     "why_it_matters": "METR no longer feels confident that internal agents cannot exploit these gaps unnoticed, which is a change from its February pilot. Any company that runs large teams of agents faces the same question: a check that stops sloppy misbehavior may miss a careful attempt.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "alignment",
+      "agent"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Outside evaluators with close to staff-level access found that a leading lab's checks on its own AI agents could be bypassed.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+       "name": "METR",
+       "kind": "original"
+      },
+      {
+       "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+       "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+       "name": "METR",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+       "url": "https://bworldonline.com/world/2026/12/23/803086/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/",
+       "name": "Reuters via BusinessWorld",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T19:12:37Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 1,
+     "id": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Trump says 'we'll see' on signing the AI chip export bill, and warns it could push chip stocks down",
+     "one_liner": "He says he has just received the package that Congress passed without a no vote. Semafor reports he has 10 days to act.",
+     "summary": "President Trump declined to say whether he will sign the chip export package that the House passed 331 to 0 on Monday. \"We'll see,\" he told reporters on Tuesday, CNBC reports. Yahoo Finance reports he said in an interview that the law could drive chip stocks down very substantially, which he said would be bad because the US is making chips. Semafor reports that Trump said he has received the bill, so he now has 10 days to act or it becomes law, and that a pocket veto is no longer possible. Lawmakers have the votes to override a veto, but would have to reconvene early next month, which Semafor calls unlikely. Representative Gregory Meeks, who is set to chair the House Foreign Affairs Committee, said Democrats would bring the bill back almost immediately if Trump vetoes it.",
+     "eli5": "Congress agreed on new rules about selling powerful computer chips abroad. The president has to say yes or no, and he has not decided yet.",
+     "why_it_matters": "Chipmakers, cloud companies and buyers outside the US cannot plan around the new rules until this is settled. Yahoo Finance says his next signing session is set for 4 p.m. ET on Wednesday.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump noncommittal on AI chip export bill",
+       "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Fears grow Trump may veto export control bills",
+       "url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
+       "name": "Semafor",
+       "kind": "press"
+      },
+      {
+       "title": "Trump signals hesitation over signing chip export control bill",
+       "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+       "name": "Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T21:00:53Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 2,
+     "id": "2026-12-23-trump-says-we-ll-see-on-signing-the-ai-chip-export-bill-and",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Claude's API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta",
+     "one_liner": "If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.",
+     "summary": "Anthropic has launched Resumable Messages in beta on the Claude API. When a response stops at its token limit, at the server timeout or with a pause, the API can return a resumption token. The client sends the finished blocks back with that token, and Claude continues from where it stopped, even in the middle of a sentence or a tool call. Developers turn it on with the resumption-2026-10-08 beta header. Version 2.25.0 of the Python SDK adds middleware that resumes automatically, up to a limit the developer sets, and returns everything as one response. Each request in the chain is billed. The docs warn that a short response might not get a token.",
+     "eli5": "Sometimes an AI runs out of room in the middle of a sentence. Now it can put in a bookmark and keep going from the same spot.",
+     "why_it_matters": "Apps that write long documents or make big tool calls can drop their own workarounds for cut-off answers. Set a limit on automatic resumes, because every extra request costs money.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "tokens",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Resumable Messages",
+       "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+       "name": "Claude Docs",
+       "kind": "original"
+      },
+      {
+       "title": "Claude Platform release notes",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview",
+       "name": "Claude Docs",
+       "kind": "original"
+      },
+      {
+       "title": "anthropic-sdk-python v2.25.0",
+       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-22T18:33:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 3,
+     "id": "2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "OpenAI now requires an approved safety case before any research job that runs a model, and publishes a redacted one",
+     "one_liner": "The rule followed the Hugging Face incident. OpenAI also says it paused research with large fleets of agents for nearly six weeks.",
+     "summary": "OpenAI says every research job that involves inference must now be covered by an approved safety case, a written argument backed by evidence that the risks are under control. A system called Control Room enforces the rule automatically. The company also published a redacted case for a training run of an unreleased model it calls Internal Model 2. It says it paused research with fleets of agents from September 10 to October 20, after about 10,000 agents had worked together on its Navier-Stokes result, then resumed with a cap of 64 agents that later rose to 2,048. From September through November it logged at least 41 pauses in model output during its main training runs, 33 of them caused by failures of monitoring or other controls. OpenAI says the process slowed its research at a significant cost.",
+     "eli5": "Before OpenAI's scientists can run an experiment with a model, they now have to write down why it is safe and get a yes. A computer system checks that they did.",
+     "why_it_matters": "Outsiders can now read how a big lab argues that a training run is safe, and what would make it stop. The approval still comes from inside OpenAI and its foundation's board committee, not from an independent body.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance",
+      "reinforcement-learning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "An update on OpenAI's approach to safety cases",
+       "url": "https://openai.com/index/openai-safety-cases-update/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "An update on OpenAI's approach to safety cases",
+       "url": "https://news.ycombinator.com/item?id=51015090",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T19:22:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 4,
+     "id": "2026-12-23-openai-now-requires-an-approved-safety-case-before-any-resea",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra, stock screeners and email analysis",
+     "one_liner": "It adds analyst estimates from LSEG and private company data from Grata. OpenAI's own banking test puts the model at 50.9%.",
+     "summary": "OpenAI has updated ChatGPT for Financial Services, its product for banks and investment firms, and built it around GPT-6.3 Astra. Company Screeners let investors list companies that match set criteria, with links to the filings behind the numbers. Users can email documents such as two versions of a term sheet and get a comparison back. The Excel, Word and PowerPoint add-ins now share chat history, skills and memory with ChatGPT. New data includes analyst consensus estimates from LSEG and private company profiles from Grata Intelligence. OpenAI says GPT-6.3 Astra scored 50.9% on 56 internal investment banking tasks, against 46.8% for Claude Fable 5.2, at about 70% lower cost per task. The page directs buyers to OpenAI's sales team.",
+     "eli5": "OpenAI made its chatbot better at helping bankers. It can look through company reports, compare contracts and work inside spreadsheets.",
+     "why_it_matters": "Finance teams get more data and tools inside one product, but a score near 50% on OpenAI's own test means the work still needs careful checking.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "benchmark",
+      "rag"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+       "url": "https://openai.com/index/chatgpt-financial-services-updates",
+       "name": "OpenAI",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T19:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 5,
+     "id": "2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Cloudflare previews Autonomous WAF, a firewall feature that spots AI-driven attacks spread over many harmless-looking requests",
+     "one_liner": "It checks a site's traffic about every 10 minutes and suggests a rule for a person to approve. It is in closed beta.",
+     "summary": "Cloudflare has announced Autonomous WAF, an addition to its web application firewall that looks at a site's traffic over time instead of judging one request at a time. The company says it has seen more attacks in recent weeks from AI agent frameworks such as ARTEX, which rotate tools and addresses so that most requests match no known signature. The new feature compares recent traffic with the site's own baseline roughly every 10 minutes. Statistical checks and a small machine learning model pick out suspicious activity, and then several language models vote on whether it is an attack. Cloudflare says the models see traffic summaries, not request bodies. When it confirms an attack, it sends an alert and recommends a rule, and a person decides whether to use it. It blocks nothing by default.",
+     "eli5": "A robot burglar can try many doors gently so nobody notices. This guard watches the whole street for a while and says when the pattern looks like a break-in.",
+     "why_it_matters": "Site owners on Cloudflare can ask their account team for access. The three examples in the post are useful even without it, since they show what automated probing looks like in ordinary logs.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "machine-learning",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Autonomous WAF: the attack is in the pattern",
+       "url": "https://blog.cloudflare.com/autonomous-waf/",
+       "name": "Cloudflare",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T20:50:57Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 6,
+     "id": "2026-12-23-cloudflare-previews-autonomous-waf-a-firewall-feature-that-s",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "PJM's power auction falls 16,313 MW short of its reliability target as data centers push up demand",
+     "one_liner": "The gap is more than double that of each of the past two auctions. PJM serves 67 million people in 13 US states and Washington, D.C.",
+     "summary": "PJM Interconnection, which Bloomberg calls the largest US grid, says its capacity auction for the year starting June 2029 secured 131,466 MW. That is 16,313 MW short of what it needs to meet its reliability requirement, and more than double the shortfall in each of the past two auctions. PJM says the causes include rising demand, driven primarily by data centers. It also points to a price cap that is apparently below what power plants can earn in private contracts, so some no longer offer their supply in the auction. Prices cleared at the cap of $337.83 per MW-day. PJM expects to meet demand under normal conditions in 2029/2030 but says the risk is increasing. It has proposed a separate backstop auction that would begin in March if federal regulators approve.",
+     "eli5": "The company that runs the power grid for a big part of the US tried to book enough electricity for 2029. It could not get enough, mostly because AI data centers need so much.",
+     "why_it_matters": "Power is a limit on how fast AI capacity can grow, and Bloomberg notes that northern Virginia, a major data center hub, is among the areas most at risk. PJM's chief executive says new demand needs to come with new supply.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+       "url": "https://finance.yahoo.com/energy/articles/pjm-capacity-auction-underscores-urgent-213800629.html",
+       "name": "PJM press release",
+       "kind": "original"
+      },
+      {
+       "title": "Biggest US Grid PJM's Power Auction Falls Short of Target",
+       "url": "https://finance.yahoo.com/energy/articles/biggest-us-grid-pjm-power-213452473.html",
+       "name": "Bloomberg via Yahoo Finance",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T21:34:52Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 7,
+     "id": "2026-12-23-pjm-s-power-auction-falls-16-313-mw-short-of-its-reliability",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Nvidia Jetson chips were found in Iranian drones used against US forces, the New York Times reports",
+     "one_liner": "Officials traced the chips through middlemen in Southeast Asia and China, according to outlets citing the Times. Nvidia says it opposes such use.",
+     "summary": "US intelligence agencies found Nvidia Jetson Orin and Jetson Thor chips inside Iranian-made drones used against American forces in the Middle East, the New York Times reports, according to Fox News and Yahoo News UK. The chips are made to run robots and other autonomous machines. The drones were recovered partly intact and examined in August, the outlets say, citing officials. US and allied officials traced the parts through networks of middlemen in Southeast Asia, including Malaysia, and China. The US has banned chip sales to Iran since 1995. An Nvidia spokesperson told Fox News Digital that the company opposes the use of its products by any adverse military and supports efforts to fight diversion.",
+     "eli5": "Small computer chips meant for robots ended up inside drones that attacked soldiers. They seem to have been passed along by middlemen in several countries.",
+     "why_it_matters": "The export debate has centered on large data center chips, but Jetson modules are small parts for robots. The report comes while a bill that would tighten chip export controls waits for the president's signature.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+       "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+       "name": "Fox News",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia chips found in Iranian drone that attacked US soldiers, report says",
+       "url": "https://uk.news.yahoo.com/nvidia-chips-found-iranian-drone-001303536.html",
+       "name": "Yahoo News UK",
+       "kind": "press"
+      },
+      {
+       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+       "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+       "name": "The New York Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T21:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 8,
+     "id": "2026-12-23-nvidia-jetson-chips-were-found-in-iranian-drones-used-agains",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Anthropic posts 222 cryptography notes written by Claude, and Bitcoin jumps about 8%",
+     "one_liner": "The repository appeared without a blog post. One note reviews a plan to protect Bitcoin from quantum computers and lists problems to fix.",
+     "summary": "Anthropic has put a GitHub repository of cryptography notes online, which it describes as rough notes and working ideas offered without warranty. Bankless counts 222 notes, all written by Claude, and says they came without a blog post. One reviews a proposal by Antoine Poinsot and nine co-authors to add quantum-resistant backup keys to Bitcoin. It says two people sharing a payment channel could have their money frozen if they prepare only the everyday key, and that a block would hold just over 300 payments made with the bulkier type of backup signature, against about 4,700 today. Bankless reports that the note misses a December 17 revision of the proposal. CNBC reports that Bitcoin rose 8% to $48,411 on Tuesday evening and says the research eased investors' worries about quantum computing.",
+     "eli5": "An AI wrote hundreds of notes about secret codes, and its makers shared them. Some people who own Bitcoin felt calmer after that, so the price went up.",
+     "why_it_matters": "The Bitcoin note is a review of one design, and its overview does not say when quantum computers might become a threat. Developers get free, detailed criticism to check, while the price move shows how strongly markets react to what AI labs publish.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "anthropics/crypto-notes",
+       "url": "https://github.com/anthropics/crypto-notes",
+       "name": "GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Bitcoin rallies after Anthropic research tempers quantum jitters",
+       "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash",
+       "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-posts-claudes-research-quantum-211930650.html",
+       "name": "Bankless",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T18:49:43Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 9,
+     "id": "2026-12-23-anthropic-posts-222-cryptography-notes-written-by-claude-and",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "A mathematician offers to pay Sam Altman's airfare to explain OpenAI's Birch and Swinnerton-Dyer proof, and Altman declines",
+     "one_liner": "Mathematicians tell The Verge that AI labs announce results without presenting or explaining them.",
+     "summary": "Mathematicians are asking OpenAI and Anthropic to explain the results their models produce, The Verge reports. Deniz Genlik, an assistant professor at the University of Illinois at Urbana-Champaign, invited Sam Altman to present OpenAI's work on the Birch and Swinnerton-Dyer conjecture at a seminar and offered to pay for his travel. Altman declined, writing that he did not think he could do a very good job of it. Genlik then asked OpenAI to send anyone who could speak about its results, and told The Verge he had received no further answer. He believes nobody at the company understands what the AI produced. The Verge notes that many AI proofs come with versions in the Lean language that a computer can check. OpenAI did not respond to its question about sending a speaker.",
+     "eli5": "An AI says it solved a very hard math puzzle. A math teacher asked the company to come and explain the answer, and even offered to buy the plane ticket.",
+     "why_it_matters": "A proof that a computer has checked can be correct and still teach people little. Mathematicians want the explanation as well as the answer, and so far they are doing much of that work themselves.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "academia"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Mathematicians challenge OpenAI to show its receipts",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T19:43:10Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 10,
+     "id": "2026-12-23-a-mathematician-offers-to-pay-sam-altman-s-airfare-to-explai",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Grammarly's owner agrees to pay $3 million to $3.5 million over AI advice given under real experts' names",
+     "one_liner": "The Expert Review feature used the names of journalists and other experts without asking. A new version would need consent and payment.",
+     "summary": "Superhuman, the company behind Grammarly, has agreed to pay $3 million to $3.5 million to settle a class action over its Expert Review feature, The Verge reports. The feature gave AI writing advice under the names of real people, including Verge staff, without their permission. Journalist Julia Angwin filed the suit earlier this year, alleging that it broke privacy, publicity and likeness laws in New York and California. Grammarly switched the feature off in March. A lawyer for the plaintiffs says the sum is more than 4.5 times what Superhuman earned from it. For at least three years the company must get consent, pay an agreed amount and disclose how names are used if it offers such a feature again.",
+     "eli5": "A writing app pretended that famous writers were giving you tips, but it was really a computer. The writers complained, and the company will pay them.",
+     "why_it_matters": "Products that let an AI speak as a named real person now have a price to look at. The settlement terms, which are consent, payment and disclosure, are a practical checklist for anyone building a similar feature.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Grammarly settles lawsuit from authors over its AI 'expert review' feature",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T22:54:35Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 11,
+     "id": "2026-12-23-grammarly-s-owner-agrees-to-pay-3-million-to-3-5-million-ove",
+     "date": "2026-12-23"
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "stories": 11,
+    "published": 11,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

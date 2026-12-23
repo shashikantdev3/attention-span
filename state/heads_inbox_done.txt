@@ -701,3 +701,7 @@
 2026-12-22  https://x.com/ylecun/status/2135107275480277207 | Yann LeCun on Anthropic's pretraining block
 2026-12-22  https://x.com/AmandaAskell/status/2135103250059989411 | Anthropic's Amanda Askell on the updated Claude constitution
 2026-12-22  https://x.com/polynoamial/status/2135017304492564807 | OpenAI's Noam Brown on GPT-Ada building a poker bot
+2026-12-23  https://x.com/NeelNanda5/status/2135537442803355812 | Nanda on Anthropic's access for outside evaluators
+2026-12-23  https://x.com/RyanGreenblatt/status/2135506013218627865 | Greenblatt on models that work without visible reasoning
+2026-12-23  https://x.com/OpenAI/status/2135455971493441626 | OpenAI on safety cases for research jobs
+2026-12-23  https://x.com/METR_Evals/status/2135453474666189127 | METR on its control assessment inside Anthropic

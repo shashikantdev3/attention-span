@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:19:45Z",
+ "updated_at": "2026-12-23T01:21:01Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,123 @@
  ],
  "posts": [
   {
+   "id": "x-2135537442803355812",
+   "platform": "x",
+   "url": "https://x.com/NeelNanda5/status/2135537442803355812",
+   "posted_at": "2026-12-23T00:46:17Z",
+   "date_only": false,
+   "text": "You love to see a race to the top! \n\nUntil recently, OpenAI were doing the best on transparency with their industry-leading misalignment reports. But Anthropic has set a new standard by giving unprecedentedly deep access to third party evaluators and allowing them to publish… https://t.co/qTm9h2upJQ",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">You love to see a race to the top! <br><br>Until recently, OpenAI were doing the best on transparency with their industry-leading misalignment reports. But Anthropic has set a new standard by giving unprecedentedly deep access to third party evaluators and allowing them to publish… <a href=\"https://t.co/qTm9h2upJQ\">https://t.co/qTm9h2upJQ</a></p>&mdash; Neel Nanda (@NeelNanda5) <a href=\"https://x.com/NeelNanda5/status/2135537442803355812?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "neel-nanda",
+   "note": "Nanda on Anthropic's access for outside evaluators",
+   "meaning": "Nanda sees a race to the top on openness. He says OpenAI had been the best on transparency until recently, and argues Anthropic has now set a new standard by giving outside evaluators very deep access and letting them publish.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135506013218627865",
+   "platform": "x",
+   "url": "https://x.com/RyanGreenblatt/status/2135506013218627865",
+   "posted_at": "2026-12-22T22:41:23Z",
+   "date_only": false,
+   "text": "Model 7 has far stronger no-chain-of-thought (no-CoT) capabilities; it generally succeeded at multi-hour tasks. I show some striking examples I found in this thread.\n\nI think these extremely strong no-CoT capabilities and some redacted context make misalignment risk much higher. https://t.co/SuvhJd4V4a",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Model 7 has far stronger no-chain-of-thought (no-CoT) capabilities; it generally succeeded at multi-hour tasks. I show some striking examples I found in this thread.<br><br>I think these extremely strong no-CoT capabilities and some redacted context make misalignment risk much higher. <a href=\"https://t.co/SuvhJd4V4a\">https://t.co/SuvhJd4V4a</a> <a href=\"https://t.co/hUGCi4xxwe\">pic.twitter.com/hUGCi4xxwe</a></p>&mdash; Ryan Greenblatt (@RyanGreenblatt) <a href=\"https://x.com/RyanGreenblatt/status/2135506013218627865?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ryan-greenblatt",
+   "note": "Greenblatt on models that work without visible reasoning",
+   "meaning": "Greenblatt says a model he calls Model 7 generally succeeded at tasks of several hours without writing out its reasoning. He thinks that ability, plus some redacted context, makes the risk of misalignment much higher.",
+   "concepts": [
+    "chain-of-thought",
+    "alignment"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135455971493441626",
+   "platform": "x",
+   "url": "https://x.com/OpenAI/status/2135455971493441626",
+   "posted_at": "2026-12-22T19:22:33Z",
+   "date_only": false,
+   "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.<br><br>This update describes how our process has evolved, along with a redacted safety case from our…</p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2135455971493441626?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openai",
+   "note": "OpenAI on safety cases for research jobs",
+   "meaning": "OpenAI says every research job that involves inference must now have an approved safety case, an argument from evidence for how it controls risk. It has also shared a redacted example.",
+   "concepts": [
+    "ai-safety",
+    "ai-governance"
+   ],
+   "story": "2026-12-23-openai-now-requires-an-approved-safety-case-before-any-resea",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135453474666189127",
+   "platform": "x",
+   "url": "https://x.com/METR_Evals/status/2135453474666189127",
+   "posted_at": "2026-12-22T19:12:37Z",
+   "date_only": false,
+   "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.<br><br>With close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. <a href=\"https://t.co/jsJCfUbNFC\">pic.twitter.com/jsJCfUbNFC</a></p>&mdash; METR (@METR_Evals) <a href=\"https://x.com/METR_Evals/status/2135453474666189127?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-metr",
+   "note": "METR on its control assessment inside Anthropic",
+   "meaning": "METR says it had close to employee-level access at Anthropic. It looked for flaws in the systems that control internal agents, and ran a live test of whether Anthropic would catch attempted attacks.",
+   "concepts": [
+    "ai-safety",
+    "agent"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5bqeyhjmk2t",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t",
+   "posted_at": "2026-12-22T19:00:19Z",
+   "text": "Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either. I used the AI to map the shape of the jagged frontier by creating & judging tasks.\n\nSite: jagged-frontier-map.netlify.app\nOpen data: github.com/emollick/one...",
+   "links": [
+    {
+     "text": "jagged-frontier-map.netlify.app",
+     "url": "https://jagged-frontier-map.netlify.app"
+    },
+    {
+     "text": "github.com/emollick/one...",
+     "url": "https://github.com/emollick/onet-tasks"
+    }
+   ],
+   "context": null,
+   "likes": 40,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Mollick used Opus 5.6 to map what he calls the jagged frontier, by having it create and judge tasks. He calls the result useful research in his field, though not standard science, and shares the site and the data.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5aer3vwvc2t",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2101,8 @@
    "text": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
    "links": [],
    "context": null,
-   "likes": 176,
-   "reposts": 5,
+   "likes": 269,
+   "reposts": 7,
    "via": "feed",
    "meaning": "Mollick says people complain that AI demos are all 3D models and games. Yet when he writes at length about other uses, such as replacing enterprise software or academic research, readers react mostly to the 3D models and games.",
    "concepts": [],
@@ -2035,8 +2152,8 @@
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
    },
-   "likes": 61,
-   "reposts": 3,
+   "likes": 74,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
    "concepts": [
@@ -2079,8 +2196,8 @@
    "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
    "links": [],
    "context": null,
-   "likes": 210,
-   "reposts": 14,
+   "likes": 237,
+   "reposts": 15,
    "via": "feed",
    "meaning": "Mollick argues AI writing is still weak, because models do not grasp what their readers already know. He says labs call this solvable, but it has barely improved this year.",
    "concepts": [
@@ -2100,8 +2217,8 @@
    "text": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
    "links": [],
    "context": null,
-   "likes": 55,
-   "reposts": 2,
+   "likes": 57,
+   "reposts": 3,
    "via": "feed",
    "meaning": "Mollick says Google, OpenAI and Anthropic are all shipping very good models at a faster and faster pace.",
    "concepts": [
@@ -2194,8 +2311,8 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 193,
-   "reposts": 23,
+   "likes": 214,
+   "reposts": 25,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
    "concepts": [
@@ -2412,7 +2529,7 @@
    "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
    "links": [],
    "context": null,
-   "likes": 108,
+   "likes": 110,
    "reposts": 10,
    "via": "feed",
    "meaning": "Mollick argues that a lesson of 2026 is how much power government has over what AI labs can do and release. Mollick expects professions with government influence, such as doctors, lawyers and teachers, to slow AI use.",
