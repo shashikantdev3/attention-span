@@ -3,14 +3,14 @@
   {
    "date": "2026-12-23",
    "file": "2026-12.json",
-   "count": 11,
+   "count": 18,
    "spotlight": 1,
    "lead": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to"
   },
   {
    "date": "2026-12-22",
    "file": "2026-12.json",
-   "count": 18,
+   "count": 20,
    "spotlight": 1,
    "lead": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work"
   },
@@ -541,5 +541,5 @@
   }
  ],
  "latest": "2026-12-23",
- "updated": "2026-12-23T01:20:21Z"
+ "updated": "2026-12-23T13:19:21Z"
 }

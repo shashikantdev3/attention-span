@@ -15386,7 +15386,7 @@
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "generated_at": "2026-12-23T01:20:20Z",
+   "generated_at": "2026-12-23T13:19:21Z",
    "stories": [
     {
      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at the same prices, with new blocks on biology, cryptography and pretraining work",
@@ -15699,6 +15699,55 @@
      "date": "2026-12-22"
     },
     {
+     "title": "S&P cuts Nvidia's credit rating to AA- and blames weak oversight, not its finances",
+     "one_liner": "The outlook is negative, so another cut is possible. Nvidia shares closed 4.6% lower on a day when chip stocks fell broadly.",
+     "summary": "S&P Global Ratings has lowered Nvidia's long-term credit rating by one step, from AA to AA-, with a negative outlook. It cites weaknesses in internal controls, gaps in executive oversight and open investigations. In a filing earlier this month, Nvidia disclosed that senior managers had failed to report certain personal relationships as its rules require, and said this had not caused errors in its past financial statements. S&P says the company's business and finances remain strong, but that possible export control violations and the investigations are a risk to its credit. The investigations have not established violations, S&P notes, according to TECHi. Nvidia's short-term rating did not change, and AA- is still a high grade.",
+     "eli5": "A credit rating is like a school grade for how safely a company can borrow money. Nvidia still earns plenty, but its grade went down a little because the graders do not think its bosses were watched closely enough.",
+     "why_it_matters": "Nvidia also invests in many AI companies and backs data center deals with guarantees. A lower rating can make its borrowing more expensive, which matters to the firms that lean on that support.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+       "name": "Yahoo Finance",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia's credit rating falls to AA- at S&P, with debt far below the next trigger",
+       "url": "https://www.techi.com/nvidia-credit-rating-sp-downgrade-debt-trigger/",
+       "name": "TECHi",
+       "kind": "press"
+      },
+      {
+       "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
+       "url": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns",
+       "name": "Analytics India Magazine",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T17:02:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 7,
+     "id": "2026-12-22-s-p-cuts-nvidia-s-credit-rating-to-aa-and-blames-weak-oversi",
+     "date": "2026-12-22"
+    },
+    {
      "title": "Google DeepMind adds a security agent that checks what other AI agents are about to do, starting in Antigravity's Auto mode and the Gemini app",
      "one_liner": "It mixes fixed rules with AI judgment to block prompt injection. Google says nearly 99% of actions in its own live workflows pass without interruption.",
      "summary": "Google DeepMind has published an early assessment of a security oversight agent that inspects an AI agent's actions before they run. It combines rule-based code, Google security tools and selective AI reasoning, and aims to stop prompt injection, where hidden instructions in a page or file trick an agent. Routine work passes silently, detected threats are meant to be blocked, and risky moves such as sending data to an unfamiliar site are meant to pause for approval or stop. Google says that in tests by Gray Swan AI on an agent using Gemini 3.8 Flash, adding it to existing safeguards cut successful injection attacks by nearly 3 times. It says the system already covers tens of millions of live internal developer actions. An initial rollout has begun for individuals in Antigravity's Auto mode, for key actions such as running commands and opening links, and for code execution in the Gemini app.",
@@ -15741,8 +15790,48 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-22-google-deepmind-adds-a-security-agent-that-checks-what-other",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Claude can now save your website logins and sign in for you, with a passkey check each time by default",
+     "one_liner": "The beta is rolling out on paid personal plans in the US. An optional mode lets Claude sign in without asking.",
+     "summary": "Anthropic is rolling out saved logins, a beta feature that lets Claude sign in to websites while it works in its browser. It covers the Pro, Max and Ultra plans in the US, on the web, Mac and iOS, and in Claude Duet except on Android. By default the user approves every sign-in with a passkey, and the password is locked with a key that Anthropic says it does not hold. A second mode, Always allow, lets Claude sign in without asking and also works for scheduled tasks, but in that mode Anthropic holds the key. Anthropic says passwords go to the site's sign-in page and not into the chat, that it hides password fields from Claude, and that it does not train on saved passwords. Claude could still see a password if a site shows it on the page. Saved passwords expire after 90 days.",
+     "eli5": "If Claude needs to log in to a website to do a job for you, it can now remember the password. It asks you to say yes with your face or fingerprint each time, unless you tell it not to ask.",
+     "why_it_matters": "Sign-in pages often stop AI agents in the middle of a task. The default mode keeps a person in the loop, while Always allow means Claude can act as you on that site while you are away, so choose it only for sites where that is acceptable.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "computer-use",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Save logins so Claude can sign in for you",
+       "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+       "name": "Claude Help Center",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-22T16:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 9,
+     "id": "2026-12-22-claude-can-now-save-your-website-logins-and-sign-in-for-you",
      "date": "2026-12-22"
     },
     {
@@ -15787,7 +15876,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-22-claude-s-structured-outputs-can-now-fail-to-match-your-schem",
      "date": "2026-12-22"
     },
@@ -15832,7 +15921,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-22-anthropic-says-open-source-maintainers-have-patched-21-337-f",
      "date": "2026-12-22"
     },
@@ -15878,7 +15967,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-22-mistral-launches-mistral-discovery-a-research-team-that-will",
      "date": "2026-12-22"
     },
@@ -15924,7 +16013,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-22-attackers-filled-the-skills-sh-leaderboard-with-thousands-of",
      "date": "2026-12-22"
     },
@@ -15970,7 +16059,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-22-a-white-house-task-force-tells-us-agencies-to-use-existing-l",
      "date": "2026-12-22"
     },
@@ -16010,7 +16099,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-22-cognition-puts-its-devin-coding-agent-on-iphone-and-ipad-wit",
      "date": "2026-12-22"
     },
@@ -16056,7 +16145,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-22-anthropic-says-it-held-a-new-internal-model-back-from-capabi",
      "date": "2026-12-22"
     },
@@ -16103,7 +16192,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-22-reflection-ai-opens-applications-for-the-raw-weights-of-beam",
      "date": "2026-12-22"
     },
@@ -16150,7 +16239,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-22-chinese-tech-firms-commit-to-more-than-2-million-intel-cresc",
      "date": "2026-12-22"
     },
@@ -16196,7 +16285,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-22-meta-launches-muse-network-which-lets-people-s-muse-agents-t",
      "date": "2026-12-22"
     },
@@ -16236,15 +16325,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-22",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-22-sap-enters-exclusive-talks-to-buy-the-ai-planning-startup-pi",
      "date": "2026-12-22"
     }
    ],
    "stats": {
-    "items": 18,
-    "stories": 18,
-    "published": 18,
+    "items": 20,
+    "stories": 20,
+    "published": 20,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -16254,7 +16343,7 @@
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "generated_at": "2026-12-23T01:20:21Z",
+   "generated_at": "2026-12-23T13:19:21Z",
    "stories": [
     {
      "title": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to",
@@ -16310,6 +16399,59 @@
      "date": "2026-12-23"
     },
     {
+     "title": "China is weighing broad rare earth export curbs over the US chip bill, Reuters reports, and Trump warns the bill could start a trade war",
+     "one_liner": "A full export ban is one option under discussion. Trump says the US should protect only Nvidia's top chips and sell China the rest.",
+     "summary": "China is considering new limits on rare earth exports, including a possible outright ban, in answer to the chip export package that the US Congress passed this week, Reuters reports. It may also extend its controls to chipmaking machines built abroad that contain Chinese rare earths. Reuters could not establish whether Beijing has decided on any of this. In a text message to The Wall Street Journal, President Trump wrote that the bill would \"likely cause a large-scale trade war, and worse\", according to The Next Web. He also wrote that the US should shield only Nvidia's Blackwell and future top chips and sell China everything else. China accounted for 91% of the refined rare earths used in magnets in 2024, International Energy Agency figures show. A US-China truce that suspends wider Chinese rare earth rules runs out on January 10.",
+     "eli5": "Rare earths are special metals needed for cars, phones and the machines that make chips, and most of them come from China. The US may stop selling China its best chips, so China may stop selling those metals.",
+     "why_it_matters": "The bill is still waiting for Trump's decision. If China adds rare earth limits, the effect could reach chip factories outside the US and China too, because their machines contain these materials.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+       "name": "Reuters via The Guardian",
+       "kind": "press"
+      },
+      {
+       "title": "Trump tells the WSJ to shield only Blackwell chips and sell China the rest",
+       "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Trump reportedly warns AI chip export curbs risk 'large-scale trade war'",
+       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+       "name": "CNBC",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-23T08:51:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 2,
+     "id": "2026-12-23-china-is-weighing-broad-rare-earth-export-curbs-over-the-us",
+     "date": "2026-12-23"
+    },
+    {
      "title": "Trump says 'we'll see' on signing the AI chip export bill, and warns it could push chip stocks down",
      "one_liner": "He says he has just received the package that Congress passed without a no vote. Semafor reports he has 10 days to act.",
      "summary": "President Trump declined to say whether he will sign the chip export package that the House passed 331 to 0 on Monday. \"We'll see,\" he told reporters on Tuesday, CNBC reports. Yahoo Finance reports he said in an interview that the law could drive chip stocks down very substantially, which he said would be bad because the US is making chips. Semafor reports that Trump said he has received the bill, so he now has 10 days to act or it becomes law, and that a pocket veto is no longer possible. Lawmakers have the votes to override a veto, but would have to reconvene early next month, which Semafor calls unlikely. Representative Gregory Meeks, who is set to chair the House Foreign Affairs Committee, said Democrats would bring the bill back almost immediately if Trump vetoes it.",
@@ -16358,7 +16500,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-23-trump-says-we-ll-see-on-signing-the-ai-chip-export-bill-and",
      "date": "2026-12-23"
     },
@@ -16410,7 +16552,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t",
      "date": "2026-12-23"
     },
@@ -16457,8 +16599,99 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-23-openai-now-requires-an-approved-safety-case-before-any-resea",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Nvidia gives SpaceX discounts and faster deliveries, and its rebates topped those of all other customers combined, the New York Times reports",
+     "one_liner": "SpaceX is on track to buy about $250 billion of Nvidia chips next year, a source told the paper. Nvidia's CEO has said the company sets one price.",
+     "summary": "The New York Times reports that Nvidia sells chips to SpaceX at a discount and sometimes lets it skip the line for parts, citing people familiar with the two companies. In at least a few recent quarters, SpaceX's rebates were far larger than those of every other Nvidia customer combined, one of those people said. SpaceX, which now includes Elon Musk's AI business, is described as Nvidia's largest customer. It is on track to buy about $250 billion of Nvidia chips next year, roughly a third of Nvidia's projected sales. CEO Jensen Huang has said in public that Nvidia charges a set price and fills orders as they come in. Nvidia says it gives delivery priority to companies whose data centers are finished. Musk, SpaceX and Tesla did not respond to the paper.",
+     "eli5": "Nvidia makes the chips that everyone in AI wants. A newspaper says one very big customer, Elon Musk's SpaceX, gets a better price and gets its chips sooner than others.",
+     "why_it_matters": "Many AI companies compete for the same chips, so who gets them first and at what price affects who can grow. The report rests on unnamed sources, and it does not say how large the rebates were.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Inside Elon Musk's relationship with Jensen Huang",
+       "url": "https://www.inquirer.com/business/technology/elon-musk-jensen-huang-relationship-20261223.html",
+       "name": "New York Times via The Philadelphia Inquirer",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia's SpaceX rebates beat all other customers' combined, NYT reports",
+       "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T11:44:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 6,
+     "id": "2026-12-23-nvidia-gives-spacex-discounts-and-faster-deliveries-and-its",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "ChatGPT's dot can now follow your meetings, take notes and draft the follow-ups you promised",
+     "one_liner": "It listens through your computer's audio and does not join the call. It is rolling out to eligible Business and Enterprise users on Mac.",
+     "summary": "OpenAI's dot, the personal assistant inside ChatGPT, can now follow along in meetings and transcribe them. It uses the computer's audio, so it does not appear as a participant, and OpenAI says it should be used with everyone's permission. During the meeting a user can privately ask it questions, such as what the group agreed to send a client. It can also offer to help with promises, for example by drafting a document the user said they would send. When recording stops, it produces notes and a list of action items, which are stored in ChatGPT Space. The feature is rolling out worldwide to eligible ChatGPT Business and Enterprise users in the Mac desktop app. On Enterprise, an admin has to turn it on first.",
+     "eli5": "It is like having a helper sit next to you in a meeting who writes everything down. You can whisper a question to it, and it reminds you what you said you would do.",
+     "why_it_matters": "Because the dot is not listed as a participant, other people on the call will not see it. The person using it has to ask for permission, and companies should decide on a rule before admins switch it on.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ChatGPT release notes",
+       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+       "name": "OpenAI Help Center",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI Assistant Dot adds meeting notes and action item handling features",
+       "url": "https://chaincatcher.com/en/article/2314994",
+       "name": "ChainCatcher",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T07:59:35Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 7,
+     "id": "2026-12-23-chatgpt-s-dot-can-now-follow-your-meetings-take-notes-and-dr",
      "date": "2026-12-23"
     },
     {
@@ -16497,8 +16730,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 5,
+     "rank": 8,
      "id": "2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "The Ivanti attackers planted their own sign-in keys in customers' Microsoft accounts, so changing the stolen ones may not lock them out",
+     "one_liner": "Microsoft says the group added secrets to other applications and later signed in with them. Ivanti's cloud service is still suspended.",
+     "summary": "Microsoft has published an investigation of the attackers who used credentials stolen from Ivanti's IT service management cloud, a group it calls Storm-3429. In several customer tenants the attackers added their own client secrets and certificates to other applications between December 18 and 21, and in some cases later signed in with them. They also searched mailboxes for passwords and secrets. Where the stolen applications could reach Azure, they retrieved storage account keys and Kubernetes cluster credentials. Microsoft assesses that the group automated the work with an agentic offensive framework, meaning AI-driven attack software. It tells organizations to find and remove unauthorized access themselves, because Ivanti cannot do that inside a customer's tenant. Ivanti's status page still listed the service as suspended at 12:57 UTC on December 23.",
+     "eli5": "Burglars stole some keys, and while they were inside they made extra keys of their own. Changing the first lock is not enough. You have to find the extra keys as well.",
+     "why_it_matters": "Teams that connected Ivanti's service to Microsoft Entra ID should check every application for secrets and certificates they did not add, not only replace the ones stored with Ivanti. Passwords that were sent by email may also need changing.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+       "name": "Microsoft Security Blog",
+       "kind": "original"
+      },
+      {
+       "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+       "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      },
+      {
+       "title": "Ivanti IT Service Management Down",
+       "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+       "name": "Ivanti status",
+       "kind": "original"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-23T03:35:12Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 9,
+     "id": "2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo",
      "date": "2026-12-23"
     },
     {
@@ -16538,8 +16823,143 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 6,
+     "rank": 10,
      "id": "2026-12-23-cloudflare-previews-autonomous-waf-a-firewall-feature-that-s",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "CISA gives US agencies until Friday to fix a ServiceNow AI Platform flaw that attackers used before the patch",
+     "one_liner": "The flaw can let an attacker run code without logging in. ServiceNow has updated the instances it hosts, so self-hosted customers need to act.",
+     "summary": "ServiceNow has warned customers about a critical flaw in its AI Platform, tracked as CVE-2026-138442, that was attacked before a fix was available. It lets an attacker escape the platform's script sandbox and run code without signing in, BleepingComputer reports. ServiceNow says it saw limited exploitation, updated the instances it hosts, and told affected customers directly. It gave the update to partners and to customers who run the software themselves. The company published its advisory last week. On Tuesday the US cybersecurity agency CISA added the flaw to its list of vulnerabilities known to be exploited, with a deadline of December 25 for federal agencies.",
+     "eli5": "Many big companies use ServiceNow to run their help desks and office work. Attackers found a way in without a password. The company fixed its own copies, but anyone running their own copy has to install the fix.",
+     "why_it_matters": "The platform holds workflows, tickets and AI agents for large companies, so code running on it can reach a lot of internal data. Anyone who hosts ServiceNow themselves should patch now.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent-sandbox"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      },
+      {
+       "title": "Known Exploited Vulnerabilities Catalog: CVE-2026-138442",
+       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+       "name": "CISA",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T09:34:17Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 11,
+     "id": "2026-12-23-cisa-gives-us-agencies-until-friday-to-fix-a-servicenow-ai-p",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Some security chiefs are planning for less than six months to replace today's encryption, Axios reports, though nobody has shown a practical break",
+     "one_liner": "The worry is that AI finds weak points in the math faster than companies can switch. Cryptographer Bruce Schneier is not convinced.",
+     "summary": "Senior security leaders are preparing for the possibility that they have less than six months to move off today's encryption, sources told Axios, according to The Next Web. Many had expected a much later deadline. The report follows work by a researcher at Tsinghua University who used OpenAI's GPT-6.3 Astra to find a theoretical attack on elliptic curve cryptography, which helps protect web traffic and private messages. That attack is slower than existing methods against the keys in common use. Bruce Schneier told Axios that even a major breakthrough could leave attackers billions of years away from reading private emails. JPMorgan Chase is aiming for July 1, 2027, but a person familiar with the matter says the bank does not expect to finish by then. The Next Web says it has not verified the six-month timeline.",
+     "eli5": "Secret codes keep your messages and bank details safe. Some experts worry that AI will learn to crack the old codes, so they want to change to new ones quickly. Nobody has cracked the codes used every day.",
+     "why_it_matters": "The six-month figure comes from unnamed sources and is a planning case, not a known deadline. The practical step is the same either way: list where your systems use older encryption and ask suppliers when they will support the post-quantum standards.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "other",
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Security chiefs plan for under six months to swap encryption, Axios reports",
+       "url": "https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+       "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+       "name": "Axios",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T10:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 12,
+     "id": "2026-12-23-some-security-chiefs-are-planning-for-less-than-six-months-t",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Australia's corporate regulator and other agencies switch off online services over Christmas to lower the risk of cyberattacks",
+     "one_liner": "ASIC's company registers are offline until January 4. Reports of cyber incidents since July are up about 70% on a year earlier.",
+     "summary": "The Australian Securities and Investments Commission has taken its online registers, portals and transaction services offline from 5pm on December 23 until 9am on January 4. It calls this a precaution to reduce its exposure to attacks, on advice from the Australian Signals Directorate and the government. During that time people cannot register a company or search the registers, and ASIC says it will not charge late fees where the shutdown is the only cause. SBS News reports that the employment department, the Treasury's foreign investment portal and parts of business.gov.au are also going offline, and that the tax office is reportedly preparing similar steps. The Signals Directorate received 1,089 incident reports between July 1 and December 21, against 639 in the same period last year.",
+     "eli5": "Some government websites in Australia are being switched off for the holidays, like locking a shop while most of the staff are away. Nobody has said these sites were broken into. They are being careful.",
+     "why_it_matters": "It follows the Home Affairs department taking online forms down last weekend after an attack. Here the agencies are choosing downtime in advance, so businesses that check or register companies in Australia have to wait until January 4.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Service availability",
+       "url": "https://www.asic.gov.au/online-services/service-availability/",
+       "name": "ASIC",
+       "kind": "original"
+      },
+      {
+       "title": "Government services to go offline over Christmas amid heightened cyber attack risk",
+       "url": "https://sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+       "name": "SBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T00:40:21Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-23",
+     "rank": 13,
+     "id": "2026-12-23-australia-s-corporate-regulator-and-other-agencies-switch-of",
      "date": "2026-12-23"
     },
     {
@@ -16583,7 +17003,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 7,
+     "rank": 14,
      "id": "2026-12-23-pjm-s-power-auction-falls-16-313-mw-short-of-its-reliability",
      "date": "2026-12-23"
     },
@@ -16636,7 +17056,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 8,
+     "rank": 15,
      "id": "2026-12-23-nvidia-jetson-chips-were-found-in-iranian-drones-used-agains",
      "date": "2026-12-23"
     },
@@ -16687,7 +17107,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 9,
+     "rank": 16,
      "id": "2026-12-23-anthropic-posts-222-cryptography-notes-written-by-claude-and",
      "date": "2026-12-23"
     },
@@ -16730,7 +17150,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 10,
+     "rank": 17,
      "id": "2026-12-23-a-mathematician-offers-to-pay-sam-altman-s-airfare-to-explai",
      "date": "2026-12-23"
     },
@@ -16770,15 +17190,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 11,
+     "rank": 18,
      "id": "2026-12-23-grammarly-s-owner-agrees-to-pay-3-million-to-3-5-million-ove",
      "date": "2026-12-23"
     }
    ],
    "stats": {
-    "items": 11,
-    "stories": 11,
-    "published": 11,
+    "items": 18,
+    "stories": 18,
+    "published": 18,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

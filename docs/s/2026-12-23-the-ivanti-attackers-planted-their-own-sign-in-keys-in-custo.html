@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ivanti attackers planted their own sign-in keys in customers&#x27; Microsoft accounts, so changing the stolen ones may not lock them out | Attention Span</title>
+<meta name="description" content="Microsoft says the group added secrets to other applications and later signed in with them. Ivanti&#x27;s cloud service is still suspended.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="The Ivanti attackers planted their own sign-in keys in customers&#x27; Microsoft accounts, so changing the stolen ones may not lock them out">
+<meta property="og:description" content="Microsoft says the group added secrets to other applications and later signed in with them. Ivanti&#x27;s cloud service is still suspended.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The Ivanti attackers planted their own sign-in keys in customers' Microsoft accounts, so changing the stolen o", "description": "Microsoft says the group added secrets to other applications and later signed in with them. Ivanti's cloud service is still suspended.", "datePublished": "2026-12-23T03:35:12Z", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/", "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html", "https://status.ivanticloud.com/incidents/7s1snlgcr914"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-23.html">Wednesday, 23 December 2026</a>, Industry,
+3 sources</p>
+<h1>The Ivanti attackers planted their own sign-in keys in customers&#x27; Microsoft accounts, so changing the stolen ones may not lock them out</h1>
+<p class="one-liner">Microsoft says the group added secrets to other applications and later signed in with them. Ivanti&#x27;s cloud service is still suspended.</p>
+<p>Microsoft has published an investigation of the attackers who used credentials stolen from Ivanti&#x27;s IT service management cloud, a group it calls Storm-3429. In several customer tenants the attackers added their own client secrets and certificates to other applications between December 18 and 21, and in some cases later signed in with them. They also searched mailboxes for passwords and secrets. Where the stolen applications could reach Azure, they retrieved storage account keys and Kubernetes cluster credentials. Microsoft assesses that the group automated the work with an agentic offensive framework, meaning AI-driven attack software. It tells organizations to find and remove unauthorized access themselves, because Ivanti cannot do that inside a customer&#x27;s tenant. Ivanti&#x27;s status page still listed the service as suspended at 12:57 UTC on December 23.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Burglars stole some keys, and while they were inside they made extra keys of their own. Changing the first lock is not enough. You have to find the extra keys as well.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Teams that connected Ivanti&#x27;s service to Microsoft Entra ID should check every application for secrets and certificates they did not add, not only replace the ones stored with Ivanti. Passwords that were sent by email may also need changing.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/" rel="noopener">Microsoft Security Blog: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> <span class="kind">original</span></li><li><a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html" rel="noopener">The Hacker News: Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</a> <span class="kind">press</span></li><li><a href="https://status.ivanticloud.com/incidents/7s1snlgcr914" rel="noopener">Ivanti status: Ivanti IT Service Management Down</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Microsoft and GitHub</span><span class="chip">Others</span><a class="chip concept" href="../c/agent.html">AI agent</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-23/2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

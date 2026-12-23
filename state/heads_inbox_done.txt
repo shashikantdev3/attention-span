@@ -705,3 +705,9 @@
 2026-12-23  https://x.com/RyanGreenblatt/status/2135506013218627865 | Greenblatt on models that work without visible reasoning
 2026-12-23  https://x.com/OpenAI/status/2135455971493441626 | OpenAI on safety cases for research jobs
 2026-12-23  https://x.com/METR_Evals/status/2135453474666189127 | METR on its control assessment inside Anthropic
+2026-12-23  https://x.com/kyleichan/status/2135712791931887896 | Chan on the rare earth report
+2026-12-23  https://x.com/emollick/status/2135580663449518331 | Mollick on misalignment incidents and evaluators
+2026-12-23  https://x.com/_NathanCalvin/status/2135526291147260375 | Calvin on Anthropic's internal agents
+2026-12-23  https://x.com/EpochAIResearch/status/2135477128938562003 | Epoch on laptop-sized open models
+2026-12-23  https://x.com/matthew_d_green/status/2135466434444579181 | Green on Anthropic's cryptography notes
+2026-12-23  https://x.com/bshlgrs/status/2135464510848921788 | Shlegeris on what is new in the METR control assessment

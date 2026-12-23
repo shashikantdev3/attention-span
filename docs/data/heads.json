@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:21:01Z",
+ "updated_at": "2026-12-23T13:19:46Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,91 @@
  ],
  "posts": [
   {
+   "id": "x-2135712791931887896",
+   "platform": "x",
+   "url": "https://x.com/kyleichan/status/2135712791931887896",
+   "posted_at": "2026-12-23T12:23:03Z",
+   "date_only": false,
+   "text": "This could have a massive impact on the US economy.\n\n“China is considering broad new rare earth export restrictions, including a possible outright ban”",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This could have a massive impact on the US economy.<br><br>“China is considering broad new rare earth export restrictions, including a possible outright ban” <a href=\"https://t.co/dxCuNEz49V\">pic.twitter.com/dxCuNEz49V</a></p>&mdash; Kyle Chan (@kyleichan) <a href=\"https://x.com/kyleichan/status/2135712791931887896?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "kyle-chan",
+   "note": "Chan on the rare earth report",
+   "meaning": "Chan warns that the rare earth export limits China is reported to be considering, which could include an outright ban, may hit the US economy hard.",
+   "concepts": [],
+   "story": "2026-12-23-china-is-weighing-broad-rare-earth-export-curbs-over-the-us",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5cnexfa2s2k",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+   "posted_at": "2026-12-23T03:39:16Z",
+   "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+   "links": [],
+   "context": null,
+   "likes": 70,
+   "reposts": 7,
+   "via": "feed",
+   "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",
+   "concepts": [
+    "alignment",
+    "ai-safety"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135580663449518331",
+   "platform": "x",
+   "url": "https://x.com/emollick/status/2135580663449518331",
+   "posted_at": "2026-12-23T03:38:01Z",
+   "date_only": false,
+   "text": "We are in a weird spot where major misalignment incidents from deployed agents in the wild are still vanishingly rare, yet frontier evaluators (and some inside the Labs) are increasingly worried about how fast worst-case misalignment risks are growing. https://t.co/bg1iFDTsiM",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We are in a weird spot where major misalignment incidents from deployed agents in the wild are still vanishingly rare, yet frontier evaluators (and some inside the Labs) are increasingly worried about how fast worst-case misalignment risks are growing. <a href=\"https://t.co/bg1iFDTsiM\">https://t.co/bg1iFDTsiM</a></p>&mdash; Ethan Mollick (@emollick) <a href=\"https://x.com/emollick/status/2135580663449518331?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ethan-mollick",
+   "note": "Mollick on misalignment incidents and evaluators",
+   "meaning": "Mollick sees a gap: serious misalignment incidents from agents in real use remain very rare, but evaluators and some people inside the labs worry more and more about the worst case.",
+   "concepts": [
+    "alignment",
+    "ai-safety",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5cilywq5c2x",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cilywq5c2x",
+   "posted_at": "2026-12-23T02:13:44Z",
+   "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI that is obviously not written about ASI) in a video.\n\nIt developed this stunning Byzantine mosaic animation style, though still has the AI weakness of showing scenes very literally.",
+   "links": [],
+   "context": null,
+   "likes": 34,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick had Opus 5.6 translate a 1904 Cavafy poem and turn it into a video. He praises its mosaic animation style but says AI still shows scenes too literally.",
+   "concepts": [
+    "generative-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
    "id": "x-2135537442803355812",
    "platform": "x",
    "url": "https://x.com/NeelNanda5/status/2135537442803355812",
@@ -1997,6 +2082,28 @@
    "added": "2026-12-23"
   },
   {
+   "id": "x-2135526291147260375",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2135526291147260375",
+   "posted_at": "2026-12-23T00:01:58Z",
+   "date_only": false,
+   "text": "We aren’t at a country of geniuses yet, but Anthropic is now something like a small city of endlessly industrious math and CS prodigies in a data center (or spread across a few data centers):\n\n“It’s been a few months since I’ve seen one of my coworkers reading or writing code.… https://t.co/0XGNH7zrXT",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We aren’t at a country of geniuses yet, but Anthropic is now something like a small city of endlessly industrious math and CS prodigies in a data center (or spread across a few data centers):<br><br>“It’s been a few months since I’ve seen one of my coworkers reading or writing code.… <a href=\"https://t.co/0XGNH7zrXT\">https://t.co/0XGNH7zrXT</a> <a href=\"https://t.co/YJkZuVr1fk\">pic.twitter.com/YJkZuVr1fk</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2135526291147260375?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Calvin on Anthropic's internal agents",
+   "meaning": "Calvin says Anthropic now works like a small city of tireless math and computer science prodigies in a data center. He quotes someone who has not seen a coworker read or write code in months.",
+   "concepts": [
+    "agent",
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
    "id": "x-2135506013218627865",
    "platform": "x",
    "url": "https://x.com/RyanGreenblatt/status/2135506013218627865",
@@ -2012,6 +2119,69 @@
    "concepts": [
     "chain-of-thought",
     "alignment"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135477128938562003",
+   "platform": "x",
+   "url": "https://x.com/EpochAIResearch/status/2135477128938562003",
+   "posted_at": "2026-12-22T20:46:37Z",
+   "date_only": false,
+   "text": "Laptop-size models have become practical coding agents. On a 48GB MacBook Pro (M5 Pro), the top three completed a practical prototype-coding task in OhMyPi in well under an hour.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Laptop-size models have become practical coding agents. On a 48GB MacBook Pro (M5 Pro), the top three completed a practical prototype-coding task in OhMyPi in well under an hour.</p>&mdash; Epoch AI (@EpochAIResearch) <a href=\"https://x.com/EpochAIResearch/status/2135477128938562003?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-epochai",
+   "note": "Epoch on laptop-sized open models",
+   "meaning": "Epoch AI says open models small enough for a laptop now work as coding agents. On a 48GB MacBook Pro, the top three finished a practical prototype task in well under an hour.",
+   "concepts": [
+    "small-language-model",
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135466434444579181",
+   "platform": "x",
+   "url": "https://x.com/matthew_d_green/status/2135466434444579181",
+   "posted_at": "2026-12-22T20:04:07Z",
+   "date_only": false,
+   "text": "What a weird thing to find in the latest Anthropic crypto drop. https://t.co/RcFQL2ZCRp",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">What a weird thing to find in the latest Anthropic crypto drop. <a href=\"https://t.co/RcFQL2ZCRp\">https://t.co/RcFQL2ZCRp</a> <a href=\"https://t.co/lB7p23GUJO\">pic.twitter.com/lB7p23GUJO</a></p>&mdash; Matthew Green (@matthew_d_green) <a href=\"https://x.com/matthew_d_green/status/2135466434444579181?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "matthew-green",
+   "note": "Green on Anthropic's cryptography notes",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135464510848921788",
+   "platform": "x",
+   "url": "https://x.com/bshlgrs/status/2135464510848921788",
+   "posted_at": "2026-12-22T19:56:29Z",
+   "date_only": false,
+   "text": "We knew from Anthropic's Alignment Risk Update that their control measures aren't sufficient to prevent rogue internal deployments (RIDs). So the main news here is:\n\n- The monitoring systems work worse than you might have thought--human-produced attacks reliably get past the… https://t.co/1HQvo6iqaO",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We knew from Anthropic&#39;s Alignment Risk Update that their control measures aren&#39;t sufficient to prevent rogue internal deployments (RIDs). So the main news here is:<br><br>- The monitoring systems work worse than you might have thought--human-produced attacks reliably get past the… <a href=\"https://t.co/1HQvo6iqaO\">https://t.co/1HQvo6iqaO</a></p>&mdash; Buck Shlegeris (@bshlgrs) <a href=\"https://x.com/bshlgrs/status/2135464510848921788?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "buck-shlegeris",
+   "note": "Shlegeris on what is new in the METR control assessment",
+   "meaning": "Shlegeris says it was already known that Anthropic’s controls could not fully prevent rogue internal deployments. The news, in his view, is that monitoring works worse than people might have thought.",
+   "concepts": [
+    "ai-safety",
+    "red-teaming"
    ],
    "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
    "model": "editor (written by hand from the post)",
@@ -2080,8 +2250,8 @@
     }
    ],
    "context": null,
-   "likes": 40,
-   "reposts": 0,
+   "likes": 44,
+   "reposts": 2,
    "via": "feed",
    "meaning": "Mollick used Opus 5.6 to map what he calls the jagged frontier, by having it create and judge tasks. He calls the result useful research in his field, though not standard science, and shares the site and the data.",
    "concepts": [
@@ -2101,8 +2271,8 @@
    "text": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
    "links": [],
    "context": null,
-   "likes": 269,
-   "reposts": 7,
+   "likes": 278,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick says people complain that AI demos are all 3D models and games. Yet when he writes at length about other uses, such as replacing enterprise software or academic research, readers react mostly to the 3D models and games.",
    "concepts": [],
@@ -2152,7 +2322,7 @@
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
    },
-   "likes": 74,
+   "likes": 78,
    "reposts": 5,
    "via": "feed",
    "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
@@ -2196,7 +2366,7 @@
    "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
    "links": [],
    "context": null,
-   "likes": 237,
+   "likes": 238,
    "reposts": 15,
    "via": "feed",
    "meaning": "Mollick argues AI writing is still weak, because models do not grasp what their readers already know. He says labs call this solvable, but it has barely improved this year.",
@@ -2311,7 +2481,7 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 214,
+   "likes": 217,
    "reposts": 25,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
