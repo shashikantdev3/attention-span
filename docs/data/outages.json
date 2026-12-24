@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T13:14:10Z",
+ "updated_at": "2026-12-24T13:21:08Z",
  "services": [
   {
    "id": "azure",
@@ -174,17 +174,17 @@
    "service": "other",
    "name": "Caixa Geral de Depósitos",
    "title": "Portugal's state bank CGD suspends its website and app after a cyberattack",
-   "what": "Caixa Geral de Depósitos (CGD) suspended its website, app and online banking as a precaution after a cyberattack. On December 22 the bank said its public website was back, that most operations could be done in its branches, and that other services were returning step by step. Cash machines and card payments kept working. Renascença reported on the morning of December 24 that the app and online banking were still not working, and that the bank was trying to bring them back that day.",
+   "what": "Caixa Geral de Depósitos (CGD) suspended its website, app and online banking as a precaution after a cyberattack. The public website came back by December 22, and on the morning of December 24 the bank said its app and online banking were available again. Euronews reported that day that some customers still saw error messages and that some services were not working. Cash machines and card payments kept working throughout.",
    "started": "2026-12-20T00:00:00Z",
-   "ended": null,
+   "ended": "2026-12-24T09:37:18Z",
    "cause": "attack",
    "cause_note": "CGD says its own security systems detected a cyberattack on Sunday, December 20, and that it has found no sign so far that customer data or accounts were compromised.",
    "impact": "major",
-   "todo": "Portugal's National Cybersecurity Centre warns people to watch for fraud attempts that use the attack as a pretext.",
+   "todo": "Update the CGD app to the latest version from your app store before you use it. The bank says it never asks for codes, passwords or card details by SMS, email or phone, so be wary of anyone who uses the attack as a pretext.",
    "story": null,
    "feed_id": null,
    "day_only": true,
-   "time_note": "The bank dates the attack to Sunday, but Tek Notícias reports that access had been failing since Friday.",
+   "time_note": "The bank dates the attack to Sunday, but Tek Notícias reports that access had been failing since Friday. The app and online banking returned on the morning of December 24.",
    "sources": [
     {
      "title": "Site da CGD volta a estar disponível após ciberataque",
@@ -205,13 +205,19 @@
      "kind": "press"
     },
     {
-     "title": "App e homebanking da Caixa ficarão disponíveis esta quinta-feira, adianta CGD",
+     "title": "App e homebanking da Caixa Geral de Depósitos já estão disponíveis",
      "url": "https://rr.pt/noticia/pais/2026/12/24/app-e-homebanking-da-caixa-ficarao-disponiveis-esta-quinta-feira-adianta-cgd/498811/",
      "name": "Renascença",
      "kind": "press"
+    },
+    {
+     "title": "CGD recupera serviços em mês marcado por ciberataques em Portugal",
+     "url": "https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal",
+     "name": "Euronews",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-24T09:58:09Z"
+   "updated": "2026-12-24T13:21:08Z"
   },
   {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",

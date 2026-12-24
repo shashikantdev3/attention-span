@@ -716,3 +716,9 @@
 2026-12-24  https://x.com/sama/status/2135841878721589325 | Altman calls for a federal AI agency
 2026-12-24  https://x.com/ClementDelangue/status/2135785968208646555 | Open-source AI day in Washington
 2026-12-24  https://x.com/emollick/status/2135579522304991563 | Mollick on the tension in the METR report
+2026-12-24  https://x.com/emollick/status/2135947844054114547 | Mollick on the EIM-1 report
+2026-12-24  https://x.com/_NathanCalvin/status/2135940749015527633 | Calvin praises the labs' transparency but says it is not enough
+2026-12-24  https://x.com/satyanadella/status/2135897554567184725 | Nadella on attackers losing control of their agents
+2026-12-24  https://x.com/bcherny/status/2135821781680509089 | Cherny on how he uses Claude Code today
+2026-12-24  https://x.com/dylan522p/status/2135745473017168172 | Patel criticizes the chip export bill
+2026-12-24  https://x.com/NeelNanda5/status/2135606315435032862 | Nanda on the METR report

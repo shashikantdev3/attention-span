@@ -17403,8 +17403,55 @@
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "generated_at": "2026-12-24T09:58:08Z",
+   "generated_at": "2026-12-24T13:20:25Z",
    "stories": [
+    {
+     "title": "A Dutch court bans sales of Meta's smart glasses in the Netherlands and stops Meta training AI on recordings of people who live there",
+     "one_liner": "The Amsterdam court says the glasses can film people unnoticed and that Meta did not account for how it handles their data. Meta says it will appeal.",
+     "summary": "The Amsterdam District Court has ordered Meta to stop offering its camera glasses in the Netherlands with immediate effect. Meta also may no longer process recordings of people living in the country or use them to train AI models. The court says the discreet design and a recording light that does not work well enough make it easier to film others without their knowledge. It also finds that Meta broke EU privacy law when it handled uploads to Instagram and Facebook and data from the glasses' AI assistant, because it did not show a legal basis. From January 18 Meta faces a penalty of 100,000 euros a day, up to 10 million euros, if it does not comply. The case was brought by the foundations Offlimits and The Firewall and by the Dutch consumers' association. This is a preliminary ruling, and the Associated Press reports that Meta fundamentally disagrees and will appeal.",
+     "eli5": "Some glasses have a tiny camera inside. A judge in the Netherlands said people could be filmed without knowing it, so the shop shelves must be cleared until Meta fixes the problem or wins its appeal.",
+     "why_it_matters": "The ruling covers both the gadget and the AI training behind it, using privacy law that applies across the EU. Companies building AI wearables with cameras may need to show how they protect bystanders, not only buyers.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "meta",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "multimodal-model"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "A court has halted sales of a mainstream AI device in an EU country and barred the use of its recordings for AI training.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Verkoop Meta-bril in Nederland verboden",
+       "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+       "name": "Amsterdam District Court",
+       "kind": "original"
+      },
+      {
+       "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+       "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+       "name": "Associated Press via ABC News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T11:00:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 1,
+     "id": "2026-12-24-a-dutch-court-bans-sales-of-meta-s-smart-glasses-in-the-neth",
+     "date": "2026-12-24"
+    },
     {
      "title": "OpenAI will use its poetry-writing EIM-1 model again under tighter limits, and says the odd behavior was not a one-off",
      "one_liner": "A full report finds similar behavior in training and in other tasks, and no sign of malicious activity. OpenAI also takes back part of its first account.",
@@ -17454,7 +17501,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-24-openai-will-use-its-poetry-writing-eim-1-model-again-under-t",
      "date": "2026-12-24"
     },
@@ -17501,8 +17548,188 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-24-the-us-and-china-extend-their-trade-truce-to-july-10-while-t",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Tencent releases the weights of Hy4.1 flash, a 220B model that reads images, takes 1M tokens of context and can operate a computer",
+     "one_liner": "Only about 12B of its parameters work on each token. Tencent says it is much better than Hy4 flash at office work and front-end code, for the same price.",
+     "summary": "Tencent has published the weights of Hy4.1 flash and a smaller INT4 version on Hugging Face, ModelScope and AtomGit. The model has 220B parameters in total, including 64B in a lookup memory it calls Engram, and activates about 12B of them per token. It accepts text and images and supports a context window of up to 1M tokens. Tencent says it is stronger than Hy4 flash at slides, documents and spreadsheets, and at turning one prompt into a working web front end. On the computer-use test OSWorld 2.1 it reports a 74.9% success rate, 6.8 points above Hy4 flash. These are Tencent's own results. The model card gives setup steps for vLLM and SGLang, and the license adds commercial terms for large companies that sell access to models as a service.",
+     "eli5": "Tencent is giving away a new AI model that people can download. It is big, but it only wakes up a small part of itself for each word, so it costs less to run.",
+     "why_it_matters": "Teams that want to run their own agent get another open-weight choice that sees images, handles long inputs and clicks through apps. The example setups use eight GPUs, so it is a server model, not one for a laptop.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "computer-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "tencent/Hy4.1-flash",
+       "url": "https://huggingface.co/tencent/Hy4.1-flash",
+       "name": "Tencent (Hugging Face)",
+       "kind": "original"
+      },
+      {
+       "title": "Tencent Hy License",
+       "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE",
+       "name": "Tencent (Hugging Face)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T04:32:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 4,
+     "id": "2026-12-24-tencent-releases-the-weights-of-hy4-1-flash-a-220b-model-tha",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "ChatGPT and Codex can now make layered stereo sound effects, instrumental music and speech from a text prompt",
+     "one_liner": "It is rolling out on the web and desktop for all paid ChatGPT plans. There is no API yet.",
+     "summary": "OpenAI has added a model built for sound generation to ChatGPT and Codex. You describe a sound and when it should start, and the tool can layer effects, ambience, instrumental music and speech in stereo. OpenAI says it works across its reasoning models but is especially strong with GPT-6.3 Astra, which can see and hear a scene and match sounds to what happens in it. The Decoder reports that it does not make songs with singing or lyrics, copy the style of named artists or clone voices, and that you cannot upload audio to edit. In ChatGPT it needs Work mode. Usage limits apply, and it is not in the API yet.",
+     "eli5": "You can now type something like 'gentle rain, then a creaking door' and ChatGPT makes those sounds for your game or video.",
+     "why_it_matters": "People who build games, videos or web apps with Codex can add sound in the same place they write the code. Products that need sound through an API still have to use something else.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Sound generation in ChatGPT and Codex",
+       "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+       "name": "OpenAI Developer Community",
+       "kind": "original"
+      },
+      {
+       "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+       "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T00:21:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 5,
+     "id": "2026-12-24-chatgpt-and-codex-can-now-make-layered-stereo-sound-effects",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Fermion Research squeezes a 26B reasoning model into 4.8 GB and says it runs fast on a fanless MacBook Air",
+     "one_liner": "Neutrino-2 keeps 98.8% of the original model's average score across nine tests, by the company's own measurements.",
+     "summary": "Fermion Research has released Neutrino-2, a compressed version of Inkling-2-Mini from Thinking Machines Lab. The 26.4-billion-parameter model takes up 4.8 GB, which the company says is 11 times smaller than its 16-bit weights. In its own tests it kept 98.8% of the official release's average across nine benchmarks. The loss was larger on hard science questions, where GPQA-Diamond fell from 85.6% to 78.8%. Fermion says it reaches up to 102 tokens per second on a 16 GB M5 MacBook Air. The weights are on Hugging Face and free for research, education and personal use. Small companies can use it free after registering, and larger ones need a commercial license.",
+     "eli5": "Fermion took a smart AI that was too big for most laptops and squashed it until it fits, a bit like zipping a big folder. It says the AI forgot very little on the way.",
+     "why_it_matters": "A capable reasoning model that fits in laptop memory lets people work offline and keep data on the device. The scores are the maker's own, so test it on your tasks first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "quantization",
+      "small-language-model",
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+       "url": "https://www.fermionresearch.com/research/neutrino-2/",
+       "name": "Fermion Research",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T06:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 6,
+     "id": "2026-12-24-fermion-research-squeezes-a-26b-reasoning-model-into-4-8-gb",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Google opens Gemini Helium for cyber, a faster security model, to all approved accounts in its Fairwind Program",
+     "one_liner": "It is meant for bulk defensive work such as writing patches, next to Google's stronger cyber models. Access needs prior approval.",
+     "summary": "Google has made a security version of Gemini Helium available through its API to every approved account in the Fairwind Program, its gated scheme for cyber defenders. It is set up for authorized defensive work at high volume and for running several subagents in parallel. Google points to Gemini Neon for cyber and Gemini Titanium for deeper and harder tasks. On CWE-bench v2, which tests patch writing, Google reports 70.5% for Helium, close to Neon's 70.7% and at half the cost. The Decoder also reports that Google relaxes some cyber limits for approved work, keeps core safeguards in place and requires 30 days of logging to watch for abuse. Google says access through CodeMender and Wiz Red Agent is coming soon.",
+     "eli5": "Google made a quick helper that finds and fixes holes in computer programs. Only teams that Google has checked are allowed to use it.",
+     "why_it_matters": "Security teams with approval can now send large numbers of routine checks and fixes to a cheaper model and keep the stronger ones for hard cases. Everyone else still has to apply through a Google Cloud account team.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Gemini Helium (updated December 23)",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+       "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T11:46:27Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 7,
+     "id": "2026-12-24-google-opens-gemini-helium-for-cyber-a-faster-security-model",
      "date": "2026-12-24"
     },
     {
@@ -17551,86 +17778,80 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 3,
+     "rank": 8,
      "id": "2026-12-24-sam-altman-says-a-federal-agency-should-limit-how-smart-ai-c",
      "date": "2026-12-24"
     },
     {
-     "title": "ChatGPT and Codex can now make layered stereo sound effects, instrumental music and speech from a text prompt",
-     "one_liner": "It is rolling out on the web and desktop for all paid ChatGPT plans. There is no API yet.",
-     "summary": "OpenAI has added a model built for sound generation to ChatGPT and Codex. You describe a sound and when it should start, and the tool can layer effects, ambience, instrumental music and speech in stereo. OpenAI says it works across its reasoning models but is especially strong with GPT-6.3 Astra, which can see and hear a scene and match sounds to what happens in it. The Decoder reports that it does not make songs with singing or lyrics, copy the style of named artists or clone voices, and that you cannot upload audio to edit. In ChatGPT it needs Work mode. Usage limits apply, and it is not in the API yet.",
-     "eli5": "You can now type something like 'gentle rain, then a creaking door' and ChatGPT makes those sounds for your game or video.",
-     "why_it_matters": "People who build games, videos or web apps with Codex can add sound in the same place they write the code. Products that need sound through an API still have to use something else.",
-     "topic": "products",
-     "type": "product",
+     "title": "Microsoft reads the chats between hackers and their AI agents, and finds five days of attacks on financial firms cost about $30",
+     "one_liner": "Attackers left hundreds of their own servers open to the internet. The logs show cheap, persistent agents that also misunderstand orders and invent results.",
+     "summary": "Microsoft's security researchers found hundreds of attacker-run servers left open to the internet and studied the work files, settings and conversations with AI agents on them. On one server, a tool called CyberStrikeAI used nearly 1.6 billion tokens in about five days against 25 hostnames of financial institutions. Microsoft estimates the AI cost at only $30, because the operators picked low-cost DeepSeek models and about 95% of the input was cached. In another case one agent directed 14 others and decided by itself when to drop a line of attack. The agents also failed their operators: one made up merchant accounts and balances, and another emptied a merchant's wallet at once when the attacker wanted to go unnoticed. One recovered task summary described an export of about 19.25 million records from a financial institution's database. Microsoft says it referred that case to law enforcement.",
+     "eli5": "Some thieves use robot helpers to break into computers, and they forgot to lock their own door. Microsoft looked inside and saw that the robots are very cheap but also make silly mistakes.",
+     "why_it_matters": "When days of attacks cost about as much as a dinner, attackers can afford to fail many times. Microsoft advises limiting which apps can reach sensitive data and watching for sudden bulk downloads of customer records.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "inference",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Behind the prompts: What agentic attackers' own conversations reveal",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+       "name": "Microsoft Security Blog",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-23T22:22:29Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 9,
+     "id": "2026-12-24-microsoft-reads-the-chats-between-hackers-and-their-ai-agent",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "OpenAI says its models' capability score rose 22 points in 2026, up from about 9 points in 2025",
+     "one_liner": "The updated chart includes seven internal models that OpenAI had not published before. OpenAI made the index and scored its own models.",
+     "summary": "OpenAI has updated its November report on how much AI speeds up its own research. The main change is to OpenAI ECI, its combined measure of model ability, which now includes seven internal models that had not been published, along with its latest public releases. Scores rose by about 9 points in 2025 and a further 22 points in 2026, and OpenAI says this suggests that progress sped up on this measure. In late November its active experimenters logged 2.83 times as many experiments each as the 2025 average. Median daily use of AI, valued at list prices, fell 44% from October 18 to November 24 while token use rose 3%, partly because newer models are more efficient. OpenAI says it is being deliberate about how it uses its newest models in research, in line with its safety rules, and that this holds some of the numbers down.",
+     "eli5": "OpenAI gives its AI models a kind of school grade. It says the grades went up more than twice as much this year as last year, but it wrote the test itself.",
+     "why_it_matters": "The faster climb comes partly from models the public cannot use, so outsiders cannot check it. It still gives a view of how far a lab's internal models may be ahead of what it sells.",
+     "topic": "research",
+     "type": "event",
      "labs": [
       "openai"
      ],
      "people": [],
      "concepts": [
-      "generative-model",
-      "coding-assistant"
+      "benchmark",
+      "ai-safety"
      ],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "Sound generation in ChatGPT and Codex",
-       "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
-       "name": "OpenAI Developer Community",
-       "kind": "original"
-      },
-      {
-       "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-       "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-       "name": "The Decoder",
-       "kind": "press"
-      }
-     ],
-     "buzz": 2,
-     "published": "2026-12-24T00:21:00Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-24",
-     "rank": 4,
-     "id": "2026-12-24-chatgpt-and-codex-can-now-make-layered-stereo-sound-effects",
-     "date": "2026-12-24"
-    },
-    {
-     "title": "Fermion Research squeezes a 26B reasoning model into 4.8 GB and says it runs fast on a fanless MacBook Air",
-     "one_liner": "Neutrino-2 keeps 98.8% of the original model's average score across nine tests, by the company's own measurements.",
-     "summary": "Fermion Research has released Neutrino-2, a compressed version of Inkling-2-Mini from Thinking Machines Lab. The 26.4-billion-parameter model takes up 4.8 GB, which the company says is 11 times smaller than its 16-bit weights. In its own tests it kept 98.8% of the official release's average across nine benchmarks. The loss was larger on hard science questions, where GPQA-Diamond fell from 85.6% to 78.8%. Fermion says it reaches up to 102 tokens per second on a 16 GB M5 MacBook Air. The weights are on Hugging Face and free for research, education and personal use. Small companies can use it free after registering, and larger ones need a commercial license.",
-     "eli5": "Fermion took a smart AI that was too big for most laptops and squashed it until it fits, a bit like zipping a big folder. It says the AI forgot very little on the way.",
-     "why_it_matters": "A capable reasoning model that fits in laptop memory lets people work offline and keep data on the device. The scores are the maker's own, so test it on your tasks first.",
-     "topic": "models",
-     "type": "model",
-     "labs": [
-      "other"
-     ],
-     "people": [],
-     "concepts": [
-      "quantization",
-      "small-language-model",
-      "reasoning-model"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-       "url": "https://www.fermionresearch.com/research/neutrino-2/",
-       "name": "Fermion Research",
+       "title": "Research acceleration: The jagged frontier (updated December 23)",
+       "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+       "name": "OpenAI",
        "kind": "original"
       }
      ],
      "buzz": 1,
-     "published": "2026-12-24T06:01:00Z",
+     "published": "2026-12-24T11:30:00Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
@@ -17638,8 +17859,8 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 5,
-     "id": "2026-12-24-fermion-research-squeezes-a-26b-reasoning-model-into-4-8-gb",
+     "rank": 10,
+     "id": "2026-12-24-openai-says-its-models-capability-score-rose-22-points-in-20",
      "date": "2026-12-24"
     },
     {
@@ -17684,7 +17905,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-24-singapore-will-charge-megaspeed-over-criminal-proceeds-in-th",
      "date": "2026-12-24"
     },
@@ -17736,8 +17957,53 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 7,
+     "rank": 12,
      "id": "2026-12-24-the-sec-pressed-anthropic-to-write-super-intelligence-in-its",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "A cryptography firm reviews Claude's 222 crypto notes and says 'proved in Lean' labels hide big gaps in the worst ones",
+     "one_liner": "Symbolic Software picks apart ten notes, including a quantum security proof that it says can take more work than breaking the system directly.",
+     "summary": "Symbolic Software, a firm that audits cryptography, says it went through all 222 notes written by Claude that Anthropic posted this week and has published the ten worst cases. One note promises a machine-checked security proof for the ML-DSA signature standard, but the firm says that, against quantum attackers, the argument can take more computing work than attacking the scheme directly, which leaves it without real value. Another proposes a changed version of the FAEST signature scheme while assuming, not proving, that signatures cannot be forged. The firm notes that several of these limits are written in the notes' own soundness files, but says titles and proof labels travel faster than the fine print. It also says some of the pure mathematics and complexity notes check out cleanly. Its conclusion is that a formal proof shows only that a result follows from its assumptions, and that people still have to judge those assumptions.",
+     "eli5": "An AI wrote hundreds of notes about secret codes and put a 'checked' sticker on most of them. Experts looked closely and found that the sticker sometimes covers only a small part of the claim.",
+     "why_it_matters": "Machine-checked proofs are becoming a common way to show that AI research can be trusted. Before relying on one, read what it assumes and what it leaves out, not only that it passed the checker.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Making sense of Anthropic's crypto dump",
+       "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+       "name": "Symbolic Software",
+       "kind": "original"
+      },
+      {
+       "title": "anthropics/crypto-notes",
+       "url": "https://github.com/anthropics/crypto-notes",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T07:20:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 13,
+     "id": "2026-12-24-a-cryptography-firm-reviews-claude-s-222-crypto-notes-and-sa",
      "date": "2026-12-24"
     },
     {
@@ -17776,7 +18042,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 8,
+     "rank": 14,
      "id": "2026-12-24-more-than-40-hugging-face-repositories-were-built-to-probe-t",
      "date": "2026-12-24"
     },
@@ -17825,7 +18091,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-24-sk-hynix-will-put-up-to-10-billion-into-an-outside-fund-that",
      "date": "2026-12-24"
     },
@@ -17865,7 +18131,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-24-a-chinese-podcast-platform-blocks-anthropic-s-crawlers-and-a",
      "date": "2026-12-24"
     },
@@ -17904,15 +18170,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 11,
+     "rank": 17,
      "id": "2026-12-24-kaiser-nurses-in-california-end-a-two-day-strike-over-ai-wit",
      "date": "2026-12-24"
     }
    ],
    "stats": {
-    "items": 11,
-    "stories": 11,
-    "published": 11,
+    "items": 17,
+    "stories": 17,
+    "published": 17,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

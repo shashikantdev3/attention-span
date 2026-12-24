@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T13:14:11Z",
+ "updated_at": "2026-12-24T13:20:58Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,72 @@
  ],
  "posts": [
   {
+   "id": "x-2135947844054114547",
+   "platform": "x",
+   "url": "https://x.com/emollick/status/2135947844054114547",
+   "posted_at": "2026-12-24T03:57:04Z",
+   "date_only": false,
+   "text": "This is all interesting but not that surprising as an emergent event for those of us who have played with LLMs a lot, the specifics would be heavily influenced by prompts & training\n\nI am a little surprised at the tone of the OpenAI discussion (more what I expect from Anthropic) https://t.co/JejsAoMr3y",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This is all interesting but not that surprising as an emergent event for those of us who have played with LLMs a lot, the specifics would be heavily influenced by prompts &amp; training<br><br>I am a little surprised at the tone of the OpenAI discussion (more what I expect from Anthropic) <a href=\"https://t.co/JejsAoMr3y\">https://t.co/JejsAoMr3y</a></p>&mdash; Ethan Mollick (@emollick) <a href=\"https://x.com/emollick/status/2135947844054114547?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ethan-mollick",
+   "note": "Mollick on the EIM-1 report",
+   "meaning": "Mollick says what happened with OpenAI's agents is interesting but not very surprising to people who have used language models a lot, and that prompts and training would shape the details. He is a little surprised by the tone of OpenAI's discussion.",
+   "concepts": [
+    "agent",
+    "llm"
+   ],
+   "story": "2026-12-24-openai-will-use-its-poetry-writing-eim-1-model-again-under-t",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135940749015527633",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2135940749015527633",
+   "posted_at": "2026-12-24T03:28:53Z",
+   "date_only": false,
+   "text": "The turnaround and detail here is incredible. \n\nThe transparency we are getting from OAI and Anthropic lately is genuinely novel and commendable. Transparency is far from enough! But props to folks who worked around the clock to show the world the beauty and the madness https://t.co/BU8d0jL6Z1",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The turnaround and detail here is incredible. <br><br>The transparency we are getting from OAI and Anthropic lately is genuinely novel and commendable. Transparency is far from enough! But props to folks who worked around the clock to show the world the beauty and the madness <a href=\"https://t.co/BU8d0jL6Z1\">https://t.co/BU8d0jL6Z1</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2135940749015527633?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Calvin praises the labs' transparency but says it is not enough",
+   "meaning": "Calvin praises how quickly and in how much detail the labs reported. He calls the recent openness from OpenAI and Anthropic new and commendable, but says transparency alone is far from enough.",
+   "concepts": [
+    "ai-safety",
+    "ai-governance"
+   ],
+   "story": "2026-12-24-openai-will-use-its-poetry-writing-eim-1-model-again-under-t",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135897554567184725",
+   "platform": "x",
+   "url": "https://x.com/satyanadella/status/2135897554567184725",
+   "posted_at": "2026-12-24T00:37:14Z",
+   "date_only": false,
+   "text": "The attacker-agent alignment problem: today, attackers can start fires but can't control how they spread. To give defenders an advantage, we have to keep pushing new security primitives and defense mechanisms that operate at machine speed. https://t.co/lOwCdKWvoq",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The attacker-agent alignment problem: today, attackers can start fires but can&#39;t control how they spread. To give defenders an advantage, we have to keep pushing new security primitives and defense mechanisms that operate at machine speed. <a href=\"https://t.co/lOwCdKWvoq\">https://t.co/lOwCdKWvoq</a></p>&mdash; Satya Nadella (@satyanadella) <a href=\"https://x.com/satyanadella/status/2135897554567184725?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "satya-nadella",
+   "note": "Nadella on attackers losing control of their agents",
+   "meaning": "Nadella says attackers who use AI agents can start an attack but cannot control how it spreads. To give defenders an advantage, he says, the industry must keep building security tools that work at machine speed.",
+   "concepts": [
+    "agent",
+    "alignment"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
    "id": "x-2135893530501685493",
    "platform": "x",
    "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
@@ -2041,6 +2107,28 @@
    "added": "2026-12-24"
   },
   {
+   "id": "x-2135821781680509089",
+   "platform": "x",
+   "url": "https://x.com/bcherny/status/2135821781680509089",
+   "posted_at": "2026-12-23T19:36:09Z",
+   "date_only": false,
+   "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.<br><br>A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.<br><br>So here goes.…</p>&mdash; Boris Cherny (@bcherny) <a href=\"https://x.com/bcherny/status/2135821781680509089?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "boris-cherny",
+   "note": "Cherny on how he uses Claude Code today",
+   "meaning": "Cherny, who created Claude Code in 2024, says he uses it differently now than a year ago, because the team has added many features and the model has become far more capable. The post opens a thread on his current way of working.",
+   "concepts": [
+    "coding-assistant",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
    "id": "x-2135785968208646555",
    "platform": "x",
    "url": "https://x.com/ClementDelangue/status/2135785968208646555",
@@ -2078,6 +2166,28 @@
    "concepts": [
     "computer-use",
     "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135745473017168172",
+   "platform": "x",
+   "url": "https://x.com/dylan522p/status/2135745473017168172",
+   "posted_at": "2026-12-23T14:32:55Z",
+   "date_only": false,
+   "text": "I've got the deepest track record of calling out sanctions violations + loopholes\nBut the cult and Congress has gone a step too far\nChina may retaliate on rare earths, gallium, magnets, PCB, connectors, optics\nCatastrophic for American AI which is generally far ahead on all… https://t.co/RW1yv7Opdd",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I&#39;ve got the deepest track record of calling out sanctions violations + loopholes<br>But the cult and Congress has gone a step too far<br>China may retaliate on rare earths, gallium, magnets, PCB, connectors, optics<br>Catastrophic for American AI which is generally far ahead on all… <a href=\"https://t.co/RW1yv7Opdd\">https://t.co/RW1yv7Opdd</a></p>&mdash; Dylan Patel (@dylan522p) <a href=\"https://x.com/dylan522p/status/2135745473017168172?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "dylan-patel",
+   "note": "Patel criticizes the chip export bill",
+   "meaning": "Patel argues that Congress has gone too far. He warns that China may answer with limits on rare earths, magnets, connectors and other parts, which he says would be catastrophic for American AI.",
+   "concepts": [
+    "ai-regulation",
+    "gpu"
    ],
    "story": null,
    "model": "editor (written by hand from the post)",
@@ -2128,6 +2238,28 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-23"
+  },
+  {
+   "id": "x-2135606315435032862",
+   "platform": "x",
+   "url": "https://x.com/NeelNanda5/status/2135606315435032862",
+   "posted_at": "2026-12-23T05:19:57Z",
+   "date_only": false,
+   "text": "A critical part of learning and error correction in normal technology is identifying incidents, root causing them, and fixing them. METR's alignment report clearly illustrates how this is deeply broken in AI. This is a big part of why I'm so worried about AI, despite being a… https://t.co/qTm9h2upJQ",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">A critical part of learning and error correction in normal technology is identifying incidents, root causing them, and fixing them. METR&#39;s alignment report clearly illustrates how this is deeply broken in AI. This is a big part of why I&#39;m so worried about AI, despite being a… <a href=\"https://t.co/qTm9h2upJQ\">https://t.co/qTm9h2upJQ</a></p>&mdash; Neel Nanda (@NeelNanda5) <a href=\"https://x.com/NeelNanda5/status/2135606315435032862?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "neel-nanda",
+   "note": "Nanda on the METR report",
+   "meaning": "Nanda says normal technology improves by finding incidents, tracing their causes and fixing them. He argues that METR's alignment report shows this process is deeply broken in AI, and says it is a big part of why he is worried.",
+   "concepts": [
+    "ai-safety",
+    "alignment"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
   },
   {
    "id": "bsky-emollick.bsky.social-3n5cnexfa2s2k",
