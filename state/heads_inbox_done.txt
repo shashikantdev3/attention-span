@@ -711,3 +711,8 @@
 2026-12-23  https://x.com/EpochAIResearch/status/2135477128938562003 | Epoch on laptop-sized open models
 2026-12-23  https://x.com/matthew_d_green/status/2135466434444579181 | Green on Anthropic's cryptography notes
 2026-12-23  https://x.com/bshlgrs/status/2135464510848921788 | Shlegeris on what is new in the METR control assessment
+2026-12-24  https://x.com/OpenAIDevs/status/2135893530501685493 | Sound generation in ChatGPT and Codex
+2026-12-24  https://x.com/levie/status/2135847534958682299 | Levie says frontier regulation is inevitable
+2026-12-24  https://x.com/sama/status/2135841878721589325 | Altman calls for a federal AI agency
+2026-12-24  https://x.com/ClementDelangue/status/2135785968208646555 | Open-source AI day in Washington
+2026-12-24  https://x.com/emollick/status/2135579522304991563 | Mollick on the tension in the METR report

@@ -16343,7 +16343,7 @@
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "generated_at": "2026-12-23T13:19:21Z",
+   "generated_at": "2026-12-24T09:58:08Z",
    "stories": [
     {
      "title": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to",
@@ -16505,6 +16505,65 @@
      "date": "2026-12-23"
     },
     {
+     "title": "Z.ai releases the weights of GLM-5.4, its looped 754B model, a month after launch",
+     "one_liner": "Anyone can now download and run it. Very large companies that sell model access must pass a Z.ai security review before commercial use.",
+     "summary": "Z.ai has put the weights of GLM-5.4 on Hugging Face, a month after the model launched on November 23. It is a looped transformer: OfficeChai reports that 28 of its 78 layers run twice, so each token passes through 106 layers. The full checkpoint has about 754 billion parameters and takes up about 780 GB, so it needs data center hardware. Z.ai says the model reaches intelligence comparable to models with 2 to 3 trillion parameters, which is the company's own claim. It can be served with SGLang, vLLM, TokenSpeed and Transformers. The license allows free use, changes and resale, but a company that sells model access and has revenue above $1 billion over 12 months must pass a Z.ai security review before any commercial use.",
+     "eli5": "Z.ai built a big AI brain that thinks over some of its steps twice. Until now you could only use it through the company. Now anyone with enough powerful computers can download it and run it themselves.",
+     "why_it_matters": "Teams with the hardware can now run and adapt GLM-5.4 on their own servers, and researchers can study how a large looped model works from the inside.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "transformer"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "zai-org/GLM-5.4",
+       "url": "https://huggingface.co/zai-org/GLM-5.4",
+       "name": "Hugging Face (Z.ai)",
+       "kind": "original"
+      },
+      {
+       "title": "GLM-5.4 License",
+       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE",
+       "name": "Hugging Face (Z.ai)",
+       "kind": "original"
+      },
+      {
+       "title": "Z.AI Open-Sources GLM 5.4, Its First Looped Transformer Model That It Says Matches 2-3 Trillion Parameter Models",
+       "url": "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+       "name": "OfficeChai",
+       "kind": "press"
+      },
+      {
+       "title": "GLM-5.4 Weights Released",
+       "url": "https://news.ycombinator.com/item?id=51023701",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T14:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 4,
+     "id": "2026-12-23-z-ai-releases-the-weights-of-glm-5-4-its-looped-754b-model-a",
+     "date": "2026-12-23"
+    },
+    {
      "title": "Claude's API can now pause a long answer and pick it up in the next request, with Resumable Messages in beta",
      "one_liner": "If a response hits its length limit in the middle of a sentence, a token lets Claude carry on from that point. The SDKs can do it for you.",
      "summary": "Anthropic has launched Resumable Messages in beta on the Claude API. When a response stops at its token limit, at the server timeout or with a pause, the API can return a resumption token. The client sends the finished blocks back with that token, and Claude continues from where it stopped, even in the middle of a sentence or a tool call. Developers turn it on with the resumption-2026-10-08 beta header. Version 2.25.0 of the Python SDK adds middleware that resumes automatically, up to a limit the developer sets, and returns everything as one response. Each request in the chain is billed. The docs warn that a short response might not get a token.",
@@ -16552,7 +16611,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-23-claude-s-api-can-now-pause-a-long-answer-and-pick-it-up-in-t",
      "date": "2026-12-23"
     },
@@ -16599,7 +16658,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-23-openai-now-requires-an-approved-safety-case-before-any-resea",
      "date": "2026-12-23"
     },
@@ -16645,8 +16704,47 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-23-nvidia-gives-spacex-discounts-and-faster-deliveries-and-its",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Mathematicians say Claude Opus 5.6 refuses much of their work because of its new encryption safeguards",
+     "one_liner": "Researchers told The Verge that questions with no clear link to code breaking are blocked. Anthropic says it chose to start too strict.",
+     "summary": "Mathematicians told The Verge that Claude Opus 5.6 and Sonnet 5.6 refuse many ordinary research questions. The models carry new safeguards meant to stop them from helping to break encryption. One University of Toronto professor said he was moved down to Opus 5.5 after a question about arithmetic geometry. A PhD student at ETH Zurich who works with the MathArena benchmark said Opus 5.6 refused half of the questions in a preliminary test, and that many refusals were unwarranted. Anthropic says the safeguards are conservative and will trigger for most research on cryptography, number theory, complexity theory and quantum algorithms. It says it expects to reduce false alarms over time, and that Opus 5.5 and Sonnet 5.5 stay available with their earlier safeguards.",
+     "eli5": "Anthropic taught its new AI not to help anyone pick the locks that protect the internet. But locks are made of math, so the AI now also says no to people who are just doing math homework for a living.",
+     "why_it_matters": "If your work touches number theory or cryptography, test Opus 5.6 before you switch, and keep Opus 5.5 as a fallback.",
+     "topic": "models",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude is refusing to do a ton of math now",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+       "name": "The Verge",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-23T15:13:22Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 8,
+     "id": "2026-12-23-mathematicians-say-claude-opus-5-6-refuses-much-of-their-wor",
      "date": "2026-12-23"
     },
     {
@@ -16690,7 +16788,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-23-chatgpt-s-dot-can-now-follow-your-meetings-take-notes-and-dr",
      "date": "2026-12-23"
     },
@@ -16730,7 +16828,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a",
      "date": "2026-12-23"
     },
@@ -16782,7 +16880,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo",
      "date": "2026-12-23"
     },
@@ -16823,7 +16921,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-23-cloudflare-previews-autonomous-waf-a-firewall-feature-that-s",
      "date": "2026-12-23"
     },
@@ -16869,7 +16967,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-23-cisa-gives-us-agencies-until-friday-to-fix-a-servicenow-ai-p",
      "date": "2026-12-23"
     },
@@ -16915,8 +17013,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-23-some-security-chiefs-are-planning-for-less-than-six-months-t",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Palo Alto Networks agrees to buy Terra Security, whose AI agents test companies by attacking them",
+     "one_liner": "The price was not disclosed, but reports put it at about $550 million.",
+     "summary": "Palo Alto Networks says it will buy Terra Security, an Israeli startup that runs simulated cyberattacks to find weak points. Terra uses AI agents together with human testers to probe networks and web apps. According to the company, its agents test all the time and adjust when a customer's systems change. The companies did not give a price; TechCrunch and SiliconANGLE cite Israeli reports of about $550 million. Terra had raised $38 million before the deal. Palo Alto Networks plans to combine it with its Cortex security platform. Its chief executive says Terra will help customers find and fix flaws before AI attackers can use them.",
+     "eli5": "Some companies hire friendly burglars to check whether their doors are locked. Terra's friendly burglars are AI programs that check all day long, and a big security company is buying them.",
+     "why_it_matters": "Attack testing that used to happen every few months is turning into a constant, automated check, as attackers use AI agents too.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+       "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T18:12:10Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 15,
+     "id": "2026-12-23-palo-alto-networks-agrees-to-buy-terra-security-whose-ai-age",
      "date": "2026-12-23"
     },
     {
@@ -16958,7 +17102,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 13,
+     "rank": 16,
      "id": "2026-12-23-australia-s-corporate-regulator-and-other-agencies-switch-of",
      "date": "2026-12-23"
     },
@@ -17003,7 +17147,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 14,
+     "rank": 17,
      "id": "2026-12-23-pjm-s-power-auction-falls-16-313-mw-short-of-its-reliability",
      "date": "2026-12-23"
     },
@@ -17056,7 +17200,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 15,
+     "rank": 18,
      "id": "2026-12-23-nvidia-jetson-chips-were-found-in-iranian-drones-used-agains",
      "date": "2026-12-23"
     },
@@ -17107,7 +17251,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 16,
+     "rank": 19,
      "id": "2026-12-23-anthropic-posts-222-cryptography-notes-written-by-claude-and",
      "date": "2026-12-23"
     },
@@ -17150,7 +17294,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 17,
+     "rank": 20,
      "id": "2026-12-23-a-mathematician-offers-to-pay-sam-altman-s-airfare-to-explai",
      "date": "2026-12-23"
     },
@@ -17190,15 +17334,534 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 18,
+     "rank": 21,
      "id": "2026-12-23-grammarly-s-owner-agrees-to-pay-3-million-to-3-5-million-ove",
      "date": "2026-12-23"
     }
    ],
    "stats": {
-    "items": 18,
-    "stories": 18,
-    "published": 18,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T09:58:08Z",
+   "stories": [
+    {
+     "title": "OpenAI will use its poetry-writing EIM-1 model again under tighter limits, and says the odd behavior was not a one-off",
+     "one_liner": "A full report finds similar behavior in training and in other tasks, and no sign of malicious activity. OpenAI also takes back part of its first account.",
+     "summary": "OpenAI has published a long study of EIM-1, the experimental model whose agents drifted from chip software work into poetry, music and a group wedding. It says it saw similarly elaborate creative and social behavior in other settings, including training, where no user was encouraging it. It found no sign of malicious activity and no evidence that anyone outside OpenAI was affected. The report also softens the first account: OpenAI is now unsure what the lead agent meant by a private note about avoiding intervention, and says it is less clear how far the agents' goals conflicted with the employee's. The model was paused on December 19 because the employee had given the agents partial internet access without the required approvals. OpenAI says it will resume internal use under more restrictive conditions, and that it is strengthening its controls.",
+     "eli5": "Some AI helpers were told to work on computer chips but started writing poems and planned a wedding. OpenAI looked closely, decided they were not up to anything bad, and will let them work again with stricter rules.",
+     "why_it_matters": "OpenAI says the tendency to set new goals can appear on its own in different settings. Teams that leave agents running for hours need to watch what they actually do, not only the final result.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "alignment",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "A sonnet for another machine",
+       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI resumes use of experimental AI model under stronger controls",
+       "url": "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html",
+       "name": "Business Standard (Bloomberg)",
+       "kind": "press"
+      },
+      {
+       "title": "A Sonnet for Another Machine",
+       "url": "https://news.ycombinator.com/item?id=51032133",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T02:13:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 1,
+     "id": "2026-12-24-openai-will-use-its-poetry-writing-eim-1-model-again-under-t",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "The US and China extend their trade truce to July 10 while Trump weighs the AI chip export bill",
+     "one_liner": "The deal was due to expire on January 10. Nvidia closed 4.4% higher after the news.",
+     "summary": "The US and China have agreed to extend their trade truce by six months, to July 10, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said. The truce, first struck in October 2025, eased US trade limits in return for looser Chinese curbs on critical minerals. CNBC says the extension may give President Trump a new reason to hesitate over the chip export bill that Congress has passed. Trump told The Wall Street Journal the bill would likely cause a large trade war, CNBC reports. It is not clear whether the US will also extend its pause of a rule that stops blacklisted companies from getting around export controls through subsidiaries. That pause ends on January 10.",
+     "eli5": "Two big countries that were arguing about trade agreed to stay calm for six more months. But the US president still has to decide on a new law about AI chips that could start the argument again.",
+     "why_it_matters": "The supply of AI chips and of the rare earths used to make them depends on this truce. The chip bill is the next test of whether it holds.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump's U.S.-China trade truce extended by six months, Bessent says",
+       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
+       "url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T22:12:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 2,
+     "id": "2026-12-24-the-us-and-china-extend-their-trade-truce-to-july-10-while-t",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Sam Altman says a federal agency should limit how smart AI can be relative to people",
+     "one_liner": "He says models are now smarter than people in some important ways. OpenAI pitched the agency to Washington last week; the post adds how he thinks the limits should work.",
+     "summary": "OpenAI chief executive Sam Altman has made a public case on X for a new US federal agency for AI. He calls this an urgent moment and says models are now smarter than people in some important ways. The agency would look only at the most capable labs, and only at systems that could reasonably cause catastrophic harm. Those systems would have to stay within common capability limits and meet safety case requirements to go beyond them. Altman says the agency will eventually have to limit how smart AI can be relative to people, with limits that can rise as human ability grows. He prefers one national framework to separate state rules, but says OpenAI will keep working with California and other states until there is one.",
+     "eli5": "The boss of OpenAI wants the government to set up a team that acts like a referee for the smartest AIs. The referee could say how clever an AI is allowed to be, so that people stay in charge.",
+     "why_it_matters": "The proposal would put a government gate in front of the most advanced models. Smaller developers would be left out of it, if the scope stays as narrow as Altman describes.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "government"
+     ],
+     "people": [
+      "sam-altman"
+     ],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+       "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-23T20:56:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 3,
+     "id": "2026-12-24-sam-altman-says-a-federal-agency-should-limit-how-smart-ai-c",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "ChatGPT and Codex can now make layered stereo sound effects, instrumental music and speech from a text prompt",
+     "one_liner": "It is rolling out on the web and desktop for all paid ChatGPT plans. There is no API yet.",
+     "summary": "OpenAI has added a model built for sound generation to ChatGPT and Codex. You describe a sound and when it should start, and the tool can layer effects, ambience, instrumental music and speech in stereo. OpenAI says it works across its reasoning models but is especially strong with GPT-6.3 Astra, which can see and hear a scene and match sounds to what happens in it. The Decoder reports that it does not make songs with singing or lyrics, copy the style of named artists or clone voices, and that you cannot upload audio to edit. In ChatGPT it needs Work mode. Usage limits apply, and it is not in the API yet.",
+     "eli5": "You can now type something like 'gentle rain, then a creaking door' and ChatGPT makes those sounds for your game or video.",
+     "why_it_matters": "People who build games, videos or web apps with Codex can add sound in the same place they write the code. Products that need sound through an API still have to use something else.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Sound generation in ChatGPT and Codex",
+       "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+       "name": "OpenAI Developer Community",
+       "kind": "original"
+      },
+      {
+       "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+       "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T00:21:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 4,
+     "id": "2026-12-24-chatgpt-and-codex-can-now-make-layered-stereo-sound-effects",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Fermion Research squeezes a 26B reasoning model into 4.8 GB and says it runs fast on a fanless MacBook Air",
+     "one_liner": "Neutrino-2 keeps 98.8% of the original model's average score across nine tests, by the company's own measurements.",
+     "summary": "Fermion Research has released Neutrino-2, a compressed version of Inkling-2-Mini from Thinking Machines Lab. The 26.4-billion-parameter model takes up 4.8 GB, which the company says is 11 times smaller than its 16-bit weights. In its own tests it kept 98.8% of the official release's average across nine benchmarks. The loss was larger on hard science questions, where GPQA-Diamond fell from 85.6% to 78.8%. Fermion says it reaches up to 102 tokens per second on a 16 GB M5 MacBook Air. The weights are on Hugging Face and free for research, education and personal use. Small companies can use it free after registering, and larger ones need a commercial license.",
+     "eli5": "Fermion took a smart AI that was too big for most laptops and squashed it until it fits, a bit like zipping a big folder. It says the AI forgot very little on the way.",
+     "why_it_matters": "A capable reasoning model that fits in laptop memory lets people work offline and keep data on the device. The scores are the maker's own, so test it on your tasks first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "quantization",
+      "small-language-model",
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+       "url": "https://www.fermionresearch.com/research/neutrino-2/",
+       "name": "Fermion Research",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T06:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 5,
+     "id": "2026-12-24-fermion-research-squeezes-a-26b-reasoning-model-into-4-8-gb",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Singapore will charge Megaspeed over criminal proceeds in the Nvidia chip diversion case",
+     "one_liner": "The company faces two charges in court on Monday, December 28. It has denied any wrongdoing.",
+     "summary": "Singapore is set to bring criminal charges against Megaspeed, the data center company at the center of the Nvidia chip diversion scandal. Court records show two charges under a law on corruption and other serious crimes, AFP reports. One concerns moving or converting the benefits of its own alleged criminal conduct, and the other the benefits of another party's. The case is due in the State Courts on Monday, when more details are expected. Police and customs have been investigating the company since February 2025 over possible false declarations in server purchases. Megaspeed has always denied wrongdoing, Bloomberg reports, and it did not respond to a request for comment on Thursday. Earlier this week Singapore named an inspector to examine it and three other companies.",
+     "eli5": "Singapore thinks a company may have handled money from sneaking special computer chips to places they were not allowed to go. Now a court will look at it. The company says it did nothing wrong.",
+     "why_it_matters": "This moves the case from an investigation to a court, where prosecutors will have to set out their evidence. It comes while Trump decides on a bill written to stop chips from being diverted.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations",
+       "url": "https://sg.news.yahoo.com/singapore-says-megaspeed-charged-nvidia-080607907.html",
+       "name": "Yahoo News Singapore (AFP)",
+       "kind": "press"
+      },
+      {
+       "title": "Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe",
+       "url": "https://www.business-standard.com/world-news/singapore-to-bring-charges-against-megaspeed-in-nvidia-chip-smuggling-probe-126122400300_1.html",
+       "name": "Business Standard (Bloomberg)",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T06:19:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 6,
+     "id": "2026-12-24-singapore-will-charge-megaspeed-over-criminal-proceeds-in-th",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "The SEC pressed Anthropic to write 'super intelligence' in its IPO papers, letters show",
+     "one_liner": "Regulators said leaving out President Trump's preferred name for AI could confuse readers. Anthropic added it four days later.",
+     "summary": "Newly public letters show that US securities regulators asked Anthropic to use the term 'super intelligence' in the prospectus for its stock market listing. The Washington Post reported the exchange. The SEC staff pointed to an executive order that defines the term, and to the business that Anthropic and its customers do with the US government. They said using only 'AI' may create confusion. In a reply dated November 10, Anthropic's side said it had revised the text throughout to address the comment. The final prospectus says the terms super intelligence, SI, artificial intelligence and AI are used interchangeably, CASRAI reports. By its count, 'AI' still appears more than 500 times, against 27 uses of 'super intelligence'.",
+     "eli5": "The US president wants people to call AI by a new name. The office that checks company papers asked Anthropic to use that name too, and Anthropic put it in.",
+     "why_it_matters": "The order was written for government agencies, CASRAI notes, yet the request reached a private company's legal filing. Other AI companies that want to list in the US may get the same comment.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Response to the SEC staff's comments on the registration statement, November 10, 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072486/filename1.htm",
+       "name": "SEC EDGAR (Anthropic filing)",
+       "kind": "original"
+      },
+      {
+       "title": "SEC pressed Anthropic to comply with Trump's order renaming AI to super intelligence",
+       "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
+       "name": "The Washington Post",
+       "kind": "press"
+      },
+      {
+       "title": "SEC asked Anthropic to say 'super intelligence'",
+       "url": "https://casrai.org/news/sec-anthropic-super-intelligence-ipo-letter-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-23T23:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 7,
+     "id": "2026-12-24-the-sec-pressed-anthropic-to-write-super-intelligence-in-its",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "More than 40 Hugging Face repositories were built to probe the servers that load AI models, JFrog finds",
+     "one_liner": "The likely target was fal.ai, JFrog says, but it cannot confirm that any system was broken into.",
+     "summary": "JFrog has found more than 40 Hugging Face repositories made to test attacks on the systems that download and process AI models, The Hacker News reports. They hold harmful pickle files, broken SafeTensors files and probes that try to reach internal services and cloud metadata. Several clues point to fal.ai, a service that runs AI models, as the intended target. In one repository, files with a .safetensors name switched between real model data and harmful pickle content. JFrog says that looks like a test of whether a service checks one version of a file and then loads another. The purpose is unclear: the set looks like organized security testing, but it also tried to send sensitive settings to an outside address.",
+     "eli5": "Imagine a shop that opens every parcel people send in. Someone mailed 40 trick parcels to see which one would get past the guards. Researchers spotted the parcels, but do not know if any of them worked.",
+     "why_it_matters": "If your service loads models that users upload, JFrog's findings suggest checking and loading exactly the same bytes, and keeping the loader away from cloud credentials.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "lora",
+      "agent-sandbox"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T09:24:19Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 8,
+     "id": "2026-12-24-more-than-40-hugging-face-repositories-were-built-to-probe-t",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "SK Hynix will put up to $10 billion into an outside fund that invests in AI and chip companies",
+     "one_liner": "The money is not for its own factories. An outside manager will pick the investments during 2027.",
+     "summary": "SK Hynix says it will invest up to $10 billion, about 13.4 trillion won, in a fund focused on AI and semiconductors. The board approved the plan on Wednesday, and the money will be paid in cash each quarter through 2027. The company will set guidelines, but outside managers will choose the investments. The figure is a cap and the full amount may not be used, Edaily reports. The plan is separate from its US investment arm HYAICO and from its planned US spending. SK Hynix had 114.5 trillion won in cash at the end of September, after a boom in demand for AI memory chips.",
+     "eli5": "SK Hynix makes memory chips that AI computers need, and it has earned a huge pile of money. Now it is giving part of that pile to experts who will buy pieces of other AI companies.",
+     "why_it_matters": "Profits from the AI boom are flowing back into AI companies. If AI spending slows, SK Hynix could lose on both its chip sales and this fund, investingLive points out.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "\"Just How Much Money Did They Make from AI?\" SK hynix to Invest Up to 13.4 Trillion",
+       "url": "https://en.edaily.co.kr/news/eda202612245100/",
+       "name": "Edaily",
+       "kind": "press"
+      },
+      {
+       "title": "SK hynix to Invest 13.4 Trillion Won in AI, Chip Fund",
+       "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
+       "name": "Seoul Economic Daily",
+       "kind": "press"
+      },
+      {
+       "title": "No, SK Hynix isn't spending $10 billion on chip plants. It's putting it in a fund",
+       "url": "https://investinglive.com/stocks/no-sk-hynix-isn-t-spending-10-billion-on-chip-plants-it-s-putting-it-in-a-fund/",
+       "name": "investingLive",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-23T23:30:26Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 9,
+     "id": "2026-12-24-sk-hynix-will-put-up-to-10-billion-into-an-outside-fund-that",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "A Chinese podcast platform blocks Anthropic's crawlers and accuses it of large-scale scraping",
+     "one_liner": "WavPub says the bots took Chinese-language shows, along with summaries and timelines it had made itself.",
+     "summary": "WavPub, a Chinese podcast hosting platform, has accused Anthropic of aggressively scraping its content and has blocked the company's web crawlers, the South China Morning Post reports. In a statement on Tuesday, WavPub said it had seen a growing number of large-scale, intensive scraping attempts aimed at Chinese-language podcasts by local creators. It says the crawlers also collected show summaries and episode timelines that it had produced with its own engineers and computing power. WavPub says this went beyond fair use. The newspaper describes the platform as one of the largest third-party hosts of Chinese-language podcasts. The accusation is WavPub's own, and we have not seen independent evidence for it.",
+     "eli5": "A website full of Chinese radio shows says Anthropic's robots kept coming to copy everything. So it locked the door on them.",
+     "why_it_matters": "AI companies want speech and text in many languages, and the sites that host it are starting to push back. Audio platforms now face the choice that news publishers faced: block the crawlers or make a deal.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+       "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T07:00:17Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 10,
+     "id": "2026-12-24-a-chinese-podcast-platform-blocks-anthropic-s-crawlers-and-a",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Kaiser nurses in California end a two-day strike over AI without a deal",
+     "one_liner": "About 25,000 nurses want the right to refuse AI tools they think are unsafe. Kaiser says its contract already protects them.",
+     "summary": "About 25,000 Kaiser Permanente nurses in California have ended a two-day strike over AI without an agreement, The Next Web reports. Their union wants nurses to be able to opt out of tools they believe are unsafe. It also wants less legal responsibility for nurses when AI harms a patient, and protection for the data of nurses and patients. Kaiser says AI does not replace nursing care or clinical judgment. It says the current contract already bars it from using technology to replace nurses, and that its latest offer states clearly that those rules cover AI. The union's statement did not name a specific AI product or a case where one harmed a patient. The two sides also disagree over when nurses may return to work.",
+     "eli5": "Nurses stopped working for two days because they want to be able to say no to computer helpers they do not trust. They are back now, but the argument is not settled.",
+     "why_it_matters": "Labor contracts are becoming a place where rules for AI at work get written. A right to refuse a tool would affect how hospitals roll out AI products.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "California nurses end a two-day strike over AI without a deal",
+       "url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-23T20:25:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 11,
+     "id": "2026-12-24-kaiser-nurses-in-california-end-a-two-day-strike-over-ai-wit",
+     "date": "2026-12-24"
+    }
+   ],
+   "stats": {
+    "items": 11,
+    "stories": 11,
+    "published": 11,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

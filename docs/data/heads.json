@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:19:46Z",
+ "updated_at": "2026-12-24T09:58:10Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,141 @@
  ],
  "posts": [
   {
+   "id": "x-2135893530501685493",
+   "platform": "x",
+   "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+   "posted_at": "2026-12-24T00:21:15Z",
+   "date_only": false,
+   "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We’ve improved sound generation in ChatGPT and Codex.<br><br>Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.<br><br>Headphones on 🔊 <a href=\"https://t.co/DJYlEApTG1\">pic.twitter.com/DJYlEApTG1</a></p>&mdash; OpenAI Developers (@OpenAIDevs) <a href=\"https://x.com/OpenAIDevs/status/2135893530501685493?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openaidevs",
+   "note": "Sound generation in ChatGPT and Codex",
+   "meaning": "OpenAI says it has improved sound generation in ChatGPT and Codex. You can create and layer sound effects, ambience, instrumental music and speech in stereo for games and videos.",
+   "concepts": [
+    "generative-model"
+   ],
+   "story": "2026-12-24-chatgpt-and-codex-can-now-make-layered-stereo-sound-effects",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135847534958682299",
+   "platform": "x",
+   "url": "https://x.com/levie/status/2135847534958682299",
+   "posted_at": "2026-12-23T21:18:29Z",
+   "date_only": false,
+   "text": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.\n\nAgents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and… https://t.co/wHb3k6Yrul",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.<br><br>Agents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and… <a href=\"https://t.co/wHb3k6Yrul\">https://t.co/wHb3k6Yrul</a></p>&mdash; Aaron Levie (@levie) <a href=\"https://x.com/levie/status/2135847534958682299?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "aaron-levie",
+   "note": "Levie says frontier regulation is inevitable",
+   "meaning": "Levie argues that AI models are now so capable that rules for the most advanced ones are inevitable, because agents will be involved in major financial decisions, industrial systems, healthcare and law.",
+   "concepts": [
+    "ai-regulation",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135841878721589325",
+   "platform": "x",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "posted_at": "2026-12-23T20:56:00Z",
+   "date_only": false,
+   "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.<br><br>To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…</p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2135841878721589325?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "sam-altman",
+   "note": "Altman calls for a federal AI agency",
+   "meaning": "Altman says models are now smarter than people in some important ways and that the federal government needs to pay attention. He adds that OpenAI's own commitment to safety does not depend on regulation.",
+   "concepts": [
+    "ai-regulation",
+    "ai-safety"
+   ],
+   "story": "2026-12-24-sam-altman-says-a-federal-agency-should-limit-how-smart-ai-c",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135785968208646555",
+   "platform": "x",
+   "url": "https://x.com/ClementDelangue/status/2135785968208646555",
+   "posted_at": "2026-12-23T17:13:50Z",
+   "date_only": false,
+   "text": "If you care about open-source AI and distribution of AI power, capabilities and wealth, now is the time to go to DC more or to reach out to your local Congress Member! @IreneSolaiman & @IJ_Reynolds are organizing a DC Open-source AI Day on Feb 2nd https://t.co/i61NSDzVIZ",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">If you care about open-source AI and distribution of AI power, capabilities and wealth, now is the time to go to DC more or to reach out to your local Congress Member! <a href=\"https://x.com/IreneSolaiman?ref_src=twsrc%5Etfw\">@IreneSolaiman</a> &amp; <a href=\"https://x.com/IJ_Reynolds?ref_src=twsrc%5Etfw\">@IJ_Reynolds</a> are organizing a DC Open-source AI Day on Feb 2nd <a href=\"https://t.co/i61NSDzVIZ\">https://t.co/i61NSDzVIZ</a></p>&mdash; clem 🤗 (@ClementDelangue) <a href=\"https://x.com/ClementDelangue/status/2135785968208646555?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "clem-delangue",
+   "note": "Open-source AI day in Washington",
+   "meaning": "Delangue urges people who care about open-source AI to go to Washington or contact their member of Congress, and points to an open-source AI day planned there on Feb 2nd.",
+   "concepts": [
+    "open-weight-model",
+    "ai-regulation"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5dxmc2egs2x",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+   "posted_at": "2026-12-23T16:14:59Z",
+   "text": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me.\n\nEvery part of that would have been impossible months ago",
+   "links": [],
+   "context": null,
+   "likes": 99,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick let OpenAI's Skydive choose and play a game from his Steam library. It narrowly lost to a live opponent while explaining its strategy, which he says would have been impossible months ago.",
+   "concepts": [
+    "computer-use",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n5dq4tsfrc2b",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b",
+   "posted_at": "2026-12-23T14:01:05Z",
+   "text": "GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped models out there to study.\nhuggingface.co/zai-org/GLM-...",
+   "links": [
+    {
+     "text": "huggingface.co/zai-org/GLM-...",
+     "url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+    }
+   ],
+   "context": null,
+   "likes": 85,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Lambert says GLM 5.4 was seen as something of a dud, but he welcomes the release of its weights because researchers get another looped model to study.",
+   "concepts": [
+    "open-weight-model"
+   ],
+   "story": "2026-12-23-z-ai-releases-the-weights-of-glm-5-4-its-looped-754b-model-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
    "id": "x-2135712791931887896",
    "platform": "x",
    "url": "https://x.com/kyleichan/status/2135712791931887896",
@@ -2003,8 +2138,8 @@
    "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
    "links": [],
    "context": null,
-   "likes": 70,
-   "reposts": 7,
+   "likes": 106,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",
    "concepts": [
@@ -2040,6 +2175,28 @@
    "added": "2026-12-23"
   },
   {
+   "id": "x-2135579522304991563",
+   "platform": "x",
+   "url": "https://x.com/emollick/status/2135579522304991563",
+   "posted_at": "2026-12-23T03:33:29Z",
+   "date_only": false,
+   "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The METR report on AI safety at Anthropic has a central tension.<br><br>On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better. <a href=\"https://t.co/STRKh6xCl4\">pic.twitter.com/STRKh6xCl4</a></p>&mdash; Ethan Mollick (@emollick) <a href=\"https://x.com/emollick/status/2135579522304991563?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ethan-mollick",
+   "note": "Mollick on the tension in the METR report",
+   "meaning": "Mollick sees a tension in METR's report on Anthropic: it found no new major safety incident and less blatant misbehavior, yet it worries that misalignment is getting harder to detect as models improve.",
+   "concepts": [
+    "alignment",
+    "ai-safety"
+   ],
+   "story": "2026-12-23-metr-says-anthropic-s-internal-ai-agents-could-plausibly-hav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-24"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5cilywq5c2x",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2048,7 +2205,7 @@
    "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI that is obviously not written about ASI) in a video.\n\nIt developed this stunning Byzantine mosaic animation style, though still has the AI weakness of showing scenes very literally.",
    "links": [],
    "context": null,
-   "likes": 34,
+   "likes": 52,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had Opus 5.6 translate a 1904 Cavafy poem and turn it into a video. He praises its mosaic animation style but says AI still shows scenes too literally.",
@@ -2250,7 +2407,7 @@
     }
    ],
    "context": null,
-   "likes": 44,
+   "likes": 47,
    "reposts": 2,
    "via": "feed",
    "meaning": "Mollick used Opus 5.6 to map what he calls the jagged frontier, by having it create and judge tasks. He calls the result useful research in his field, though not standard science, and shares the site and the data.",
@@ -2322,8 +2479,8 @@
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
    },
-   "likes": 78,
-   "reposts": 5,
+   "likes": 80,
+   "reposts": 6,
    "via": "feed",
    "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
    "concepts": [
@@ -2366,7 +2523,7 @@
    "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
    "links": [],
    "context": null,
-   "likes": 238,
+   "likes": 239,
    "reposts": 15,
    "via": "feed",
    "meaning": "Mollick argues AI writing is still weak, because models do not grasp what their readers already know. He says labs call this solvable, but it has barely improved this year.",
@@ -2481,7 +2638,7 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 217,
+   "likes": 219,
    "reposts": 25,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
@@ -2571,7 +2728,7 @@
     }
    ],
    "context": null,
-   "likes": 96,
+   "likes": 97,
    "reposts": 25,
    "via": "feed",
    "meaning": "Ethan Mollick calls OpenAI's new report one of the more unusual incident reports the company has published.",
@@ -2847,7 +3004,7 @@
    "text": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?",
    "links": [],
    "context": null,
-   "likes": 63,
+   "likes": 64,
    "reposts": 6,
    "via": "feed",
    "meaning": "Lambert argues that Anthropic is controlling knowledge in an authoritarian way in order to stop authoritarian countries from building AI, and questions whether that makes sense.",
