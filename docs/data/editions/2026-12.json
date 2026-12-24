@@ -16343,7 +16343,7 @@
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "generated_at": "2026-12-24T09:58:08Z",
+   "generated_at": "2026-12-24T13:20:10Z",
    "stories": [
     {
      "title": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to",
@@ -16709,6 +16709,57 @@
      "date": "2026-12-23"
     },
     {
+     "title": "Jensen Huang says Nvidia will rent chips to customers it has doubts about, and sets up a team to run the company if he cannot",
+     "one_liner": "Keeping ownership would let Nvidia track each system for its whole life. Huang also says Nvidia wants to build leading language models.",
+     "summary": "In an episode of the No Priors podcast, Nvidia CEO Jensen Huang said the company will keep ownership of its systems wherever it has doubts about a buyer and in effect rent them out. Partners it trusts in the US and abroad can still buy. Huang said this lets Nvidia know where each machine is for its entire life, and that he expects the rest of the chip industry to follow. He also described an interim chief operating team, named in advance, that would keep the business running if he were suddenly gone. When he resigned in November, no such structure was in place, he said. Nvidia is hiring a chief compliance officer who will report to the board, and has taken on former US intelligence officers. On AI models, Huang said Nvidia leads in open models for robotics, physical AI and biology but not yet in language, The Next Web reports.",
+     "eli5": "Nvidia makes chips that some buyers are not allowed to have. If it is not sure about a customer, it will lend the chips and keep an eye on them, not sell them.",
+     "why_it_matters": "Cloud companies that buy through complex chains may find that they can only rent Nvidia hardware and must accept tracking. The backup team answers part of the criticism that Nvidia had no plan for losing its CEO.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+       "url": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+       "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+       "name": "Euronews",
+       "kind": "press"
+      },
+      {
+       "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+       "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-22T18:22:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-24",
+     "rank": 8,
+     "id": "2026-12-23-jensen-huang-says-nvidia-will-rent-chips-to-customers-it-has",
+     "date": "2026-12-23"
+    },
+    {
      "title": "Mathematicians say Claude Opus 5.6 refuses much of their work because of its new encryption safeguards",
      "one_liner": "Researchers told The Verge that questions with no clear link to code breaking are blocked. Anthropic says it chose to start too strict.",
      "summary": "Mathematicians told The Verge that Claude Opus 5.6 and Sonnet 5.6 refuse many ordinary research questions. The models carry new safeguards meant to stop them from helping to break encryption. One University of Toronto professor said he was moved down to Opus 5.5 after a question about arithmetic geometry. A PhD student at ETH Zurich who works with the MathArena benchmark said Opus 5.6 refused half of the questions in a preliminary test, and that many refusals were unwarranted. Anthropic says the safeguards are conservative and will trigger for most research on cryptography, number theory, complexity theory and quantum algorithms. It says it expects to reduce false alarms over time, and that Opus 5.5 and Sonnet 5.5 stay available with their earlier safeguards.",
@@ -16743,7 +16794,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-23-mathematicians-say-claude-opus-5-6-refuses-much-of-their-wor",
      "date": "2026-12-23"
     },
@@ -16788,7 +16839,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 9,
+     "rank": 10,
      "id": "2026-12-23-chatgpt-s-dot-can-now-follow-your-meetings-take-notes-and-dr",
      "date": "2026-12-23"
     },
@@ -16828,7 +16879,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 10,
+     "rank": 11,
      "id": "2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a",
      "date": "2026-12-23"
     },
@@ -16880,7 +16931,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 11,
+     "rank": 12,
      "id": "2026-12-23-the-ivanti-attackers-planted-their-own-sign-in-keys-in-custo",
      "date": "2026-12-23"
     },
@@ -16921,7 +16972,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 12,
+     "rank": 13,
      "id": "2026-12-23-cloudflare-previews-autonomous-waf-a-firewall-feature-that-s",
      "date": "2026-12-23"
     },
@@ -16967,7 +17018,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 13,
+     "rank": 14,
      "id": "2026-12-23-cisa-gives-us-agencies-until-friday-to-fix-a-servicenow-ai-p",
      "date": "2026-12-23"
     },
@@ -17013,7 +17064,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 14,
+     "rank": 15,
      "id": "2026-12-23-some-security-chiefs-are-planning-for-less-than-six-months-t",
      "date": "2026-12-23"
     },
@@ -17059,7 +17110,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 15,
+     "rank": 16,
      "id": "2026-12-23-palo-alto-networks-agrees-to-buy-terra-security-whose-ai-age",
      "date": "2026-12-23"
     },
@@ -17102,7 +17153,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 16,
+     "rank": 17,
      "id": "2026-12-23-australia-s-corporate-regulator-and-other-agencies-switch-of",
      "date": "2026-12-23"
     },
@@ -17147,7 +17198,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 17,
+     "rank": 18,
      "id": "2026-12-23-pjm-s-power-auction-falls-16-313-mw-short-of-its-reliability",
      "date": "2026-12-23"
     },
@@ -17200,7 +17251,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 18,
+     "rank": 19,
      "id": "2026-12-23-nvidia-jetson-chips-were-found-in-iranian-drones-used-agains",
      "date": "2026-12-23"
     },
@@ -17251,7 +17302,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 19,
+     "rank": 20,
      "id": "2026-12-23-anthropic-posts-222-cryptography-notes-written-by-claude-and",
      "date": "2026-12-23"
     },
@@ -17294,7 +17345,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 20,
+     "rank": 21,
      "id": "2026-12-23-a-mathematician-offers-to-pay-sam-altman-s-airfare-to-explai",
      "date": "2026-12-23"
     },
@@ -17334,15 +17385,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-23",
-     "rank": 21,
+     "rank": 22,
      "id": "2026-12-23-grammarly-s-owner-agrees-to-pay-3-million-to-3-5-million-ove",
      "date": "2026-12-23"
     }
    ],
    "stats": {
-    "items": 21,
-    "stories": 21,
-    "published": 21,
+    "items": 22,
+    "stories": 22,
+    "published": 22,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

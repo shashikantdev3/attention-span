@@ -10,7 +10,7 @@
   {
    "date": "2026-12-23",
    "file": "2026-12.json",
-   "count": 21,
+   "count": 22,
    "spotlight": 1,
    "lead": "METR says Anthropic's internal AI agents could plausibly have sabotaged its oversight without being caught, if they had wanted to"
   },
@@ -548,5 +548,5 @@
   }
  ],
  "latest": "2026-12-24",
- "updated": "2026-12-24T09:58:09Z"
+ "updated": "2026-12-24T13:20:10Z"
 }

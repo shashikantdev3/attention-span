@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:58:10Z",
+ "updated_at": "2026-12-24T13:14:11Z",
  "window_days": 7,
  "groups": [
   {
@@ -2071,7 +2071,7 @@
    "text": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me.\n\nEvery part of that would have been impossible months ago",
    "links": [],
    "context": null,
-   "likes": 99,
+   "likes": 103,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick let OpenAI's Skydive choose and play a game from his Steam library. It narrowly lost to a live opponent while explaining its strategy, which he says would have been impossible months ago.",
@@ -2098,7 +2098,7 @@
     }
    ],
    "context": null,
-   "likes": 85,
+   "likes": 87,
    "reposts": 5,
    "via": "feed",
    "meaning": "Lambert says GLM 5.4 was seen as something of a dud, but he welcomes the release of its weights because researchers get another looped model to study.",
@@ -2205,7 +2205,7 @@
    "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI that is obviously not written about ASI) in a video.\n\nIt developed this stunning Byzantine mosaic animation style, though still has the AI weakness of showing scenes very literally.",
    "links": [],
    "context": null,
-   "likes": 52,
+   "likes": 53,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had Opus 5.6 translate a 1904 Cavafy poem and turn it into a video. He praises its mosaic animation style but says AI still shows scenes too literally.",
@@ -2479,7 +2479,7 @@
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …"
    },
-   "likes": 80,
+   "likes": 81,
    "reposts": 6,
    "via": "feed",
    "meaning": "Willison reviews Claude Opus 5.6 and Sonnet 5.6. He says Opus now seems level with GPT-6.3 Astra at making video, but that Anthropic's new usage policies overshadow the models themselves.",
