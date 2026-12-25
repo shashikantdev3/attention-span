@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:23:00Z",
+ "updated_at": "2026-12-25T13:21:17Z",
  "services": [
   {
    "id": "azure",
@@ -106,7 +106,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its last update on December 24, at 23:33 UTC.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 25, at 12:18 UTC.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -142,7 +142,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-25T01:23:00Z"
+   "updated": "2026-12-25T13:21:17Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
@@ -243,6 +243,39 @@
     }
    ],
    "updated": "2026-12-18T18:43:24Z"
+  },
+  {
+   "id": "2026-12-18-other-zerotier-is-broken-into-and-tells-users",
+   "added": "2026-12-25T13:21:17Z",
+   "service": "other",
+   "name": "ZeroTier",
+   "title": "ZeroTier is broken into, and tells users to rebuild their virtual networks",
+   "what": "ZeroTier, which connects devices over virtual private networks, says someone had unauthorized access to its systems between December 18 and December 22. The access included its internal network, databases, limited billing data and possibly its code. The attacker could also have reached the controller keys that ZeroTier hosts, which could be used to change a customer's network and add devices to it. ZeroTier cannot confirm that and has no evidence of it. It says network traffic is end-to-end encrypted and cannot be read.",
+   "started": "2026-12-18T00:00:00Z",
+   "ended": "2026-12-22T23:59:00Z",
+   "day_only": true,
+   "time_note": "The dates are the period of unauthorized access that ZeroTier gives; it detected the intrusion on December 21 and is still investigating.",
+   "cause": "breach",
+   "cause_note": "ZeroTier has not said how the attacker got in. It says it has patched vulnerabilities and replaced all of its credentials and security keys.",
+   "impact": "critical",
+   "todo": "ZeroTier advises users to create new networks and move all devices to them, to remove and set up multifactor authentication again, and to look for devices, administrators or settings they do not recognize.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Important information regarding December 21, 2026 data security incident",
+     "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+     "name": "ZeroTier status",
+     "kind": "official"
+    },
+    {
+     "title": "ZeroTier confirms data breach, urges users to recreate their networks",
+     "url": "https://cyberinsider.com/zerotier-data-breach-network-security/",
+     "name": "CyberInsider",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-25T13:21:17Z"
   },
   {
    "id": "2026-12-17-other-advancedmd-takes-its-whole-medical-recor",

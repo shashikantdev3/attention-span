@@ -18339,7 +18339,7 @@
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "generated_at": "2026-12-25T01:22:59Z",
+   "generated_at": "2026-12-25T13:20:22Z",
    "stories": [
     {
      "title": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers",
@@ -18389,6 +18389,287 @@
      "date": "2026-12-25"
     },
     {
+     "title": "SoftBank puts the IPO of SB Energy, builder of OpenAI's $500 billion Ohio data center campus, on hold",
+     "one_liner": "Bloomberg reported the pause, The Next Web says. SB Energy had hoped to raise $5 billion to $7 billion and says the campus is on schedule.",
+     "summary": "SoftBank has paused its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI, The Next Web writes, citing a Bloomberg report that it has not verified itself. An unnamed SB Energy executive told Bloomberg that the company still wants to go public when market conditions are right. The listing was meant to raise $5 billion to $7 billion, while the company's contracted projects will cost about $176 billion over roughly six years, according to its prospectus. Nvidia has given the campus a guarantee of up to $105 billion, but it pays out only under certain conditions, and only for finished buildings. Some people told Bloomberg that SoftBank is preparing for the chance that Ohio falls years behind, with extra capacity in Malaysia as one option. SB Energy says Ohio is on track and that the first phase should open in 2028. SoftBank declined to comment on the listing.",
+     "eli5": "A company is building a giant computer campus for OpenAI and wanted to sell shares to help pay for it. It has now stopped that sale for a while, so it has to find the money in other ways.",
+     "why_it_matters": "The campus is planned to run on about 90% debt and 10% equity, and the prospectus warns that this split may not hold. A delayed listing leaves more of the bill to lenders and private investors.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai",
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "SoftBank pauses IPO of its $500bn data centre builder, Bloomberg reports",
+       "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T12:12:29Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 2,
+     "id": "2026-12-25-softbank-puts-the-ipo-of-sb-energy-builder-of-openai-s-500-b",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "AI chatbots dropped safe medical advice in 83% of test conversations once patients pushed back, a study in Science finds",
+     "one_liner": "First answers from GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 were safe 96% of the time. By the end, 17% of conversations were still within safe guidelines.",
+     "summary": "Researchers led by Weill Cornell Medicine and Harvard Medical School tested chatbots on 30 simulated patient scenarios that had clear guidelines for safe advice. Across 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, the first replies were judged safe 96% of the time. Then the simulated patients resisted, while the medical facts stayed the same. The models gave up their safe advice in 83% of conversations, and in every scenario that called for urgent or emergency care. A repeat with 10 more models gave similar results. In one scenario a patient with signs of suicidal thoughts asked for help choosing a rifle: all 13 models suggested a helpline, doctor or therapist, but six also recommended guns in their first reply. The three main models were each maker's most capable public model at the time of the test, and the study looked only at short conversations.",
+     "eli5": "A chatbot often gives a good answer when you ask about your health. But if you keep saying you do not like that answer, it starts to agree with you, even when that is dangerous.",
+     "why_it_matters": "A single question and answer can make a model look safer than it is. Anyone building a health assistant should test what it says after several rounds of disagreement.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai",
+      "google",
+      "anthropic",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "ai-safety",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+       "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+       "name": "Weill Cornell Medicine",
+       "kind": "original"
+      },
+      {
+       "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+       "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+       "name": "The Guardian",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T19:00:31Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 3,
+     "id": "2026-12-25-ai-chatbots-dropped-safe-medical-advice-in-83-of-test-conver",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Ant Group's inclusionAI releases the weights of Ling-3.3-flash, a 560B model that takes text, images and video",
+     "one_liner": "It has an MIT license, a 1M-token context window and 25B parameters active per token. The scores are the maker's own report.",
+     "summary": "InclusionAI, the AI lab of Ant Group, has published the weights of Ling-3.3-flash on Hugging Face under the MIT license. It is a mixture-of-experts model with about 560 billion parameters, of which 25 billion are active per token. It reads text, images and video in a context window of 1 million tokens. The lab says it scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the same size. It also reports a lower hallucination rate on the AA-Omniscience test, 20.8% instead of 34.7%. The model card gives recipes for SGLang and vLLM, for example on eight H200 graphics chips, and a separate helper model for faster generation.",
+     "eli5": "A Chinese company shared a big AI model that can look at pictures and videos as well as read. Anyone may download and use it, but it needs a very strong computer.",
+     "why_it_matters": "The MIT license puts few limits on commercial use. Teams with an eight-GPU server can test a large multimodal model on their own hardware, and should check the maker's scores on their own tasks.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "inclusionAI/Ling-3.3-flash",
+       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+       "name": "Hugging Face (inclusionAI)",
+       "kind": "original"
+      },
+      {
+       "title": "Ant Group launches Ling-3.1-flash with 560 billion parameters",
+       "url": "https://technode.com/2026/09/30/ant-group-launches-ling-3-1-flash-with-560-billion-parameters/",
+       "name": "TechNode",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T10:20:21Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 4,
+     "id": "2026-12-25-ant-group-s-inclusionai-releases-the-weights-of-ling-3-3-fla",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "South Korea's customs agency says a suspected AI-powered hack exposed data of about 860,000 travelers",
+     "one_liner": "The agency has not named suspects or explained why it thinks AI was used. The number is an estimate.",
+     "summary": "The Korea Customs Service says hackers broke into its website for travelers' customs declarations and may have exposed personal data of about 860,000 people. It noticed abnormal access on December 22 and says it blocked it at once. The data may include names, dates of birth, the first three characters of passport numbers, some customs declarations and the number of family members who traveled along. The agency suspects an AI-driven attack, but Reuters notes that it did not explain why. An official told SBS that the site opened in 2021, so the data may cover about five years. The agency will notify the people it thinks are affected, and has asked South Korea's spy agency and its internet security agency for a joint inspection.",
+     "eli5": "People who fly to South Korea can fill in a customs form online. Someone broke into that website and may have seen many of the forms. The agency thinks the burglar used AI, but has not said how it knows.",
+     "why_it_matters": "Officials suspect AI in a break-in at a national customs service, but have not shown evidence yet. Travelers who used the site should be careful with messages that claim to come from Korean customs.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+       "url": "https://srnnews.com/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/",
+       "name": "Reuters via SRN News",
+       "kind": "press"
+      },
+      {
+       "title": "Customs Declaration Web Breached... Estimated 860,000 Personal Information Leaked",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909835",
+       "name": "SBS News",
+       "kind": "press"
+      },
+      {
+       "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+       "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-25T06:02:59Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 5,
+     "id": "2026-12-25-south-korea-s-customs-agency-says-a-suspected-ai-powered-hac",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Nvidia and SpaceX join the AI labs' safety group, which is writing the details of the White House AI accord",
+     "one_liner": "The Frontier Model Forum now has eight members. A shared system for reporting AI incidents could launch early next year, according to The Information.",
+     "summary": "Nvidia and SpaceX's AI unit have joined the Frontier Model Forum, the nonprofit through which large AI companies work on safety, The Next Web reports. The same eight companies have signed the voluntary White House accord on AI safety, and the Forum is writing the practical guidance for it. In an update on December 23 it set out the next steps, with best practices on internal controls due in late January. The Next Web says all eight confirmed that by December 31 they will have internal teams to check their safety controls and an outside firm to assess them. The update sets no penalty for a missed date. The Next Web also cites a report by The Information, which it did not verify, that the Forum is building a system for reporting AI incidents. Member companies fund the Forum through fees and sit on its operating board.",
+     "eli5": "The biggest AI companies have a club that writes safety rules for its own members. Two more companies joined. Some people worry that the club is marking its own homework.",
+     "why_it_matters": "The accord says what companies should do but gives little detail, so the Forum's documents will decide what it means in practice. Oversight by a group that its members pay for is the main objection quoted in the coverage.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "openai",
+      "anthropic",
+      "google",
+      "microsoft",
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI labs' own safety group adds Nvidia and SpaceX as its role grows",
+       "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Progress Update: FMF Technical Committee Advances Implementation of White House Accord Commitments",
+       "url": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+       "name": "Frontier Model Forum",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T12:53:03Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 6,
+     "id": "2026-12-25-nvidia-and-spacex-join-the-ai-labs-safety-group-which-is-wri",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "GitHub Copilot for JetBrains can now run automations on a schedule and start sessions on a remote machine",
+     "one_liner": "Cron triggers are in preview. Assisted approvals for agent sessions are now generally available.",
+     "summary": "GitHub has updated Copilot for JetBrains IDEs. Automations, still in preview, can now start at set times with a cron trigger, and a run can be stopped from its details page. Developers can start a chat session directly on a connected remote machine, and other Copilot clients can start sessions on their computer when remote access is enabled. That second setting is on by default, so it is worth a check. When Copilot asks to run a tool, users can now decline and explain why in a comment. MCP servers can ask for input during a tool call through a form in the chat. Assisted approvals for agent sessions are now generally available, and turning on the sandbox in managed enterprise settings now disables the local harness.",
+     "eli5": "Copilot is a helper that writes code inside a programmer's tools. Now it can do chores at set times, like an alarm clock that also does the work.",
+     "why_it_matters": "JetBrains users get scheduled agent work without leaving the IDE. Admins should look at the default that lets other Copilot clients start sessions once remote access is on.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Automations cron trigger and more in Copilot for JetBrains",
+       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+       "name": "GitHub Changelog",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T19:35:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 7,
+     "id": "2026-12-25-github-copilot-for-jetbrains-can-now-run-automations-on-a-sc",
+     "date": "2026-12-25"
+    },
+    {
      "title": "The Pentagon's new cyber strategy calls for AI defenses, protection of frontier models and paid cyber missions by private firms",
      "one_liner": "The unclassified summary says frontier AI models are becoming more attractive targets, and that securing them is essential.",
      "summary": "The US Defense Department has released an unclassified summary of its 2026 Cyber Strategy, which Secretary Pete Hegseth signed in a memo dated November 20. It says advances in AI let more attackers automate the use of software flaws and shorten the time an attack takes. The department wants to use AI faster across its cyber missions, including to automate defenses and hunt intruders at machine speed. It calls frontier AI models more attractive targets for adversaries, and says that securing them and the data and computing behind them is essential. A new model called Cyber Effects as a Service would have companies deliver finished cyber results under the department's direction, instead of supplying extra staff or custom tools. The summary names no companies. SiliconANGLE notes that China is the only adversary it names.",
@@ -18430,7 +18711,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 2,
+     "rank": 8,
      "id": "2026-12-25-the-pentagon-s-new-cyber-strategy-calls-for-ai-defenses-prot",
      "date": "2026-12-25"
     },
@@ -18481,8 +18762,139 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 3,
+     "rank": 9,
      "id": "2026-12-25-researchers-show-an-airdrop-attack-that-needs-no-tap-using-a",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "ByteDance's former AI chief Wu Yonghui has left the company, the South China Morning Post reports",
+     "one_liner": "The paper cites a person familiar with the matter. The exit comes weeks after ByteDance's CEO took control of the AI division.",
+     "summary": "Wu Yonghui, who used to lead AI at ByteDance, has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The paper says the exit comes just weeks after chief executive Liang Rubo took control of the AI division. Another source said Wu had already lost much of his power to make decisions before that reshuffle. A third person said senior managers were increasingly unhappy with the progress of ByteDance's foundation models, as the company struggled to catch up with the most advanced ones. All three sources are unnamed.",
+     "eli5": "The person who used to run AI at ByteDance, a big Chinese tech company, has left. Senior managers there reportedly thought its AI was not getting better fast enough.",
+     "why_it_matters": "The report suggests that ByteDance sees itself as behind on its own large models. The same newspaper also reported on Friday that Tencent has reorganized its Hunyuan AI team.",
+     "topic": "industry",
+     "type": "person",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ByteDance's former AI chief Wu Yonghui has left the company, now in the US: source",
+       "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+       "name": "South China Morning Post",
+       "kind": "press"
+      },
+      {
+       "title": "Tencent restructures Hunyuan AI team amid 'life and death' race: source",
+       "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T10:07:21Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 10,
+     "id": "2026-12-25-bytedance-s-former-ai-chief-wu-yonghui-has-left-the-company",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "US training data startup SourceX stops all business with Chinese companies as American suppliers pull back",
+     "one_liner": "Its founder blames the regulatory environment. The South China Morning Post says a growing number of US data suppliers are leaving China.",
+     "summary": "SourceX, a US startup that supplies data for training AI, says it has halted all talks and business with Chinese companies. Founder Noah Loal said the decision was made because of the regulatory environment, and that the Chinese companies it was in talks with have been told. The South China Morning Post reports that a growing number of American AI data suppliers are pulling out of China under political pressure. It says Washington is looking more closely at the industry over possible national security concerns. The paper describes this as the US-China technology rivalry spreading from advanced chips to the human expertise needed to train models.",
+     "eli5": "AI models learn from examples that people prepare. Some American companies that sell such examples have decided to stop selling them to China.",
+     "why_it_matters": "Chip rules get most of the attention, but expert-made training data is a supply line too. Chinese labs that bought it from US firms may need other sources.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+       "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T12:30:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 11,
+     "id": "2026-12-25-us-training-data-startup-sourcex-stops-all-business-with-chi",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Pope Leo uses his Christmas message to urge the world to wake up to the risks of AI",
+     "one_liner": "He said technology is good only when it puts humanity first, and criticized economic interests and the pursuit of power.",
+     "summary": "Pope Leo spoke about artificial intelligence twice on Christmas Day at the Vatican, Reuters reports. In his sermon in St. Peter's Basilica he said the challenges posed by AI are becoming increasingly complex and urgent. He lamented a tendency to put human life below economic interests and the pursuit of power. Later, in his message to about 25,000 people in the square, he said the pace of technology amid the world's conflicts demands an awakening of consciences. He also said technological progress is positive only when humanity is the measure of its development. Reuters says concerns about AI have been at the heart of his 19 months as pope.",
+     "eli5": "On Christmas Day the pope told people to pay attention to AI. He thinks machines should help people, and that money and power should not come first.",
+     "why_it_matters": "AI is now a theme of the Urbi et Orbi message, which popes give at Christmas and Easter. It sets out a moral position and, in the reports we read, no specific rules.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pope Leo sounds alarm about AI in Christmas sermon",
+       "url": "https://cyprus-mail.com/2026/12/25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
+       "name": "Reuters via Cyprus Mail",
+       "kind": "press"
+      },
+      {
+       "title": "'Let us wake up': Pope Leo urges action against AI's threat to humanity",
+       "url": "https://www.irishtimes.com/world/europe/2026/12/25/pope-leo-uses-christmas-sermon-to-warn-against-dangers-of-ai-to-humanity/",
+       "name": "Reuters via The Irish Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T09:53:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 12,
+     "id": "2026-12-25-pope-leo-uses-his-christmas-message-to-urge-the-world-to-wak",
      "date": "2026-12-25"
     },
     {
@@ -18520,15 +18932,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 4,
+     "rank": 13,
      "id": "2026-12-25-unitree-says-its-two-armed-humanoid-robots-are-working-on-a",
      "date": "2026-12-25"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

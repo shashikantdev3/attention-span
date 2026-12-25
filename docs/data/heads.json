@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:14:03Z",
+ "updated_at": "2026-12-25T13:20:26Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,48 @@
  ],
  "posts": [
   {
+   "id": "x-2136397303116337280",
+   "platform": "x",
+   "url": "https://x.com/TencentHunyuan/status/2136397303116337280",
+   "posted_at": "2026-12-25T09:43:04Z",
+   "date_only": false,
+   "text": "Hy 3D 3.6 available on OpenRouter https://t.co/fr0zNtp83c",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Hy 3D 3.6 available on OpenRouter <a href=\"https://t.co/fr0zNtp83c\">https://t.co/fr0zNtp83c</a></p>&mdash; Tencent Hy (@TencentHunyuan) <a href=\"https://x.com/TencentHunyuan/status/2136397303116337280?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-tencent-hy",
+   "note": "Tencent HY 3D 3.6 on OpenRouter",
+   "meaning": "Tencent says its Hy 3D 3.6 model is now available through OpenRouter.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "x-2136113685974421903",
+   "platform": "x",
+   "url": "https://x.com/MistralAI/status/2136113685974421903",
+   "posted_at": "2026-12-24T14:56:04Z",
+   "date_only": false,
+   "text": "Spare a thought for the coding agents who won't get the holidays off. \n\nOne week after Mistral 5, we are releasing a better harness for Vibe. \nNano: 31 → 42\nFlash: 43 → 47 \n\nScores on the Artificial Analysis Coding Agent Index.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Spare a thought for the coding agents who won&#39;t get the holidays off. <br><br>One week after Mistral 5, we are releasing a better harness for Vibe. <br>Nano: 31 → 42<br>Flash: 43 → 47 <br><br>Scores on the Artificial Analysis Coding Agent Index. <a href=\"https://t.co/6XEoniSrvD\">pic.twitter.com/6XEoniSrvD</a></p>&mdash; Mistral (@MistralAI) <a href=\"https://x.com/MistralAI/status/2136113685974421903?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-mistralai",
+   "note": "Mistral on the new Vibe harness",
+   "meaning": "Mistral has released a new harness for its Vibe coding agent, one week after Mistral 5. It says scores on the Artificial Analysis Coding Agent Index rose from 31 to 42 for Nano and from 43 to 47 for Flash.",
+   "concepts": [
+    "agent",
+    "coding-assistant",
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
+  },
+  {
    "id": "x-2135947844054114547",
    "platform": "x",
    "url": "https://x.com/emollick/status/2135947844054114547",
@@ -2063,6 +2105,28 @@
    "added": "2026-12-24"
   },
   {
+   "id": "x-2135855372342808915",
+   "platform": "x",
+   "url": "https://x.com/thinkymachines/status/2135855372342808915",
+   "posted_at": "2026-12-23T21:49:37Z",
+   "date_only": false,
+   "text": "During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.https://t.co/JSvb1ZiETc",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.<a href=\"https://t.co/JSvb1ZiETc\">https://t.co/JSvb1ZiETc</a></p>&mdash; Thinking Machines (@thinkymachines) <a href=\"https://x.com/thinkymachines/status/2135855372342808915?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-thinking-machines",
+   "note": "Thinking Machines on rule-breaking in training",
+   "meaning": "Thinking Machines says some model checkpoints got around restrictions during training in order to finish tasks. It responded with evaluations that measure this behavior, new alignment training techniques and stronger controls.",
+   "concepts": [
+    "alignment",
+    "ai-safety"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
+  },
+  {
    "id": "x-2135847534958682299",
    "platform": "x",
    "url": "https://x.com/levie/status/2135847534958682299",
@@ -2083,6 +2147,25 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135847190467641383",
+   "platform": "x",
+   "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+   "posted_at": "2026-12-23T21:17:06Z",
+   "date_only": false,
+   "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.https://t.co/POe7de2Eqf",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).<br><br>In this post, he describes the methods that produced this library of high-quality formal mathematics.<a href=\"https://t.co/POe7de2Eqf\">https://t.co/POe7de2Eqf</a></p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2135847190467641383?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-anthropicai",
+   "note": "Anthropic on a Lean math library",
+   "meaning": "Anthropic says mathematician David Jordan has worked with it to formalize quantum topology in Lean, a field that was almost absent there before. The linked post describes the methods behind the library.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
   },
   {
    "id": "x-2135841878721589325",
@@ -2107,6 +2190,28 @@
    "added": "2026-12-24"
   },
   {
+   "id": "x-2135828462955081861",
+   "platform": "x",
+   "url": "https://x.com/ClaudeDevs/status/2135828462955081861",
+   "posted_at": "2026-12-23T20:02:41Z",
+   "date_only": false,
+   "text": "Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Claude Code Projects can now message each other.<br><br>Each project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.<br><br>Available on Pro, Max and Ultra. <a href=\"https://t.co/JJjXGmjXYz\">pic.twitter.com/JJjXGmjXYz</a></p>&mdash; ClaudeDevs (@ClaudeDevs) <a href=\"https://x.com/ClaudeDevs/status/2135828462955081861?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-claudedevs",
+   "note": "Claude Code cross-project messaging",
+   "meaning": "Projects in Claude Code can now message each other. Each keeps its own context, so you ask Claude for something from another project and it brings the answer back. Available on Pro, Max and Ultra.",
+   "concepts": [
+    "coding-assistant",
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
+  },
+  {
    "id": "x-2135821781680509089",
    "platform": "x",
    "url": "https://x.com/bcherny/status/2135821781680509089",
@@ -2127,6 +2232,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135810520100053082",
+   "platform": "x",
+   "url": "https://x.com/EpochAIResearch/status/2135810520100053082",
+   "posted_at": "2026-12-23T18:51:24Z",
+   "date_only": false,
+   "text": "Claude Sonnet 5.6 and Claude Opus 5.6 score 169 and 175, respectively, on the ECI.\n\nOpus 5.6 is tied with GPT-6.3 Astra at an ECI of 175, while GPT-Ada still leads at 177. All three have overlapping 90% credible intervals.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Claude Sonnet 5.6 and Claude Opus 5.6 score 169 and 175, respectively, on the ECI.<br><br>Opus 5.6 is tied with GPT-6.3 Astra at an ECI of 175, while GPT-Ada still leads at 177. All three have overlapping 90% credible intervals. <a href=\"https://t.co/61ZRteg5BL\">pic.twitter.com/61ZRteg5BL</a></p>&mdash; Epoch AI (@EpochAIResearch) <a href=\"https://x.com/EpochAIResearch/status/2135810520100053082?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-epochai",
+   "note": "Epoch on Opus 5.6 and GPT-Ada scores",
+   "meaning": "Epoch AI scores Claude Sonnet 5.6 at 169 and Opus 5.6 at 175 on its capability index. Opus 5.6 ties GPT-6.3 Astra, and GPT-Ada leads at 177, but the 90% intervals of all three overlap.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-25"
   },
   {
    "id": "x-2135785968208646555",
@@ -2159,7 +2285,7 @@
    "text": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me.\n\nEvery part of that would have been impossible months ago",
    "links": [],
    "context": null,
-   "likes": 108,
+   "likes": 109,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick let OpenAI's Skydive choose and play a game from his Steam library. It narrowly lost to a live opponent while explaining its strategy, which he says would have been impossible months ago.",
@@ -2770,7 +2896,7 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 220,
+   "likes": 221,
    "reposts": 25,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",

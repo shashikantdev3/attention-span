@@ -3,7 +3,7 @@
   {
    "date": "2026-12-25",
    "file": "2026-12.json",
-   "count": 4,
+   "count": 13,
    "spotlight": 0,
    "lead": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers"
   },
@@ -555,5 +555,5 @@
   }
  ],
  "latest": "2026-12-25",
- "updated": "2026-12-25T01:22:59Z"
+ "updated": "2026-12-25T13:20:22Z"
 }

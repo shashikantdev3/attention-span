@@ -722,3 +722,9 @@
 2026-12-24  https://x.com/bcherny/status/2135821781680509089 | Cherny on how he uses Claude Code today
 2026-12-24  https://x.com/dylan522p/status/2135745473017168172 | Patel criticizes the chip export bill
 2026-12-24  https://x.com/NeelNanda5/status/2135606315435032862 | Nanda on the METR report
+2026-12-25  https://x.com/TencentHunyuan/status/2136397303116337280 | Tencent HY 3D 3.6 on OpenRouter
+2026-12-25  https://x.com/MistralAI/status/2136113685974421903 | Mistral on the new Vibe harness
+2026-12-25  https://x.com/thinkymachines/status/2135855372342808915 | Thinking Machines on rule-breaking in training
+2026-12-25  https://x.com/AnthropicAI/status/2135847190467641383 | Anthropic on a Lean math library
+2026-12-25  https://x.com/ClaudeDevs/status/2135828462955081861 | Claude Code cross-project messaging
+2026-12-25  https://x.com/EpochAIResearch/status/2135810520100053082 | Epoch on Opus 5.6 and GPT-Ada scores
