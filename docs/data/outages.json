@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T13:21:08Z",
+ "updated_at": "2026-12-25T01:23:00Z",
  "services": [
   {
    "id": "azure",
@@ -106,7 +106,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended on December 24.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its last update on December 24, at 23:33 UTC.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -142,7 +142,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-24T09:58:09Z"
+   "updated": "2026-12-25T01:23:00Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
@@ -250,13 +250,13 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. Reports and analytics are still down, orders cannot be sent electronically, and there is no date yet for full service.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. There is no date yet for full service.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
    "cause_note": "AdvancedMD says it found unauthorized activity in its systems and went offline as a precaution. It says it does not currently believe that patient health data or personal data was involved, and it is still investigating.",
    "impact": "critical",
-   "todo": "All users need to create a new password before they log in. Prescribers who moved to iPrescribe can go back to prescribing in AdvancedMD, which says it will copy those prescriptions into patient charts. Check AdvancedMD's resource page to see which features are back.",
+   "todo": "All users need to create a new password before they log in. Prescribers who moved to iPrescribe can go back to prescribing in AdvancedMD, which says it will copy those prescriptions into patient charts. Check AdvancedMD's resource page to see which features are back. Physicians Practice reported on December 23 that new orders were not being sent electronically, so check that the lab has each one.",
    "story": null,
    "feed_id": null,
    "sources": [
@@ -277,9 +277,15 @@
      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
      "name": "TechCrunch",
      "kind": "press"
+    },
+    {
+     "title": "AdvancedMD restores e-prescribing and claims, but new orders still don't send",
+     "url": "https://www.physicianspractice.com/view/advancedmd-restores-e-prescribing-and-claims-but-new-orders-still-dont-send",
+     "name": "Physicians Practice",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-24T09:58:09Z"
+   "updated": "2026-12-25T01:23:00Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

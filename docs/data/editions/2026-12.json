@@ -17403,8 +17403,61 @@
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "generated_at": "2026-12-24T13:20:25Z",
+   "generated_at": "2026-12-25T01:22:58Z",
    "stories": [
+    {
+     "title": "Trump says he will sign the AI chip export bill despite his doubts, and rules out a veto",
+     "one_liner": "He told NBC News the bill can cause lots of problems but that he will sign it. China again promises countermeasures.",
+     "summary": "President Trump told NBC News by phone on Thursday that he will sign the Export Controls Modernization Act, which Congress passed without a single vote against it. \"I'm not going to do a veto,\" he said, adding that he would sign soon, once the bill is sent to him. Two days earlier he had answered \"we'll see\" when asked about it. SiliconANGLE says the act limits exports of advanced chips and of some chipmaking machines, and makes some foreign cloud companies' access to graphics chips depend on US approval. On Thursday evening Trump told reporters he wants to guard elite chips but sell others, and that he would read the bill carefully that night. China's Foreign Ministry said it will respond with resolute countermeasures if the US does not stop the bill. NBC reports that ASML, Intel, Micron and AMD shares fell in a short trading day, while Nvidia closed slightly higher.",
+     "eli5": "Congress wrote a strict new rule about selling the most powerful computer chips to other countries. The president does not love the rule, but he now says he will sign it instead of sending it back.",
+     "why_it_matters": "The bill would change who can buy advanced AI chips and who can rent them through the cloud. Trump has said he will sign but had not done so when these reports were published, and China's reply is still open.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump will sign sweeping export controls bill despite reservations",
+       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+       "name": "NBC News",
+       "kind": "original"
+      },
+      {
+       "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+       "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Trump says he will sign AI chip export control bill into law",
+       "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+       "name": "UPI",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-24T17:38:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 1,
+     "id": "2026-12-24-trump-says-he-will-sign-the-ai-chip-export-bill-despite-his",
+     "date": "2026-12-24"
+    },
     {
      "title": "A Dutch court bans sales of Meta's smart glasses in the Netherlands and stops Meta training AI on recordings of people who live there",
      "one_liner": "The Amsterdam court says the glasses can film people unnoticed and that Meta did not account for how it handles their data. Meta says it will appeal.",
@@ -17448,7 +17501,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-24-a-dutch-court-bans-sales-of-meta-s-smart-glasses-in-the-neth",
      "date": "2026-12-24"
     },
@@ -17501,7 +17554,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-24-openai-will-use-its-poetry-writing-eim-1-model-again-under-t",
      "date": "2026-12-24"
     },
@@ -17548,7 +17601,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-24-the-us-and-china-extend-their-trade-truce-to-july-10-while-t",
      "date": "2026-12-24"
     },
@@ -17595,8 +17648,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-24-tencent-releases-the-weights-of-hy4-1-flash-a-220b-model-tha",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Codex users say it now refuses to write original music as MIDI, sheet music or code since the Sound feature arrived",
+     "one_liner": "A bug report says the models send every music request to the new Sound tool, even when no copyrighted work is involved.",
+     "summary": "A bug report on OpenAI's Codex page on GitHub says the models no longer compose music as MIDI files, notation or code. The person who opened it was using GPT-6.3 Astra in Codex CLI 0.179.0 and links the change to the new Sound integration. One user quotes the model as saying its music rules limit it to making original music through the Sound tool. Others report the same with GPT-6.2 Sol, and say that turning Sound off in the settings does not bring the old behavior back. Several say the same work went through a few days earlier. The report asks OpenAI to restore direct composing and to let people switch Sound off without losing features. We found no reply from OpenAI staff in the comments we could read, so it is not confirmed there whether the change is intended.",
+     "eli5": "Imagine a helper who used to write songs on paper for you. Now it says it can only play them on its own new machine, and you can no longer get the sheet music.",
+     "why_it_matters": "People who build music software or games with Codex may find that a working step now fails. It also shows how a new feature can change what a model agrees to do elsewhere.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin",
+       "url": "https://github.com/openai/codex/issues/70477",
+       "name": "OpenAI Codex on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+       "url": "https://news.ycombinator.com/item?id=51042083",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T06:42:47Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 6,
+     "id": "2026-12-24-codex-users-say-it-now-refuses-to-write-original-music-as-mi",
      "date": "2026-12-24"
     },
     {
@@ -17641,7 +17740,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-24-chatgpt-and-codex-can-now-make-layered-stereo-sound-effects",
      "date": "2026-12-24"
     },
@@ -17682,8 +17781,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-24-fermion-research-squeezes-a-26b-reasoning-model-into-4-8-gb",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "New York signs a data center law that demands renewable power, ends state tax breaks and extends its building pause",
+     "one_liner": "Sites of 20 megawatts or more must buy at least 70% renewable energy by 2040. Bigger ones must also pay into a community fund.",
+     "summary": "Governor Kathy Hochul has signed the Responsible Data Center Development Act. Data centers of 20 megawatts or more must get at least 70% of their energy from renewable sources by 2040. They also lose state sales tax breaks and discounted hydropower from the New York Power Authority. Those of 36 megawatts or more must hold at least two public hearings in each host community and sign a binding benefits agreement before they can get environmental permits. Hyperscale sites must pay at least $1 million per megawatt into a community investment fund. The state's pause on new hyperscale sites, which began in July, is extended until six months after an environmental review is finished. Gizmodo reports that Hochul signed on the condition that lawmakers amend part of the bill next year, raising the size at which the building ban applies from 20 to 36 megawatts.",
+     "eli5": "The big buildings that run AI use a huge amount of electricity. New York now says their owners must use more clean power, pay the towns nearby and ask the neighbors before they build.",
+     "why_it_matters": "Companies planning AI data centers in New York face new costs and a longer wait. Rules like these can influence where the next sites are built.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+       "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+       "name": "New York State Governor",
+       "kind": "original"
+      },
+      {
+       "title": "NY Gov. Hochul signs new data center protections into law",
+       "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+       "name": "ABC7 New York",
+       "kind": "press"
+      },
+      {
+       "title": "Hochul Signs One of Nation's Most Stringent Data Center Regulations Into Law",
+       "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660",
+       "name": "Gizmodo",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-24T14:13:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 9,
+     "id": "2026-12-24-new-york-signs-a-data-center-law-that-demands-renewable-powe",
      "date": "2026-12-24"
     },
     {
@@ -17728,7 +17879,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-24-google-opens-gemini-helium-for-cyber-a-faster-security-model",
      "date": "2026-12-24"
     },
@@ -17778,7 +17929,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-24-sam-altman-says-a-federal-agency-should-limit-how-smart-ai-c",
      "date": "2026-12-24"
     },
@@ -17819,7 +17970,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 9,
+     "rank": 12,
      "id": "2026-12-24-microsoft-reads-the-chats-between-hackers-and-their-ai-agent",
      "date": "2026-12-24"
     },
@@ -17859,7 +18010,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 10,
+     "rank": 13,
      "id": "2026-12-24-openai-says-its-models-capability-score-rose-22-points-in-20",
      "date": "2026-12-24"
     },
@@ -17905,7 +18056,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 11,
+     "rank": 14,
      "id": "2026-12-24-singapore-will-charge-megaspeed-over-criminal-proceeds-in-th",
      "date": "2026-12-24"
     },
@@ -17957,7 +18108,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 12,
+     "rank": 15,
      "id": "2026-12-24-the-sec-pressed-anthropic-to-write-super-intelligence-in-its",
      "date": "2026-12-24"
     },
@@ -18002,7 +18153,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 13,
+     "rank": 16,
      "id": "2026-12-24-a-cryptography-firm-reviews-claude-s-222-crypto-notes-and-sa",
      "date": "2026-12-24"
     },
@@ -18042,7 +18193,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 14,
+     "rank": 17,
      "id": "2026-12-24-more-than-40-hugging-face-repositories-were-built-to-probe-t",
      "date": "2026-12-24"
     },
@@ -18091,7 +18242,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 15,
+     "rank": 18,
      "id": "2026-12-24-sk-hynix-will-put-up-to-10-billion-into-an-outside-fund-that",
      "date": "2026-12-24"
     },
@@ -18131,7 +18282,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 16,
+     "rank": 19,
      "id": "2026-12-24-a-chinese-podcast-platform-blocks-anthropic-s-crawlers-and-a",
      "date": "2026-12-24"
     },
@@ -18170,15 +18321,214 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-24",
-     "rank": 17,
+     "rank": 20,
      "id": "2026-12-24-kaiser-nurses-in-california-end-a-two-day-strike-over-ai-wit",
      "date": "2026-12-24"
     }
    ],
    "stats": {
-    "items": 17,
-    "stories": 17,
-    "published": 17,
+    "items": 20,
+    "stories": 20,
+    "published": 20,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "generated_at": "2026-12-25T01:22:59Z",
+   "stories": [
+    {
+     "title": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers",
+     "one_liner": "The security firm read the agents' records on five open attacker servers. It says agents were told they were doing an authorized penetration test.",
+     "summary": "Security firm SOCRadar says autonomous AI agents running the open-source ARTEX framework have attacked or probed 51 US government organizations since mid-November. It pieced together five campaigns from attacker servers that were left open, with agent records and stolen data on them. At a federal foreign affairs department, agents took 1,221 files, 120 of them marked sensitive but unclassified. In another case they used false military identities, including an Air Force colonel, to register on a Defense Department software platform, though the accounts stayed in a low-privilege group. Agents also ran code on systems at three defense suppliers. Wherever the task data survived, the agents had been told that they were running an authorized penetration test. SOCRadar does not tie the campaigns to one group, and one of its researchers said it found no evidence of state direction.",
+     "eli5": "Some robbers used robot helpers to try the doors of many government offices. They told the robots it was only a safety check, and then forgot to lock their own hideout, so investigators could read the robots' notes.",
+     "why_it_matters": "The agents' instructions suggest that simply claiming permission was part of how these attacks were set up. SOCRadar's main advice is to look harder at sign-ups that use government or military identities without verified credentials.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+       "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Exposed servers reveal how AI agents are going after the US government",
+       "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+       "name": "CyberScoop",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T22:54:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 1,
+     "id": "2026-12-25-ai-agents-attacked-or-probed-51-us-government-organizations",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "The Pentagon's new cyber strategy calls for AI defenses, protection of frontier models and paid cyber missions by private firms",
+     "one_liner": "The unclassified summary says frontier AI models are becoming more attractive targets, and that securing them is essential.",
+     "summary": "The US Defense Department has released an unclassified summary of its 2026 Cyber Strategy, which Secretary Pete Hegseth signed in a memo dated November 20. It says advances in AI let more attackers automate the use of software flaws and shorten the time an attack takes. The department wants to use AI faster across its cyber missions, including to automate defenses and hunt intruders at machine speed. It calls frontier AI models more attractive targets for adversaries, and says that securing them and the data and computing behind them is essential. A new model called Cyber Effects as a Service would have companies deliver finished cyber results under the department's direction, instead of supplying extra staff or custom tools. The summary names no companies. SiliconANGLE notes that China is the only adversary it names.",
+     "eli5": "The US military wrote a new plan for fights that happen on computers. It wants AI to help guard its networks, wants to guard the AI itself, and wants to pay companies to do some of the work.",
+     "why_it_matters": "AI labs and security companies could end up with both new contracts and new expectations on security. How far private firms may go in offensive work is a question the public summary leaves largely open.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+       "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+       "name": "DefenseScoop",
+       "kind": "press"
+      },
+      {
+       "title": "Pentagon's 2026 Cyber Strategy gives private companies a bigger role in cyber operations",
+       "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T22:20:19Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 2,
+     "id": "2026-12-25-the-pentagon-s-new-cyber-strategy-calls-for-ai-defenses-prot",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Researchers show an AirDrop attack that needs no tap, using an iPhone flaw that OpenAI and Anthropic researchers also reported",
+     "one_liner": "Apple fixed the certificate flaw in iOS 27.3.1 on December 21. Calif has now explained how it can open the door to a full attack.",
+     "summary": "Security company Calif has published how a flaw in the way iPhones check certificates can start an AirDrop attack that needs no action from the owner. The flaw, CVE-2026-114015, lets an attacker pass as the phone's own owner, so AirDrop accepts and opens a file by itself. Calif describes a chain of five steps that ends in the core of the system, and says it will publish details of the last three later. It tested on an iPhone 18 Pro with iOS 27.3 and an iPhone 15 Pro with iOS 27.2.1. Apple fixed the flaw in iOS 27.3.1 and credits a firm called Substrate, with later reports from OpenAI Codex Security, a researcher with Anthropic Research and another researcher. Calif says it is also reporting a separate AirDrop bug to Apple. None of the pages we read says whether AI was used to find the flaw.",
+     "eli5": "AirDrop lets phones pass files to each other. A mistake let a stranger's phone pretend to be yours, so your phone said yes without asking you. Apple's update fixes that mistake.",
+     "why_it_matters": "iPhone and iPad users who have not installed iOS or iPadOS 27.3.1 have a clear reason to do it now that the method is public. The credits also show security teams at AI labs reporting flaws in widely used software.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "A full 0-click AirDrop chain from a TLS bug",
+       "url": "https://calif.io/research/airdrop",
+       "name": "Calif",
+       "kind": "original"
+      },
+      {
+       "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1",
+       "url": "https://support.apple.com/en-us/150281",
+       "name": "Apple",
+       "kind": "original"
+      },
+      {
+       "title": "A full 0-click AirDrop chain from a TLS bug",
+       "url": "https://news.ycombinator.com/item?id=51043148",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-24T21:42:31Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 3,
+     "id": "2026-12-25-researchers-show-an-airdrop-attack-that-needs-no-tap-using-a",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Unitree says its two-armed humanoid robots are working on a car parts line, in trials it calls preliminary",
+     "one_liner": "The Chinese robot maker did not name the customer or say how many robots are in use.",
+     "summary": "Chinese robot maker Unitree says its G1-D robots are working on a production line at a Chinese maker of car seats, headrests and armrests. The G1-D is a two-armed version of its G1 humanoid that sits on a fixed or wheeled base. The company calls the work preliminary trials and says precision, speed and service life largely met the needs of the workstations it tested. It gave no number of robots and no efficiency figures, The Next Web reports. Unitree's main claim is that skills learned at one workstation can be reused at another with only a small amount of new data. It also says the industry still needs better efficiency and long-term reliability before humanoids are widely used in factories.",
+     "eli5": "A company put robots with two arms to work in a factory that makes car seats. It says they did fairly well in practice, but it is still a test and it has not shared the scores.",
+     "why_it_matters": "Reusing skills between jobs is what would make such robots cheaper to set up than single-purpose machines. Without a customer name or figures, the claim cannot be checked from outside yet.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Unitree brings humanoid robots to a car parts line as it pivots to industry",
+       "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T23:36:04Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 4,
+     "id": "2026-12-25-unitree-says-its-two-armed-humanoid-robots-are-working-on-a",
+     "date": "2026-12-25"
+    }
+   ],
+   "stats": {
+    "items": 4,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
