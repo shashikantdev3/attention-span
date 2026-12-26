@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:20:26Z",
+ "updated_at": "2026-12-26T01:21:11Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,41 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5j6ggjhjk2r",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5j6ggjhjk2r",
+   "posted_at": "2026-12-25T18:00:18Z",
+   "text": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from using Fable 5 to Opus 5.6 less than 3 months later.\n\nold: eco-library-map.netlify.app\nnew: umberto-eco-library-3d.netlify.app",
+   "links": [
+    {
+     "text": "eco-library-map.netlify.app",
+     "url": "https://eco-library-map.netlify.app/"
+    },
+    {
+     "text": "umberto-eco-library-3d.netlify.app",
+     "url": "https://umberto-eco-library-3d.netlify.app/"
+    }
+   ],
+   "context": {
+    "kind": "quote",
+    "url": "",
+    "title": "Quoted post by @emollick.bsky.social",
+    "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
+   },
+   "likes": 67,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",
+   "concepts": [
+    "world-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
    "id": "x-2136397303116337280",
    "platform": "x",
    "url": "https://x.com/TencentHunyuan/status/2136397303116337280",
@@ -2396,7 +2431,7 @@
    "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
    "links": [],
    "context": null,
-   "likes": 111,
+   "likes": 112,
    "reposts": 11,
    "via": "feed",
    "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",
@@ -2896,7 +2931,7 @@
     "title": "Machines I Built in My Sleep",
     "text": "Led by Opus 5.6, things are changing fast"
    },
-   "likes": 221,
+   "likes": 222,
    "reposts": 25,
    "via": "feed",
    "meaning": "Mollick, who tried Opus 5.6 before release, argues the jump in AI ability is now obvious. His post shows games, a movie and what he calls 30 years of human research done in one prompt.",
@@ -3135,7 +3170,7 @@
    "text": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
    "links": [],
    "context": null,
-   "likes": 92,
+   "likes": 93,
    "reposts": 6,
    "via": "feed",
    "meaning": "Mollick suspects many families now have a story of an LLM catching a relative's significant medical issue. He expects the next common stories to be about agents saving money, such as by spotting a scam.",

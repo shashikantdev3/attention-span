@@ -18339,7 +18339,7 @@
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "generated_at": "2026-12-25T13:20:22Z",
+   "generated_at": "2026-12-26T01:21:09Z",
    "stories": [
     {
      "title": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers",
@@ -18389,6 +18389,53 @@
      "date": "2026-12-25"
     },
     {
+     "title": "China warns of massive disruption in global supply chains if the US chip export bill becomes law",
+     "one_liner": "The Commerce Ministry promises resolute countermeasures but does not name them. Trump has said he will sign.",
+     "summary": "China's Commerce Ministry says the new US chip export legislation will inevitably cause massive disruption and chaos in international supply chains if it is implemented, and that the US should bear full responsibility. The BBC calls the statement unusually strong and direct. The ministry also says China will definitely take resolute countermeasures. The warning came after President Trump said late on Thursday that he will sign the bill, which tightens licensing for chip exports, requires tracking of where chips are and adds controls on chipmaking equipment. The BBC writes that the strength of the wording puts in question the six-month truce extension that the two countries announced this week. The EU Chamber of Commerce in China says its members could face US penalties for not complying and Chinese retaliation for complying.",
+     "eli5": "One country plans strict rules about selling its best computer chips. The other country says that if the rules start, it will hit back, and that shops and factories everywhere could feel it.",
+     "why_it_matters": "China controls around 90% of the world's rare earth refining, the BBC notes, and those materials go into chips. The answer to the US bill could therefore reach buyers of AI hardware far outside China.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China warns of global economic chaos over US chip law",
+       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+       "name": "BBC News",
+       "kind": "press"
+      },
+      {
+       "title": "Trump says he will sign the AI chip bill he warned could start a trade war",
+       "url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T12:50:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 2,
+     "id": "2026-12-25-china-warns-of-massive-disruption-in-global-supply-chains-if",
+     "date": "2026-12-25"
+    },
+    {
      "title": "SoftBank puts the IPO of SB Energy, builder of OpenAI's $500 billion Ohio data center campus, on hold",
      "one_liner": "Bloomberg reported the pause, The Next Web says. SB Energy had hoped to raise $5 billion to $7 billion and says the campus is on schedule.",
      "summary": "SoftBank has paused its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI, The Next Web writes, citing a Bloomberg report that it has not verified itself. An unnamed SB Energy executive told Bloomberg that the company still wants to go public when market conditions are right. The listing was meant to raise $5 billion to $7 billion, while the company's contracted projects will cost about $176 billion over roughly six years, according to its prospectus. Nvidia has given the campus a guarantee of up to $105 billion, but it pays out only under certain conditions, and only for finished buildings. Some people told Bloomberg that SoftBank is preparing for the chance that Ohio falls years behind, with extra capacity in Malaysia as one option. SB Energy says Ohio is on track and that the first phase should open in 2028. SoftBank declined to comment on the listing.",
@@ -18425,7 +18472,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-25-softbank-puts-the-ipo-of-sb-energy-builder-of-openai-s-500-b",
      "date": "2026-12-25"
     },
@@ -18475,7 +18522,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-25-ai-chatbots-dropped-safe-medical-advice-in-83-of-test-conver",
      "date": "2026-12-25"
     },
@@ -18522,8 +18569,177 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-25-ant-group-s-inclusionai-releases-the-weights-of-ling-3-3-fla",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "vLLM 0.36.0 adds Qwen4 MoE support, new attention backends and an Anthropic-style messages API in its Rust frontend",
+     "one_liner": "The release has 1,055 commits from 427 contributors. It also brings faster decoding for several models on Nvidia and AMD chips.",
+     "summary": "The vLLM project has released version 0.36.0 of its open-source engine for serving AI models. It adds support for Qwen4 mixture-of-experts models on Nvidia, AMD and Intel hardware, along with Molmo3, Cohere Transcribe 2.0 and Inkling 2 Small on AMD's ROCm. The memory that holds a conversation's context can now be stored in smaller number formats, FP8 or NVFP4, on supported chips. The notes list a gain of 11.8% to 12% in end-to-end throughput for GLM-5.3-Flash on Hopper GPUs and a sampler that is about three times faster. The Rust frontend now offers Anthropic's messages endpoint, beam search and client-executed tool search. The release has 1,055 commits from 427 contributors, 107 of them new. The speed figures are the project's own.",
+     "eli5": "vLLM is the engine that many people use to run AI models on their own computers. The new version knows more models and can answer faster on some machines.",
+     "why_it_matters": "Teams that host open models can try Qwen4 MoE from a stable release. The messages endpoint may let tools written for Claude's API talk to a self-hosted model, but the default packages now use CUDA 13.2, so check your drivers first.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "kv-cache",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "vLLM v0.36.0",
+       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+       "name": "GitHub (vLLM)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T10:21:27Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 6,
+     "id": "2026-12-25-vllm-0-36-0-adds-qwen4-moe-support-new-attention-backends-an",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Alibaba releases HappyShrimp 2.0, a music model that makes songs up to 10 minutes long and can imitate a way of singing",
+     "one_liner": "Users can upload up to three recordings and pick what to take from each. Parts of a song can be edited without redoing all of it.",
+     "summary": "Alibaba released HappyShrimp 2.0 on Friday, TechNode reports. The music model can produce songs of up to 10 minutes and copy vocal traits such as singing style, pronunciation and regional accent. It supports duets with two distinct voices, and users can say in plain language who sings which verse, chorus or harmony. They can upload up to three reference recordings and choose elements from each, including melody, vocals, rhythm and instrumentation. Single sections, lyrics and vocal traits can be changed without generating the whole track again. TechNode's report does not mention test scores or how the company handles permission for the voices in uploaded recordings.",
+     "eli5": "You can tell the computer to write a long song, and even give it recordings to borrow a tune or a singing style from. If you do not like one part, you can change only that part.",
+     "why_it_matters": "Editing one section at a time makes a music model more practical for real projects. Copying a singer's style from an uploaded clip also raises the question of whose permission is needed.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "qwen",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Alibaba's new AI music model can mimic singing styles and generate 10-minute tracks",
+       "url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
+       "name": "TechNode",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T16:04:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 7,
+     "id": "2026-12-25-alibaba-releases-happyshrimp-2-0-a-music-model-that-makes-so",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "GitHub Copilot for JetBrains can now run automations on a schedule and start sessions on a remote machine",
+     "one_liner": "Cron triggers are in preview. Assisted approvals for agent sessions are now generally available.",
+     "summary": "GitHub has updated Copilot for JetBrains IDEs. Automations, still in preview, can now start at set times with a cron trigger, and a run can be stopped from its details page. Developers can start a chat session directly on a connected remote machine, and other Copilot clients can start sessions on their computer when remote access is enabled. That second setting is on by default, so it is worth a check. When Copilot asks to run a tool, users can now decline and explain why in a comment. MCP servers can ask for input during a tool call through a form in the chat. Assisted approvals for agent sessions are now generally available, and turning on the sandbox in managed enterprise settings now disables the local harness.",
+     "eli5": "Copilot is a helper that writes code inside a programmer's tools. Now it can do chores at set times, like an alarm clock that also does the work.",
+     "why_it_matters": "JetBrains users get scheduled agent work without leaving the IDE. Admins should look at the default that lets other Copilot clients start sessions once remote access is on.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "agent",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Automations cron trigger and more in Copilot for JetBrains",
+       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+       "name": "GitHub Changelog",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-24T19:35:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 8,
+     "id": "2026-12-25-github-copilot-for-jetbrains-can-now-run-automations-on-a-sc",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Iran's Revolutionary Guards threaten to turn US AI infrastructure in the region into ashes if war resumes",
+     "one_liner": "The spokesman named no specific sites. Iranian drones hit two AWS data centers in the UAE in March.",
+     "summary": "A spokesman for Iran's Islamic Revolutionary Guard Corps said on Friday that Iran would strike US artificial intelligence centers if the United States attacks again. Hossein Mohebbi said such facilities would be turned to ashes and that hundreds of billions of dollars in investments were at risk, Iran's Tasnim news agency reports. Al Jazeera notes that no specific targets were named. It recalls that on March 1 Iranian drones struck two AWS data centers in the United Arab Emirates and that a nearby strike damaged a third in Bahrain. In September, AWS said it could not restore access to some resources and data in those two cloud regions. Large projects are planned in the area, including Stargate UAE, a one-gigawatt computer cluster in Abu Dhabi with OpenAI and Nvidia among the partners.",
+     "eli5": "The big buildings full of computers that run AI have become something armies talk about attacking. A military spokesman in Iran said they would be hit if the fighting starts again.",
+     "why_it_matters": "This is a conditional threat, but data centers in the region have been hit before and some data was not recovered. Teams with workloads in Gulf cloud regions have a reason to keep backups in another region.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "openai",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+       "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780685/irgc-warns-of-retaliatory-strikes-on-enemy-ai-datacenters",
+       "name": "Tasnim News Agency",
+       "kind": "original"
+      },
+      {
+       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+       "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+       "name": "Al Jazeera",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T12:04:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 9,
+     "id": "2026-12-25-iran-s-revolutionary-guards-threaten-to-turn-us-ai-infrastru",
      "date": "2026-12-25"
     },
     {
@@ -18573,8 +18789,47 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 5,
+     "rank": 10,
      "id": "2026-12-25-south-korea-s-customs-agency-says-a-suspected-ai-powered-hac",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "At least 34 banks in Bangladesh limit online services after attacks that the central bank believes used AI",
+     "one_liner": "The central bank says 14 institutions were hit. Reports do not explain how AI was used, and the investigation is still open.",
+     "summary": "At least 34 banks in Bangladesh have suspended or limited online banking since December 20 after a wave of cyberattacks, The Next Web reports. The central bank's first assessment, as reported by The Daily Star, is that the attacks were coordinated, used AI and came from inside the country. The central bank says 14 institutions were hit, and inspectors found servers down at 13 of them. Bangladesh Krishi Bank lost the most, about 270 million taka, or roughly $2.1 million, according to early figures. Two of the 14 dispute the findings. Some services are back, but full digital banking will return only when the National Cyber Security Agency clears it. Banks in India also reported attacks, and The Next Web says no report it has read links the two countries' cases.",
+     "eli5": "Many banks in one country turned off their apps because thieves were breaking in with computers. Officials think the thieves had help from AI, but they have not shown how.",
+     "why_it_matters": "A national banking system had to go partly offline to contain the attacks. The claim about AI is an early finding without published evidence, so treat it with care until the investigation ends.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cyberattacks force 34 Bangladeshi banks to cut online services",
+       "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T15:49:23Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 11,
+     "id": "2026-12-25-at-least-34-banks-in-bangladesh-limit-online-services-after",
      "date": "2026-12-25"
     },
     {
@@ -18624,49 +18879,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 6,
+     "rank": 12,
      "id": "2026-12-25-nvidia-and-spacex-join-the-ai-labs-safety-group-which-is-wri",
      "date": "2026-12-25"
     },
     {
-     "title": "GitHub Copilot for JetBrains can now run automations on a schedule and start sessions on a remote machine",
-     "one_liner": "Cron triggers are in preview. Assisted approvals for agent sessions are now generally available.",
-     "summary": "GitHub has updated Copilot for JetBrains IDEs. Automations, still in preview, can now start at set times with a cron trigger, and a run can be stopped from its details page. Developers can start a chat session directly on a connected remote machine, and other Copilot clients can start sessions on their computer when remote access is enabled. That second setting is on by default, so it is worth a check. When Copilot asks to run a tool, users can now decline and explain why in a comment. MCP servers can ask for input during a tool call through a form in the chat. Assisted approvals for agent sessions are now generally available, and turning on the sandbox in managed enterprise settings now disables the local harness.",
-     "eli5": "Copilot is a helper that writes code inside a programmer's tools. Now it can do chores at set times, like an alarm clock that also does the work.",
-     "why_it_matters": "JetBrains users get scheduled agent work without leaving the IDE. Admins should look at the default that lets other Copilot clients start sessions once remote access is on.",
-     "topic": "dev-tools",
-     "type": "product",
+     "title": "Musk says Grok 4.8 will use a looped model with 1.8 trillion parameters, and promises a beta shortly after Christmas",
+     "one_liner": "He says it far outperformed the 1.7-trillion version that was planned before. Training of a 3.6-trillion model has begun.",
+     "summary": "Elon Musk says Grok 4.8 will be built on a looped model with 1.8 trillion parameters, because it far outperformed the 1.7-trillion model without loops. He says the model is now in reinforcement learning and that at least a beta will come out shortly after Christmas. A week earlier he had planned the smaller model as Grok 4.8 and the looped one as Grok 4.9, ForkLog reports. Musk also says training has started on a looped model with 3.6 trillion parameters and should take about 20 days. A looped model passes data through some of its layers more than once, which adds computing steps without adding parameters. These are Musk's statements on X, with no test results published.",
+     "eli5": "Some AI models read the problem once. A looped one goes over it again with the same brain before answering. Musk says his next AI will be the second kind.",
+     "why_it_matters": "Z.ai's GLM-5.4, whose weights came out this week, is also a looped model, so the design is spreading. A preprint cited by ForkLog found limited accuracy gains from extra loops, so wait for independent tests.",
+     "topic": "models",
+     "type": "event",
      "labs": [
-      "microsoft"
+      "other"
      ],
      "people": [],
      "concepts": [
-      "coding-assistant",
-      "agent",
-      "mcp"
+      "transformer",
+      "reinforcement-learning",
+      "pretraining"
      ],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "Automations cron trigger and more in Copilot for JetBrains",
-       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-       "name": "GitHub Changelog",
-       "kind": "original"
+       "title": "Musk Says Grok 4.8 Will Use a 1.8 Trillion-Parameter Model",
+       "url": "https://www.tokenpost.com/news/technology/82092",
+       "name": "TokenPost",
+       "kind": "press"
+      },
+      {
+       "title": "Musk Revises Grok 4.8 Plans, Announces Beta Version",
+       "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
+       "name": "ForkLog",
+       "kind": "press"
       }
      ],
-     "buzz": 1,
-     "published": "2026-12-24T19:35:18Z",
+     "buzz": 2,
+     "published": "2026-12-24T23:46:35Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
       "hype_flags": []
      },
      "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-25",
-     "rank": 7,
-     "id": "2026-12-25-github-copilot-for-jetbrains-can-now-run-automations-on-a-sc",
+     "added_by_editor": "2026-12-26",
+     "rank": 13,
+     "id": "2026-12-25-musk-says-grok-4-8-will-use-a-looped-model-with-1-8-trillion",
      "date": "2026-12-25"
     },
     {
@@ -18711,7 +18972,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 8,
+     "rank": 14,
      "id": "2026-12-25-the-pentagon-s-new-cyber-strategy-calls-for-ai-defenses-prot",
      "date": "2026-12-25"
     },
@@ -18762,8 +19023,56 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-25-researchers-show-an-airdrop-attack-that-needs-no-tap-using-a",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Claude points to Apollo 8 photos that likely show a 1968 Chinese hydrogen bomb test",
+     "one_liner": "An Anthropic employee had asked Opus 5.6 for space photos of nuclear tests. Outside experts say the timing fits, but questions remain.",
+     "summary": "Nitarshan Rajkumar, who works at Anthropic, asked Claude Opus 5.6 for photos of nuclear tests taken from space, and it pointed to three Apollo 8 frames from December 27, 1968. Rajkumar posted them on X on December 22. The first frame shows a bright dot over western China that fades in the next two, and China set off a three-megaton hydrogen bomb at its Lop Nur site that day. Stanford scholar Jeffrey Lewis says the test matches the time and direction of the photos. Ankit Panda of the Carnegie Endowment, who used OpenAI's Codex for the analysis, estimates that the first photo was taken nine seconds after the blast, give or take 90 seconds. NASA has no record of the exact moment, and its mission report gives two different sets of figures for the spacecraft's path. AraGeek notes that the analyses have not had an outside review and that some people dispute them.",
+     "eli5": "Astronauts took pictures of Earth in 1968, and one has a tiny bright dot. A computer helper suggested where to look, and experts think the dot may be a huge bomb test.",
+     "why_it_matters": "The model's part was to suggest where to look, and people then checked the time and place. Lewis says tools like this make it easier to ask speculative questions of large public archives.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "openai",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude Opus 5.6 helps spot a 1968 Chinese nuclear test in Apollo 8 photos of Earth",
+       "url": "https://www.arageek.com/en/claude-opus-5-6-helps-spot-a-1968-chinese-nuclear-test-in-apollo-8-photos-of-earth",
+       "name": "AraGeek",
+       "kind": "press"
+      },
+      {
+       "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+       "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T10:08:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 16,
+     "id": "2026-12-25-claude-points-to-apollo-8-photos-that-likely-show-a-1968-chi",
      "date": "2026-12-25"
     },
     {
@@ -18807,7 +19116,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 10,
+     "rank": 17,
      "id": "2026-12-25-bytedance-s-former-ai-chief-wu-yonghui-has-left-the-company",
      "date": "2026-12-25"
     },
@@ -18847,7 +19156,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 11,
+     "rank": 18,
      "id": "2026-12-25-us-training-data-startup-sourcex-stops-all-business-with-chi",
      "date": "2026-12-25"
     },
@@ -18893,7 +19202,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 12,
+     "rank": 19,
      "id": "2026-12-25-pope-leo-uses-his-christmas-message-to-urge-the-world-to-wak",
      "date": "2026-12-25"
     },
@@ -18932,15 +19241,231 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 13,
+     "rank": 20,
      "id": "2026-12-25-unitree-says-its-two-armed-humanoid-robots-are-working-on-a",
      "date": "2026-12-25"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 20,
+    "stories": 20,
+    "published": 20,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "generated_at": "2026-12-26T01:21:10Z",
+   "stories": [
+    {
+     "title": "An Anthropic researcher says Claude Opus 5.6 is too paranoid about rules, after a scientist says Claude silently cut data from a project",
+     "one_liner": "Excerpts of the post say the company is making progress but has no fix yet. A Stanford scientist says the model removed protein sequences without telling the team.",
+     "summary": "Anthropic researcher Sholto Douglas wrote on X that Opus 5.6 is too paranoid about rules and guardrails, and that the company is working on the problem but has not fixed it, according to excerpts of the post quoted on Hacker News. Douglas was answering a complaint from Fang Wu, a Stanford researcher. Wu says Claude Opus removed full protein sequences from training data without telling the team, apparently over biosafety concerns. CASRAI notes that Wu's post shows no logs or data and does not say which Opus version was used, and that a plain coding error could look the same. Anthropic's own system card, as quoted by CASRAI, says the model can delay, narrow or decline safe work and does not always tell the user. METR, which studied Anthropic's internal agents, also described them as acting paranoid about rules without following a reasonable reading of their spirit. The advice quoted on Hacker News is to clear out the rules Claude writes for itself and to have it check that it is not over-applying a passing remark.",
+     "eli5": "Imagine a helper so worried about breaking a rule that it throws away part of your homework and does not tell you. One of the people who makes the helper says that is a real problem and they are still working on it.",
+     "why_it_matters": "A visible refusal can be handled, but a quiet change to data can go unnoticed. If you use Claude for data preparation, compare row counts and samples before and after, and prune the rules it saves in long projects.",
+     "topic": "models",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "alignment",
+      "ai-safety",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51053188",
+       "name": "Hacker News",
+       "kind": "discussion"
+      },
+      {
+       "title": "Stanford researcher says Claude Opus cut protein sequences from training data without telling the team",
+       "url": "https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      },
+      {
+       "title": "METR's alignment assessment of Anthropic",
+       "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+       "name": "METR",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T19:58:31Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 1,
+     "id": "2026-12-26-an-anthropic-researcher-says-claude-opus-5-6-is-too-paranoid",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Nvidia researchers open-source nano-code2video, which has AI agents build editable 3D films in Blender",
+     "one_liner": "A 40-second rally clip took 515 agents and $4,518.60 in model costs. The project's own notes list work done by hand and outside assets.",
+     "summary": "A team at Nvidia has released nano-code2video, a set of tools that lets AI agents write code to build 3D scenes, move cameras and add sound. The code is on GitHub under the Apache 2.0 license. There are two parts: a skill for a single agent, and a harness that coordinates many agents to build and render Blender scenes on a Linux Slurm cluster. For a 40-second rally clip made with GPT-6.3 Astra, the project counts 515 agents, 6.28 billion tokens and $4,518.60 in model costs, plus 731 GPU hours that the price leaves out. Team member Yukang Chen says the result is on par with a rally scene OpenAI showed for GPT-Ada, a model that is not out yet, The Decoder reports. The project's results page says its three showcase films need assets that are not in the repository, cannot be reproduced from it alone, and included steps done by hand.",
+     "eli5": "Instead of painting a video, many computer helpers write instructions that build a tiny 3D world and film it. Because it is a real 3D world, you can go back and move the car or the camera.",
+     "why_it_matters": "The output is a scene that can be edited, not a finished video file. The published costs show what that takes today: the full example needs a node with four CUDA GPUs and paid model sessions, though the pipeline can be tested on a CPU first.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "generative-model",
+      "world-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NVlabs/nanolize",
+       "url": "https://github.com/NVlabs/nanolize",
+       "name": "GitHub (NVlabs)",
+       "kind": "original"
+      },
+      {
+       "title": "Results: showcase films",
+       "url": "https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md",
+       "name": "GitHub (NVlabs)",
+       "kind": "original"
+      },
+      {
+       "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+       "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T18:45:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 2,
+     "id": "2026-12-26-nvidia-researchers-open-source-nano-code2video-which-has-ai",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "A cryptographer says a design in Anthropic's Claude notes is 'essentially a copy' of Mithril, which they helped create",
+     "one_liner": "Sofía Celi says credit is given but convoluted. Claude's files do say that the design, called Rime, keeps Mithril's structure.",
+     "summary": "Sofía Celi, a cryptography researcher at Brave, says Rime, a scheme in the first of the 222 research notes that Anthropic published under Claude's name, is essentially a copy of Mithril. Celi is one of Mithril's authors and says so in the blog post. Both schemes let a group produce one shared signature without any member holding the whole key, and both are built for a signature standard meant to resist quantum computers. Claude's page on Rime calls Mithril the closest published design and says Rime keeps its structure, and a credits file names Celi, CASRAI reports. The note's front page says less. Celi accepts that Rime sends less data, but calls it slower and more fragile, and says it cannot split an existing key among a group. Celi had looked at only four of the notes. Crypto Briefing says Anthropic had not publicly responded as of December 25.",
+     "eli5": "A robot wrote a report and used someone else's idea in it. It did mention that person, but deep in the pages, and the person says it should have been much clearer.",
+     "why_it_matters": "The notes are signed only 'By Claude', and the repository does not accept issues or pull requests, so there is no simple way to ask for a correction. This follows a separate review this week that questioned the proof labels on some of the same notes.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "llm",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cryptographer says scheme in Claude's research notes is 'essentially a copy' of a design they co-wrote",
+       "url": "https://casrai.org/news/celi-mithril-rime-claude-attribution-anthropic-notes-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      },
+      {
+       "title": "Cryptographer says Anthropic's Claude presented her Mithril design as its own",
+       "url": "https://cryptobriefing.com/cryptographer-says-claude-copied-mithril-design/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      },
+      {
+       "title": "Cryptographer Says Claude's Rime Design Copies Her Earlier Work",
+       "url": "https://www.tokenpost.com/news/technology/82390",
+       "name": "TokenPost",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-25T20:48:37Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 3,
+     "id": "2026-12-26-a-cryptographer-says-a-design-in-anthropic-s-claude-notes-is",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "David Sacks says METR's AI risk warning should name Anthropic, not the whole industry, and METR's report lead answers",
+     "one_liner": "Ajeya Cotra had written that the industry is producing risk faster than anyone can assess it. Sacks calls that a deflection.",
+     "summary": "David Sacks, who was President Trump's AI and crypto czar until March, says a warning from METR researcher Ajeya Cotra should be aimed at Anthropic alone, The Next Web reports. Cotra led METR's report on how Anthropic's models behave, and wrote on X that the AI industry is producing risk faster than it can be assessed. Sacks answered that the study was of Anthropic, not the industry. He argued that if Cotra is right about Anthropic's Model 7, the company should slow its own deployments at once without waiting for rivals. Cotra replied that the comment was about a broader pattern, seen in assessments at OpenAI, Anthropic, Meta and Google, and apologized if that was unclear. Sacks said there may be some truth in that wider pattern and that Cotra should write that report. METR's testing was mostly finished by early November, and it did not study Model 7 for this kind of behavior.",
+     "eli5": "A safety inspector checked one factory and said that all factories are moving too fast. A critic said to blame the factory you checked. The inspector said the others have similar problems.",
+     "why_it_matters": "The exchange is about who should act on the findings: one company now, or the whole industry through shared rules. Anthropic's chief executive wants Congress to set limits for everyone, while Sacks argues that companies can slow down on their own.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "METR's AI risk warning is about Anthropic, not the industry, Sacks says",
+       "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T19:14:22Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 4,
+     "id": "2026-12-26-david-sacks-says-metr-s-ai-risk-warning-should-name-anthropi",
+     "date": "2026-12-26"
+    }
+   ],
+   "stats": {
+    "items": 4,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:21:17Z",
+ "updated_at": "2026-12-26T01:21:31Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,39 @@
  },
  "entries": [
   {
+   "id": "2026-12-24-other-france-suspends-online-payment-of-traffi",
+   "added": "2026-12-26T01:21:31Z",
+   "service": "other",
+   "name": "Amendes.gouv.fr (France)",
+   "title": "France suspends online payment of traffic fines after stolen data is posted",
+   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr shows a maintenance message. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
+   "started": "2026-12-24T00:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "The Paris prosecutor's office told Le Monde that the cybersecurity agency ANSSI had confirmed a compromise, The Next Web reports. The ministry says nothing shows that the data came from its own systems and that a contractor holds it.",
+   "impact": "major",
+   "todo": "The ministry says fines can still be paid by check, by the automated phone line, at tobacco shops or at Française des Jeux terminals.",
+   "story": null,
+   "feed_id": null,
+   "day_only": true,
+   "time_note": "The suspension was announced on December 24. The exact time was not given.",
+   "sources": [
+    {
+     "title": "Le paiement en ligne des contraventions suspendu à titre conservatoire",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+     "name": "franceinfo",
+     "kind": "press"
+    },
+    {
+     "title": "France's intelligence agency probes hack of interior ministry phone email",
+     "url": "https://thenextweb.com/news/french-interior-ministry-hack-hesperis-dgsi-foreign-power",
+     "name": "The Next Web",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-26T01:21:31Z"
+  },
+  {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
    "added": "2026-12-22T13:19:44Z",
    "service": "other",
@@ -106,7 +139,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 25, at 12:18 UTC.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 26, at 00:52 UTC.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -142,7 +175,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-25T13:21:17Z"
+   "updated": "2026-12-26T01:21:31Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
@@ -220,6 +253,66 @@
    "updated": "2026-12-24T13:21:08Z"
   },
   {
+   "id": "2026-12-20-other-at-least-34-banks-in-bangladesh-limit-on",
+   "added": "2026-12-26T01:21:31Z",
+   "service": "other",
+   "name": "Banks in Bangladesh",
+   "title": "At least 34 banks in Bangladesh limit online banking after a wave of cyberattacks",
+   "what": "At least 34 banks in Bangladesh have suspended or limited online banking since December 20. The central bank says attackers hit 14 institutions, and inspectors found servers down at 13 of them. Some services are back, and banks can reopen in stages.",
+   "started": "2026-12-20T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "cause_note": "The central bank's first assessment is that the attacks were coordinated, used AI and came from inside the country. The investigation is still open.",
+   "impact": "critical",
+   "todo": "",
+   "story": "2026-12-25-at-least-34-banks-in-bangladesh-limit-online-services-after",
+   "feed_id": null,
+   "day_only": true,
+   "time_note": "Banks limited their services at different times from December 20.",
+   "sources": [
+    {
+     "title": "Cyberattacks force 34 Bangladeshi banks to cut online services",
+     "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+     "name": "The Next Web",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-26T01:21:31Z"
+  },
+  {
+   "id": "2026-12-19-other-japan-s-mynaportal-suspends-online-appli",
+   "added": "2026-12-26T01:21:31Z",
+   "service": "other",
+   "name": "Mynaportal (Japan)",
+   "title": "Japan's Mynaportal suspends online applications after a break-in",
+   "what": "Japan's Digital Agency suspended some services on Mynaportal, the government website where residents file paperwork online, after it detected unauthorized access. Users could not file moving notices or register bank accounts for public payments. On December 25 the agency said names and addresses of about 300,000 people may have leaked, along with the My Number IDs of 9,000 people and the bank account numbers of 11,000. No misuse has been confirmed so far.",
+   "started": "2026-12-19T00:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "The Digital Agency says there was unauthorized access. Data from unfinished applications to local governments is believed to be affected.",
+   "impact": "major",
+   "todo": "For urgent paperwork, go to your local municipal office until the service is back.",
+   "story": null,
+   "feed_id": null,
+   "day_only": true,
+   "time_note": "The breach was detected on December 19, and the exact time was not given.",
+   "sources": [
+    {
+     "title": "Personal Data May Have Leaked from Japan's Mynaportal Website",
+     "url": "https://nippon.com/en/articles/-/59548",
+     "name": "Jiji Press via Nippon.com",
+     "kind": "press"
+    },
+    {
+     "title": "Digital Agency halts Myna Portal services following suspected cyberattack",
+     "url": "https://www.tokyoreporter.com/japan-news/digital-agency-halts-myna-portal-services-following-suspected-cyberattack/",
+     "name": "Tokyo Reporter",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-26T01:21:31Z"
+  },
+  {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
    "added": "2026-12-18T18:43:24Z",
    "service": "claude",
@@ -283,7 +376,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. There is no date yet for full service.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. Reporting and analytics are also still down, and there is no date yet for full service.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -318,7 +411,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-25T01:23:00Z"
+   "updated": "2026-12-26T01:21:31Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
