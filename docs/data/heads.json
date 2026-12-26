@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:21:11Z",
+ "updated_at": "2026-12-26T13:22:15Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,51 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5kgr2xnt226",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
+   "posted_at": "2026-12-26T06:02:04Z",
+   "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read\n\nThe Frankenpaper where AI tries to address every possible concern is one such mismatch. joshuagans.substack.com/p/my-ongoing...",
+   "links": [
+    {
+     "text": "joshuagans.substack.com/p/my-ongoing...",
+     "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating?r=i5f7&utm_medium=ios"
+    }
+   ],
+   "context": null,
+   "likes": 55,
+   "reposts": 5,
+   "via": "feed",
+   "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",
+   "concepts": [
+    "llm"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136554384846721432",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2136554384846721432",
+   "posted_at": "2026-12-25T20:07:15Z",
+   "date_only": false,
+   "text": "👍",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"qme\" dir=\"ltr\">👍</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2136554384846721432?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk on the Opus 5.6 rules debate (linked on Techmeme)",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5j6ggjhjk2r",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1998,12 +2043,55 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
    },
-   "likes": 67,
+   "likes": 80,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",
    "concepts": [
     "world-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136508265571721228",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2136508265571721228",
+   "posted_at": "2026-12-25T17:03:59Z",
+   "date_only": false,
+   "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. <br><br>With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had…</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2136508265571721228?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk: 3.6T looped model in about 20 days on 220k GB300s (linked on Hacker News)",
+   "meaning": "Musk says SpaceX can now train a looped model with 3.6T parameters in about 20 days on 220k GB300 chips. He credits a new C/C++ software stack and says the old JAX one could not grow beyond about 45k GPUs.",
+   "concepts": [
+    "gpu",
+    "pretraining"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136461849474331132",
+   "platform": "x",
+   "url": "https://x.com/kyleichan/status/2136461849474331132",
+   "posted_at": "2026-12-25T13:59:33Z",
+   "date_only": false,
+   "text": "Export controls are working.\n\nBut how much further should we go?\n\nAnd at what cost?\n\nThese are the questions Washington should be asking.\n\nHere’s a non-paywalled version of my new Foreign Policy piece: https://t.co/JmvA3NDxuJ",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Export controls are working.<br><br>But how much further should we go?<br><br>And at what cost?<br><br>These are the questions Washington should be asking.<br><br>Here’s a non-paywalled version of my new Foreign Policy piece: <a href=\"https://t.co/JmvA3NDxuJ\">https://t.co/JmvA3NDxuJ</a></p>&mdash; Kyle Chan (@kyleichan) <a href=\"https://x.com/kyleichan/status/2136461849474331132?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "kyle-chan",
+   "note": "linked on Techmeme",
+   "meaning": "Chan argues that export controls are working, and says Washington should now ask how much further to go and at what cost. The post links to a free version of Chan's Foreign Policy article.",
+   "concepts": [
+    "ai-regulation"
    ],
    "story": null,
    "model": "editor (written by hand from the post)",
@@ -2028,6 +2116,87 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-25"
+  },
+  {
+   "id": "x-2136317711223263674",
+   "platform": "x",
+   "url": "https://x.com/edzitron/status/2136317711223263674",
+   "posted_at": "2026-12-25T04:26:47Z",
+   "date_only": false,
+   "text": "Pretty proud of how far out in front of this I was and even then @DarioCpx has been calling supermicro suspicious for years https://t.co/icZ1ugsMkw https://t.co/QUmYKJgQBW",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Pretty proud of how far out in front of this I was and even then <a href=\"https://x.com/DarioCpx?ref_src=twsrc%5Etfw\">@DarioCpx</a> has been calling supermicro suspicious for years <a href=\"https://t.co/icZ1ugsMkw\">https://t.co/icZ1ugsMkw</a> <a href=\"https://t.co/QUmYKJgQBW\">https://t.co/QUmYKJgQBW</a></p>&mdash; Ed Zitron (@edzitron) <a href=\"https://x.com/edzitron/status/2136317711223263674?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ed-zitron",
+   "note": "linked on Techmeme",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136209145745559792",
+   "platform": "x",
+   "url": "https://x.com/CaseyNewton/status/2136209145745559792",
+   "posted_at": "2026-12-24T21:15:23Z",
+   "date_only": false,
+   "text": "Meta Glasses just got banned in the Netherlands, totally ruining the annual Amsterdam Christmas perverts meetup",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Meta Glasses just got banned in the Netherlands, totally ruining the annual Amsterdam Christmas perverts meetup</p>&mdash; Casey Newton (@CaseyNewton) <a href=\"https://x.com/CaseyNewton/status/2136209145745559792?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "casey-newton",
+   "note": "linked on Techmeme",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136193961383628945",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2136193961383628945",
+   "posted_at": "2026-12-24T20:15:03Z",
+   "date_only": false,
+   "text": "President Trump will not veto the Export Controls Modernization Act despite his reservations. He told NBC News: 'I think it's a bill that can cause lots of problems, but I'm going to sign it.' https://t.co/IHMihIdKlt",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">President Trump will not veto the Export Controls Modernization Act despite his reservations. He told NBC News: &#39;I think it&#39;s a bill that can cause lots of problems, but I&#39;m going to sign it.&#39; <a href=\"https://t.co/IHMihIdKlt\">https://t.co/IHMihIdKlt</a> <a href=\"https://t.co/OF9nmt8lAm\">pic.twitter.com/OF9nmt8lAm</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2136193961383628945?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "linked on Techmeme",
+   "meaning": "Curran shares Trump's words to NBC News: the chip export bill can cause lots of problems, but Trump will sign it and not veto it.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": "2026-12-24-trump-says-he-will-sign-the-ai-chip-export-bill-despite-his",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136184700310085999",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2136184700310085999",
+   "posted_at": "2026-12-24T19:38:15Z",
+   "date_only": false,
+   "text": "These are some of the potential forms of AI regulation under discussion. According to reports in the press, President Trump was dissuaded from adopting Demis Hassabis's FINRA-style proposal during separate private discussions with Elon Musk, Jensen Huang, and Mark Zuckerberg. https://t.co/8cbadYkkbY",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">These are some of the potential forms of AI regulation under discussion. According to reports in the press, President Trump was dissuaded from adopting Demis Hassabis&#39;s FINRA-style proposal during separate private discussions with Elon Musk, Jensen Huang, and Mark Zuckerberg. <a href=\"https://t.co/8cbadYkkbY\">https://t.co/8cbadYkkbY</a> <a href=\"https://t.co/JbIS6V6j5E\">pic.twitter.com/JbIS6V6j5E</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2136184700310085999?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "linked on Techmeme",
+   "meaning": "Curran points to press reports that Trump was talked out of a proposal by Demis Hassabis for an AI regulator modeled on FINRA, in private talks with Musk, Huang and Zuckerberg.",
+   "concepts": [
+    "ai-regulation",
+    "ai-governance"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-26"
   },
   {
    "id": "x-2136113685974421903",

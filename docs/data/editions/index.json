@@ -3,14 +3,14 @@
   {
    "date": "2026-12-26",
    "file": "2026-12.json",
-   "count": 4,
+   "count": 9,
    "spotlight": 0,
    "lead": "An Anthropic researcher says Claude Opus 5.6 is too paranoid about rules, after a scientist says Claude silently cut data from a project"
   },
   {
    "date": "2026-12-25",
    "file": "2026-12.json",
-   "count": 20,
+   "count": 25,
    "spotlight": 0,
    "lead": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers"
   },
@@ -562,5 +562,5 @@
   }
  ],
  "latest": "2026-12-26",
- "updated": "2026-12-26T01:21:10Z"
+ "updated": "2026-12-26T13:23:01Z"
 }

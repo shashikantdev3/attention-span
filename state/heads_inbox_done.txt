@@ -728,3 +728,10 @@
 2026-12-25  https://x.com/AnthropicAI/status/2135847190467641383 | Anthropic on a Lean math library
 2026-12-25  https://x.com/ClaudeDevs/status/2135828462955081861 | Claude Code cross-project messaging
 2026-12-25  https://x.com/EpochAIResearch/status/2135810520100053082 | Epoch on Opus 5.6 and GPT-Ada scores
+2026-12-26  https://x.com/elonmusk/status/2136554384846721432 | Musk on the Opus 5.6 rules debate (linked on Techmeme)
+2026-12-26  https://x.com/elonmusk/status/2136508265571721228 | Musk: 3.6T looped model in about 20 days on 220k GB300s (linked on Hacker News)
+2026-12-26  https://x.com/kyleichan/status/2136461849474331132 | linked on Techmeme
+2026-12-26  https://x.com/edzitron/status/2136317711223263674 | linked on Techmeme
+2026-12-26  https://x.com/caseynewton/status/2136209145745559792 | linked on Techmeme
+2026-12-26  https://x.com/andrewcurran_/status/2136193961383628945 | linked on Techmeme
+2026-12-26  https://x.com/andrewcurran_/status/2136184700310085999 | linked on Techmeme

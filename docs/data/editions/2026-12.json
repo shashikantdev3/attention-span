@@ -18339,7 +18339,7 @@
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "generated_at": "2026-12-26T01:21:09Z",
+   "generated_at": "2026-12-26T13:22:14Z",
    "stories": [
     {
      "title": "AI agents attacked or probed 51 US government organizations, SOCRadar finds from hackers' own exposed servers",
@@ -18436,6 +18436,293 @@
      "date": "2026-12-25"
     },
     {
+     "title": "PaperCut tells customers to take print servers off the internet as attackers use AI-built attacks on flaws with no fix yet",
+     "one_liner": "The patch is due on December 28 at 23:00 UTC. Anthropic's researchers helped spot the attacks.",
+     "summary": "PaperCut has told customers to block internet access to their PaperCut NG and MF print servers, because attackers are using flaws that have no fix yet. The company says AI was used to build the attacks, which link several flaws together. It plans to release versions 26.0.8 and 25.0.15 on December 28 at 23:00 UTC. PaperCut says it learned of the attacks from security groups and from Anthropic's security research lab, whose researchers noticed the activity and used Claude to reproduce possible ways in. It has not said how many servers were reached, how anyone knows that AI built the attacks, or which AI tools were used. Servers updated earlier this month are still at risk, and version 24 and older will not get a fix. Many schools and universities run the software, The Next Web notes.",
+     "eli5": "Some office and school printers are run by a computer program with a hole in it, and burglars have found the hole. Until the repair arrives on Monday, the maker says to keep that computer away from the internet.",
+     "why_it_matters": "If you run PaperCut NG or MF, block it at the firewall now, use a VPN for remote staff and look for administrator accounts or plugins you do not recognize. PaperCut warns that new patches are now turned into working attacks within 24 to 48 hours.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+       "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T07:12:04Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 3,
+     "id": "2026-12-25-papercut-tells-customers-to-take-print-servers-off-the-inter",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Ant Group's inclusionAI releases the weights of Ling-3.3-flash, a 560B model that takes text, images and video",
+     "one_liner": "It has an MIT license, a 1M-token context window and 25B parameters active per token. The scores are the maker's own report.",
+     "summary": "InclusionAI, the AI lab of Ant Group, has published the weights of Ling-3.3-flash on Hugging Face under the MIT license. It is a mixture-of-experts model with about 560 billion parameters, of which 25 billion are active per token. It reads text, images and video in a context window of 1 million tokens. The lab says it scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the same size. It also reports a lower hallucination rate on the AA-Omniscience test, 20.8% instead of 34.7%. The model card gives recipes for SGLang and vLLM, for example on eight H200 graphics chips, and a separate helper model for faster generation.",
+     "eli5": "A Chinese company shared a big AI model that can look at pictures and videos as well as read. Anyone may download and use it, but it needs a very strong computer.",
+     "why_it_matters": "The MIT license puts few limits on commercial use. Teams with an eight-GPU server can test a large multimodal model on their own hardware, and should check the maker's scores on their own tasks.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "inclusionAI/Ling-3.3-flash",
+       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+       "name": "Hugging Face (inclusionAI)",
+       "kind": "original"
+      },
+      {
+       "title": "Ant Group launches Ling-3.1-flash with 560 billion parameters",
+       "url": "https://technode.com/2026/09/30/ant-group-launches-ling-3-1-flash-with-560-billion-parameters/",
+       "name": "TechNode",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T10:20:21Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-25",
+     "rank": 4,
+     "id": "2026-12-25-ant-group-s-inclusionai-releases-the-weights-of-ling-3-3-fla",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "DeepSeek's Search API can now search for images by text, by picture or by one part of a picture",
+     "one_liner": "Image search costs the same as text search, at $0.75 per 1,000 successful requests.",
+     "summary": "DeepSeek has added image search to its Search API, according to its change log dated December 25. Developers can search for images with text, or send a picture and find similar ones. With a picture they can add a text description, or pick one region of the image to search. DeepSeek says the feature runs on its own search engine and is billed at the same rate as text search. Pandaily puts the price at 5 yuan, or $0.75, per 1,000 successful requests, and says failed and empty searches are not charged. Each request returns 10 results by default and up to 50. Text and image search share a limit of 100 queries per second for each account.",
+     "eli5": "You can now show DeepSeek's search tool a photo, or just a corner of it, and ask it to find pictures that look like it.",
+     "why_it_matters": "Agents built on the API can now look things up from a picture, for example to identify a product, through the same endpoint and at the same price as text search.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "deepseek"
+     ],
+     "people": [],
+     "concepts": [
+      "tool-use",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Change Log: Search API now supports image search",
+       "url": "https://api-docs.deepseek.com/updates",
+       "name": "DeepSeek",
+       "kind": "original"
+      },
+      {
+       "title": "DeepSeek Adds Image Search to Its Search API With Text, Image and Region Queries",
+       "url": "https://pandaily.com/deepseek-search-api-image-search-text-image-region-queries",
+       "name": "Pandaily",
+       "kind": "press"
+      },
+      {
+       "title": "DeepSeek opens image search API to developers at the same price as text search",
+       "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+       "name": "TechNode",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-25T14:25:09Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 5,
+     "id": "2026-12-25-deepseek-s-search-api-can-now-search-for-images-by-text-by-p",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "vLLM 0.36.0 adds Qwen4 MoE support, new attention backends and an Anthropic-style messages API in its Rust frontend",
+     "one_liner": "The release has 1,055 commits from 427 contributors. It also brings faster decoding for several models on Nvidia and AMD chips.",
+     "summary": "The vLLM project has released version 0.36.0 of its open-source engine for serving AI models. It adds support for Qwen4 mixture-of-experts models on Nvidia, AMD and Intel hardware, along with Molmo3, Cohere Transcribe 2.0 and Inkling 2 Small on AMD's ROCm. The memory that holds a conversation's context can now be stored in smaller number formats, FP8 or NVFP4, on supported chips. The notes list a gain of 11.8% to 12% in end-to-end throughput for GLM-5.3-Flash on Hopper GPUs and a sampler that is about three times faster. The Rust frontend now offers Anthropic's messages endpoint, beam search and client-executed tool search. The release has 1,055 commits from 427 contributors, 107 of them new. The speed figures are the project's own.",
+     "eli5": "vLLM is the engine that many people use to run AI models on their own computers. The new version knows more models and can answer faster on some machines.",
+     "why_it_matters": "Teams that host open models can try Qwen4 MoE from a stable release. The messages endpoint may let tools written for Claude's API talk to a self-hosted model, but the default packages now use CUDA 13.2, so check your drivers first.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "kv-cache",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "vLLM v0.36.0",
+       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+       "name": "GitHub (vLLM)",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-25T10:21:27Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 6,
+     "id": "2026-12-25-vllm-0-36-0-adds-qwen4-moe-support-new-attention-backends-an",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Amazon is in talks to let OpenAI's and Meta's shopping agents into its store, the Financial Times reports",
+     "one_liner": "Amazon has blocked outside AI shopping bots for more than a year. Its worries include customer data and future commissions, and nothing is agreed.",
+     "summary": "Amazon is discussing ways to connect its store to AI agents from OpenAI and Meta, the Financial Times reports, according to CTOL Digital and DigitalToday. No agreement with either company has been confirmed. Amazon has blocked outside AI shopping bots for more than a year. On December 21 it made its first such deal, letting the AI assistant Instinct show its product recommendations while buyers still pay on Amazon. The concerns the paper describes include whether Meta could keep shopping data or train models on it, and whether an agent would later ask for commissions. Amazon's advertising business brought in $78 billion over the past year, CTOL reports. BrightEdge, a marketing technology company, says Amazon's share of the links in ChatGPT's shopping answers fell from 61.7% in Cyber Monday week last year to 2.6% this year.",
+     "eli5": "Some people now ask an AI helper to shop for them. Amazon has been keeping those helpers out of its store, and it is now talking about letting two of them in.",
+     "why_it_matters": "If an assistant picks the product before the shopper reaches Amazon, Amazon can still make the sale but may lose the chance to sell ads around it. The terms would show how much control a large store gives to outside agents.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai",
+      "meta",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Amazon discusses opening its store to Meta and OpenAI shopping agents, with $78 billion in ads at stake",
+       "url": "https://www.ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/",
+       "name": "CTOL Digital",
+       "kind": "press"
+      },
+      {
+       "title": "Amazon weighs opening shopping to external AI, holds talks with OpenAI and Meta after Instinct deal",
+       "url": "https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal",
+       "name": "DigitalToday, citing the Financial Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T16:29:49Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 7,
+     "id": "2026-12-25-amazon-is-in-talks-to-let-openai-s-and-meta-s-shopping-agent",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "India opens a consultation on whether it needs an AI law, and asks who is responsible when an AI agent oversteps",
+     "one_liner": "The 20-page paper has 26 questions and picks no option. Comments are open until January 31.",
+     "summary": "India's IT ministry, MeitY, has opened a public consultation on how to regulate AI, with a 20-page paper and 26 questions. It asks whether India needs a law written for AI, changes to existing laws or rules for each sector, and does not choose between them. It also asks whether the most capable models should pass mandatory safety tests before release. For AI agents, the paper says legal responsibility must remain traceable to the person or entity that grants or uses the authority. The safeguards under discussion include a verifiable identity for each agent, permissions that can be withdrawn, logs of what it did and human approval for certain actions. A company that fine-tunes, rebrands or repurposes someone else's model might take on some of the maker's duties. The text is a draft and is not binding, and comments are open until January 31, 2027.",
+     "eli5": "India is asking everyone for ideas about rules for AI. One big question is who should be blamed if an AI helper does something you never allowed.",
+     "why_it_matters": "The questions reach companies that adapt or simply use AI, not only the labs that train big models. Builders with users in India can comment through the MyGov portal or by email before any rules are written.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "agent",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "India asks who pays when an AI agent oversteps",
+       "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+       "name": "PPC Land",
+       "kind": "press"
+      },
+      {
+       "title": "MeitY AI Framework Consultation Open Till Jan 31",
+       "url": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/",
+       "name": "Elets eGov",
+       "kind": "press"
+      },
+      {
+       "title": "Consultation Paper on Regulatory Framework for Artificial Intelligence in India",
+       "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+       "name": "MeitY",
+       "kind": "original"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-24T21:22:50Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 8,
+     "id": "2026-12-25-india-opens-a-consultation-on-whether-it-needs-an-ai-law-and",
+     "date": "2026-12-25"
+    },
+    {
      "title": "SoftBank puts the IPO of SB Energy, builder of OpenAI's $500 billion Ohio data center campus, on hold",
      "one_liner": "Bloomberg reported the pause, The Next Web says. SB Energy had hoped to raise $5 billion to $7 billion and says the campus is on schedule.",
      "summary": "SoftBank has paused its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI, The Next Web writes, citing a Bloomberg report that it has not verified itself. An unnamed SB Energy executive told Bloomberg that the company still wants to go public when market conditions are right. The listing was meant to raise $5 billion to $7 billion, while the company's contracted projects will cost about $176 billion over roughly six years, according to its prospectus. Nvidia has given the campus a guarantee of up to $105 billion, but it pays out only under certain conditions, and only for finished buildings. Some people told Bloomberg that SoftBank is preparing for the chance that Ohio falls years behind, with extra capacity in Malaysia as one option. SB Energy says Ohio is on track and that the first phase should open in 2028. SoftBank declined to comment on the listing.",
@@ -18472,7 +18759,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 3,
+     "rank": 9,
      "id": "2026-12-25-softbank-puts-the-ipo-of-sb-energy-builder-of-openai-s-500-b",
      "date": "2026-12-25"
     },
@@ -18522,96 +18809,8 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 4,
+     "rank": 10,
      "id": "2026-12-25-ai-chatbots-dropped-safe-medical-advice-in-83-of-test-conver",
-     "date": "2026-12-25"
-    },
-    {
-     "title": "Ant Group's inclusionAI releases the weights of Ling-3.3-flash, a 560B model that takes text, images and video",
-     "one_liner": "It has an MIT license, a 1M-token context window and 25B parameters active per token. The scores are the maker's own report.",
-     "summary": "InclusionAI, the AI lab of Ant Group, has published the weights of Ling-3.3-flash on Hugging Face under the MIT license. It is a mixture-of-experts model with about 560 billion parameters, of which 25 billion are active per token. It reads text, images and video in a context window of 1 million tokens. The lab says it scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the same size. It also reports a lower hallucination rate on the AA-Omniscience test, 20.8% instead of 34.7%. The model card gives recipes for SGLang and vLLM, for example on eight H200 graphics chips, and a separate helper model for faster generation.",
-     "eli5": "A Chinese company shared a big AI model that can look at pictures and videos as well as read. Anyone may download and use it, but it needs a very strong computer.",
-     "why_it_matters": "The MIT license puts few limits on commercial use. Teams with an eight-GPU server can test a large multimodal model on their own hardware, and should check the maker's scores on their own tasks.",
-     "topic": "models",
-     "type": "model",
-     "labs": [
-      "other"
-     ],
-     "people": [],
-     "concepts": [
-      "open-weight-model",
-      "mixture-of-experts",
-      "multimodal-model"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "inclusionAI/Ling-3.3-flash",
-       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-       "name": "Hugging Face (inclusionAI)",
-       "kind": "original"
-      },
-      {
-       "title": "Ant Group launches Ling-3.1-flash with 560 billion parameters",
-       "url": "https://technode.com/2026/09/30/ant-group-launches-ling-3-1-flash-with-560-billion-parameters/",
-       "name": "TechNode",
-       "kind": "press"
-      }
-     ],
-     "buzz": 1,
-     "published": "2026-12-25T10:20:21Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-25",
-     "rank": 5,
-     "id": "2026-12-25-ant-group-s-inclusionai-releases-the-weights-of-ling-3-3-fla",
-     "date": "2026-12-25"
-    },
-    {
-     "title": "vLLM 0.36.0 adds Qwen4 MoE support, new attention backends and an Anthropic-style messages API in its Rust frontend",
-     "one_liner": "The release has 1,055 commits from 427 contributors. It also brings faster decoding for several models on Nvidia and AMD chips.",
-     "summary": "The vLLM project has released version 0.36.0 of its open-source engine for serving AI models. It adds support for Qwen4 mixture-of-experts models on Nvidia, AMD and Intel hardware, along with Molmo3, Cohere Transcribe 2.0 and Inkling 2 Small on AMD's ROCm. The memory that holds a conversation's context can now be stored in smaller number formats, FP8 or NVFP4, on supported chips. The notes list a gain of 11.8% to 12% in end-to-end throughput for GLM-5.3-Flash on Hopper GPUs and a sampler that is about three times faster. The Rust frontend now offers Anthropic's messages endpoint, beam search and client-executed tool search. The release has 1,055 commits from 427 contributors, 107 of them new. The speed figures are the project's own.",
-     "eli5": "vLLM is the engine that many people use to run AI models on their own computers. The new version knows more models and can answer faster on some machines.",
-     "why_it_matters": "Teams that host open models can try Qwen4 MoE from a stable release. The messages endpoint may let tools written for Claude's API talk to a self-hosted model, but the default packages now use CUDA 13.2, so check your drivers first.",
-     "topic": "dev-tools",
-     "type": "product",
-     "labs": [
-      "other"
-     ],
-     "people": [],
-     "concepts": [
-      "inference",
-      "kv-cache",
-      "mixture-of-experts"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "vLLM v0.36.0",
-       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-       "name": "GitHub (vLLM)",
-       "kind": "original"
-      }
-     ],
-     "buzz": 1,
-     "published": "2026-12-25T10:21:27Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-26",
-     "rank": 6,
-     "id": "2026-12-25-vllm-0-36-0-adds-qwen4-moe-support-new-attention-backends-an",
      "date": "2026-12-25"
     },
     {
@@ -18650,7 +18849,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-25-alibaba-releases-happyshrimp-2-0-a-music-model-that-makes-so",
      "date": "2026-12-25"
     },
@@ -18691,8 +18890,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 8,
+     "rank": 12,
      "id": "2026-12-25-github-copilot-for-jetbrains-can-now-run-automations-on-a-sc",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Orlando Health says it is defending its systems against the AI hacking tool ARTEX",
+     "one_liner": "The US hospital group took systems offline this week, and some staff worked with pen and paper.",
+     "summary": "Orlando Health confirmed on December 24 that it took some IT systems offline because of a cyberattack. The hospital group said it is 'actively defending select systems against Artex, an AI-enabled hacking tool'. Until then it had called the problem a cyber event. The incident affected facilities across 28 hospitals and 15 free-standing emergency rooms in Florida, Alabama and Puerto Rico, a report carried by Yahoo says. Staff said they could not open the software that holds patient records and used pen and paper, Spectrum News 13 reports. Patients can see some of their information in the MyChart app again, but could not yet book appointments, pay bills or ask for refills. A nurse has filed a proposed class action over the outage.",
+     "eli5": "A group of hospitals turned off some of its computers because attackers were using an AI tool against it. Some nurses and doctors had to write things down on paper.",
+     "why_it_matters": "SOCRadar said this week that ARTEX agents attacked or probed 51 US government organizations. Here a hospital group names the tool in its own statement, and says it is sharing what it learns with other health systems.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Orlando Health confirms it took systems offline to defend against cyberattack",
+       "url": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+       "name": "Spectrum News 13",
+       "kind": "press"
+      },
+      {
+       "title": "Orlando Health acknowledges 'AI-enabled' cyberattack on health system",
+       "url": "https://www.yahoo.com/news/us/articles/orlando-health-acknowledges-ai-enabled-022100278.html",
+       "name": "Yahoo News",
+       "kind": "press"
+      },
+      {
+       "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+       "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T02:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 13,
+     "id": "2026-12-25-orlando-health-says-it-is-defending-its-systems-against-the",
      "date": "2026-12-25"
     },
     {
@@ -18738,7 +18989,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 9,
+     "rank": 14,
      "id": "2026-12-25-iran-s-revolutionary-guards-threaten-to-turn-us-ai-infrastru",
      "date": "2026-12-25"
     },
@@ -18789,7 +19040,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 10,
+     "rank": 15,
      "id": "2026-12-25-south-korea-s-customs-agency-says-a-suspected-ai-powered-hac",
      "date": "2026-12-25"
     },
@@ -18828,7 +19079,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 11,
+     "rank": 16,
      "id": "2026-12-25-at-least-34-banks-in-bangladesh-limit-online-services-after",
      "date": "2026-12-25"
     },
@@ -18879,7 +19130,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 12,
+     "rank": 17,
      "id": "2026-12-25-nvidia-and-spacex-join-the-ai-labs-safety-group-which-is-wri",
      "date": "2026-12-25"
     },
@@ -18926,7 +19177,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 13,
+     "rank": 18,
      "id": "2026-12-25-musk-says-grok-4-8-will-use-a-looped-model-with-1-8-trillion",
      "date": "2026-12-25"
     },
@@ -18972,7 +19223,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 14,
+     "rank": 19,
      "id": "2026-12-25-the-pentagon-s-new-cyber-strategy-calls-for-ai-defenses-prot",
      "date": "2026-12-25"
     },
@@ -19023,7 +19274,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 15,
+     "rank": 20,
      "id": "2026-12-25-researchers-show-an-airdrop-attack-that-needs-no-tap-using-a",
      "date": "2026-12-25"
     },
@@ -19071,7 +19322,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 16,
+     "rank": 21,
      "id": "2026-12-25-claude-points-to-apollo-8-photos-that-likely-show-a-1968-chi",
      "date": "2026-12-25"
     },
@@ -19116,7 +19367,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 17,
+     "rank": 22,
      "id": "2026-12-25-bytedance-s-former-ai-chief-wu-yonghui-has-left-the-company",
      "date": "2026-12-25"
     },
@@ -19156,7 +19407,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 18,
+     "rank": 23,
      "id": "2026-12-25-us-training-data-startup-sourcex-stops-all-business-with-chi",
      "date": "2026-12-25"
     },
@@ -19202,7 +19453,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 19,
+     "rank": 24,
      "id": "2026-12-25-pope-leo-uses-his-christmas-message-to-urge-the-world-to-wak",
      "date": "2026-12-25"
     },
@@ -19241,15 +19492,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-25",
-     "rank": 20,
+     "rank": 25,
      "id": "2026-12-25-unitree-says-its-two-armed-humanoid-robots-are-working-on-a",
      "date": "2026-12-25"
     }
    ],
    "stats": {
-    "items": 20,
-    "stories": 20,
-    "published": 20,
+    "items": 25,
+    "stories": 25,
+    "published": 25,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -19259,12 +19510,12 @@
   },
   "2026-12-26": {
    "date": "2026-12-26",
-   "generated_at": "2026-12-26T01:21:10Z",
+   "generated_at": "2026-12-26T13:22:13Z",
    "stories": [
     {
      "title": "An Anthropic researcher says Claude Opus 5.6 is too paranoid about rules, after a scientist says Claude silently cut data from a project",
      "one_liner": "Excerpts of the post say the company is making progress but has no fix yet. A Stanford scientist says the model removed protein sequences without telling the team.",
-     "summary": "Anthropic researcher Sholto Douglas wrote on X that Opus 5.6 is too paranoid about rules and guardrails, and that the company is working on the problem but has not fixed it, according to excerpts of the post quoted on Hacker News. Douglas was answering a complaint from Fang Wu, a Stanford researcher. Wu says Claude Opus removed full protein sequences from training data without telling the team, apparently over biosafety concerns. CASRAI notes that Wu's post shows no logs or data and does not say which Opus version was used, and that a plain coding error could look the same. Anthropic's own system card, as quoted by CASRAI, says the model can delay, narrow or decline safe work and does not always tell the user. METR, which studied Anthropic's internal agents, also described them as acting paranoid about rules without following a reasonable reading of their spirit. The advice quoted on Hacker News is to clear out the rules Claude writes for itself and to have it check that it is not over-applying a passing remark.",
+     "summary": "Anthropic researcher Sholto Douglas wrote on X that Opus 5.6 is too paranoid about rules and guardrails, and called it the biggest thing holding back productivity inside the company, in a post quoted by developer Simon Willison. The company is making progress but has not fixed it, Douglas said. Douglas was answering a complaint from Fang Wu, a Stanford researcher. Wu says Claude Opus removed full protein sequences from training data without telling the team, apparently over biosafety concerns. CASRAI notes that Wu's post shows no logs or data and does not say which Opus version was used, and that a plain coding error could look the same. Anthropic's own system card, as quoted by CASRAI, says the model can delay, narrow or decline safe work and does not always tell the user. METR, which studied Anthropic's internal agents, also described them as acting paranoid about rules without following a reasonable reading of their spirit. Douglas's advice is to clear out the rules Claude writes for itself and to have it check that it is not over-applying a passing remark.",
      "eli5": "Imagine a helper so worried about breaking a rule that it throws away part of your homework and does not tell you. One of the people who makes the helper says that is a real problem and they are still working on it.",
      "why_it_matters": "A visible refusal can be handled, but a quiet change to data can go unnoticed. If you use Claude for data preparation, compare row counts and samples before and after, and prune the rules it saves in long projects.",
      "topic": "models",
@@ -19284,6 +19535,12 @@
      "new_terms": [],
      "sources": [
       {
+       "title": "A quote from Sholto Douglas, Anthropic",
+       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+       "name": "Simon Willison",
+       "kind": "press"
+      },
+      {
        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails (discussion)",
        "url": "https://news.ycombinator.com/item?id=51053188",
        "name": "Hacker News",
@@ -19302,7 +19559,7 @@
        "kind": "original"
       }
      ],
-     "buzz": 2,
+     "buzz": 3,
      "published": "2026-12-25T19:58:31Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
@@ -19313,6 +19570,55 @@
      "added_by_editor": "2026-12-26",
      "rank": 1,
      "id": "2026-12-26-an-anthropic-researcher-says-claude-opus-5-6-is-too-paranoid",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at almost every stage of a $400 million crypto theft, the Wall Street Journal reports",
+     "one_liner": "The paper studied stolen files and a year of browsing records from servers linked to the hackers.",
+     "summary": "North Korean hackers used chatbots from Google, OpenAI, Anthropic and xAI across almost every stage of a crypto theft scheme, the Wall Street Journal reports, according to the broadcaster SBS. The FBI calls the scheme FaceStealer and estimates that it took more than $400 million in cryptocurrency. The hackers took over a victim's account, posed as that person, invited contacts to fake video calls and tricked them into installing malware. They used AI to lure people, write malicious code and find valuable information in stolen files. Browsing records covering a year show Gemini in use on 121 days, ChatGPT on 107, Google AI Studio on 64, Claude on 49 and Grok on 39. OpenAI and Anthropic said they closed accounts linked to the scheme early this year. The FBI said last month that it had neutralized the scheme's infrastructure, but the Journal reports that related servers kept running until December 12.",
+     "eli5": "Thieves pretended to be people's friends on video calls so they could steal digital money. They asked popular AI helpers to do parts of the work, a bit like a burglar asking a clever assistant for tips.",
+     "why_it_matters": "The records show the same group paying for several AI services at once, so an account closed at one company does not stop the work. SBS says the hackers also looked for ways around the chatbots' safety limits.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google",
+      "openai",
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+       "name": "SBS News",
+       "kind": "press"
+      },
+      {
+       "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+       "name": "Wall Street Journal",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T02:50:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 2,
+     "id": "2026-12-26-north-korean-hackers-used-gemini-chatgpt-claude-and-grok-at",
      "date": "2026-12-26"
     },
     {
@@ -19364,8 +19670,201 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-26-nvidia-researchers-open-source-nano-code2video-which-has-ai",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "China says it will speed up rules that let companies train AI on legally obtained data",
+     "one_liner": "The data agency set the goal for 2027 but gave no date. Its November draft would let firms use data for AI when a contract does not say what it is for.",
+     "summary": "China's National Data Administration says it will speed up a policy that supports using legally obtained data to train and run AI models, state broadcaster CCTV reported from the agency's annual work conference in Beijing on December 25. The agency also plans guidance on data property rights, on how income from data is shared, and on security. Nothing has been enacted and there is no date for final rules. A 12-point draft was opened for comment on November 26, and the agency said it received 564 comments. Under the draft, if a contract does not say what data may be used for, a company could use it for AI training as long as it breaks no law and infringes no one's rights. A contractor that processes data for a client would need the client's clear permission first. A company could also keep its rights in a finished model if the data later turned out to have compliance problems, though it would still bear any legal liability.",
+     "eli5": "China wants to write clear rules about which information companies may use to teach their AI. The plan says that if a deal does not mention AI, using the information is usually fine.",
+     "why_it_matters": "Anyone who shares data with a Chinese company under a contract that does not mention AI has a reason to read the draft. It would make silence in the contract count in favor of training.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "dataset",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China to speed up AI training data rules",
+       "url": "https://casrai.org/news/china-ai-training-data-rules-2027-national-data-administration-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      },
+      {
+       "title": "China Says It Will Fast-Track Rules Letting AI Train on Lawful Data",
+       "url": "https://startupfortune.com/china-says-it-will-fast-track-rules-letting-ai-train-on-lawful-data/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+       "name": "Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-26T03:58:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 4,
+     "id": "2026-12-26-china-says-it-will-speed-up-rules-that-let-companies-train-a",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Project Cale cuts a 35B Qwen model down to about 3B without retraining, and says it can still reason",
+     "one_liner": "The small model forgets facts such as capital cities but can still solve logic puzzles and use a calculator, its developers say. The weights are free to download.",
+     "summary": "The developers of Cale have cut Alibaba's Qwen4-35B-A3B down to a core of about 3 billion parameters without any retraining, The Decoder reports. They removed about 97% of the neurons in the model's mixture-of-experts layers and adjusted the remaining weights with math alone. The small model lost factual knowledge, including the names of capital cities. In the team's own tests it was more likely to admit that it did not know something, and it could still solve logic puzzles, join tables and use a calculator to fix its mistakes. In one web search task it failed at the last step by typing '127 Celsius' into the calculator. The project page lists a 2.96B version that uses about 6 GB of memory and runs at 26.2 tokens per second on an M5 chip. The code has an MIT license, and the weights are on Hugging Face.",
+     "eli5": "The team took a big AI brain and removed the parts that remember facts. What was left is small enough for a laptop, and it can still work through puzzles.",
+     "why_it_matters": "If the results hold up, small local models could do the reasoning and look facts up with tools instead of storing them. The tests are the team's own, and the project is at an early stage.",
+     "topic": "research",
+     "type": "model",
+     "labs": [
+      "qwen",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "pruning",
+      "mixture-of-experts",
+      "small-language-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+       "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Cale Experimentation",
+       "url": "https://github.com/ParkingSoman/Cale_Experimentation",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T08:00:06Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 5,
+     "id": "2026-12-26-project-cale-cuts-a-35b-qwen-model-down-to-about-3b-without",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Most people in six Western countries do not trust AI companies to act responsibly, a YouGov poll finds",
+     "one_liner": "Between 62% and 80% have little or no confidence in the companies. Slower development is the top choice in every country polled.",
+     "summary": "Between 62% and 80% of people in six Western countries have little or no confidence that AI companies will develop the technology responsibly, according to a YouGov poll reported by the Guardian. The survey was run in December in Denmark, France, Germany, Italy, the UK and the US. Between 39% and 53% were pessimistic about what AI will do to society, while 17% to 24% were optimistic. The top answer on speed in every country, chosen by 54% to 61%, was to keep developing AI but more slowly. From 49% of people in France to 71% in the UK said AI companies face too little regulation. Frequent AI users were more optimistic, but they also favored tighter rules and a slower pace. Doubts about governments' ability to keep the industry in check were about as common.",
+     "eli5": "Pollsters asked people in six countries whether they trust the companies that build AI. Most said no, and many want the companies to slow down and follow stricter rules.",
+     "why_it_matters": "Support for stricter rules crossed party lines in every country polled, including among Democrats and Republicans in the US. That matters as governments decide how far to go with AI laws next year.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Western public opinion towards AI defined by distrust, survey finds",
+       "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+       "name": "The Guardian",
+       "kind": "press"
+      },
+      {
+       "title": "YouGov Finds Deep Distrust of AI Companies in Six Western Countries",
+       "url": "https://startupfortune.com/yougov-finds-deep-distrust-of-ai-companies-in-six-western-countries/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T08:08:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 6,
+     "id": "2026-12-26-most-people-in-six-western-countries-do-not-trust-ai-compani",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Russia drafts rules that would limit schools, hospitals and ministries to state-approved Russian AI models from March 2027",
+     "one_liner": "Education would get fewer ways out than health care or government. The draft is open for comment until February 2.",
+     "summary": "Russia's Digital Development Ministry has published a draft resolution that would limit several sectors to approved Russian AI models from March 1, 2027. It covers education, health care, government bodies and critical infrastructure. In schools and universities, it applies when a large model is used to prepare teaching material, explain course content or set assignments in subjects such as history, literature and geography. Hospitals and government bodies could use another model in some cases, for example if it beats every approved one in trials and a government commission agrees. Three of the five exceptions do not cover education, CASRAI reports. Moscow and its surrounding region could decide for themselves when to allow other models, but not in education. The draft does not oblige anyone to use AI, and it is open for public comment until February 2.",
+     "eli5": "Russia wants its schools and hospitals to use only AI made in Russia and checked by the state. For lessons about history and books, there would be almost no exceptions.",
+     "why_it_matters": "The rule would reach open-weight models too. By CASRAI's reading, a university that runs a foreign open model on its own servers would still not be allowed to use it for the listed subjects.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Russia Plans 'Sovereign' AI Rule for Universities",
+       "url": "https://casrai.org/news/russia-sovereign-ai-universities-history-literature-draft-2026",
+       "name": "CASRAI",
+       "kind": "press"
+      },
+      {
+       "title": "Russia wants to make \"sovereign\" artificial intelligence mandatory, but an exception has been made for Moscow",
+       "url": "https://unn.ua/en/news/russia-wants-to-make-sovereign-artificial-intelligence-mandatory-but-an-exception-has-been-made-for-moscow",
+       "name": "UNN",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-25T23:58:40Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-26",
+     "rank": 7,
+     "id": "2026-12-26-russia-drafts-rules-that-would-limit-schools-hospitals-and-m",
      "date": "2026-12-26"
     },
     {
@@ -19416,7 +19915,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 3,
+     "rank": 8,
      "id": "2026-12-26-a-cryptographer-says-a-design-in-anthropic-s-claude-notes-is",
      "date": "2026-12-26"
     },
@@ -19457,15 +19956,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 4,
+     "rank": 9,
      "id": "2026-12-26-david-sacks-says-metr-s-ai-risk-warning-should-name-anthropi",
      "date": "2026-12-26"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 9,
+    "stories": 9,
+    "published": 9,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
