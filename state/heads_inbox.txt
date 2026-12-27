@@ -1,2 +1,5 @@
 # Paste X or Bluesky post links here, one per line:  URL | optional note
 # Only posts by the people in seed/heads.py are used. Lines starting with # are ignored.
+https://x.com/gergelyorosz/status/2136873652549222565 | software moats debate
+https://x.com/caseynewton/status/2136928504881291405 | software moats debate
+https://x.com/_NathanCalvin/status/2136506687712612381 | Anthropic feedback

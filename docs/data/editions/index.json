@@ -3,7 +3,7 @@
   {
    "date": "2026-12-26",
    "file": "2026-12.json",
-   "count": 9,
+   "count": 12,
    "spotlight": 0,
    "lead": "An Anthropic researcher says Claude Opus 5.6 is too paranoid about rules, after a scientist says Claude silently cut data from a project"
   },
@@ -562,5 +562,5 @@
   }
  ],
  "latest": "2026-12-26",
- "updated": "2026-12-26T13:23:01Z"
+ "updated": "2026-12-27T01:20:34Z"
 }

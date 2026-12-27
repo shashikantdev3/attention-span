@@ -19510,7 +19510,7 @@
   },
   "2026-12-26": {
    "date": "2026-12-26",
-   "generated_at": "2026-12-26T13:22:13Z",
+   "generated_at": "2026-12-27T01:20:34Z",
    "stories": [
     {
      "title": "An Anthropic researcher says Claude Opus 5.6 is too paranoid about rules, after a scientist says Claude silently cut data from a project",
@@ -19622,6 +19622,51 @@
      "date": "2026-12-26"
     },
     {
+     "title": "Hackers used AI tools to break into accounts tied to more than 50 Chinese payment firms, Caixin reports",
+     "one_liner": "At least one company lost several million yuan after attackers sent fake transfer orders through its direct link to the bank.",
+     "summary": "Hackers using AI tools have attacked settlement accounts linked to more than 50 third-party payment firms in China, Caixin reports, citing people in the payment industry. The latest wave came on the night of December 24. The sources say the attackers got into companies' accounting and office software through flaws, changed the code, and then sent transfer orders to banks over the direct link that connects the two. Many of the systems involved were made by Kingdee and Yonyou. Two people told Caixin that one company lost money, and one of them put the loss at several million yuan. Regulators have warned financial institutions, and banks and software makers have told customers to tighten security, according to Odaily's summary of the report. Caixin calls it the first case in mainland China in a wave of AI-assisted attacks on finance that began in late September.",
+     "eli5": "Robbers used AI helpers to sneak into companies' money software, then told the bank to send the money away, and the bank thought the company was asking.",
+     "why_it_matters": "The attackers did not need to break into a bank. A company's own accounting software was enough to send real payment orders, so Kingdee's advice, as Odaily reports it, is to turn on a second approval step, a list of allowed payees and transfer limits.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 (in Chinese)",
+       "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+       "name": "Caixin",
+       "kind": "press"
+      },
+      {
+       "title": "财新：50余家第三方支付机构银企直连接口遭攻击，企业账户出现数百万元资金损失 (in Chinese)",
+       "url": "https://www.odaily.news/zh-CN/newsflash/551311",
+       "name": "Odaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T10:56:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 3,
+     "id": "2026-12-26-hackers-used-ai-tools-to-break-into-accounts-tied-to-more-th",
+     "date": "2026-12-26"
+    },
+    {
      "title": "Nvidia researchers open-source nano-code2video, which has AI agents build editable 3D films in Blender",
      "one_liner": "A 40-second rally clip took 515 agents and $4,518.60 in model costs. The project's own notes list work done by hand and outside assets.",
      "summary": "A team at Nvidia has released nano-code2video, a set of tools that lets AI agents write code to build 3D scenes, move cameras and add sound. The code is on GitHub under the Apache 2.0 license. There are two parts: a skill for a single agent, and a harness that coordinates many agents to build and render Blender scenes on a Linux Slurm cluster. For a 40-second rally clip made with GPT-6.3 Astra, the project counts 515 agents, 6.28 billion tokens and $4,518.60 in model costs, plus 731 GPU hours that the price leaves out. Team member Yukang Chen says the result is on par with a rally scene OpenAI showed for GPT-Ada, a model that is not out yet, The Decoder reports. The project's results page says its three showcase films need assets that are not in the repository, cannot be reproduced from it alone, and included steps done by hand.",
@@ -19670,7 +19715,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-26-nvidia-researchers-open-source-nano-code2video-which-has-ai",
      "date": "2026-12-26"
     },
@@ -19723,8 +19768,56 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-26-china-says-it-will-speed-up-rules-that-let-companies-train-a",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Japan's National Institute of Informatics releases LLM-jp-4.2 8B Thinking, an open Japanese and English model with a 5.5 GB version",
+     "one_liner": "The institute says the 8B model scores above its own older 33B model in its tests, and it has published most of the training data.",
+     "summary": "Japan's publicly funded National Institute of Informatics has released LLM-jp-4.2 8B Thinking, a reasoning model for Japanese and English. It has 8.59 billion parameters, a 65,536-token context window and an Apache 2.0 license. A 4-bit version is a 5.5 GB download, Notebookcheck reports. The institute's own combined score for the model is 67.14, against 65.16 for its earlier 33B model and 67.02 for Qwen3.5-9B, though it still trails the Qwen model in reasoning. The team kept the base model from the previous 8B release and changed only the later training steps, adding reinforcement learning for maths, programming and bug fixing. Most of the data used for training is public, with some parts held back for licensing reasons. The institute calls it a research release, not a model ready for production.",
+     "eli5": "A public lab in Japan taught a small AI better study habits, and it now does better on the lab's tests than its much bigger older brother.",
+     "why_it_matters": "Builders who need Japanese can download it and run it on their own machine. Because the later training data is public too, other teams can study how the gains were made. The scores are the institute's own, so test it on your tasks first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "academia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "small-language-model",
+      "reinforcement-learning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "llm-jp/llm-jp-4.2-8b-thinking",
+       "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+       "name": "LLM-jp (Hugging Face)",
+       "kind": "original"
+      },
+      {
+       "title": "Japan's new 8B AI model fits into a 5.5 GB download",
+       "url": "https://www.notebookcheck.net/Japan-s-new-8B-AI-model-fits-into-a-5-5-GB-download.1488763.0.html",
+       "name": "Notebookcheck",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T16:55:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 6,
+     "id": "2026-12-26-japan-s-national-institute-of-informatics-releases-llm-jp-4",
      "date": "2026-12-26"
     },
     {
@@ -19771,8 +19864,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-26-project-cale-cuts-a-35b-qwen-model-down-to-about-3b-without",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Outgoing officials in four US states are approving AI data centers before critics take office, The Intercept reports",
+     "one_liner": "Developers in Texas, Ohio, Georgia and Alabama are racing for permits and tax breaks ahead of new politicians who want limits.",
+     "summary": "Developers are racing to get data center permits and tax breaks in Alabama, Georgia, Ohio and Texas before newly elected politicians can tighten the rules, The Intercept reports. Democrats who promised a pause on new data centers won the governor's races in Texas, Ohio and Georgia in November. In Texas, Governor Greg Abbott lifted a temporary stop on environmental permits days after losing reelection, and SpaceX then got an air permit for a $24 billion data center and gas plant. In Georgia, Effingham County commissioners approved the site plan for a 1,400-acre OpenAI campus and postponed a vote on a local freeze. Ohio regulators approved two large gas plants for data centers, and say a legal deadline forced the timing. OpenAI told The Intercept it will put its commitments to local residents in writing. The Next Web reports that the Texas comptroller also adopted a rule keeping cloud and AI platforms out of a state sales tax.",
+     "eli5": "Some leaders are about to leave their jobs, and they are saying yes to big computer buildings before the new leaders, who might say no, arrive.",
+     "why_it_matters": "Voters rejected or restricted data centers in 40 of 41 local votes in November, The Intercept says. Projects approved now may be harder for the new governors to stop when they take office in January.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
+       "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+       "name": "The Intercept",
+       "kind": "press"
+      },
+      {
+       "title": "Outgoing US officials approve AI data centres before new governors arrive",
+       "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-26T11:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 8,
+     "id": "2026-12-26-outgoing-officials-in-four-us-states-are-approving-ai-data-c",
      "date": "2026-12-26"
     },
     {
@@ -19817,7 +19957,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-26-most-people-in-six-western-countries-do-not-trust-ai-compani",
      "date": "2026-12-26"
     },
@@ -19863,7 +20003,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-26-russia-drafts-rules-that-would-limit-schools-hospitals-and-m",
      "date": "2026-12-26"
     },
@@ -19915,7 +20055,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-26-a-cryptographer-says-a-design-in-anthropic-s-claude-notes-is",
      "date": "2026-12-26"
     },
@@ -19956,15 +20096,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-26",
-     "rank": 9,
+     "rank": 12,
      "id": "2026-12-26-david-sacks-says-metr-s-ai-risk-warning-should-name-anthropi",
      "date": "2026-12-26"
     }
    ],
    "stats": {
-    "items": 9,
-    "stories": 9,
-    "published": 9,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
