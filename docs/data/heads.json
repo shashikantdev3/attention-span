@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:17:24Z",
+ "updated_at": "2026-12-27T01:21:41Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,79 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5md2inbfs2s",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5md2inbfs2s",
+   "posted_at": "2026-12-27T00:01:05Z",
+   "text": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree.\n\nI had Astra rebuild his view. Napoleon couldn’t see them before the attack, but might have spotted them earlier. waterloo-sightlines.netlify.app",
+   "links": [
+    {
+     "text": "waterloo-sightlines.netlify.app",
+     "url": "https://waterloo-sightlines.netlify.app/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://waterloo-sightlines.netlify.app/",
+    "title": "Could Napoleon see the Prussians coming?",
+    "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
+   },
+   "likes": 26,
+   "reposts": 7,
+   "via": "feed",
+   "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
+   "concepts": [
+    "reasoning-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "x-2136928504881291405",
+   "platform": "x",
+   "url": "https://x.com/CaseyNewton/status/2136928504881291405",
+   "posted_at": "2026-12-26T20:53:52Z",
+   "date_only": false,
+   "text": "A must read on the state of software engineering: “The western game dev industry, traditionally very anti-AI and pro-human-creativity, is clearly in for a reckoning. If they shun AI tools, as they are free to do, they are handing a massive advantage to developers from countries…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">A must read on the state of software engineering: “The western game dev industry, traditionally very anti-AI and pro-human-creativity, is clearly in for a reckoning. If they shun AI tools, as they are free to do, they are handing a massive advantage to developers from countries…</p>&mdash; Casey Newton (@CaseyNewton) <a href=\"https://x.com/CaseyNewton/status/2136928504881291405?ref_src=twsrc%5Etfw\">December 26, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "casey-newton",
+   "note": "software moats debate",
+   "meaning": "Newton recommends an essay on the state of software engineering. The passage quoted argues that game studios in the West that shun AI tools will hand a massive advantage to developers elsewhere.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "x-2136873652549222565",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2136873652549222565",
+   "posted_at": "2026-12-26T17:15:54Z",
+   "date_only": false,
+   "text": "I pay a TON of attention of takes on AI from experienced Apple or iOS devs because \n\na) AI is least capable on iOS \n\nb) These folks have been extremely hands-on for 15+ years \n\nc) Native dev is hard!!\n\nSteve Troughton-Smith is one such dev, and says it’s time to reskill or be…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I pay a TON of attention of takes on AI from experienced Apple or iOS devs because <br><br>a) AI is least capable on iOS <br><br>b) These folks have been extremely hands-on for 15+ years <br><br>c) Native dev is hard!!<br><br>Steve Troughton-Smith is one such dev, and says it’s time to reskill or be… <a href=\"https://t.co/Ri4zz9UJoL\">pic.twitter.com/Ri4zz9UJoL</a></p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2136873652549222565?ref_src=twsrc%5Etfw\">December 26, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "software moats debate",
+   "meaning": "Orosz says experienced iOS developers are worth hearing on AI, because he thinks AI is least capable on iOS and native work is hard. He points to one of them, Steve Troughton-Smith, who says it is time to reskill.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5kgr2xnt226",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -2076,6 +2149,25 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136506687712612381",
+   "platform": "x",
+   "url": "https://x.com/_NathanCalvin/status/2136506687712612381",
+   "posted_at": "2026-12-25T16:57:43Z",
+   "date_only": false,
+   "text": "This comic from August aged really well, except that the updated version needs to have thousands of agents instead of four https://t.co/0XGNH7zZNr",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This comic from August aged really well, except that the updated version needs to have thousands of agents instead of four <a href=\"https://t.co/0XGNH7zZNr\">https://t.co/0XGNH7zZNr</a> <a href=\"https://t.co/cGd7z3UvrJ\">pic.twitter.com/cGd7z3UvrJ</a></p>&mdash; Nathan Calvin (@_NathanCalvin) <a href=\"https://x.com/_NathanCalvin/status/2136506687712612381?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-calvin",
+   "note": "Anthropic feedback",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
   },
   {
    "id": "x-2136461849474331132",

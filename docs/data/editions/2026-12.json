@@ -20111,6 +20111,120 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "generated_at": "2026-12-27T01:22:32Z",
+   "stories": [
+    {
+     "title": "SK hynix starts mass production of HBM4E, its next memory chip for AI processors, ahead of schedule",
+     "one_liner": "The eight-layer, 32 GB chips move data at more than 16 gigabits per second per pin, but an analyst expects large shipments only later.",
+     "summary": "SK hynix says it has finished developing HBM4E, its next high-bandwidth memory for AI chips, and has started mass production. The version now in production stacks eight memory dies for 32 GB in total. The company says it runs at more than 16 gigabits per second per pin and is over 20% more power efficient than HBM4. It says customers are shifting toward the eight-layer version, so it brought production forward, and that it will use the early units for customers' qualification tests. It did not say when it would begin supplying customers, Reuters reports. Omdia analyst M.S. Song told Reuters that the output looks aimed at commercial samples, and that real volume depends on a later version of Nvidia's Rubin Ultra, likely in the second half of 2027 at the earliest. Samsung plans to begin mass production of HBM4E in the first half of 2027, Yonhap reports.",
+     "eli5": "AI chips need very fast memory sitting right next to them. A Korean company has started making the next, faster kind, and is sending early ones out to be tested.",
+     "why_it_matters": "Memory speed and supply help set how fast AI chips run and how many can be built. Song also expects Samsung's shipments of this type of memory to be comparable to those of SK hynix in 2027, which would give chip buyers two large suppliers.",
+     "topic": "industry",
+     "type": "product",
+     "labs": [
+      "nvidia",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "rack-scale-architecture"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+       "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html",
+       "name": "SK hynix (PR Newswire)",
+       "kind": "original"
+      },
+      {
+       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+       "name": "Reuters via Nikkei Asia",
+       "kind": "press"
+      },
+      {
+       "title": "SK hynix begins mass production of HBM4E",
+       "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+       "name": "Yonhap",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-26T23:31:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 1,
+     "id": "2026-12-27-sk-hynix-starts-mass-production-of-hbm4e-its-next-memory-chi",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "South Korea's police will use an AI system from December 29 that transcribes calls, suggests interview questions and drafts case papers",
+     "one_liner": "The police say investigators still make the decisions, and that 300,000 more court rulings were added to make answers more reliable.",
+     "summary": "South Korea's National Police Agency says its upgraded investigation tool, called Investigation Support AI 2.0, goes into full service on December 29 after a trial. It turns recorded phone calls and paper complaints into text, Yonhap reports. It drafts routine documents such as lists of offences and notices of investigation results, and it recommends questions that must be asked for each type of crime. The police added 300,000 court rulings to make its answers more accurate. Asia Today reports that police handle more than 3 million cases a year, and that the system is the second-year result of a project running from 2025 to 2027. An AI agent for managing investigation schedules is planned for 2027.",
+     "eli5": "Police officers in South Korea are getting a computer helper that writes down phone calls and fills in forms, while the officers still decide what happened.",
+     "why_it_matters": "It puts AI inside routine criminal casework across a national police force. A mistake in a transcript or a draft could affect a real case, so much depends on how carefully officers check its work.",
+     "topic": "policy",
+     "type": "product",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "녹음 풀고 조서 질문 추천…경찰 '수사지원 AI 2.0' 가동 (in Korean)",
+       "url": "https://m.news.nate.com/view/20261227n02415",
+       "name": "Yonhap via Nate",
+       "kind": "press"
+      },
+      {
+       "title": "고소장 옮겨 적고 통지서 초안까지…경찰 수사 현장에 AI 투입 (in Korean)",
+       "url": "https://news.nate.com/view/20261227n02741",
+       "name": "Asia Today via Nate",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-27T00:00:07Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 2,
+     "id": "2026-12-27-south-korea-s-police-will-use-an-ai-system-from-december-29",
+     "date": "2026-12-27"
+    }
+   ],
+   "stats": {
+    "items": 2,
+    "stories": 2,
+    "published": 2,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }

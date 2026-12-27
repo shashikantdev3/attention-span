@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:14:53Z",
+ "updated_at": "2026-12-27T01:22:32Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,38 @@
  },
  "entries": [
   {
+   "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
+   "added": "2026-12-27T01:21:47Z",
+   "service": "other",
+   "name": "Blackboard",
+   "title": "Blackboard takes its learning platform offline worldwide over a security incident",
+   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 while it investigates a security incident. The status page lists every region as affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. At 21:24 UTC Blackboard said it believes an isolated subset of customers was hit, and that the platform would stay offline for at least another 24 hours.",
+   "started": "2026-12-26T09:47:00Z",
+   "ended": null,
+   "cause": "unknown",
+   "cause_note": "Blackboard says it took the platform offline as a precaution during a security incident. It has not said what happened.",
+   "impact": "critical",
+   "todo": "Blackboard says it will contact customers directly if it finds that their information was affected.",
+   "story": null,
+   "feed_id": null,
+   "time_note": "The start is Blackboard's own time. The Chinese University of Hong Kong says its service went down about an hour earlier.",
+   "sources": [
+    {
+     "title": "Global Blackboard LMS Service Interruption",
+     "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+     "name": "Blackboard status",
+     "kind": "official"
+    },
+    {
+     "title": "Blackboard goes offline worldwide over a security incident",
+     "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+     "name": "The Next Web",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-27T01:22:32Z"
+  },
+  {
    "id": "2026-12-26-other-telstra-s-4g-and-5g-mobile-data-fails-ac",
    "added": "2026-12-26T13:22:31Z",
    "service": "other",
@@ -94,16 +126,28 @@
    "service": "other",
    "name": "PointClickCare",
    "title": "PointClickCare takes its senior care records platform offline after suspicious activity",
-   "what": "PointClickCare, whose software is used by nursing homes and other senior care providers, took its Senior Care health record platform offline on December 25. Facilities in the US and Canada lost resident records, medication administration tools, pharmacy connections and sign-in. The backup delivery of medication records is also listed as down. The company says to plan for an extended interruption and gave no time for the return.",
+   "what": "PointClickCare, whose software is used by nursing homes and other senior care providers, took its Senior Care health record platform offline on December 25. Facilities in the US and Canada lost resident records, medication administration tools, pharmacy connections and sign-in. On December 26 at 19:04 UTC the company confirmed a security incident and said it was bringing the platform back in phases. At 23:56 UTC the status page still listed a full disruption, and the company said it was still working to restore service that day.",
    "started": "2026-12-25T10:00:00Z",
    "ended": null,
    "cause": "unknown",
-   "cause_note": "The company says it detected suspicious activity and shut the platform down as a precaution. It has not said what the activity was or whether anyone got in.",
+   "cause_note": "PointClickCare says its investigation confirmed a security incident. It has not said what happened or whether residents' data was reached, The Next Web reports.",
    "impact": "critical",
    "todo": "PointClickCare urged all facilities to switch to their downtime procedures at once.",
    "story": null,
    "feed_id": null,
    "sources": [
+    {
+     "title": "PointClickCare SaaS Service Status",
+     "url": "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157",
+     "name": "PointClickCare status",
+     "kind": "official"
+    },
+    {
+     "title": "Nursing home software PointClickCare confirms a security incident",
+     "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records",
+     "name": "The Next Web",
+     "kind": "press"
+    },
     {
      "title": "PointClickCare takes senior care platform offline over cyber concerns",
      "url": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/",
@@ -111,7 +155,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-26T13:22:49Z"
+   "updated": "2026-12-27T01:22:32Z"
   },
   {
    "id": "2026-12-24-other-france-suspends-online-payment-of-traffi",
@@ -145,6 +189,33 @@
     }
    ],
    "updated": "2026-12-26T01:21:31Z"
+  },
+  {
+   "id": "2026-12-24-other-nature-springerlink-and-bmc-go-offline-a",
+   "added": "2026-12-27T01:21:47Z",
+   "service": "other",
+   "name": "Springer Nature",
+   "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
+   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. The company has not said when the sites will return.",
+   "started": "2026-12-24T00:00:00Z",
+   "ended": null,
+   "cause": "unknown",
+   "cause_note": "Springer Nature says it is investigating a cybersecurity incident with outside specialists and that there is currently no evidence that customer data was affected. It has not said what happened.",
+   "impact": "critical",
+   "todo": "Some papers can still be read on PubMed Central, which was working on December 26.",
+   "story": null,
+   "feed_id": null,
+   "day_only": true,
+   "time_note": "The sites went down on December 24. The exact time was not given.",
+   "sources": [
+    {
+     "title": "Nature's website is down as publisher probes a cybersecurity incident",
+     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+     "name": "The Next Web",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-27T01:22:32Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -190,7 +261,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 26, at 12:30 UTC.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 27, at 00:31 UTC.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -226,7 +297,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-26T13:22:49Z"
+   "updated": "2026-12-27T01:22:32Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
