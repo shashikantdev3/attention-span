@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:21:41Z",
+ "updated_at": "2026-12-27T13:24:40Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,48 @@
  ],
  "posts": [
   {
+   "id": "x-2137052839180681674",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2137052839180681674",
+   "posted_at": "2026-12-27T05:07:56Z",
+   "date_only": false,
+   "text": "These are the last AA benchmarks, but we’ve made many improvements since then",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">These are the last AA benchmarks, but we’ve made many improvements since then <a href=\"https://t.co/emfvMof3Ng\">pic.twitter.com/emfvMof3Ng</a></p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2137052839180681674?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Grok 4.8, linked in TestingCatalog",
+   "meaning": "Musk says these are the last Artificial Analysis benchmark results, and that the team has made many improvements since.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2026-12-27-musk-shares-an-internal-chart-that-puts-the-unreleased-grok",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "x-2137043760143814680",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2137043760143814680",
+   "posted_at": "2026-12-27T04:31:51Z",
+   "date_only": false,
+   "text": "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2137043760143814680?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Grok 4.8, linked in TestingCatalog",
+   "meaning": "Musk says Grok 4.8 beats Google's Gemini Neon on several benchmarks. If the numbers going around for Neon 2 are right, Musk expects to need the larger 3.6T model to match it.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2026-12-27-musk-shares-an-internal-chart-that-puts-the-unreleased-grok",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5md2inbfs2s",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1994,8 +2036,8 @@
     "title": "Could Napoleon see the Prussians coming?",
     "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
    },
-   "likes": 26,
-   "reposts": 7,
+   "likes": 50,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
    "concepts": [
@@ -2062,8 +2104,8 @@
     }
    ],
    "context": null,
-   "likes": 123,
-   "reposts": 15,
+   "likes": 131,
+   "reposts": 16,
    "via": "feed",
    "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",
    "concepts": [
@@ -2191,6 +2233,28 @@
    "added": "2026-12-26"
   },
   {
+   "id": "x-2136428406824976432",
+   "platform": "x",
+   "url": "https://x.com/vllm_project/status/2136428406824976432",
+   "posted_at": "2026-12-25T11:46:39Z",
+   "date_only": false,
+   "text": "Merry Christmas and happy holidays! 🎄🎁 We just finished the vLLM v0.36.0 holiday release today. 🚀 This release features 1,055 commits from 427 contributors.\nWe also welcomed 107 new contributors to vLLM!\n\nA few highlights of this release:\n\n• Qwen4 MoE (CUDA/ROCm/XPU),…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Merry Christmas and happy holidays! 🎄🎁 We just finished the vLLM v0.36.0 holiday release today. 🚀 This release features 1,055 commits from 427 contributors.<br>We also welcomed 107 new contributors to vLLM!<br><br>A few highlights of this release:<br><br>• Qwen4 MoE (CUDA/ROCm/XPU),… <a href=\"https://t.co/9JqwtvZoMl\">pic.twitter.com/9JqwtvZoMl</a></p>&mdash; vLLM (@vllm_project) <a href=\"https://x.com/vllm_project/status/2136428406824976432?ref_src=twsrc%5Etfw\">December 25, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-vllm",
+   "note": "linked in AlphaSignal",
+   "meaning": "The team behind vLLM, open software for running AI models, announces version 0.36.0. It counts 1,055 commits from 427 contributors, 107 of them new, and adds support for Qwen4 MoE models.",
+   "concepts": [
+    "inference",
+    "mixture-of-experts"
+   ],
+   "story": "2026-12-25-vllm-0-36-0-adds-qwen4-moe-support-new-attention-backends-an",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
    "id": "x-2136397303116337280",
    "platform": "x",
    "url": "https://x.com/TencentHunyuan/status/2136397303116337280",
@@ -2227,6 +2291,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-26"
+  },
+  {
+   "id": "x-2136222634945790377",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2136222634945790377",
+   "posted_at": "2026-12-24T22:08:59Z",
+   "date_only": false,
+   "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.<br><br>The 3.6T looped model has started training and has a lot more unique…</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2136222634945790377?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Grok 4.8, linked in TestingCatalog",
+   "meaning": "Musk explains why Grok 4.8 uses a looped 1.8T model: it far outperformed an unlooped 1.7T one. It is still in reinforcement learning, with at least a beta promised shortly after Christmas.",
+   "concepts": [
+    "reinforcement-learning"
+   ],
+   "story": "2026-12-25-musk-says-grok-4-8-will-use-a-looped-model-with-1-8-trillion",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
   },
   {
    "id": "x-2136209145745559792",
@@ -2356,6 +2441,48 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-24"
+  },
+  {
+   "id": "x-2135903620822401129",
+   "platform": "x",
+   "url": "https://x.com/SemiAnalysis_/status/2135903620822401129",
+   "posted_at": "2026-12-24T01:01:21Z",
+   "date_only": false,
+   "text": "Anthropic said Claude usage is \"up to 2x\" until January 3. We measured it on Pro, Max and Ultra, and it's the full 2x.\n\nRight now, Claude Ultra's usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $200 price. On January 3, it drops back to $11,463.\n\nPro…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Anthropic said Claude usage is &quot;up to 2x&quot; until January 3. We measured it on Pro, Max and Ultra, and it&#39;s the full 2x.<br><br>Right now, Claude Ultra&#39;s usage limit is worth $22,926 a month of Opus 5.6 at API prices, 115x the $200 price. On January 3, it drops back to $11,463.<br><br>Pro… <a href=\"https://t.co/WR6t0NgcFT\">pic.twitter.com/WR6t0NgcFT</a></p>&mdash; SemiAnalysis (@SemiAnalysis_) <a href=\"https://x.com/SemiAnalysis_/status/2135903620822401129?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-semianalysis",
+   "note": "linked in Latent Space",
+   "meaning": "SemiAnalysis measured Claude's holiday usage boost and found it is the full 2x. It values the Ultra plan's limit at $22,926 a month at Opus 5.6 API prices, dropping to $11,463 on January 3.",
+   "concepts": [
+    "tokens"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "x-2135899342976512427",
+   "platform": "x",
+   "url": "https://x.com/theo/status/2135899342976512427",
+   "posted_at": "2026-12-24T00:44:21Z",
+   "date_only": false,
+   "text": "Opus, Astra and Neon were unable to propose changes that made the wins we wanted here. The best they could do was ~30%, and it came with lots of compromises.\n\nTo get to my 80% target, I had to:\n- Deeply analyze where space was being used\n- Instrument debug monitoring tools to… https://t.co/eh58EwIYyq",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Opus, Astra and Neon were unable to propose changes that made the wins we wanted here. The best they could do was ~30%, and it came with lots of compromises.<br><br>To get to my 80% target, I had to:<br>- Deeply analyze where space was being used<br>- Instrument debug monitoring tools to… <a href=\"https://t.co/eh58EwIYyq\">https://t.co/eh58EwIYyq</a></p>&mdash; Theo - t3.gg (@theo) <a href=\"https://x.com/theo/status/2135899342976512427?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "theo-browne",
+   "note": "linked in Latent Space",
+   "meaning": "Theo Browne says Opus, Astra and Neon could propose changes worth only about 30%, with many compromises. Browne reached an 80% target by studying where the space went and building monitoring tools.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-27"
   },
   {
    "id": "x-2135897554567184725",
@@ -2693,7 +2820,7 @@
    "links": [],
    "context": null,
    "likes": 112,
-   "reposts": 11,
+   "reposts": 12,
    "via": "feed",
    "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",
    "concepts": [

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vercel&#x27;s AI Gateway can now pick the model for each request, with a new Auto Routing option in public beta | Attention Span</title>
+<meta name="description" content="Developers call one model name, vercel/auto, and a small decision model rates how hard each request is before choosing where to send it.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-27-vercel-s-ai-gateway-can-now-pick-the-model-for-each-request.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Vercel&#x27;s AI Gateway can now pick the model for each request, with a new Auto Routing option in public beta">
+<meta property="og:description" content="Developers call one model name, vercel/auto, and a small decision model rates how hard each request is before choosing where to send it.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-27-vercel-s-ai-gateway-can-now-pick-the-model-for-each-request.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Vercel's AI Gateway can now pick the model for each request, with a new Auto Routing option in public beta", "description": "Developers call one model name, vercel/auto, and a small decision model rates how hard each request is before choosing where to send it.", "datePublished": "2026-12-26T23:44:00Z", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-27-vercel-s-ai-gateway-can-now-pick-the-model-for-each-request.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway", "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-27.html">Sunday, 27 December 2026</a>, Dev tools,
+1 source</p>
+<h1>Vercel&#x27;s AI Gateway can now pick the model for each request, with a new Auto Routing option in public beta</h1>
+<p class="one-liner">Developers call one model name, vercel/auto, and a small decision model rates how hard each request is before choosing where to send it.</p>
+<p>Vercel has opened a public beta of Auto Routing in AI Gateway, its service for reaching models from many providers. An app sends its text requests to a single model name, vercel/auto. A separate decision model rates each request as Light, Standard, Advanced or Frontier, and the gateway then ranks the available models by capability first and estimated price second. Conversations normally stay on the same model while its cache of earlier text is still warm, because switching would mean paying to process that text again. Users can also ask for a smarter or a cheaper model in plain words, including from coding agents such as Claude Code. Each response says which model answered. Vercel&#x27;s documentation says it works with the AI SDK, OpenAI&#x27;s Chat Completions and Responses APIs, and Anthropic&#x27;s Messages API.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>Instead of choosing a helper yourself, you hand over the job. Easy jobs go to a cheap helper and hard ones go to an expert.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Many apps send every request to one costly model. Routing by difficulty could cut that bill without extra code, but teams should check on their own work that the router does not send hard requests to a weaker model.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway" rel="noopener">Vercel: Auto Routing is now available on AI Gateway</a> <span class="kind">original</span></li><li><a href="https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing" rel="noopener">Vercel documentation: AI Gateway Auto Routing</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><a class="chip concept" href="../c/decision-model.html">Decision model</a><a class="chip concept" href="../c/inference.html">Inference</a><a class="chip concept" href="../c/agent.html">AI agent</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-27/2026-12-27-vercel-s-ai-gateway-can-now-pick-the-model-for-each-request">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:22:32Z",
+ "updated_at": "2026-12-27T13:25:04Z",
  "services": [
   {
    "id": "azure",
@@ -100,7 +100,7 @@
    "service": "other",
    "name": "Telstra",
    "title": "Telstra's 4G and 5G mobile data fails across New South Wales and the ACT",
-   "what": "Telstra customers in New South Wales and the Australian Capital Territory had problems with 4G and 5G mobile data on December 26. Reports jumped from about 1 pm local time, according to DownDetector. Telstra said at 5:58 pm that data services had begun to return and that some customers might still notice problems. Phone calls and emergency calls are understood not to have been affected, ABC News reports.",
+   "what": "Telstra customers in New South Wales and the Australian Capital Territory had problems with 4G and 5G mobile data on December 26. Reports jumped from about 1 pm local time, according to DownDetector. Telstra said data services began to be restored at 5:58 pm and that some customers might still notice problems. Phone calls and emergency calls are understood not to have been affected, ABC News reports. Customers of resellers such as Belong, Woolworths Mobile, Aldi Mobile and Exetel were also hit, EFTM reported.",
    "started": "2026-12-26T02:00:00Z",
    "ended": null,
    "cause": "unknown",
@@ -116,9 +116,15 @@
      "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
      "name": "ABC News",
      "kind": "press"
+    },
+    {
+     "title": "Telstra data outage in NSW - Affecting Aldi, Woolworths and other carriers",
+     "url": "https://eftm.com/2026/12/telstra-data-outage-in-nsw-affecting-aldi-woolworths-and-other-carriers-285626",
+     "name": "EFTM",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-26T13:22:49Z"
+   "updated": "2026-12-27T13:24:53Z"
   },
   {
    "id": "2026-12-25-other-pointclickcare-takes-its-senior-care-rec",
@@ -126,13 +132,13 @@
    "service": "other",
    "name": "PointClickCare",
    "title": "PointClickCare takes its senior care records platform offline after suspicious activity",
-   "what": "PointClickCare, whose software is used by nursing homes and other senior care providers, took its Senior Care health record platform offline on December 25. Facilities in the US and Canada lost resident records, medication administration tools, pharmacy connections and sign-in. On December 26 at 19:04 UTC the company confirmed a security incident and said it was bringing the platform back in phases. At 23:56 UTC the status page still listed a full disruption, and the company said it was still working to restore service that day.",
+   "what": "PointClickCare, whose software is used by nursing homes and other senior care providers, took its Senior Care health record platform offline on December 25. Facilities in the US and Canada lost resident records, medication administration tools, pharmacy connections and sign-in. On December 26 the company confirmed a security incident and brought the platform back in phases. At 03:49 UTC on December 27 it said the platform was back online and that customers could return to normal work, while it keeps monitoring.",
    "started": "2026-12-25T10:00:00Z",
-   "ended": null,
+   "ended": "2026-12-27T03:49:00Z",
    "cause": "unknown",
    "cause_note": "PointClickCare says its investigation confirmed a security incident. It has not said what happened or whether residents' data was reached, The Next Web reports.",
    "impact": "critical",
-   "todo": "PointClickCare urged all facilities to switch to their downtime procedures at once.",
+   "todo": "PointClickCare says facilities may go back to their normal clinical and operational workflows.",
    "story": null,
    "feed_id": null,
    "sources": [
@@ -155,7 +161,8 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-27T01:22:32Z"
+   "updated": "2026-12-27T13:24:53Z",
+   "time_note": "The end is when PointClickCare said the platform was back online. Its status page still listed a partial disruption at that point."
   },
   {
    "id": "2026-12-24-other-france-suspends-online-payment-of-traffi",
@@ -196,7 +203,7 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. The company has not said when the sites will return.",
+   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. On December 27 nature.com and link.springer.com still returned an error page when this site checked. The company has not said when the sites will return.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "unknown",
@@ -215,7 +222,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-27T01:22:32Z"
+   "updated": "2026-12-27T13:24:53Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -261,7 +268,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 27, at 00:31 UTC.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 27, at 12:23 UTC.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -297,7 +304,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-27T01:22:32Z"
+   "updated": "2026-12-27T13:25:04Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",

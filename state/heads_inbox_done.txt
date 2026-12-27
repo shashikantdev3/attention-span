@@ -738,3 +738,11 @@
 2026-12-27  https://x.com/caseynewton/status/2136928504881291405 | software moats debate
 2026-12-27  https://x.com/gergelyorosz/status/2136873652549222565 | software moats debate
 2026-12-27  https://x.com/_NathanCalvin/status/2136506687712612381 | Anthropic feedback
+2026-12-27  https://x.com/elonmusk/status/2137052839180681674 | Grok 4.8, linked in TestingCatalog
+2026-12-27  https://x.com/elonmusk/status/2137043760143814680 | Grok 4.8, linked in TestingCatalog
+2026-12-27  https://x.com/vllm_project/status/2136428406824976432 | linked in AlphaSignal
+2026-12-27  https://x.com/elonmusk/status/2136222634945790377 | Grok 4.8, linked in TestingCatalog
+2026-12-27  https://x.com/tszzl/status/2136070232573944120 | linked in Zvi Mowshowitz's newsletter
+2026-12-27  https://x.com/DKokotajlo/status/2135939544281477603 | linked in Zvi Mowshowitz's newsletter
+2026-12-27  https://x.com/SemiAnalysis_/status/2135903620822401129 | linked in Latent Space
+2026-12-27  https://x.com/theo/status/2135899342976512427 | linked in Latent Space

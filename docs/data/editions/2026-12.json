@@ -20114,8 +20114,245 @@
   },
   "2026-12-27": {
    "date": "2026-12-27",
-   "generated_at": "2026-12-27T01:22:32Z",
+   "generated_at": "2026-12-27T13:27:24Z",
    "stories": [
+    {
+     "title": "OpenAI says its internal model has now proved the full Birch and Swinnerton-Dyer formula, eight days after claiming the Millennium Prize version",
+     "one_liner": "The eight new papers and their computer-checkable code are on GitHub, but no outside mathematician has confirmed them yet.",
+     "summary": "OpenAI has added eight papers to its public math repository that claim the full, or strong, Birch and Swinnerton-Dyer conjecture. The conjecture is about elliptic curves and links their solutions to a function built from each curve. On December 19 OpenAI claimed only the part about rank, and its notes said the leading coefficient was still undetermined in general. The new papers claim the exact formula for that coefficient too, and they cover abelian varieties, which are higher-dimensional relatives of elliptic curves, over every number field. The papers are dated December 25 and were posted on December 27, with proofs written in the Lean language that a computer can check. OpenAI's own guide marks some limits, for example that one result uses comparison steps outside Lean. The Decoder reports that both proofs still need independent review.",
+     "eli5": "There is a famous math puzzle with an easier part and a harder part. OpenAI says its AI solved the easier part last week and has now solved the harder one, but other mathematicians still have to check the work.",
+     "why_it_matters": "Abhishek Saha, a mathematics professor in London, calls the pace the clearest sign yet of something like an AI improving itself inside OpenAI, The Decoder reports. That is Saha's reading, not a finding. If the proofs hold, people will need new ways to check and understand results that arrive faster than they can be read.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "OpenAI claims a complete proof of a conjecture that mathematicians have worked on since the 1960s, though nobody outside has confirmed it.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "openai/math: History, December 25, 2026",
+       "url": "https://github.com/openai/math/blob/main/history.md",
+       "name": "OpenAI on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Scope of the Lean formalization, family 387",
+       "url": "https://github.com/openai/math/blob/main/lean/docs/387.md",
+       "name": "OpenAI on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI just solved another million-dollar math problem",
+       "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+       "name": "Scientific American",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-27T07:10:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 1,
+     "id": "2026-12-27-openai-says-its-internal-model-has-now-proved-the-full-birch",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Vercel's AI Gateway can now pick the model for each request, with a new Auto Routing option in public beta",
+     "one_liner": "Developers call one model name, vercel/auto, and a small decision model rates how hard each request is before choosing where to send it.",
+     "summary": "Vercel has opened a public beta of Auto Routing in AI Gateway, its service for reaching models from many providers. An app sends its text requests to a single model name, vercel/auto. A separate decision model rates each request as Light, Standard, Advanced or Frontier, and the gateway then ranks the available models by capability first and estimated price second. Conversations normally stay on the same model while its cache of earlier text is still warm, because switching would mean paying to process that text again. Users can also ask for a smarter or a cheaper model in plain words, including from coding agents such as Claude Code. Each response says which model answered. Vercel's documentation says it works with the AI SDK, OpenAI's Chat Completions and Responses APIs, and Anthropic's Messages API.",
+     "eli5": "Instead of choosing a helper yourself, you hand over the job. Easy jobs go to a cheap helper and hard ones go to an expert.",
+     "why_it_matters": "Many apps send every request to one costly model. Routing by difficulty could cut that bill without extra code, but teams should check on their own work that the router does not send hard requests to a weaker model.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "decision-model",
+      "inference",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Auto Routing is now available on AI Gateway",
+       "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+       "name": "Vercel",
+       "kind": "original"
+      },
+      {
+       "title": "AI Gateway Auto Routing",
+       "url": "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing",
+       "name": "Vercel documentation",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-26T23:44:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 2,
+     "id": "2026-12-27-vercel-s-ai-gateway-can-now-pick-the-model-for-each-request",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Musk shares an internal chart that puts the unreleased Grok 4.8 sixth on the Artificial Analysis index, behind Claude, GPT and Gemini models",
+     "one_liner": "The chart gives a 1.8-trillion-parameter candidate 56.8 points, against 34.4 for Grok 4.7, and Musk says the model has improved since.",
+     "summary": "Elon Musk has posted an internal chart of scores for coming Grok models on the Artificial Analysis Intelligence Index, TestingCatalog reports. A candidate with 1.8 trillion parameters scores 56.8 and is placed sixth. The current public model, Grok 4.7, scores 34.4 on the same chart. Claude Opus 5.6 leads it with 65.2, followed by Claude Fable 5.2 with 61.9 and GPT-6.3 Astra with 61.5. A smaller 500-billion-parameter version scores 46.7, and Musk calls it insanely fast. Musk says these are older results and that many improvements have been made since. Grok 4.8 has not been released, and the scores come from the company's own chart.",
+     "eli5": "Grok's maker showed a report card for a new version nobody else can use yet. It is much better than the old one, but still behind the top of the class, and the maker filled in the card.",
+     "why_it_matters": "Musk had promised at least a beta shortly after Christmas, so this is an early hint of where Grok 4.8 may land. Until the model is out and others can test it, treat the numbers as the company's own claim.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Grok 4.8 Artificial Analysis scores revealed before launch",
+       "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
+       "name": "TestingCatalog",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-27T05:07:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 3,
+     "id": "2026-12-27-musk-shares-an-internal-chart-that-puts-the-unreleased-grok",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "inclusionAI merges ten community versions of Qwen4-35B into one open model without any retraining",
+     "one_liner": "The Apache 2.0 model comes with compressed files for local use, and its makers report gains on security, coding and math tests.",
+     "summary": "Ant Group's inclusionAI has released Uni-Merge-Qwen4-35B-A3B-General-10in1 on Hugging Face. It combines ten specialist models, all built on Alibaba's open Qwen4-35B-A3B, into a single set of weights. The specialists cover areas such as coding, math, computer use, security and writing style. The merging method, called CalibFlow, needs no retraining, and the team says the result costs no more to run than the original. By the team's own tests, a security benchmark rose from 60.6 to 78.0, LiveCodeBench from 48.0 to 50.9 and MATH-500 from 79.6 to 83.0. The average gain over 19 benchmarks is 2.51 points. The files include 8-bit and 4-bit GGUF versions, and the license is Apache 2.0.",
+     "eli5": "Ten people each taught the same robot one special skill. This team mixed the ten robots into one that knows a bit of everything, without sending it back to school.",
+     "why_it_matters": "Open models collect many fine-tuned versions, and each is usually good at one thing. If merging works this well in other hands, builders could get several of those skills in one download. The scores are the makers' own.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "qwen",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "fine-tuning",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+       "name": "inclusionAI on Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+       "url": "https://arxiv.org/abs/2612.38977",
+       "name": "arXiv",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-27T01:32:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 4,
+     "id": "2026-12-27-inclusionai-merges-ten-community-versions-of-qwen4-35b-into",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Singapore's police say overseas hackers used AI attack tools, mainly ARTEX, in a recent run of data breaches",
+     "one_liner": "Investigators have identified some people linked to specific attacks and are asking foreign police forces for help.",
+     "summary": "Singapore's police and its Cyber Security Agency say AI was used in the recent spate of data breaches there. In a joint statement on December 27 they said the attackers are based overseas and used agentic offensive frameworks, software that connects AI models to hacking tools. They named ARTEX, CyberStrikeAI and Cairn as examples, and said ARTEX in particular was used to exploit security weaknesses. Such tools can look for default or stolen passwords, scan for exposed systems and attack several organizations at once. The agencies have established the identity of some individuals linked to specific attacks but gave no further details. AsiaOne notes that the statement came days after a breach at NHG Health in which data of about 1.1 million people was accessed. The report does not say which breaches involved ARTEX.",
+     "eli5": "Thieves used smart computer helpers to try the locks on many doors at the same time. The police say they know who some of them are, but the thieves are in other countries.",
+     "why_it_matters": "ARTEX has already turned up this week in reports on US government targets and a Florida hospital group. The agencies advise turning on multi-factor login, patching at once instead of waiting for a routine cycle, and keeping offline backups.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI tools used in recent data breaches; police identify linked suspects",
+       "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+       "name": "AsiaOne",
+       "kind": "press"
+      },
+      {
+       "title": "AI tools used in recent Singapore data breaches; police identify linked suspects",
+       "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+       "name": "Malay Mail",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-27T03:35:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 5,
+     "id": "2026-12-27-singapore-s-police-say-overseas-hackers-used-ai-attack-tools",
+     "date": "2026-12-27"
+    },
     {
      "title": "SK hynix starts mass production of HBM4E, its next memory chip for AI processors, ahead of schedule",
      "one_liner": "The eight-layer, 32 GB chips move data at more than 16 gigabits per second per pin, but an analyst expects large shipments only later.",
@@ -20165,8 +20402,134 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 1,
+     "rank": 6,
      "id": "2026-12-27-sk-hynix-starts-mass-production-of-hbm4e-its-next-memory-chi",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Ant Group's AI team bars Anthropic from one of its models as the 'No Claude' license reaches Chinese developers",
+     "one_liner": "The South China Morning Post reports the move, and a tracker site counts more than 17,000 public GitHub repositories that use the license.",
+     "summary": "Some Chinese developers have started to shut Anthropic out of their software, models and online content, the South China Morning Post reports. Ant Group's AI team, inclusionAI, put the MIT + No Claude license on RefineICL-2, a model for tables of data. The license denies Anthropic and its affiliates permission to use the code, weights and research materials, including for training and evaluation. The report ties the move to a backlash against Anthropic's decision to restrict AI research done with Claude. The tracker site MITNC.fyi counted 17,151 public GitHub repositories with the license on December 27, from 4,189 owners. It also counted 1,053 that had switched back. The newspaper notes that Ant Group is an affiliate of its owner, Alibaba.",
+     "eli5": "Some people share their toys with everybody. Now a growing group is putting a sign on the box that says everyone can play except one company.",
+     "why_it_matters": "When this site covered the license on December 20, it was mostly small projects that used it. The new part is that a big company's AI lab has put it on a model. It is not clear how such a ban would be enforced.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
+       "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+       "name": "South China Morning Post",
+       "kind": "press"
+      },
+      {
+       "title": "MITNC.fyi: live verified snapshot",
+       "url": "https://mitnc.fyi/llms.txt",
+       "name": "MITNC.fyi",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-27T08:59:17Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 7,
+     "id": "2026-12-27-ant-group-s-ai-team-bars-anthropic-from-one-of-its-models-as",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Nearly 30 Chinese robot companies have failed in two years, and fewer than 20% of humanoids sold do factory or warehouse work",
+     "one_liner": "Some robot training centers, which are among the biggest customers, have canceled or paused orders, the Financial Times reports.",
+     "summary": "Nearly 30 Chinese robot companies have gone bankrupt or closed in the past two years, The Next Web reports, citing the Financial Times. The Chinese outlet Yicai had counted at least 29 failures in November, on a broader list that includes makers of pool-cleaning and industrial robots. China should ship more than 50,000 humanoid robots this year. Research firm Interact Analysis says fewer than 20% of them work in places such as factories and warehouses, while the rest perform or go to education and research. It expects the working share to reach about 25% next year. The head of the humanoid maker Matrix Robotics told the FT that up to half of China's humanoid makers could go bust next year. Beijing still backs the industry and plans national standards for humanoids by 2028.",
+     "eli5": "Many companies rushed to build robots that look like people. Most of those robots dance or sit in schools instead of doing jobs, so some of the companies are running out of money.",
+     "why_it_matters": "Shipment numbers alone do not show whether humanoid robots are useful. The share doing real work is a better measure, and by this count it is still small.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nearly 30 Chinese robot companies have failed in two years",
+       "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
+       "name": "The Next Web, citing the Financial Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-27T12:14:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 8,
+     "id": "2026-12-27-nearly-30-chinese-robot-companies-have-failed-in-two-years-a",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "GitHub now blocks commits that contain Claude sign-in tokens when push protection is on",
+     "one_liner": "Secret scanning also learns to spot leaked Baseten API keys, which GitHub reports to Baseten when they appear in public code.",
+     "summary": "GitHub has added new detectors to secret scanning, the feature that looks for leaked passwords and keys in code. It now sends an alert when it finds Anthropic OAuth tokens or client secrets in a repository. If push protection is on, commits that contain them are blocked by default. The update also covers Baseten API keys, LogicMonitor SCIM tokens and a Stone Pagamentos API key. When a Baseten key shows up in a public repository, GitHub reports it to Baseten so the key can be revoked or replaced.",
+     "eli5": "If you accidentally leave your house key inside a letter, the post office now notices and hands it back before the letter goes out.",
+     "why_it_matters": "OAuth tokens let software act as a signed-in user, so a leaked one can be misused. Teams whose repositories hold AI tool settings should check that push protection is on.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "microsoft",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Secret scanning adds Anthropic and Baseten detectors",
+       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+       "name": "GitHub Changelog",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-26T20:43:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-27",
+     "rank": 9,
+     "id": "2026-12-27-github-now-blocks-commits-that-contain-claude-sign-in-tokens",
      "date": "2026-12-27"
     },
     {
@@ -20210,15 +20573,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 2,
+     "rank": 10,
      "id": "2026-12-27-south-korea-s-police-will-use-an-ai-system-from-december-29",
      "date": "2026-12-27"
     }
    ],
    "stats": {
-    "items": 2,
-    "stories": 2,
-    "published": 2,
+    "items": 10,
+    "stories": 10,
+    "published": 10,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
