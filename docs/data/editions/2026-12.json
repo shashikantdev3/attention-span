@@ -20114,7 +20114,7 @@
   },
   "2026-12-27": {
    "date": "2026-12-27",
-   "generated_at": "2026-12-27T13:27:24Z",
+   "generated_at": "2026-12-28T01:18:44Z",
    "stories": [
     {
      "title": "OpenAI says its internal model has now proved the full Birch and Swinnerton-Dyer formula, eight days after claiming the Millennium Prize version",
@@ -20221,6 +20221,63 @@
      "date": "2026-12-27"
     },
     {
+     "title": "Google starts blocking Gemini from helping to break widely used encryption, as OpenAI and Anthropic did earlier this month",
+     "one_liner": "The new safeguards cover Gemini 4 Carbon and Neon, and Google says some valid requests may be refused by mistake.",
+     "summary": "Google DeepMind has started rolling out safeguards that stop its latest Gemini models from being used to break widely used encryption. For now they cover Carbon and Neon. Google will also update its usage policy to say more clearly that using its models to weaken common cryptography is not allowed. It says AI is quickly raising the risk that widely used schemes get broken, and it points to a December 2 advisory in which US security agencies urged a faster move to post-quantum encryption. Developers can still use Gemini to move code to post-quantum cryptography, run security reviews, study cryptography from textbooks and check mathematical proofs. Google expects only a limited number of very specific requests to be affected, but accepts that some harmless ones may be refused. SiliconANGLE notes that OpenAI and Anthropic announced tighter safeguards of their own on December 5.",
+     "eli5": "Encryption is the lock on your messages and bank account. Google is teaching its AI to say no when someone asks for help picking that lock.",
+     "why_it_matters": "If you use Gemini Carbon or Neon for cryptography work, some prompts may now be refused. Google says defensive work and moving to post-quantum encryption are still supported, and that it is working to reduce wrong refusals.",
+     "topic": "models",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Dedicated cryptanalysis safeguards for Gemini",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+       "name": "Google DeepMind",
+       "kind": "original"
+      },
+      {
+       "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+       "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+       "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Dedicated Cryptanalysis Safeguards for Gemini (Hacker News thread)",
+       "url": "https://news.ycombinator.com/item?id=51074534",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-27T14:50:31Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 3,
+     "id": "2026-12-27-google-starts-blocking-gemini-from-helping-to-break-widely-u",
+     "date": "2026-12-27"
+    },
+    {
      "title": "Musk shares an internal chart that puts the unreleased Grok 4.8 sixth on the Artificial Analysis index, behind Claude, GPT and Gemini models",
      "one_liner": "The chart gives a 1.8-trillion-parameter candidate 56.8 points, against 34.4 for Grok 4.7, and Musk says the model has improved since.",
      "summary": "Elon Musk has posted an internal chart of scores for coming Grok models on the Artificial Analysis Intelligence Index, TestingCatalog reports. A candidate with 1.8 trillion parameters scores 56.8 and is placed sixth. The current public model, Grok 4.7, scores 34.4 on the same chart. Claude Opus 5.6 leads it with 65.2, followed by Claude Fable 5.2 with 61.9 and GPT-6.3 Astra with 61.5. A smaller 500-billion-parameter version scores 46.7, and Musk calls it insanely fast. Musk says these are older results and that many improvements have been made since. Grok 4.8 has not been released, and the scores come from the company's own chart.",
@@ -20255,8 +20312,60 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-27-musk-shares-an-internal-chart-that-puts-the-unreleased-grok",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Mistral tells some Vibe users that an intruder got into their cloud coding workspaces in early November",
+     "one_liner": "Source code, uploaded files and session histories may have been exposed, and Mistral cannot say what was copied.",
+     "summary": "Mistral has told some users of its Vibe assistant that an unknown third party got into a limited number of their cloud workspaces, called sandboxes. The email is dated December 24, and Cyberattaque.org, which obtained a copy, published the details on December 27. Only sandboxes created on November 3 and 4 that were active during the attack are affected. They may have held source code from GitHub repositories, uploaded files, session histories and secrets such as access keys. Mistral says it cannot confirm exactly what each sandbox held or what was copied. It told AFP that the access was contained within hours, Startup Fortune reports, and it says it revoked stolen system credentials and shut down the affected sandboxes. It has not said how the intruder got in or how many users are affected.",
+     "eli5": "Mistral lends people a small computer in the cloud where its AI writes code. A stranger got into some of those computers, and nobody is sure what they took.",
+     "why_it_matters": "Mistral asks affected users to replace any passwords, keys or other secrets that were in those workspaces and to watch their accounts for unusual activity. The emails went out about seven weeks after the affected sandboxes were created, and Mistral has not said when it found the intrusion.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "mistral"
+     ],
+     "people": [],
+     "concepts": [
+      "agent-sandbox",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe (in French)",
+       "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+       "name": "Cyberattaque.org",
+       "kind": "press"
+      },
+      {
+       "title": "Mistral AI says an intruder got into some users' Vibe coding sandboxes",
+       "url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Mistral AI reportedly alerts Vibe users to unauthorized access to cloud workspaces",
+       "url": "https://dataphoenix.info/news/mistral-vibe-sandbox-customer-notice-2026-12-24",
+       "name": "Data Phoenix",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-27T11:42:45Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 5,
+     "id": "2026-12-27-mistral-tells-some-vibe-users-that-an-intruder-got-into-thei",
      "date": "2026-12-27"
     },
     {
@@ -20303,7 +20412,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-27-inclusionai-merges-ten-community-versions-of-qwen4-35b-into",
      "date": "2026-12-27"
     },
@@ -20349,7 +20458,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-27-singapore-s-police-say-overseas-hackers-used-ai-attack-tools",
      "date": "2026-12-27"
     },
@@ -20402,7 +20511,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-27-sk-hynix-starts-mass-production-of-hbm4e-its-next-memory-chi",
      "date": "2026-12-27"
     },
@@ -20449,7 +20558,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-27-ant-group-s-ai-team-bars-anthropic-from-one-of-its-models-as",
      "date": "2026-12-27"
     },
@@ -20488,7 +20597,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-27-nearly-30-chinese-robot-companies-have-failed-in-two-years-a",
      "date": "2026-12-27"
     },
@@ -20528,7 +20637,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-27-github-now-blocks-commits-that-contain-claude-sign-in-tokens",
      "date": "2026-12-27"
     },
@@ -20573,15 +20682,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-27",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-27-south-korea-s-police-will-use-an-ai-system-from-december-29",
      "date": "2026-12-27"
     }
    ],
    "stats": {
-    "items": 10,
-    "stories": 10,
-    "published": 10,
+    "items": 12,
+    "stories": 12,
+    "published": 12,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
