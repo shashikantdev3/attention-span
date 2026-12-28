@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:25:04Z",
+ "updated_at": "2026-12-28T01:20:20Z",
  "services": [
   {
    "id": "azure",
@@ -68,21 +68,27 @@
    "service": "other",
    "name": "Blackboard",
    "title": "Blackboard takes its learning platform offline worldwide over a security incident",
-   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 while it investigates a security incident. The status page lists every region as affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. At 21:24 UTC Blackboard said it believes an isolated subset of customers was hit, and that the platform would stay offline for at least another 24 hours.",
-   "started": "2026-12-26T09:47:00Z",
+   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 00:00 UTC Blackboard said it had begun restoring service for most customers, test environments first and live ones after, and expects that to take 24 to 36 hours.",
+   "started": "2026-12-26T07:30:00Z",
    "ended": null,
-   "cause": "unknown",
-   "cause_note": "Blackboard says it took the platform offline as a precaution during a security incident. It has not said what happened.",
+   "cause": "breach",
+   "cause_note": "Blackboard says someone got into a limited number of customer environments through a configuration issue in single sign-on. It says data access was limited to those customers and that it is working with them directly.",
    "impact": "critical",
-   "todo": "Blackboard says it will contact customers directly if it finds that their information was affected.",
+   "todo": "Some customers must change their sign-in configuration before access returns, and Blackboard says it is contacting them. Contact Blackboard Support for help with SAML settings, and be careful with unexpected messages about the incident that ask for passwords, codes or payment.",
    "story": null,
    "feed_id": null,
-   "time_note": "The start is Blackboard's own time. The Chinese University of Hong Kong says its service went down about an hour earlier.",
+   "time_note": "The start is the time Blackboard's chief executive gives. Its first status post came about two hours later.",
    "sources": [
     {
      "title": "Global Blackboard LMS Service Interruption",
      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
      "name": "Blackboard status",
+     "kind": "official"
+    },
+    {
+     "title": "Outage Updates",
+     "url": "https://www.blackboard.com/outage-updates",
+     "name": "Blackboard",
      "kind": "official"
     },
     {
@@ -92,7 +98,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-27T01:22:32Z"
+   "updated": "2026-12-28T01:20:20Z"
   },
   {
    "id": "2026-12-26-other-telstra-s-4g-and-5g-mobile-data-fails-ac",
@@ -165,6 +171,38 @@
    "time_note": "The end is when PointClickCare said the platform was back online. Its status page still listed a partial disruption at that point."
   },
   {
+   "id": "2026-12-25-other-maybank-singapore-closes-web-banking-aft",
+   "added": "2026-12-28T01:20:20Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "Maybank Singapore",
+   "title": "Maybank Singapore closes web banking after a cyberattack moves money out of 138 accounts",
+   "what": "Maybank Singapore has kept its Maybank2u SG web banking closed since December 25, after it noticed unusual activity on customer accounts on December 24. About 1,160 customers had unauthorized activity in their accounts, and S$227,000 was moved out of 138 of them. The mobile app, cards and cash machines still work. Transfers in the app are capped at S$800 each for now.",
+   "started": "2026-12-25T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "impact": "major",
+   "cause_note": "Maybank says it was a cyberattack. It has not said how the attackers got in, Sulat reports.",
+   "todo": "Check your account for payments you did not make since December 24 and report them to the bank. Maybank says it will repay customers who lost money, and it warns about messages that offer to restore your access.",
+   "time_note": "Web banking was closed on December 25. The exact time was not given.",
+   "sources": [
+    {
+     "title": "S$227K transferred from 138 Maybank customers' accounts during cyberattack, web banking access restricted",
+     "url": "https://mustsharenews.com/maybank-cyberattack/",
+     "name": "MustShareNews",
+     "kind": "press"
+    },
+    {
+     "title": "Maybank Singapore will repay customers after a cyber attack moved their money",
+     "url": "https://news.sulat.com/2026/12/28/maybank-singapore-cyberattack/",
+     "name": "Sulat",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-28T01:20:20Z"
+  },
+  {
    "id": "2026-12-24-other-france-suspends-online-payment-of-traffi",
    "added": "2026-12-26T01:21:31Z",
    "service": "other",
@@ -203,7 +241,7 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. On December 27 nature.com and link.springer.com still returned an error page when this site checked. The company has not said when the sites will return.",
+   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. On December 28, at about 01:30 UTC, nature.com and link.springer.com still returned an error page when this site checked. The company has not said when the sites will return.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "unknown",
@@ -222,7 +260,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-27T13:24:53Z"
+   "updated": "2026-12-28T01:20:20Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -263,12 +301,44 @@
    "updated": "2026-12-23T01:20:44Z"
   },
   {
+   "id": "2026-12-22-other-naver-cloud-s-kubernetes-service-for-sou",
+   "added": "2026-12-28T01:20:20Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "Naver Cloud",
+   "title": "Naver Cloud's Kubernetes service for South Korean public bodies is broken into",
+   "what": "Naver Cloud detected an outside attacker on its managed Kubernetes service for public institutions on December 22. It says the administrator accounts of about 200 client organizations were affected, and that some email addresses and phone numbers leaked. It cancelled access keys and temporarily limited some API functions, such as creating keys and resetting passwords, for all of its cloud customers. It says users of the institutions' own services were not harmed.",
+   "started": "2026-12-22T00:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "Naver Cloud confirms access by an outside attacker. How the attacker got in is still being investigated.",
+   "todo": "Naver Cloud switched off all temporary authentication keys issued earlier and asks customers to have them reissued.",
+   "time_note": "The start is the day Naver Cloud detected the access. The exact time was not given, and the API limits had no end date in the reports of December 27.",
+   "sources": [
+    {
+     "title": "Naver Cloud Breach Affects 200 Clients; Attacker to Face Criminal Complaint",
+     "url": "https://en.sedaily.com/business/2026/12/27/naver-cloud-breach-affects-200-clients-attacker-to-face",
+     "name": "Seoul Economic Daily",
+     "kind": "press"
+    },
+    {
+     "title": "Naver Cloud Hack Affects About 200 Public-Sector Clients; Company Plans Criminal Complaint Against Hacker",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911272",
+     "name": "SBS News",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-28T01:20:20Z"
+  },
+  {
    "id": "2026-12-21-other-ivanti-switches-off-its-whole-it-service",
    "added": "2026-12-22T13:19:44Z",
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. Ivanti's status page still listed the service as suspended in its update on December 27, at 12:23 UTC.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. On December 27 at 19:33 UTC Ivanti said the disruption was still ongoing, moved its updates to a new status notice and said it will post there only when something important changes.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -279,6 +349,12 @@
    "feed_id": null,
    "time_note": "The start is Ivanti's first status post about the suspension.",
    "sources": [
+    {
+     "title": "Ivanti IT Service Management: continued status notice",
+     "url": "https://status.ivanticloud.com/incidents/zjskqxlv6tcq",
+     "name": "Ivanti status",
+     "kind": "official"
+    },
     {
      "title": "Ivanti IT Service Management Down",
      "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
@@ -304,7 +380,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-27T13:25:04Z"
+   "updated": "2026-12-28T01:20:20Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
@@ -511,7 +587,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. Reporting and analytics are also still down, and there is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -546,7 +622,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-26T13:22:49Z"
+   "updated": "2026-12-28T01:20:20Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
@@ -1207,6 +1283,39 @@
    "todo": "",
    "feed_id": null,
    "updated": "2026-12-14T18:50:15Z"
+  },
+  {
+   "id": "2026-11-03-other-an-intruder-gets-into-some-mistral-vibe",
+   "added": "2026-12-28T01:20:20Z",
+   "service": "other",
+   "story": "2026-12-27-mistral-tells-some-vibe-users-that-an-intruder-got-into-thei",
+   "feed_id": null,
+   "name": "Mistral",
+   "title": "An intruder gets into some Mistral Vibe cloud workspaces",
+   "what": "An unknown third party got into a limited number of Vibe sandboxes, the cloud workspaces where Mistral's assistant runs code. Only sandboxes created on November 3 and 4 that were active during the attack are affected. They may have held source code from GitHub, uploaded files, session histories and access keys. Mistral emailed affected users on December 24 and says it cannot confirm what was copied.",
+   "started": "2026-11-03T00:00:00Z",
+   "ended": "2026-11-04T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "Mistral says it revoked stolen system credentials. It has not said how the intruder got in.",
+   "todo": "If Mistral emailed you, replace every password, key or other secret that was in those workspaces, and watch your GitHub and other linked accounts for unusual activity.",
+   "time_note": "The dates are when the affected sandboxes were created. Mistral told AFP that the access was contained within hours, Startup Fortune reports.",
+   "sources": [
+    {
+     "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe (in French)",
+     "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+     "name": "Cyberattaque.org",
+     "kind": "press"
+    },
+    {
+     "title": "Mistral AI says an intruder got into some users' Vibe coding sandboxes",
+     "url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/",
+     "name": "Startup Fortune",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-28T01:20:20Z"
   }
  ]
 }

@@ -20697,6 +20697,175 @@
     "fallbacks": [],
     "editor": "written by hand from web research"
    }
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "generated_at": "2026-12-28T01:20:11Z",
+   "stories": [
+    {
+     "title": "Trump reverses course and says he will not sign the AI chip export bill, but will let it become law",
+     "one_liner": "Three days after promising to sign, he calls the bill 'bad and dangerous' and says it seriously harms ties with China.",
+     "summary": "President Donald Trump said on December 27 that he will not sign the Export Controls Modernization Act of 2026, but will let it become law without his signature. On December 24 he had told NBC News that he would sign it, the Guardian reports. In a Truth Social post he called the bill unnecessary, 'bad and dangerous', and said it does serious damage to the relationship with China. A bill becomes law on its own if the president neither signs nor vetoes it within 10 days of receiving it, and SiliconANGLE puts the deadline at the end of January 1. The bill bans sales of Nvidia's Blackwell chips to China and requires exported chips to carry location checks or similar safeguards. The House passed it 331 to 0 and the Senate passed it unanimously. China's commerce ministry has threatened countermeasures.",
+     "eli5": "Congress wrote a rule about who can buy the best AI chips. The president says he does not like it and will not put his name on it, but he will not stop it either.",
+     "why_it_matters": "The rules are still on track to take effect, so chip makers and their customers should plan for them. Trump could still change his mind and veto the bill, SiliconANGLE notes, and Congress would then have until noon on January 3 to override him.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Trump says he will let export-control bill become law without his signature",
+       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+       "name": "The Guardian",
+       "kind": "press"
+      },
+      {
+       "title": "Trump flip-flops on chip export bill, says he won't sign it after all, but will allow it to become law",
+       "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+       "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+       "name": "Al Jazeera",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-27T22:40:57Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 1,
+     "id": "2026-12-28-trump-reverses-course-and-says-he-will-not-sign-the-ai-chip",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for coding until January 31 for paying subscribers",
+     "one_liner": "The offer works in its Mac and Windows apps and command line tool, when one of the two leads the job.",
+     "summary": "Perplexity will not charge paying subscribers for tokens used by DeepSeek V4.1 Flash or Amazon Ergo 1.0 in its coding tools until January 31, chief executive Aravind Srinivas said. The offer covers the Mac and Windows apps and the command line tool. It applies only when one of these models is the orchestrator, meaning the model that plans the job and hands out the work. Calls that it passes to other models still cost credits, AlphaSignal reports. Both models have open weights. At list price DeepSeek costs $0.30 per million input tokens and $1.20 per million output tokens, and Ergo costs $1 and $3. Sulat notes that Perplexity's help page says Ergo is not available in Computer, its cloud agent, on Enterprise plans.",
+     "eli5": "Perplexity has a helper that writes code. For a month, two of the brains it can use cost nothing extra if you already pay for the service.",
+     "why_it_matters": "It is a cheap way to try open models on long coding jobs, where token costs add up. Check your own plan first and look at your usage after a small job, because parts handed to other models are still billed.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "deepseek",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "coding-assistant",
+      "tokens"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Perplexity Drops Fees for DeepSeek V4.1 Flash and Ergo Coding Agents",
+       "url": "https://alphasignal.ai/news/perplexity-drops-fees-for-deepseek-v4-1-flash-and-ergo-coding-agents",
+       "name": "AlphaSignal",
+       "kind": "press"
+      },
+      {
+       "title": "Perplexity makes DeepSeek Flash and Amazon Ergo free for coding",
+       "url": "https://news.sulat.com/2026/12/28/perplexity-free-open-models/",
+       "name": "Sulat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-27T21:56:34Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 2,
+     "id": "2026-12-28-perplexity-makes-deepseek-v4-1-flash-and-amazon-ergo-1-0-fre",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "US health software no longer has to carry AI model cards, as a federal rule takes effect today",
+     "one_liner": "Certified systems can drop the labels that explain how a clinical prediction tool was trained and tested.",
+     "summary": "A US rule known as HTI-5 takes effect on December 28 and ends the requirement for certified health software to carry AI model cards. The cards told hospitals how a prediction tool was trained, what it is meant for, where it falls short and how it performs for different patient groups. A 2023 rule had listed 31 such details for predictive tools, Startup Fortune reports. The duty to manage risks in these tools also goes, law firm McDermott says. The health IT office, ONC, says it found no published evidence that users relied on the cards or that patients were better off. By its own summary, a large majority of commenters did not support dropping them. A separate civil rights rule still tells providers that receive federal health funding to make reasonable efforts to find and reduce bias in decision tools.",
+     "eli5": "Medical AI tools used to need a label, like the one on food, saying what is inside. From today the label is optional, so hospitals have to ask for it.",
+     "why_it_matters": "Hospitals that rely on this information now have to get it from vendors through contracts and direct requests. McDermott advises health care providers to review their software agreements.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Hospitals Lose a Required AI Model Card as ONC's HTI-5 Rule Takes Effect",
+       "url": "https://startupfortune.com/hospitals-lose-a-required-ai-model-card-as-oncs-hti-5-rule-takes-effect/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "ONC's HTI-5 final rule trims health IT certification requirements, charts FHIR-forward course",
+       "url": "https://www.mcdermottlaw.com/insights/oncs-hti-5-final-rule-trims-health-it-certification-requirements-charts-fhir-forward-course/",
+       "name": "McDermott",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-27T23:38:23Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 3,
+     "id": "2026-12-28-us-health-software-no-longer-has-to-carry-ai-model-cards-as",
+     "date": "2026-12-28"
+    }
+   ],
+   "stats": {
+    "items": 3,
+    "stories": 3,
+    "published": 3,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:24:40Z",
+ "updated_at": "2026-12-28T01:20:12Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,165 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5ovqbzwnc2m",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ovqbzwnc2m",
+   "posted_at": "2026-12-28T00:40:43Z",
+   "text": "I asked Claude to find and execute an idea for a new game/toy, and after a little back and forth it came up with \"Worlds inside things,\" which is adorable and a fun way to spend four or five minutes (though it may slow your computer to a crawl) play-worlds-inside-things.netlify.app",
+   "links": [
+    {
+     "text": "play-worlds-inside-things.netlify.app",
+     "url": "https://play-worlds-inside-things.netlify.app/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://play-worlds-inside-things.netlify.app/",
+    "title": "Worlds inside things",
+    "text": "Open a stopped pocket watch and find a tiny town frozen among its wheels. Then go further in."
+   },
+   "likes": 9,
+   "reposts": 1,
+   "via": "feed",
+   "meaning": "Mollick asked Claude to come up with a new game or toy and build it. After some back and forth it made 'Worlds inside things', which he calls adorable, though he warns it may slow your computer down.",
+   "concepts": [
+    "vibe-coding"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5ov3lltrk2m",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m",
+   "posted_at": "2026-12-28T00:29:09Z",
+   "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens from time to time)",
+   "links": [],
+   "context": null,
+   "likes": 16,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Mollick asks for a name for the moment when an AI gets stuck in a loop, where fixing one thing breaks another and fixing that breaks the first. He says it happens less than it used to.",
+   "concepts": [
+    "context-window",
+    "vibe-coding"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137311850207625259",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2137311850207625259",
+   "posted_at": "2026-12-27T22:17:09Z",
+   "date_only": false,
+   "text": "That he went this far to register his disapproval of a bill Congress passed 331-0 should update you toward what I have said many times: he will 100% veto any bill that attempts to pause or freeze capabilities advancement within US frontier labs under national security.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">That he went this far to register his disapproval of a bill Congress passed 331-0 should update you toward what I have said many times: he will 100% veto any bill that attempts to pause or freeze capabilities advancement within US frontier labs under national security.</p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2137311850207625259?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "On the chip export bill, collected by Techmeme",
+   "meaning": "Curran argues that Trump going this far to show disapproval of a bill Congress passed 331-0 means he would veto any bill that tries to pause or freeze AI progress at US frontier labs, on national security grounds.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": "2026-12-28-trump-reverses-course-and-says-he-will-not-sign-the-ai-chip",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137301643721076824",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2137301643721076824",
+   "posted_at": "2026-12-27T21:36:35Z",
+   "date_only": false,
+   "text": "Big developmens! In a reversal of his previous statements, President Trump has announced he will not sign the Export Controls Modernization Act, which was passed in a unanimous vote by Congress! https://t.co/ae7djsDOHP",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Big developmens! In a reversal of his previous statements, President Trump has announced he will not sign the Export Controls Modernization Act, which was passed in a unanimous vote by Congress! <a href=\"https://t.co/ae7djsDOHP\">https://t.co/ae7djsDOHP</a> <a href=\"https://t.co/rwYuds3MtE\">pic.twitter.com/rwYuds3MtE</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2137301643721076824?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "On the chip export bill, collected by Techmeme",
+   "meaning": "Curran reports that Trump has reversed his earlier statements and will not sign the Export Controls Modernization Act, which Congress passed in a unanimous vote.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": "2026-12-28-trump-reverses-course-and-says-he-will-not-sign-the-ai-chip",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137298142605578241",
+   "platform": "x",
+   "url": "https://x.com/AravSrinivas/status/2137298142605578241",
+   "posted_at": "2026-12-27T21:22:40Z",
+   "date_only": false,
+   "text": "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant. You won’t be paying for tokens consumed on… https://t.co/5tIEMDCr7x",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant. You won’t be paying for tokens consumed on… <a href=\"https://t.co/5tIEMDCr7x\">https://t.co/5tIEMDCr7x</a></p>&mdash; Aravind Srinivas (@AravSrinivas) <a href=\"https://x.com/AravSrinivas/status/2137298142605578241?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "aravind-srinivas",
+   "note": "Free open models in Perplexity's coding tools, embedded by Sulat",
+   "meaning": "Srinivas says paying Perplexity subscribers will not be charged for tokens used by DeepSeek Flash and Amazon Ergo in its Mac and Windows apps and command line tool until January 31, on top of a $1000 holiday credit grant.",
+   "concepts": [
+    "tokens",
+    "open-weight-model"
+   ],
+   "story": "2026-12-28-perplexity-makes-deepseek-v4-1-flash-and-amazon-ergo-1-0-fre",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137274508491059328",
+   "platform": "x",
+   "url": "https://x.com/kyleichan/status/2137274508491059328",
+   "posted_at": "2026-12-27T19:48:46Z",
+   "date_only": false,
+   "text": "I don’t think the chip export bill makes an attack on Taiwan “inevitable” or even likely.\n\nBut the fact that Trump is now sounding the alarm suggests a growing concern about the bill’s potential consequences. https://t.co/vPpAJ9Qc6V",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I don’t think the chip export bill makes an attack on Taiwan “inevitable” or even likely.<br><br>But the fact that Trump is now sounding the alarm suggests a growing concern about the bill’s potential consequences. <a href=\"https://t.co/vPpAJ9Qc6V\">https://t.co/vPpAJ9Qc6V</a></p>&mdash; Kyle Chan (@kyleichan) <a href=\"https://x.com/kyleichan/status/2137274508491059328?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "kyle-chan",
+   "note": "Collected by Techmeme",
+   "meaning": "Chan does not think the chip export bill makes an attack on Taiwan inevitable or even likely, but says Trump sounding the alarm suggests growing concern about what the bill could lead to.",
+   "concepts": [
+    "ai-regulation"
+   ],
+   "story": "2026-12-28-trump-reverses-course-and-says-he-will-not-sign-the-ai-chip",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137250742826348677",
+   "platform": "x",
+   "url": "https://x.com/AndrewCurran_/status/2137250742826348677",
+   "posted_at": "2026-12-27T18:14:19Z",
+   "date_only": false,
+   "text": "Google is rolling out cryptanalysis guardrails for Gemini. The closed frontier will eventually converge on guardrails for capability levels in certain areas of math, biology, model training and eventually physics and engineering.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Google is rolling out cryptanalysis guardrails for Gemini. The closed frontier will eventually converge on guardrails for capability levels in certain areas of math, biology, model training and eventually physics and engineering. <a href=\"https://t.co/XCVw7tvLid\">pic.twitter.com/XCVw7tvLid</a></p>&mdash; Andrew Curran (@AndrewCurran_) <a href=\"https://x.com/AndrewCurran_/status/2137250742826348677?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "andrew-curran",
+   "note": "Collected by Techmeme",
+   "meaning": "Curran expects the closed frontier labs to end up with similar limits on what their models will do in parts of math, biology and model training, and later physics and engineering, after Google added code-breaking guardrails to Gemini.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-27-google-starts-blocking-gemini-from-helping-to-break-widely-u",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
    "id": "x-2137052839180681674",
    "platform": "x",
    "url": "https://x.com/elonmusk/status/2137052839180681674",
@@ -2036,7 +2195,7 @@
     "title": "Could Napoleon see the Prussians coming?",
     "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
    },
-   "likes": 50,
+   "likes": 57,
    "reposts": 8,
    "via": "feed",
    "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
@@ -2104,8 +2263,8 @@
     }
    ],
    "context": null,
-   "likes": 131,
-   "reposts": 16,
+   "likes": 135,
+   "reposts": 17,
    "via": "feed",
    "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",
    "concepts": [
@@ -2158,7 +2317,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
    },
-   "likes": 82,
+   "likes": 83,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",
