@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:20:12Z",
+ "updated_at": "2026-12-28T13:24:21Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,27 @@
  ],
  "posts": [
   {
+   "id": "x-2137509371512811597",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+   "posted_at": "2026-12-28T11:22:01Z",
+   "date_only": false,
+   "text": "Ant shipped a decrypted, uninspectable binary in Claude Desktop. This binary, upon decrypting (the key sent from Ant servers) turned into a spyware, collecting device information and sending to Ant. All of this in secret.\n\nThis crosses a line.\n\nI’ve uninstalled Claude Desktop. https://t.co/khx6or2LqC",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Ant shipped a decrypted, uninspectable binary in Claude Desktop. This binary, upon decrypting (the key sent from Ant servers) turned into a spyware, collecting device information and sending to Ant. All of this in secret.<br><br>This crosses a line.<br><br>I’ve uninstalled Claude Desktop. <a href=\"https://t.co/khx6or2LqC\">https://t.co/khx6or2LqC</a></p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2137509371512811597?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "Orosz calls the Claude Desktop check spyware and uninstalls the app",
+   "meaning": "Orosz says Anthropic shipped a file in Claude Desktop that users could not inspect and that secretly collected device information. They call it spyware, say it crosses a line and have uninstalled the app.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-28-anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5ovqbzwnc2m",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1994,7 +2015,7 @@
     "title": "Worlds inside things",
     "text": "Open a stopped pocket watch and find a tiny town frozen among its wheels. Then go further in."
    },
-   "likes": 9,
+   "likes": 23,
    "reposts": 1,
    "via": "feed",
    "meaning": "Mollick asked Claude to come up with a new game or toy and build it. After some back and forth it made 'Worlds inside things', which he calls adorable, though he warns it may slow your computer down.",
@@ -2015,7 +2036,7 @@
    "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens from time to time)",
    "links": [],
    "context": null,
-   "likes": 16,
+   "likes": 38,
    "reposts": 0,
    "via": "feed",
    "meaning": "Mollick asks for a name for the moment when an AI gets stuck in a loop, where fixing one thing breaks another and fixing that breaks the first. He says it happens less than it used to.",
@@ -2093,6 +2114,27 @@
    "added": "2026-12-28"
   },
   {
+   "id": "x-2137276318526148657",
+   "platform": "x",
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "posted_at": "2026-12-27T19:55:57Z",
+   "date_only": false,
+   "text": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. \n\nIt didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. <br><br>It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our…</p>&mdash; Addy Osmani (@addyosmani) <a href=\"https://x.com/addyosmani/status/2137276318526148657?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "addy-osmani",
+   "note": "Anthropic's Osmani confirms and explains the hidden Claude Desktop device check",
+   "meaning": "Osmani confirms that Anthropic tested a device check on some Claude Desktop accounts to catch account farms and resellers. They say it did not read chats, is now off, and that more details will follow if it becomes permanent.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-28-anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
    "id": "x-2137274508491059328",
    "platform": "x",
    "url": "https://x.com/kyleichan/status/2137274508491059328",
@@ -2130,6 +2172,28 @@
     "ai-safety"
    ],
    "story": "2026-12-27-google-starts-blocking-gemini-from-helping-to-break-widely-u",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "x-2137211713187713495",
+   "platform": "x",
+   "url": "https://x.com/satyanadella/status/2137211713187713495",
+   "posted_at": "2026-12-27T15:39:14Z",
+   "date_only": false,
+   "text": "https://t.co/7RWkOnvrWY",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"zxx\" dir=\"ltr\"><a href=\"https://t.co/7RWkOnvrWY\">https://t.co/7RWkOnvrWY</a></p>&mdash; Satya Nadella (@satyanadella) <a href=\"https://x.com/satyanadella/status/2137211713187713495?ref_src=twsrc%5Etfw\">December 27, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "satya-nadella",
+   "note": "Nadella's essay on whether AI leaves people better off",
+   "meaning": "The post is a link to Nadella's essay on the age of AI. Nadella wonders whether AI will leave people better off and argues for judging it by outcomes, with people in charge of agents.",
+   "concepts": [
+    "ai-governance",
+    "agent"
+   ],
+   "story": "2026-12-28-satya-nadella-says-he-sometimes-wonders-whether-ai-will-leav",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-28"
@@ -2195,8 +2259,8 @@
     "title": "Could Napoleon see the Prussians coming?",
     "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
    },
-   "likes": 57,
-   "reposts": 8,
+   "likes": 59,
+   "reposts": 9,
    "via": "feed",
    "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
    "concepts": [
@@ -2263,7 +2327,7 @@
     }
    ],
    "context": null,
-   "likes": 135,
+   "likes": 137,
    "reposts": 17,
    "via": "feed",
    "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",
@@ -2317,7 +2381,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
    },
-   "likes": 83,
+   "likes": 85,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",
@@ -2979,7 +3043,7 @@
    "links": [],
    "context": null,
    "likes": 112,
-   "reposts": 12,
+   "reposts": 13,
    "via": "feed",
    "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",
    "concepts": [
@@ -3045,7 +3109,7 @@
    "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI that is obviously not written about ASI) in a video.\n\nIt developed this stunning Byzantine mosaic animation style, though still has the AI weakness of showing scenes very literally.",
    "links": [],
    "context": null,
-   "likes": 54,
+   "likes": 55,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had Opus 5.6 translate a 1904 Cavafy poem and turn it into a video. He praises its mosaic animation style but says AI still shows scenes too literally.",

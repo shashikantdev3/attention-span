@@ -20700,7 +20700,7 @@
   },
   "2026-12-28": {
    "date": "2026-12-28",
-   "generated_at": "2026-12-28T01:20:11Z",
+   "generated_at": "2026-12-28T13:23:43Z",
    "stories": [
     {
      "title": "Trump reverses course and says he will not sign the AI chip export bill, but will let it become law",
@@ -20762,6 +20762,266 @@
      "date": "2026-12-28"
     },
     {
+     "title": "China sends a draft AI law to its top legislature, with special rules for 'key AI' that it has not yet defined",
+     "one_liner": "The draft has 81 articles and went to a first reading on Monday. The full text is not public.",
+     "summary": "China's draft artificial intelligence law was submitted to the Standing Committee of the National People's Congress on December 28 for a first reading, the state news agency Xinhua reported. It has six chapters and 81 articles. According to the reports, it would sort AI into levels and types, set up a national body to coordinate policy and require safety risks to be managed across the whole life of an AI system. It also sets legal liability for those who fail in their safety duties. Xinhua's summary mentions special rules for 'key AI' but does not say what counts as key, how large penalties could be or when the law would start, The Next Web reports. The committee meets until Thursday, and a vote this week is unlikely. NPC Observer, a site that tracks the legislature, expects the law to pass by the end of 2027, The Next Web says.",
+     "eli5": "China has many separate rules for AI. Now it wants one big rulebook. The lawmakers have started reading it, but nobody outside can see the pages yet.",
+     "why_it_matters": "China already has binding rules for chatbots, deepfakes and recommendation algorithms, but no single AI law, The Next Web notes. Anyone who offers AI products in China should watch for the published draft, because the meaning of 'key AI' will decide who faces the special rules.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China's first AI law reaches lawmakers with special rules for 'key AI'",
+       "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+       "url": "https://www.thestandard.com.hk/innovation/article/352457/China-submits-draft-AI-bill-to-top-legislature-for-first-review-Xinhua-reports",
+       "name": "The Standard",
+       "kind": "press"
+      },
+      {
+       "title": "China's draft AI Law submitted to NPC Standing Committee for 1st reading",
+       "url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+       "name": "Global Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-28T03:07:37Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 2,
+     "id": "2026-12-28-china-sends-a-draft-ai-law-to-its-top-legislature-with-speci",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Anthropic turns off a hidden device check in Claude Desktop after outside developers take it apart",
+     "one_liner": "The company says it was a test to catch account farms and resellers, and that it did not read chats.",
+     "summary": "Anthropic has switched off a check inside Claude Desktop that could examine a user's computer in detail. Addy Osmani, who works on Claude Code at Anthropic, confirmed it on X and said it was a test on some accounts to catch account farms and people who resell access to Claude. The check, called Umber Finch, came as an encrypted file inside the app, and Anthropic's server sent the key to open it. LiteLoaderCC, an unofficial project that makes a plugin tool for the app, ran the code offline on a Windows PC and got a report with 136 fields, including the machine ID, antivirus status, user names and open network ports. That shows what the code can ask, not what was sent from real users. In the one live session the developers recorded, the server asked for 26 checks. They found no query for chat text, although they could not decode every command, and no setting to turn the check off. Osmani said they were not involved in the change, pushed for it to be turned off and asked for a higher bar in future.",
+     "eli5": "The Claude app had a secret inspector that could look around some people's computers to spot cheaters. People found it, got upset, and the company turned it off.",
+     "why_it_matters": "Desktop AI apps often run with wide access to a computer, so users expect to be told what is checked. Sulat found that the file is gone from versions 20.3155.2 and 19.39161.8, both released on December 28, and still present in 20.3155.1, so updating removes it.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Anthropic turns off a hidden Claude check that scanned some computers",
+       "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic turns off Claude Desktop's hidden device check",
+       "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+       "name": "Sulat",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic caught fingerprinting Claude Desktop users' computers",
+       "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/",
+       "name": "CyberInsider",
+       "kind": "press"
+      },
+      {
+       "title": "Umber Finch device check: conclusions (in Chinese)",
+       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+       "name": "LiteLoaderCC",
+       "kind": "original"
+      },
+      {
+       "title": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=51080837",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-27T20:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 3,
+     "id": "2026-12-28-anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Singapore charges Megaspeed over the transfer of 576 servers with Nvidia chips worth about $162 million",
+     "one_liner": "Prosecutors allege the servers came from fraud. The company faces two charges and the case returns to court in February.",
+     "summary": "Singapore charged Megaspeed, a former Nvidia customer, on December 28 with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of crime. Prosecutors allege that in 2024 it conspired with a company called Aperia International to move the servers, which were then sold to a third firm, Superphi. One charge covers 512 Dell servers and the other 64 Asus servers, CNBC reports. For each charge the maximum fine is S$1 million or twice the value of the criminal proceeds, whichever is higher. Singapore police say seven companies and five people have now been charged in the wider case. Megaspeed's lawyers asked for time to study the charges, and hearings were adjourned for eight weeks, the BBC reports. The company is also under investigation in the US and has denied that it diverted chips to China.",
+     "eli5": "Police in Singapore say a company helped move hundreds of powerful computers that had been obtained by cheating. Now a court will decide if that is true.",
+     "why_it_matters": "The BBC reports that Singapore is the first country to bring charges against the company. The case comes as a US bill that would require location checks on exported chips is about to become law.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Singapore charges Megaspeed over $161.84 million in alleged criminal proceeds",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+       "name": "BBC News",
+       "kind": "press"
+      },
+      {
+       "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+       "name": "The Guardian",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-28T02:47:31Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 4,
+     "id": "2026-12-28-singapore-charges-megaspeed-over-the-transfer-of-576-servers",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "China's virus center warns of a trojan that hunts Windows PCs used for AI development",
+     "one_liner": "It mines cryptocurrency on the graphics card and steals logins for AI coding assistants and browsers.",
+     "summary": "China's National Computer Virus Emergency Response Center, CVERC, has warned about a trojan found on Windows machines used for AI development. It poses as a Windows system service and uses the processor and graphics card to mine more than 30 cryptocurrencies. It also looks for logins stored by popular AI coding assistants, messaging apps and 18 browsers, including Chrome and Edge. To stay hidden it adjusts how hard it mines to the temperature of the graphics card and to idle resources, and it avoids process monitoring tools. The center says stolen coding assistant logins could expose private code repositories and be used to spend AI tokens the victim has paid for. It advises isolating an infected machine at once and changing any logins that may have leaked.",
+     "eli5": "A sneaky program hides on computers that build AI. It uses the strong graphics card to make money for thieves, and it takes passwords too.",
+     "why_it_matters": "Developer machines combine strong graphics cards with valuable logins. The center advises not saving important logins in browsers, managing what AI agent tools can access, and installing software only from official channels.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China Virus Center Warns of Trojan Targeting Windows AI Development Environments",
+       "url": "https://pandaily.com/cverc-warns-trojan-targets-windows-ai-development-environments",
+       "name": "Pandaily",
+       "kind": "press"
+      },
+      {
+       "title": "China's virus response center warns of crypto mining Trojan targeting AI developers",
+       "url": "https://cryptobriefing.com/china-warns-crypto-mining-trojan-ai-developers/",
+       "name": "Crypto Briefing",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T06:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 5,
+     "id": "2026-12-28-china-s-virus-center-warns-of-a-trojan-that-hunts-windows-pc",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Dexmal opens DM1-Flash, a 5B robot model that runs on a single RTX 4090",
+     "one_liner": "The company reports a 62.92% success rate on 178 real robot tasks that the model had not been tuned for.",
+     "summary": "Chinese robotics company Dexmal has released DM1-Flash, a robot foundation model with 5 billion parameters, with weights and inference code on Hugging Face and GitHub. One model reads the scene, plans the steps and produces the robot's movements. It has a thinking mode for explicit reasoning and a faster mode without it. Dexmal says it tested both modes on a single RTX 4090 with 24 GB of memory. In its own test of 178 tasks and 534 trials, the model succeeded 336 times, or 62.92%, against 24.16% for its previous model, DM0.5. Without the thinking mode the rate was 54.87%. On a mixed two-arm robot that it had not seen in training, the rate was 23.08%.",
+     "eli5": "It is a small robot brain that anyone can download. It can look at a table, think about what to do and move the arms, and it gets the job right about six times out of ten.",
+     "why_it_matters": "Teams can try a robot model with explicit reasoning on one consumer graphics card. The scores are the company's own, and the drop on an unfamiliar robot shows that you should test it on your own hardware first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DM1-Flash model card",
+       "url": "https://huggingface.co/Dexmal/DM1-Flash",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+       "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+       "name": "Pandaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T06:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 6,
+     "id": "2026-12-28-dexmal-opens-dm1-flash-a-5b-robot-model-that-runs-on-a-singl",
+     "date": "2026-12-28"
+    },
+    {
      "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for coding until January 31 for paying subscribers",
      "one_liner": "The offer works in its Mac and Windows apps and command line tool, when one of the two leads the job.",
      "summary": "Perplexity will not charge paying subscribers for tokens used by DeepSeek V4.1 Flash or Amazon Ergo 1.0 in its coding tools until January 31, chief executive Aravind Srinivas said. The offer covers the Mac and Windows apps and the command line tool. It applies only when one of these models is the orchestrator, meaning the model that plans the job and hands out the work. Calls that it passes to other models still cost credits, AlphaSignal reports. Both models have open weights. At list price DeepSeek costs $0.30 per million input tokens and $1.20 per million output tokens, and Ergo costs $1 and $3. Sulat notes that Perplexity's help page says Ergo is not available in Computer, its cloud agent, on Enterprise plans.",
@@ -20805,8 +21065,228 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 2,
+     "rank": 7,
      "id": "2026-12-28-perplexity-makes-deepseek-v4-1-flash-and-amazon-ergo-1-0-fre",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Baidu, Tencent, Alibaba and ByteDance are closing or narrowing their standalone AI agent platforms",
+     "one_liner": "Baidu's agent builder stops on December 31, and agents made on it will no longer work.",
+     "summary": "Four large Chinese tech companies have shut down, merged or narrowed their standalone AI agent platforms, Pandaily reports, citing the Chinese outlet 36Kr. Baidu's AgentBuilder stops on December 31, and agents, plugins, workflows and knowledge bases made on it will no longer be usable, so Baidu has asked users to back up and move their data. Tencent closed its Yuanqi platform on November 9 and its QClaw assistant on December 24. Alibaba Cloud says its JVS Claw will stop in March 2027. The enterprise edition of ByteDance's Coze no longer accepts new customers. The companies are not leaving agents: the features are moving into office software, cloud services and other products. 36Kr says many people tried building an assistant once and then left it unused.",
+     "eli5": "Big companies built workshops where you could make your own AI helper. Not enough people kept coming back, so they are closing the workshops and putting the helpers inside their normal apps.",
+     "why_it_matters": "If you built something on one of these platforms, export it now, and before December 31 in Baidu's case. It is also a reminder to keep prompts, workflows and knowledge files in a form that you can move.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other",
+      "qwen"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Baidu, Tencent, Alibaba and ByteDance Pull Back Standalone AI Agent Platforms",
+       "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+       "name": "Pandaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-28T06:59:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 8,
+     "id": "2026-12-28-baidu-tencent-alibaba-and-bytedance-are-closing-or-narrowing",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Satya Nadella says he sometimes wonders whether AI will leave people better off, and asks for an emergency brake on agents",
+     "one_liner": "In an essay, Microsoft's chief executive says pouring money into stronger models alone will not make societies better.",
+     "summary": "Microsoft chief executive Satya Nadella published an essay on X on December 27 called 'A Golden Age for the Living'. He writes that he sometimes catches himself 'wondering whether any of this will actually leave people better off'. He draws five lessons from the Renaissance: shorten the time from invention to impact, measure outcomes and not only benchmarks, keep authority with people, build institutions that learn, and work across borders. He says companies should treat AI models and agents as insider risks. That means controls outside the model, an identity for every agent, access limited to the task, a record people can read and a brake that any authorized person can pull. Startup Fortune notes that he does not announce a spending cut and gives few examples of AI improving lives.",
+     "eli5": "The boss of Microsoft asked himself if AI is really making life better. He thinks we should check that, and that every AI helper needs a stop button.",
+     "why_it_matters": "Startup Fortune says founders who sell agents to large companies can treat his list of controls as an early security checklist. Teams that sell or run agents can check now whether they have an identity, limited access, a readable log and a stop switch for each one.",
+     "topic": "microsoft",
+     "type": "person",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-governance",
+      "kill-switch"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft CEO Satya Nadella questions whether AI will help people",
+       "url": "https://qz.com/satya-nadella-ai-better-off-renaissance-essay-122826",
+       "name": "Quartz",
+       "kind": "press"
+      },
+      {
+       "title": "Satya Nadella asks if AI will leave people better off and wants agent brakes",
+       "url": "https://startupfortune.com/satya-nadella-asks-if-ai-will-leave-people-better-off-and-wants-agent-brakes/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+       "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+       "name": "Windows Central",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-28T01:36:51Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 9,
+     "id": "2026-12-28-satya-nadella-says-he-sometimes-wonders-whether-ai-will-leav",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Tencent bought $322 million of AI chips and services from China's Enflame in 11 months, a filing shows",
+     "one_liner": "Tencent accounted for 86% of the chipmaker's revenue, and a new agreement runs through 2028.",
+     "summary": "Tencent bought chips and services worth 2.16 billion yuan, about $322 million, from the Shanghai-listed AI chipmaker Enflame Technology in the first 11 months of 2026, the South China Morning Post reports from a company filing. That was 86% of Enflame's revenue for the period. Under an updated agreement, Enflame will supply an unspecified number of AI accelerators and modules by the end of 2027 and complete delivery by the end of 2028. It must also offer Tencent more 'cost-effective' prices than domestic rivals. Tencent is a backer of Enflame. The chipmaker expects orders to rise in 2027 and is looking for new customers.",
+     "eli5": "Tencent needs lots of AI chips. It is buying many of them from a Chinese company that it also helped to fund.",
+     "why_it_matters": "It puts a number on how one large Chinese buyer is turning to local chips as US curbs tighten. It also shows how much Enflame depends on a single customer.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-28T09:56:43Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 10,
+     "id": "2026-12-28-tencent-bought-322-million-of-ai-chips-and-services-from-chi",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Xpeng names its chip unit Xenith and signs a deal to put its Turing AI chip in driverless heavy vehicles",
+     "one_liner": "The carmaker is selling its in-house chip to other companies, with two new partners for freight.",
+     "summary": "Chinese carmaker Xpeng said on December 28 that its chip unit, Xenith, has signed a cooperation agreement with Senior, a developer of driverless freight vehicles, and Joynext, a subsidiary of Joyson Electronics. The three will build onboard computers based on Xpeng's Turing chip and a Level 4 system for heavy vehicles. Xpeng says one chip gives 750 TOPS of effective computing power and can run AI models with up to 30 billion parameters on the vehicle itself. The chip is already in Xpeng's cars, its humanoid robot and several Volkswagen models in China, CnEVPost reports. 36Kr reported on December 18 that Xpeng plans to spin the unit off and bring in outside money, according to CnEVPost.",
+     "eli5": "A car company made its own AI chip. Now it is selling that chip to others, starting with big trucks that drive themselves.",
+     "why_it_matters": "It gives makers of vehicles and robots one more source of chips that run large models on the device. The agreement is a framework, and the reports give no delivery dates or order sizes.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai",
+      "inference"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
+       "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/",
+       "name": "CnEVPost",
+       "kind": "press"
+      },
+      {
+       "title": "XPeng Unveils Chip Subsidiary Xenith, Expands Into L4 Heavy-Duty Transport",
+       "url": "https://chinaevhome.com/2026/12/28/xpeng-unveils-xenith-as-turing-chip-unit-expands-into-l4-heavy-duty-transport/",
+       "name": "ChinaEVHome",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T01:40:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 11,
+     "id": "2026-12-28-xpeng-names-its-chip-unit-xenith-and-signs-a-deal-to-put-its",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Chinese toy, drug and appliance makers borrow heavily to rent out AI servers, and some deals are falling apart",
+     "one_liner": "Rest of World finds canceled orders, rising debt and data centers with hardware that sits underused.",
+     "summary": "Dozens of Chinese companies outside the tech sector have announced plans in the past year to buy AI chips and rent out computing power, often with borrowed money, Rest of World reports. Toymaker Goldlok announced two deals worth a combined 6.8 billion yuan, about $1 billion, over five years, and expects its liabilities to rise from about 42% to 80% of its assets. Drug maker Kanghui, which is losing money in its main business, expects a ratio of 78%. Some deals have already failed. Aerospace equipment firm Maixinlin canceled an order for 128 servers worth 890 million yuan in December because the supplier did not deliver on time. Analysts told the outlet that the rush could worsen a shortage of advanced chips next to an oversupply of weaker computing power.",
+     "eli5": "Companies that make toys and medicine are borrowing money to buy AI computers and rent them out. Some never got the computers, and some now owe a lot.",
+     "why_it_matters": "Cheap computing power offered by such firms may not last if the debt becomes too heavy. Buyers should check who owns the hardware and what chips it uses before they sign a long contract.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China's data center boom is luring non-tech firms",
+       "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
+       "name": "Rest of World",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-28T11:00:06Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-28",
+     "rank": 12,
+     "id": "2026-12-28-chinese-toy-drug-and-appliance-makers-borrow-heavily-to-rent",
      "date": "2026-12-28"
     },
     {
@@ -20851,15 +21331,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 3,
+     "rank": 13,
      "id": "2026-12-28-us-health-software-no-longer-has-to-carry-ai-model-cards-as",
      "date": "2026-12-28"
     }
    ],
    "stats": {
-    "items": 3,
-    "stories": 3,
-    "published": 3,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

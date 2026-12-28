@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:20:20Z",
+ "updated_at": "2026-12-28T13:26:20Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,70 @@
  },
  "entries": [
   {
+   "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
+   "added": "2026-12-28T13:24:35Z",
+   "service": "other",
+   "name": "HaloPSA",
+   "title": "HaloPSA takes its whole hosted platform offline after an attack method is published",
+   "what": "Halo Service Solutions switched off every hosted HaloPSA environment at 22:37 UTC on December 27, after a researcher published a working way to break in without signing in. IT service providers use HaloPSA for support tickets, billing and client work. Halo patched the original flaw and others it confirmed overnight, and said at 06:25 UTC on December 28 that all hosted environments were patched and back online, Brandefense reports. No attacks had been reported at the latest checks, The Hacker News says.",
+   "started": "2026-12-27T22:37:00Z",
+   "ended": "2026-12-28T06:25:00Z",
+   "cause": "fault",
+   "cause_note": "Halo took the platform down as a precaution because of security flaws in its software. The published method, called Halo2Shell, starts in the part that creates tickets.",
+   "impact": "critical",
+   "todo": "If you run HaloPSA on your own server, install the fixed files that Halo has uploaded, and check the version with Halo before you reconnect it to the internet.",
+   "story": null,
+   "feed_id": null,
+   "time_note": "",
+   "sources": [
+    {
+     "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    },
+    {
+     "title": "HaloPSA Halo2Shell: Hosted Service Restored",
+     "url": "https://brandefense.io/security-news/halopsa-halo2shell-service-restoration/",
+     "name": "Brandefense",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-28T13:25:07Z"
+  },
+  {
+   "id": "2026-12-26-other-ansible-galaxy-goes-down-for-days-breaki",
+   "added": "2026-12-28T13:24:35Z",
+   "service": "other",
+   "name": "Ansible Galaxy",
+   "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26. The Ansible team first called it maintenance and said on December 27 that it was still working on it and had no expected time of return. Builds that fetch collections from Galaxy fail with a 503 error. The site still returned that error when this site checked on December 28 at about 13:24 UTC.",
+   "started": "2026-12-26T16:25:00Z",
+   "ended": null,
+   "cause": "unknown",
+   "cause_note": "The Ansible team has not given a cause in its forum notice.",
+   "impact": "critical",
+   "todo": "Users on the Ansible forum install collections straight from Git through requirements.yml, with the --no-deps option so that the installer does not call Galaxy. You then have to add the dependencies yourself. The full Ansible package on PyPI also bundles many collections, Startup Fortune notes.",
+   "story": null,
+   "feed_id": null,
+   "time_note": "The start is the time of the first forum notice.",
+   "sources": [
+    {
+     "title": "Galaxy.ansible.com currently down",
+     "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+     "name": "Ansible forum",
+     "kind": "official"
+    },
+    {
+     "title": "Ansible Galaxy Is Down and Deploys That Pull From It Are Failing",
+     "url": "https://startupfortune.com/ansible-galaxy-is-down-and-deploys-that-pull-from-it-are-failing/",
+     "name": "Startup Fortune",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-28T13:26:20Z"
+  },
+  {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
    "added": "2026-12-27T01:21:47Z",
    "service": "other",
@@ -106,16 +170,16 @@
    "service": "other",
    "name": "Telstra",
    "title": "Telstra's 4G and 5G mobile data fails across New South Wales and the ACT",
-   "what": "Telstra customers in New South Wales and the Australian Capital Territory had problems with 4G and 5G mobile data on December 26. Reports jumped from about 1 pm local time, according to DownDetector. Telstra said data services began to be restored at 5:58 pm and that some customers might still notice problems. Phone calls and emergency calls are understood not to have been affected, ABC News reports. Customers of resellers such as Belong, Woolworths Mobile, Aldi Mobile and Exetel were also hit, EFTM reported.",
+   "what": "Telstra customers in New South Wales and the Australian Capital Territory had problems with 4G and 5G mobile data on December 26. Reports jumped from about 1 pm local time, according to DownDetector. Telstra said data services began to be restored at 5:58 pm and that some customers might still notice problems. Phone calls and emergency calls are understood not to have been affected, ABC News reports. Customers of resellers such as Belong, Woolworths Mobile, Aldi Mobile and Exetel were also hit, EFTM reported. A Telstra spokesperson later told News24 that services had been restored, The Tech Bag reports.",
    "started": "2026-12-26T02:00:00Z",
-   "ended": null,
+   "ended": "2026-12-26T06:58:00Z",
    "cause": "unknown",
-   "cause_note": "Telstra had not given a cause in the statements ABC News reported.",
+   "cause_note": "Telstra had not explained the cause as of reports on December 27, Data Forge says.",
    "impact": "major",
    "todo": "Telstra says customers who still have problems should turn their phone off and on and try again.",
    "story": null,
    "feed_id": null,
-   "time_note": "The start is when reports rose on DownDetector, not a time given by Telstra.",
+   "time_note": "The start is when reports rose on DownDetector, not a time given by Telstra. The end is when Telstra says data began to return, and some customers may have had problems for longer.",
    "sources": [
     {
      "title": "Telstra services being restored after 4G/5G mobile data issue in NSW and ACT",
@@ -128,9 +192,21 @@
      "url": "https://eftm.com/2026/12/telstra-data-outage-in-nsw-affecting-aldi-woolworths-and-other-carriers-285626",
      "name": "EFTM",
      "kind": "press"
+    },
+    {
+     "title": "Telstra mobile data failed for some in NSW and the ACT on Boxing Day, back from 5:58pm",
+     "url": "https://www.thetechbag.com/blog/telstra-mobile-data-outage-nsw-act-boxing-day",
+     "name": "The Tech Bag",
+     "kind": "press"
+    },
+    {
+     "title": "Telstra's Boxing Day data outage still has no published cause",
+     "url": "https://www.dataforge.co.nz/insights/telstra-s-boxing-day-data-outage-still-has-no-published-cause/",
+     "name": "Data Forge",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-27T13:24:53Z"
+   "updated": "2026-12-28T13:25:07Z"
   },
   {
    "id": "2026-12-25-other-pointclickcare-takes-its-senior-care-rec",
@@ -208,7 +284,7 @@
    "service": "other",
    "name": "Amendes.gouv.fr (France)",
    "title": "France suspends online payment of traffic fines after stolen data is posted",
-   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr shows a maintenance message. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
+   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr still showed a maintenance message on December 28, Next reports. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "breach",
@@ -231,9 +307,15 @@
      "url": "https://thenextweb.com/news/french-interior-ministry-hack-hesperis-dgsi-foreign-power",
      "name": "The Next Web",
      "kind": "press"
+    },
+    {
+     "title": "Amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d'attaque",
+     "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque",
+     "name": "Next",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-26T01:21:31Z"
+   "updated": "2026-12-28T13:26:20Z"
   },
   {
    "id": "2026-12-24-other-nature-springerlink-and-bmc-go-offline-a",
@@ -241,11 +323,11 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, and SpringerLink, BMC and the page where authors submit papers were also down on December 26, The Next Web reports. Springer Nature shut down some of its systems itself for security reasons. Open access papers on its sites cannot be opened either. On December 28, at about 01:30 UTC, nature.com and link.springer.com still returned an error page when this site checked. The company has not said when the sites will return.",
+   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
-   "cause": "unknown",
-   "cause_note": "Springer Nature says it is investigating a cybersecurity incident with outside specialists and that there is currently no evidence that customer data was affected. It has not said what happened.",
+   "cause": "attack",
+   "cause_note": "BleepingComputer describes it as a cyberattack. Springer Nature calls it a cybersecurity incident and says attackers did not access customer data. It has not said how they got in or who they are.",
    "impact": "critical",
    "todo": "Some papers can still be read on PubMed Central, which was working on December 26.",
    "story": null,
@@ -258,9 +340,15 @@
      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
      "name": "The Next Web",
      "kind": "press"
+    },
+    {
+     "title": "Academic publishing giant Springer Nature hit by cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+     "name": "BleepingComputer",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-28T01:20:20Z"
+   "updated": "2026-12-28T13:25:07Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -463,13 +551,13 @@
    "service": "other",
    "name": "Banks in Bangladesh",
    "title": "At least 34 banks in Bangladesh limit online banking after a wave of cyberattacks",
-   "what": "At least 34 banks in Bangladesh have suspended or limited online banking since December 20. The central bank says attackers hit 14 institutions, and inspectors found servers down at 13 of them. Some services are back, and banks can reopen in stages.",
+   "what": "At least 34 banks in Bangladesh have suspended or limited online banking since December 20. The central bank says attackers hit 14 institutions, and inspectors found servers down at 13 of them. By December 27 leading banks were bringing services back in phases, some with lower transfer limits, The Daily Star reports. The central bank says banks with security weaknesses must stay offline.",
    "started": "2026-12-20T00:00:00Z",
    "ended": null,
    "cause": "attack",
    "cause_note": "The central bank's first assessment is that the attacks were coordinated, used AI and came from inside the country. The investigation is still open.",
    "impact": "critical",
-   "todo": "",
+   "todo": "Expect lower transfer limits for now, and check your bank's own app or page to see what is back.",
    "story": "2026-12-25-at-least-34-banks-in-bangladesh-limit-online-services-after",
    "feed_id": null,
    "day_only": true,
@@ -480,9 +568,15 @@
      "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
      "name": "The Next Web",
      "kind": "press"
+    },
+    {
+     "title": "Banks in Bangladesh resume online services",
+     "url": "https://www.thedailystar.net/business/news/banks-bangladesh-resume-online-services-4371106",
+     "name": "The Daily Star",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-26T01:21:31Z"
+   "updated": "2026-12-28T13:26:20Z"
   },
   {
    "id": "2026-12-19-other-japan-s-mynaportal-suspends-online-appli",
