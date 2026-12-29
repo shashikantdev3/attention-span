@@ -268,4 +268,5 @@ All data is plain JSON in `docs/data/`.
 - **Commercial use of the data**: needs permission, see [COMMERCIAL.md](COMMERCIAL.md).
 - Linked articles and papers belong to their publishers and are not covered by either licence.
 
-Built by [Shashikant](https://github.com/shashikantdev3).
+Built by [Shashikant](https://github.com/shashikantdev3). To learn how the things in the news are built, take the free
+[DevWithData AI engineering course](https://devwithdata.com/): Python, LLMs, RAG, agents, MCP and evals.
