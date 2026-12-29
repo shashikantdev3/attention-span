@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:24:21Z",
+ "updated_at": "2026-12-29T01:22:19Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,133 @@
  ],
  "posts": [
   {
+   "id": "x-2137619257206976604",
+   "platform": "x",
+   "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+   "posted_at": "2026-12-28T18:38:40Z",
+   "date_only": false,
+   "text": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">You can now build and preview iPhone apps from your iPhone 📱<br><br>On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.<br><br>No Xcode setup required. <a href=\"https://t.co/DRPYQUuSJ3\">pic.twitter.com/DRPYQUuSJ3</a></p>&mdash; OpenAI Developers (@OpenAIDevs) <a href=\"https://x.com/OpenAIDevs/status/2137619257206976604?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openaidevs",
+   "note": "OpenAI announces iPhone app previews in Codex Cloud",
+   "meaning": "OpenAI says you can describe an iPhone app in Codex Cloud from a computer or a phone, try a live preview beside the chat and keep changing it, without setting up Xcode.",
+   "concepts": [
+    "coding-assistant",
+    "vibe-coding"
+   ],
+   "story": "2026-12-29-openai-s-codex-cloud-can-now-build-iphone-and-ipad-apps-and",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137580165806903682",
+   "platform": "x",
+   "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+   "posted_at": "2026-12-28T16:03:20Z",
+   "date_only": false,
+   "text": "Kimi K3.2 Flash is now live on the Kimi API.  \n\nFast, cost-efficient coding, reasoning, and agentic workflows—with a 1M-token context window and native image/video input.\n\n🔹$0.30/MTok input\n🔹$0.006/MTok cached input\n🔹$1.20/MTok output  \n\nStart building →…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Kimi K3.2 Flash is now live on the Kimi API.  <br><br>Fast, cost-efficient coding, reasoning, and agentic workflows—with a 1M-token context window and native image/video input.<br><br>🔹$0.30/MTok input<br>🔹$0.006/MTok cached input<br>🔹$1.20/MTok output  <br><br>Start building →… <a href=\"https://t.co/KQKIDfNfA1\">pic.twitter.com/KQKIDfNfA1</a></p>&mdash; Kimi.ai (@Kimi_Moonshot) <a href=\"https://x.com/Kimi_Moonshot/status/2137580165806903682?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-kimi",
+   "note": "Moonshot AI opens Kimi K3.2 Flash on its API",
+   "meaning": "Moonshot AI says developers can now call Kimi K3.2 Flash through its API. It lists a 1M token context window, image and video input, and a price of $0.30 per million input tokens and $1.20 per million output tokens.",
+   "concepts": [
+    "context-window"
+   ],
+   "story": "2026-12-28-kimi-k3-2-flash-is-now-open-to-developers-through-moonshot-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5qgtrz6dk2u",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u",
+   "posted_at": "2026-12-28T15:19:34Z",
+   "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
+   "links": [],
+   "context": null,
+   "likes": 58,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick had the AI model Astra compare 32 Gartner Hype Cycle charts with Hacker News coverage and UK job ads. According to Mollick, the charts showed little sign of predicting either, and no complete cycle turned up.",
+   "concepts": [
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137549661879583176",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2137549661879583176",
+   "posted_at": "2026-12-28T14:02:07Z",
+   "date_only": false,
+   "text": "Running an experiment: I won't use Claude(or any Anthropic product) for the next week.\n\nI want to see if I miss it at all.\n\n(This is in response to a series of developer-hostile moves by Ant: spyware shipped on Claude Desktop, unnecessarily strict \"security\" guardrails on Opus…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Running an experiment: I won&#39;t use Claude(or any Anthropic product) for the next week.<br><br>I want to see if I miss it at all.<br><br>(This is in response to a series of developer-hostile moves by Ant: spyware shipped on Claude Desktop, unnecessarily strict &quot;security&quot; guardrails on Opus…</p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2137549661879583176?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "Orosz plans a week without Anthropic products",
+   "meaning": "Orosz plans a week without Claude or any other Anthropic product, as a test of whether it is missed. The post calls this a response to moves seen as hostile to developers, including the hidden check in Claude Desktop, described there as spyware.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137528999114916153",
+   "platform": "x",
+   "url": "https://x.com/natolambert/status/2137528999114916153",
+   "posted_at": "2026-12-28T12:40:01Z",
+   "date_only": false,
+   "text": "It’s incredible how Anthropic is successfully designing and shipping so many “safety” products that very different communities can all agree it’s hostile to their goals in the holiday period and leave Claude. https://t.co/lu6n1lpLRq",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">It’s incredible how Anthropic is successfully designing and shipping so many “safety” products that very different communities can all agree it’s hostile to their goals in the holiday period and leave Claude. <a href=\"https://t.co/lu6n1lpLRq\">https://t.co/lu6n1lpLRq</a></p>&mdash; Nathan Lambert (@natolambert) <a href=\"https://x.com/natolambert/status/2137528999114916153?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "nathan-lambert",
+   "note": "Lambert on the reaction to Anthropic’s safety measures",
+   "meaning": "Lambert argues that Anthropic's recent safety measures have managed to put off very different groups at once, and that people are leaving Claude over them.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137526178978156644",
+   "platform": "x",
+   "url": "https://x.com/GaryMarcus/status/2137526178978156644",
+   "posted_at": "2026-12-28T12:28:49Z",
+   "date_only": false,
+   "text": "Anthropic has lost the plot.\n\nFour outrageous, breaking reports about Anthropic, which collectively paint a picture of arrogance, hypocrisy and greed that is hard to shake:\n\n• The company put spyware in the Windows version of Claude Desktop called umber-finch that was able to…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Anthropic has lost the plot.<br><br>Four outrageous, breaking reports about Anthropic, which collectively paint a picture of arrogance, hypocrisy and greed that is hard to shake:<br><br>• The company put spyware in the Windows version of Claude Desktop called umber-finch that was able to…</p>&mdash; Gary Marcus (@GaryMarcus) <a href=\"https://x.com/GaryMarcus/status/2137526178978156644?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gary-marcus",
+   "note": "Marcus on four reports about Anthropic",
+   "meaning": "Marcus argues that Anthropic has lost its way. The post points to four recent reports about the company, starting with the hidden check in Claude Desktop for Windows, which it calls spyware.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
    "id": "x-2137509371512811597",
    "platform": "x",
    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
@@ -2015,7 +2142,7 @@
     "title": "Worlds inside things",
     "text": "Open a stopped pocket watch and find a tiny town frozen among its wheels. Then go further in."
    },
-   "likes": 23,
+   "likes": 28,
    "reposts": 1,
    "via": "feed",
    "meaning": "Mollick asked Claude to come up with a new game or toy and build it. After some back and forth it made 'Worlds inside things', which he calls adorable, though he warns it may slow your computer down.",
@@ -2036,7 +2163,7 @@
    "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens from time to time)",
    "links": [],
    "context": null,
-   "likes": 38,
+   "likes": 45,
    "reposts": 0,
    "via": "feed",
    "meaning": "Mollick asks for a name for the moment when an AI gets stuck in a loop, where fixing one thing breaks another and fixing that breaks the first. He says it happens less than it used to.",
@@ -2259,7 +2386,7 @@
     "title": "Could Napoleon see the Prussians coming?",
     "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
    },
-   "likes": 59,
+   "likes": 60,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
@@ -2327,7 +2454,7 @@
     }
    ],
    "context": null,
-   "likes": 137,
+   "likes": 138,
    "reposts": 17,
    "via": "feed",
    "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",

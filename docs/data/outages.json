@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:26:20Z",
+ "updated_at": "2026-12-29T01:22:18Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,32 @@
  },
  "entries": [
   {
+   "id": "2026-12-28-other-cursor-s-agents-fail-for-more-than-five",
+   "added": "2026-12-29T01:22:18Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "Cursor",
+   "title": "Cursor's agents fail for more than five hours on its Default, Auto and Grok models",
+   "what": "Requests to Cursor's coding agents failed or were cut off on December 28 when they used the Default, Auto or Grok models. The status page listed the desktop app, the terminal tool, cloud agents, automations and cursor.com as affected. The team said at 15:27 UTC that it had found the cause and was rolling out a fix, and marked the incident resolved at 19:05 UTC.",
+   "started": "2026-12-28T13:53:01Z",
+   "ended": "2026-12-28T19:05:56Z",
+   "cause": "unknown",
+   "impact": "major",
+   "cause_note": "The status page says the cause was found but does not say what it was.",
+   "todo": "",
+   "time_note": "The times are those of the first and last status posts.",
+   "sources": [
+    {
+     "title": "Degraded agent performance requests on Default and Grok models",
+     "url": "https://status.x.ai/cursor-desktop/ps_c494e673ba959963",
+     "name": "SpaceXAI status",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-29T01:22:18Z"
+  },
+  {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
    "added": "2026-12-28T13:24:35Z",
    "service": "other",
@@ -100,13 +126,13 @@
    "service": "other",
    "name": "Ansible Galaxy",
    "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
-   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26. The Ansible team first called it maintenance and said on December 27 that it was still working on it and had no expected time of return. Builds that fetch collections from Galaxy fail with a 503 error. The site still returned that error when this site checked on December 28 at about 13:24 UTC.",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 29 at about 01:30 UTC.",
    "started": "2026-12-26T16:25:00Z",
    "ended": null,
-   "cause": "unknown",
-   "cause_note": "The Ansible team has not given a cause in its forum notice.",
+   "cause": "breach",
+   "cause_note": "Security firm Lava says an attacker used an unknown flaw to break in on December 7. The Ansible team has not said when or how it happened. Nobody has said whether any downloadable code was changed.",
    "impact": "critical",
-   "todo": "Users on the Ansible forum install collections straight from Git through requirements.yml, with the --no-deps option so that the installer does not call Galaxy. You then have to add the dependencies yourself. The full Ansible package on PyPI also bundles many collections, Startup Fortune notes.",
+   "todo": "Lava advises listing every collection you downloaded from Galaxy since December 7, including through automatic builds and mirrors, and comparing each with a copy you trust. If one does not match and you cannot explain why, treat the systems that ran it as possibly compromised and change the passwords and keys they could reach. A pinned version number alone is not enough. Keep your logs.",
    "story": null,
    "feed_id": null,
    "time_note": "The start is the time of the first forum notice.",
@@ -118,13 +144,25 @@
      "kind": "official"
     },
     {
+     "title": "Major breach of Ansible Galaxy",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise",
+     "name": "Lava",
+     "kind": "original"
+    },
+    {
+     "title": "Ansible Galaxy was breached weeks ago, security firm Lava says",
+     "url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline",
+     "name": "The Next Web",
+     "kind": "press"
+    },
+    {
      "title": "Ansible Galaxy Is Down and Deploys That Pull From It Are Failing",
      "url": "https://startupfortune.com/ansible-galaxy-is-down-and-deploys-that-pull-from-it-are-failing/",
      "name": "Startup Fortune",
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T13:26:20Z"
+   "updated": "2026-12-29T01:22:18Z"
   },
   {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
@@ -247,6 +285,44 @@
    "time_note": "The end is when PointClickCare said the platform was back online. Its status page still listed a partial disruption at that point."
   },
   {
+   "id": "2026-12-25-other-wyoming-takes-state-websites-offline-and",
+   "added": "2026-12-29T01:22:18Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "State of Wyoming",
+   "title": "Wyoming takes state websites offline and declares an emergency after a run of cyberattacks",
+   "what": "Wyoming disconnected affected web servers after attacks on December 20 and 25, and several state websites are still down. They include the governor's site, some Secretary of State services such as WyoBiz and business filings, and parts of the health department. Personal information of some residents and state employees was taken, officials said on December 28. The governor declared a state of emergency that day and put the National Guard on call.",
+   "started": "2026-12-25T09:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "The state's chief information officer says the attacks on December 20 and 25 were assisted by AI, Wyoming Public Media reports. Who is behind them is still being investigated.",
+   "todo": "The state says filing deadlines are not extended. For urgent business filings, contact the Secretary of State's office directly, or mail or deliver the documents. Be careful with unexpected messages that ask for personal information.",
+   "time_note": "The start is the December 25 attack, at about 2 a.m. local time. Some servers were hit earlier in December.",
+   "sources": [
+    {
+     "title": "Cybersecurity Incident Notice and Public Updates",
+     "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+     "name": "State of Wyoming",
+     "kind": "official"
+    },
+    {
+     "title": "Wyoming governor declares state of emergency over cyberattacks",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+     "name": "Wyoming Public Media",
+     "kind": "press"
+    },
+    {
+     "title": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call",
+     "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+     "name": "Cowboy State Daily",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-29T01:22:18Z"
+  },
+  {
    "id": "2026-12-25-other-maybank-singapore-closes-web-banking-aft",
    "added": "2026-12-28T01:20:20Z",
    "service": "other",
@@ -284,7 +360,7 @@
    "service": "other",
    "name": "Amendes.gouv.fr (France)",
    "title": "France suspends online payment of traffic fines after stolen data is posted",
-   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr still showed a maintenance message on December 28, Next reports. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
+   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr still showed a maintenance message when this site checked on December 29. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "breach",
@@ -315,7 +391,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T13:26:20Z"
+   "updated": "2026-12-29T01:22:18Z"
   },
   {
    "id": "2026-12-24-other-nature-springerlink-and-bmc-go-offline-a",
@@ -323,7 +399,7 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service.",
+   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service. On December 28 at about 12:30 UTC four of its sites, including Nature and SpringerLink, still showed an error, The Next Web reports.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "attack",
@@ -348,7 +424,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T13:25:07Z"
+   "updated": "2026-12-29T01:22:18Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -426,7 +502,7 @@
    "service": "other",
    "name": "Ivanti",
    "title": "Ivanti switches off its whole IT service management cloud after a break-in",
-   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. On December 27 at 19:33 UTC Ivanti said the disruption was still ongoing, moved its updates to a new status notice and said it will post there only when something important changes.",
+   "what": "Ivanti suspended every IT Service Management (ITSM) cloud environment, so customers cannot reach their help desk system or export tickets. It had spotted suspicious activity on December 17 and says the activity spread to more environments around December 20. Attackers accessed a database of credentials that customers had stored on the platform, and Microsoft says they used them to enter customers' Microsoft tenants and add sign-in secrets of their own. On December 27 at 19:33 UTC Ivanti said the disruption was still ongoing, moved its updates to a new status notice and said it will post there only when something important changes. Its update on December 28 at 07:28 UTC said the service was still suspended.",
    "started": "2026-12-21T03:22:00Z",
    "ended": null,
    "cause": "breach",
@@ -468,7 +544,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-28T01:20:20Z"
+   "updated": "2026-12-29T01:22:18Z"
   },
   {
    "id": "2026-12-20-openai-errors-hit-openai-s-live-and-realtime-ap",
@@ -681,7 +757,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -716,7 +792,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T01:20:20Z"
+   "updated": "2026-12-29T01:22:18Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

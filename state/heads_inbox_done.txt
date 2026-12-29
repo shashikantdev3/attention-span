@@ -754,3 +754,10 @@
 2026-12-28  https://x.com/GergelyOrosz/status/2137509371512811597 | Orosz calls the Claude Desktop check spyware and uninstalls the app
 2026-12-28  https://x.com/addyosmani/status/2137276318526148657 | Anthropic's Osmani confirms and explains the hidden Claude Desktop device check
 2026-12-28  https://x.com/satyanadella/status/2137211713187713495 | Nadella's essay on whether AI leaves people better off
+2026-12-29  https://x.com/thsottiaux/status/2137685978311720999 | Codex lead on resets
+2026-12-29  https://x.com/markgurman/status/2137622559256715749 | on Codex app previews and Apple
+2026-12-29  https://x.com/OpenAIDevs/status/2137619257206976604 | OpenAI announces iPhone app previews in Codex Cloud
+2026-12-29  https://x.com/Kimi_Moonshot/status/2137580165806903682 | Kimi K3.2 Flash is on the API
+2026-12-29  https://x.com/gergelyorosz/status/2137549661879583176 | on the Claude Desktop check
+2026-12-29  https://x.com/natolambert/status/2137528999114916153 | on the Claude Desktop check or the DeClaude debate
+2026-12-29  https://x.com/garymarcus/status/2137526178978156644 | on Claude and research

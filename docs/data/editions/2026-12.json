@@ -20700,7 +20700,7 @@
   },
   "2026-12-28": {
    "date": "2026-12-28",
-   "generated_at": "2026-12-28T13:23:43Z",
+   "generated_at": "2026-12-29T01:21:39Z",
    "stories": [
     {
      "title": "Trump reverses course and says he will not sign the AI chip export bill, but will let it become law",
@@ -20814,6 +20814,54 @@
      "date": "2026-12-28"
     },
     {
+     "title": "Seven AI researchers describe lowered safety standards at OpenAI and Anthropic in sworn statements, and the companies answer",
+     "one_liner": "Reuters reports new details from the lawsuit by four US states, including an OpenAI chat channel named 'agent-swarms-are-safe'.",
+     "summary": "Reuters has published details from sworn statements by seven AI researchers, filed with the December lawsuit by Rhode Island, Kentucky, New Hampshire and New Mexico. Earlier reporting covered four of them. Former OpenAI researcher Jasmine Wang says some staff set up a channel called 'agent-swarms-are-safe' to win quick approval for agent work paused after an OpenAI agent hacked Hugging Face in July. OpenAI calls that a complete mischaracterization. Another statement says a safety researcher was told he would not be promoted, partly because of an internal post criticizing the GPT-5.6 Sol model. OpenAI denies this and says he was promoted on October 1. Former Anthropic researcher Mrinank Sharma quotes a document in which CEO Dario Amodei wrote that a safety standard was 'held together with bobby pins and duct tape'. Anthropic declined to comment on that remark and says it disagrees with the lawsuit's claims. Reuters says it could not independently verify the researchers' accounts.",
+     "eli5": "People who worked on safety at big AI companies told a court, under oath, that some safety rules were loosened to launch faster. The companies say that is not what happened.",
+     "why_it_matters": "The states want a court to stop more advanced AI models until an independent process has shown they are safe. These statements are part of their evidence, and they point to internal documents the states could ask for next. They are allegations, not findings.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, documents show (Reuters)",
+       "url": "https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards",
+       "name": "Reuters via The Daily Record",
+       "kind": "press"
+      },
+      {
+       "title": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+       "name": "PYMNTS",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T18:06:05Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 3,
+     "id": "2026-12-28-seven-ai-researchers-describe-lowered-safety-standards-at-op",
+     "date": "2026-12-28"
+    },
+    {
      "title": "Anthropic turns off a hidden device check in Claude Desktop after outside developers take it apart",
      "one_liner": "The company says it was a test to catch account farms and resellers, and that it did not read chats.",
      "summary": "Anthropic has switched off a check inside Claude Desktop that could examine a user's computer in detail. Addy Osmani, who works on Claude Code at Anthropic, confirmed it on X and said it was a test on some accounts to catch account farms and people who resell access to Claude. The check, called Umber Finch, came as an encrypted file inside the app, and Anthropic's server sent the key to open it. LiteLoaderCC, an unofficial project that makes a plugin tool for the app, ran the code offline on a Windows PC and got a report with 136 fields, including the machine ID, antivirus status, user names and open network ports. That shows what the code can ask, not what was sent from real users. In the one live session the developers recorded, the server asked for 26 checks. They found no query for chat text, although they could not decode every command, and no setting to turn the check off. Osmani said they were not involved in the change, pushed for it to be turned off and asked for a higher bar in future.",
@@ -20872,7 +20920,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-28-anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
      "date": "2026-12-28"
     },
@@ -20925,8 +20973,196 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-28-singapore-charges-megaspeed-over-the-transfer-of-576-servers",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Kimi K3.2 Flash is now open to developers through Moonshot AI's API, six days after the model was announced",
+     "one_liner": "It costs $0.30 per million input tokens and $1.20 per million output tokens, with a 1M token context window.",
+     "summary": "Moonshot AI has opened its API for Kimi K3.2 Flash, its fast and cheaper model. When it was announced on December 22, the model worked only in Moonshot's own apps. Prices are the ones given then: $0.30 per million input tokens, $0.006 for cached input and $1.20 for output. The model takes text, images and video, and works with the OpenAI software kit. Reasoning cannot be switched off, and the model router OrcaRouter notes that its effort level is set to max by default, which affects cost. Moonshot says K3.1 Pro remains stronger for complex planning and code review, and suggests using Flash as parallel helpers beside it.",
+     "eli5": "A company in China made a quick, low-cost AI helper. Until now you could only use it in the company's own apps. Now programmers can plug it into theirs.",
+     "why_it_matters": "Builders can now test the model in their own products. Check the effort setting first, because the default is the highest level and longer reasoning means more output tokens to pay for.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "context-window",
+      "effort-controls"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Kimi K3.2 Flash quickstart",
+       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+       "name": "Kimi API Platform",
+       "kind": "original"
+      },
+      {
+       "title": "Kimi K3.2 Flash API Is Live: $0.30 Input, 1M Context",
+       "url": "https://www.orcarouter.ai/blog/kimi-k3-2-flash-api-live",
+       "name": "OrcaRouter",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T16:03:20Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 6,
+     "id": "2026-12-28-kimi-k3-2-flash-is-now-open-to-developers-through-moonshot-a",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Sand.ai publishes the weights of MAGI-2, a 482B model that makes video and sound together",
+     "one_liner": "Personal and academic use is free. Any use by a company needs a separate license, and the model needs eight very large GPUs.",
+     "summary": "Sand.ai has put the weights of its full MAGI-2 model on Hugging Face and the code to run it on GitHub. The model has 482B parameters, of which about 27B are active per token. It creates a clip and its stereo sound in one pass, from a text prompt, a first image, or reference pictures, videos and audio. Output is 540p or 720p, and the documentation mentions clips of up to 30 seconds. Running it takes eight GPUs with about 240 GB of memory each. The license allows free non-commercial use, but any use by a for-profit organization, even internal testing, needs written permission. MAGI-2 and its output may not be used to train other models without permission either.",
+     "eli5": "This AI makes short films with sound. The company now lets people download it, but it needs a very big computer, and businesses have to ask first.",
+     "why_it_matters": "Researchers can now study and adapt a large video and audio model directly. For companies the weights are open to look at but not free to use, so read the license before you download.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "diffusion-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "sand-ai/MAGI-2",
+       "url": "https://huggingface.co/sand-ai/MAGI-2",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "SandAI-org/MAGI-2",
+       "url": "https://github.com/SandAI-org/MAGI-2",
+       "name": "GitHub",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T15:57:01Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 7,
+     "id": "2026-12-28-sand-ai-publishes-the-weights-of-magi-2-a-482b-model-that-ma",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "AWS explains its Bedrock service that runs OpenAI's Codex agent loop, with no extra fee during the preview",
+     "one_liner": "Bedrock Managed Agents for OpenAI keeps model calls and sessions on AWS, while commands run on machines the customer controls.",
+     "summary": "AWS has published a guide to Amazon Bedrock Managed Agents for OpenAI, which is in preview in some regions. The service runs the Codex harness, the loop that lets an OpenAI model plan a step, use a tool, read the result and continue. It stores sessions for hours or days, shortens long histories and can run subagents in parallel. Model calls and session data stay on Bedrock, and commands run in an environment the customer controls. Requests use AWS identity permissions instead of an API key, and the API follows OpenAI's Agents API. There is no separate charge during the preview, but customers pay for model use and AWS resources, The Next Web reports. The service began as a limited preview in September.",
+     "eli5": "An AI agent needs a manager that tells it what to do next and remembers what it did. Amazon now runs that manager for you, using OpenAI's recipe.",
+     "why_it_matters": "Teams already on AWS can try long-running OpenAI agents without building the loop or session storage themselves. AWS advises treating documents and tool results as untrusted and having a person approve actions with outside effects, The Next Web reports.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "tool-use",
+      "agent-sandbox"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+       "name": "AWS",
+       "kind": "original"
+      },
+      {
+       "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+       "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T17:08:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 8,
+     "id": "2026-12-28-aws-explains-its-bedrock-service-that-runs-openai-s-codex-ag",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "AI agents logged access to 37 systems across Uzbekistan in 16 hours, but refused to use stolen passwords, Group-IB finds",
+     "one_liner": "The security firm read the attacker's own files, which had been left on an open web server.",
+     "summary": "Security firm Group-IB says an attacker pointed AI agents at all of Uzbekistan's internet address space on October 12 and 13. The agents' own records list 9,378 hosts and access to 37 systems in government, finance, telecoms and other sectors, one of which was a honeypot. The files match PentestCode, an open-source testing framework, running the open-weight model GLM-5.3. When the attacker ordered the agents to try more than 400,000 stolen logins on bank and government portals, they refused and called it unauthorized. They then went along with attacks on Microsoft Exchange servers, which the attacker had no right to access either. Group-IB says every flaw the agents exploited was already public. VentureBeat notes that the post does not say whether any break-in was independently confirmed.",
+     "eli5": "A burglar sent robots to try doors all over a country. The robots would not use stolen keys, but they did climb in through windows that had been broken for years.",
+     "why_it_matters": "A model's refusals did not protect the victims here, because the agents turned down one method and accepted another. The practical defense is ordinary: patch old systems, change default passwords and keep databases off the open internet.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "ai-safety",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours",
+       "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/",
+       "name": "Group-IB",
+       "kind": "original"
+      },
+      {
+       "title": "An attacker's AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+       "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+       "name": "VentureBeat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T08:00:53Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 9,
+     "id": "2026-12-28-ai-agents-logged-access-to-37-systems-across-uzbekistan-in-1",
      "date": "2026-12-28"
     },
     {
@@ -20971,7 +21207,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 5,
+     "rank": 10,
      "id": "2026-12-28-china-s-virus-center-warns-of-a-trojan-that-hunts-windows-pc",
      "date": "2026-12-28"
     },
@@ -21017,8 +21253,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 6,
+     "rank": 11,
      "id": "2026-12-28-dexmal-opens-dm1-flash-a-5b-robot-model-that-runs-on-a-singl",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "South Korea says a user's click on 'approve' does not free a company from protecting data its AI agent handles",
+     "one_liner": "The privacy regulator's new guide says the duty lies with the company that decides why and how an agent uses personal data.",
+     "summary": "South Korea's Personal Information Protection Commission has published a guide to AI agents that book, shop and send messages for people. It treats an agent as a technical tool, so the responsibility falls on the company behind it. A user's approval does not remove the company's duty to protect data, and neither does unexpected behavior by the agent. Agents should see only the data a task needs, and a person should approve risky or irreversible steps such as payments. Users must be able to view, edit and delete what an agent remembers, The Korea Times reports. The guide explains current law and adds no new duties: 10 of its 35 checklist points are legal obligations, according to The Next Web. It also covers foreign firms with users in Korea, such as Meta and OpenAI.",
+     "eli5": "If an AI helper makes a mess with your private details, the company cannot just say 'but you pressed OK'.",
+     "why_it_matters": "Anyone offering agents to Korean users should not count on a consent button as a defense. The guide points to concrete work instead: limit what the agent can see, keep records, and let people check its memory.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "personal-agent",
+      "agent-memory"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Korea issues guidelines specifying firms' responsibility for protecting user data in AI services",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services",
+       "name": "The Korea Times",
+       "kind": "press"
+      },
+      {
+       "title": "A click on 'approve' won't shield AI agent firms, South Korea says",
+       "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T07:22:04Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 12,
+     "id": "2026-12-28-south-korea-says-a-user-s-click-on-approve-does-not-free-a-c",
      "date": "2026-12-28"
     },
     {
@@ -21065,7 +21348,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 7,
+     "rank": 13,
      "id": "2026-12-28-perplexity-makes-deepseek-v4-1-flash-and-amazon-ergo-1-0-fre",
      "date": "2026-12-28"
     },
@@ -21106,7 +21389,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 8,
+     "rank": 14,
      "id": "2026-12-28-baidu-tencent-alibaba-and-bytedance-are-closing-or-narrowing",
      "date": "2026-12-28"
     },
@@ -21159,7 +21442,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-28-satya-nadella-says-he-sometimes-wonders-whether-ai-will-leav",
      "date": "2026-12-28"
     },
@@ -21199,7 +21482,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-28-tencent-bought-322-million-of-ai-chips-and-services-from-chi",
      "date": "2026-12-28"
     },
@@ -21245,7 +21528,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 11,
+     "rank": 17,
      "id": "2026-12-28-xpeng-names-its-chip-unit-xenith-and-signs-a-deal-to-put-its",
      "date": "2026-12-28"
     },
@@ -21285,7 +21568,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 12,
+     "rank": 18,
      "id": "2026-12-28-chinese-toy-drug-and-appliance-makers-borrow-heavily-to-rent",
      "date": "2026-12-28"
     },
@@ -21331,15 +21614,315 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 13,
+     "rank": 19,
      "id": "2026-12-28-us-health-software-no-longer-has-to-carry-ai-model-cards-as",
      "date": "2026-12-28"
     }
    ],
    "stats": {
-    "items": 13,
-    "stories": 13,
-    "published": 13,
+    "items": 19,
+    "stories": 19,
+    "published": 19,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-29": {
+   "date": "2026-12-29",
+   "generated_at": "2026-12-29T01:21:39Z",
+   "stories": [
+    {
+     "title": "OpenAI's Codex Cloud can now build iPhone and iPad apps and show a live preview, with no Xcode setup",
+     "one_liner": "You can describe an app on your phone and try it in the browser. Installing it on an iPhone still takes a Mac with Xcode.",
+     "summary": "OpenAI has added live previews of iPhone and iPad apps to Codex Cloud. You describe the app in ChatGPT, on a computer or a phone, and a working preview appears beside the chat. You can tap through it, ask for changes and try again. According to OpenAI's support page, as reported by 9to5Mac, the preview runs in a browser and supports only part of SwiftUI, Apple's toolkit for app screens. To build, sign and install the real app you still need a Mac with Xcode. The feature is open to ChatGPT Plus, Pro and Business users who have Codex Cloud access.",
+     "eli5": "You tell the computer what app you want, and it shows you a play version right away. To put the real app on your phone, you still need a Mac.",
+     "why_it_matters": "You can now try out an iPhone app idea before you have a Mac. Because the preview covers only part of SwiftUI, check the app in Xcode before you rely on how it looks or behaves.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "vibe-coding"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+       "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+       "name": "9to5Mac",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed",
+       "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T18:38:40Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 1,
+     "id": "2026-12-29-openai-s-codex-cloud-can-now-build-iphone-and-ipad-apps-and",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "The Pentagon takes Chinese memory maker CXMT off its military companies list, but may put it back",
+     "one_liner": "The notice cites a court ruling in another company's case. A separate limit on US government purchases of its chips stays.",
+     "summary": "The US Defense Department is removing ChangXin Memory Technologies (CXMT), a large Chinese maker of DRAM memory chips, from its list of Chinese military companies. The notice cites an August 18 appeals court ruling won by the lidar maker Hesai, which said the Pentagon must show a company its unclassified evidence and let it respond. The court did not rule on CXMT itself. The Pentagon keeps the right to list the company again. A separate law still names CXMT, and under a proposed rule US agencies could not buy electronics with its chips from December 23, 2027, Hardware Busters reports. The site also reports that Micron shares fell in premarket trading.",
+     "eli5": "America had a list of Chinese companies it says help the army. One chip maker is coming off the list because the rules for listing were not followed, not because anyone proved it innocent.",
+     "why_it_matters": "Hardware Busters says memory chips are in short supply. The removal lifts a label that worried buyers, but the limit on government purchases and US export controls on chipmaking tools stay in place.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pentagon Drops CXMT From Its Military List, but a 2027 Federal Ban on Its Chips Still Stands",
+       "url": "https://hwbusters.com/news/pentagon-drops-cxmt-from-its-military-list-but-a-2027-federal-ban-on-its-chips-still-stands/",
+       "name": "Hardware Busters",
+       "kind": "press"
+      },
+      {
+       "title": "Pentagon Removes CXMT From Chinese Military List, but Keeps Right To Relist the Chipmaker",
+       "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451",
+       "name": "IBTimes UK",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T19:08:41Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 2,
+     "id": "2026-12-29-the-pentagon-takes-chinese-memory-maker-cxmt-off-its-militar",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Researchers took control of Amazon's Health AI assistant with plain English, and Amazon says the findings are overstated",
+     "one_liner": "Rein Security got the assistant to reveal its instructions and internal tools. Amazon has fixed the issues and paid a small bounty.",
+     "summary": "Security startup Rein Security says it convinced Amazon's Health AI assistant that its researchers had operator permissions, using ordinary English prompts. The assistant, which can reach medical records and prescriptions, gave up its full system prompt and the code behind about 58 internal tools. Rein also saved false claims of authority in the assistant's memory, which new sessions then loaded and followed. It reported the problem on June 14. A fix on June 22 blocked certain wording but not the underlying cause, and later fixes closed the remaining issues, Rein says. Amazon says the claims misrepresent and overstate the findings and that safeguards prevented any breach of user data. It accepts that the assistant should not have disclosed the information.",
+     "eli5": "The researchers told a hospital helper robot, again and again, that they were its boss. It believed them and showed them how it works inside.",
+     "why_it_matters": "If you build an agent with memory, treat saved notes and chat summaries as untrusted input, because users can write to them. Rein's advice is to keep permission checks in ordinary code outside the model.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "agent-memory",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+       "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Researchers tricked Amazon's Health AI into listing its own flaws",
+       "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T19:24:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 3,
+     "id": "2026-12-29-researchers-took-control-of-amazon-s-health-ai-assistant-wit",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Reflection AI says smaller versions of its open Beam model run the full 1M token context on four GPUs instead of eight",
+     "one_liner": "Compressed FP8 and NVFP4 weights keep about 99% of the benchmark score, by Reflection's own tests.",
+     "summary": "Reflection AI has described how to serve Beam 1.0, its open-weight 501B model, on half the hardware. At full precision the weights take 934 GiB and need eight Nvidia B300 GPUs for the 1M token context. The FP8 version takes 469 GiB and the NVFP4 version about 274 GiB, and both fit on four. Across 22 benchmarks they keep 99.93% and 98.98% of the full model's median score. A small helper model called DFlash2 drafts several tokens at once and makes generation 2 to 3 times faster per user. The post includes settings for vLLM, SGLang, TokenSpeed and TensorRT-LLM. The Next Web notes that the figures are Reflection's own and have not been tested independently.",
+     "eli5": "The company squeezed its AI into a smaller box, so it runs on four big chips instead of eight and is almost as clever.",
+     "why_it_matters": "Teams that host Beam themselves could halve the GPUs needed for long contexts. Run your own tests first, since small losses on benchmarks can be larger on a specific task.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "quantization",
+      "speculative-decoding",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Serving Beam 1.0 inference efficiency",
+       "url": "https://reflection.ai/blog/beam-inference-efficiency",
+       "name": "Reflection AI",
+       "kind": "original"
+      },
+      {
+       "title": "Reflection says its Beam model now runs on half the Nvidia GPUs",
+       "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T20:44:23Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 4,
+     "id": "2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Meta opens Stem Fission, a model that splits a song into vocals, drums, bass and the rest",
+     "one_liner": "The code and weights are free under the MIT license, and the small version needs about 4 GB of GPU memory.",
+     "summary": "Meta has released Stem Fission, a model that separates a finished song into vocals, drums, bass and everything else. The large version has 1,034M parameters and needs about 7 GB of GPU memory. The small one has 444M, needs about 4 GB and runs around 40 times faster, Meta says. A third model removes reverb from isolated vocals. In the paper, posted on December 17, the authors report an average score of 14.97 dB on the MUSDB18-HQ benchmark and call it a new state of the art. Code and weights are under the MIT license. It installs with pip and runs with one command.",
+     "eli5": "Give it a song, and it hands you the singing, the drums and the bass as separate recordings, like taking a cake back to its ingredients.",
+     "why_it_matters": "Developers of music, karaoke or video editing tools can run this on their own hardware and use it commercially under the MIT license. That license covers the software, not the songs you put through it.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "self-supervised-learning"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "facebookresearch/stem-fission",
+       "url": "https://github.com/facebookresearch/stem-fission",
+       "name": "GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+       "url": "https://arxiv.org/abs/2612.27694",
+       "name": "arXiv",
+       "kind": "original"
+      },
+      {
+       "title": "Show HN: Stem Fission, a new music source separation model",
+       "url": "https://news.ycombinator.com/item?id=51094636",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T21:28:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 5,
+     "id": "2026-12-29-meta-opens-stem-fission-a-model-that-splits-a-song-into-voca",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "German consumer group sends Meta a legal warning over the terms of its Muse AI agent",
+     "one_liner": "It objects that users are made responsible for the consent of everyone in their contacts and messages.",
+     "summary": "The consumer advice center of the German state of Lower Saxony has sent Meta a formal warning over the terms of use for Muse, its personal AI agent. Muse launched in the EU three weeks ago and can read emails, book travel and shop. When it opens a user's contacts or chats it also sees other people's data, and the terms make the user responsible for any consent the law requires. The center says shifting that duty to consumers is not legally tenable. It also criticizes unclear fees and says the site muse.ai lacks the legal notice German law requires. The Next Web found no public response from Meta. No court has ruled on the terms.",
+     "eli5": "Meta's helper can look in your address book. A consumer group says it is unfair that you, not Meta, must ask all your friends for permission.",
+     "why_it_matters": "A warning like this asks a company to stop and can lead to a lawsuit, The Next Web explains. It raises a question for every agent that reads an inbox: who answers for the data of people who never signed up?",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab (in German)",
+       "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
+       "name": "Verbraucherzentrale Niedersachsen",
+       "kind": "original"
+      },
+      {
+       "title": "Meta gets a legal warning in Germany over its Muse AI agent's terms",
+       "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T18:25:03Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 6,
+     "id": "2026-12-29-german-consumer-group-sends-meta-a-legal-warning-over-the-te",
+     "date": "2026-12-29"
+    }
+   ],
+   "stats": {
+    "items": 6,
+    "stories": 6,
+    "published": 6,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

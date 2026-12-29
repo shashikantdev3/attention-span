@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflection AI says smaller versions of its open Beam model run the full 1M token context on four GPUs instead of eight | Attention Span</title>
+<meta name="description" content="Compressed FP8 and NVFP4 weights keep about 99% of the benchmark score, by Reflection&#x27;s own tests.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Reflection AI says smaller versions of its open Beam model run the full 1M token context on four GPUs instead of eight">
+<meta property="og:description" content="Compressed FP8 and NVFP4 weights keep about 99% of the benchmark score, by Reflection&#x27;s own tests.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Reflection AI says smaller versions of its open Beam model run the full 1M token context on four GPUs instead ", "description": "Compressed FP8 and NVFP4 weights keep about 99% of the benchmark score, by Reflection's own tests.", "datePublished": "2026-12-28T20:44:23Z", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://reflection.ai/blog/beam-inference-efficiency", "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-29.html">Tuesday, 29 December 2026</a>, Models,
+2 sources</p>
+<h1>Reflection AI says smaller versions of its open Beam model run the full 1M token context on four GPUs instead of eight</h1>
+<p class="one-liner">Compressed FP8 and NVFP4 weights keep about 99% of the benchmark score, by Reflection&#x27;s own tests.</p>
+<p>Reflection AI has described how to serve Beam 1.0, its open-weight 501B model, on half the hardware. At full precision the weights take 934 GiB and need eight Nvidia B300 GPUs for the 1M token context. The FP8 version takes 469 GiB and the NVFP4 version about 274 GiB, and both fit on four. Across 22 benchmarks they keep 99.93% and 98.98% of the full model&#x27;s median score. A small helper model called DFlash2 drafts several tokens at once and makes generation 2 to 3 times faster per user. The post includes settings for vLLM, SGLang, TokenSpeed and TensorRT-LLM. The Next Web notes that the figures are Reflection&#x27;s own and have not been tested independently.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>The company squeezed its AI into a smaller box, so it runs on four big chips instead of eight and is almost as clever.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Teams that host Beam themselves could halve the GPUs needed for long contexts. Run your own tests first, since small losses on benchmarks can be larger on a specific task.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://reflection.ai/blog/beam-inference-efficiency" rel="noopener">Reflection AI: Serving Beam 1.0 inference efficiency</a> <span class="kind">original</span></li><li><a href="https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus" rel="noopener">The Next Web: Reflection says its Beam model now runs on half the Nvidia GPUs</a> <span class="kind">press</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><span class="chip">NVIDIA</span><a class="chip concept" href="../c/quantization.html">Quantisation</a><a class="chip concept" href="../c/speculative-decoding.html">Speculative decoding</a><a class="chip concept" href="../c/open-weight-model.html">Open-weight model</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-29/2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>
