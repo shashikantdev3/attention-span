@@ -3,14 +3,14 @@
   {
    "date": "2026-12-29",
    "file": "2026-12.json",
-   "count": 6,
+   "count": 15,
    "spotlight": 0,
-   "lead": "OpenAI's Codex Cloud can now build iPhone and iPad apps and show a live preview, with no Xcode setup"
+   "lead": "An outside check of OpenAI's Birch and Swinnerton-Dyer proof finds no errors so far, with some computer checks still running"
   },
   {
    "date": "2026-12-28",
    "file": "2026-12.json",
-   "count": 19,
+   "count": 21,
    "spotlight": 0,
    "lead": "Trump reverses course and says he will not sign the AI chip export bill, but will let it become law"
   },
@@ -583,5 +583,5 @@
   }
  ],
  "latest": "2026-12-29",
- "updated": "2026-12-29T01:21:39Z"
+ "updated": "2026-12-29T13:22:13Z"
 }

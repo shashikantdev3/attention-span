@@ -20700,7 +20700,7 @@
   },
   "2026-12-28": {
    "date": "2026-12-28",
-   "generated_at": "2026-12-29T01:21:39Z",
+   "generated_at": "2026-12-29T13:21:56Z",
    "stories": [
     {
      "title": "Trump reverses course and says he will not sign the AI chip export bill, but will let it become law",
@@ -20862,6 +20862,51 @@
      "date": "2026-12-28"
     },
     {
+     "title": "OpenAI falls short of its fourth-quarter targets and tells staff that revenue now comes before user growth, the FT reports",
+     "one_liner": "Shares of Oracle, CoreWeave and Nebius fell in early trading after the report.",
+     "summary": "OpenAI's fourth-quarter results fell short of its internal targets, the Financial Times reports, according to Stocktwits. Revenue growth has weakened since the company reached a yearly pace of $50 billion in the summer. President Greg Brockman told employees this month that revenue would be the most important business metric, in a note seen by the FT and quoted by The Decoder. Brockman tied that to using computing power more efficiently. OpenAI still plans to go public in the first half of 2027, people familiar with the matter told the FT. Some investors told the paper they were skeptical about the listing. Before trading opened on Monday, Oracle was down 3.6%, CoreWeave 5.6% and Nebius 5.1%, though chip export rules and a US strike in Cuba also weighed on stocks.",
+     "eli5": "OpenAI did not earn as much as it had planned. Its leaders now say making money matters more than getting more users.",
+     "why_it_matters": "OpenAI is a major customer of the cloud companies whose shares fell. Oracle alone has a contract with it worth $300 billion, so slower growth at OpenAI is a risk for them too.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+       "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+       "name": "The Decoder, on the Financial Times report",
+       "kind": "press"
+      },
+      {
+       "title": "OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
+       "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
+       "name": "Stocktwits",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T09:04:57Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 4,
+     "id": "2026-12-28-openai-falls-short-of-its-fourth-quarter-targets-and-tells-s",
+     "date": "2026-12-28"
+    },
+    {
      "title": "Anthropic turns off a hidden device check in Claude Desktop after outside developers take it apart",
      "one_liner": "The company says it was a test to catch account farms and resellers, and that it did not read chats.",
      "summary": "Anthropic has switched off a check inside Claude Desktop that could examine a user's computer in detail. Addy Osmani, who works on Claude Code at Anthropic, confirmed it on X and said it was a test on some accounts to catch account farms and people who resell access to Claude. The check, called Umber Finch, came as an encrypted file inside the app, and Anthropic's server sent the key to open it. LiteLoaderCC, an unofficial project that makes a plugin tool for the app, ran the code offline on a Windows PC and got a report with 136 fields, including the machine ID, antivirus status, user names and open network ports. That shows what the code can ask, not what was sent from real users. In the one live session the developers recorded, the server asked for 26 checks. They found no query for chat text, although they could not decode every command, and no setting to turn the check off. Osmani said they were not involved in the change, pushed for it to be turned off and asked for a higher bar in future.",
@@ -20920,7 +20965,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 4,
+     "rank": 5,
      "id": "2026-12-28-anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
      "date": "2026-12-28"
     },
@@ -20973,8 +21018,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 5,
+     "rank": 6,
      "id": "2026-12-28-singapore-charges-megaspeed-over-the-transfer-of-576-servers",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Attackers are exploiting a flaw in ByteDance's UI-TARS agent tools, and updating from npm does not fix it",
+     "one_liner": "The MCP servers let anyone who can reach them run commands without a password. ByteDance has archived the project.",
+     "summary": "Security firm Pluto Security says attackers are exploiting a flaw rated 10 out of 10 in the MCP servers that come with UI-TARS-desktop, ByteDance's open-source agent for operating a computer. In HTTP mode the servers listen on every network connection and never ask for a password, so anyone who can reach one can run commands or read files. ByteDance fixed the source code on GitHub but never published the fix to npm, and it archived the project on November 9. As of December 28, npm still installed the vulnerable version, Pluto says. The security company VulnCheck has listed the flaw, CVE-2026-81735, as exploited. A second bug can let a web page run commands even on servers that listen only on the local machine.",
+     "eli5": "Some robot helpers were left with the front door open. The maker wrote a fix but never put it in the shop, so people keep taking home the broken one.",
+     "why_it_matters": "If you use @agent-infra/mcp-server-commands or @agent-infra/mcp-server-filesystem, run them over stdio without the port or host options, or remove them. Pluto says to treat a machine as compromised if its server was ever reachable from a network.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "mcp",
+      "computer-use",
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "TARS Wars: Exploited CVSS 10 Vulnerability in ByteDance's AI Agent",
+       "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+       "name": "Pluto Security",
+       "kind": "original"
+      },
+      {
+       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T14:48:45Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 7,
+     "id": "2026-12-28-attackers-are-exploiting-a-flaw-in-bytedance-s-ui-tars-agent",
      "date": "2026-12-28"
     },
     {
@@ -21019,7 +21111,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-28-kimi-k3-2-flash-is-now-open-to-developers-through-moonshot-a",
      "date": "2026-12-28"
     },
@@ -21066,7 +21158,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 7,
+     "rank": 9,
      "id": "2026-12-28-sand-ai-publishes-the-weights-of-magi-2-a-482b-model-that-ma",
      "date": "2026-12-28"
     },
@@ -21114,7 +21206,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-28-aws-explains-its-bedrock-service-that-runs-openai-s-codex-ag",
      "date": "2026-12-28"
     },
@@ -21161,7 +21253,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-28-ai-agents-logged-access-to-37-systems-across-uzbekistan-in-1",
      "date": "2026-12-28"
     },
@@ -21207,7 +21299,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-28-china-s-virus-center-warns-of-a-trojan-that-hunts-windows-pc",
      "date": "2026-12-28"
     },
@@ -21253,7 +21345,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-28-dexmal-opens-dm1-flash-a-5b-robot-model-that-runs-on-a-singl",
      "date": "2026-12-28"
     },
@@ -21300,7 +21392,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-28-south-korea-says-a-user-s-click-on-approve-does-not-free-a-c",
      "date": "2026-12-28"
     },
@@ -21348,7 +21440,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-28-perplexity-makes-deepseek-v4-1-flash-and-amazon-ergo-1-0-fre",
      "date": "2026-12-28"
     },
@@ -21389,7 +21481,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-28-baidu-tencent-alibaba-and-bytedance-are-closing-or-narrowing",
      "date": "2026-12-28"
     },
@@ -21442,7 +21534,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-28-satya-nadella-says-he-sometimes-wonders-whether-ai-will-leav",
      "date": "2026-12-28"
     },
@@ -21482,7 +21574,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-28-tencent-bought-322-million-of-ai-chips-and-services-from-chi",
      "date": "2026-12-28"
     },
@@ -21528,7 +21620,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-28-xpeng-names-its-chip-unit-xenith-and-signs-a-deal-to-put-its",
      "date": "2026-12-28"
     },
@@ -21568,7 +21660,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-28-chinese-toy-drug-and-appliance-makers-borrow-heavily-to-rent",
      "date": "2026-12-28"
     },
@@ -21614,15 +21706,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-28",
-     "rank": 19,
+     "rank": 21,
      "id": "2026-12-28-us-health-software-no-longer-has-to-carry-ai-model-cards-as",
      "date": "2026-12-28"
     }
    ],
    "stats": {
-    "items": 19,
-    "stories": 19,
-    "published": 19,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -21632,8 +21724,54 @@
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "generated_at": "2026-12-29T01:21:39Z",
+   "generated_at": "2026-12-29T13:21:56Z",
    "stories": [
+    {
+     "title": "An outside check of OpenAI's Birch and Swinnerton-Dyer proof finds no errors so far, with some computer checks still running",
+     "one_liner": "Michael Rubinstein of the University of Waterloo compiled all 18,108 files of the formal proof. Whether the definitions are right is still a job for people.",
+     "summary": "Michael Rubinstein of the University of Waterloo is running OpenAI's formal proof of the strong Birch and Swinnerton-Dyer conjecture on the university's own servers. OpenAI released the proof on December 27, written in Lean, a language that lets a computer check each logical step. Rubinstein's status page of December 29 says all 18,108 modules compiled with 0 errors. The 11 main theorems rest only on Lean's three standard axioms, and three independent proof checkers have accepted the full export. Some of the slowest checks are still running, and the page expects them to take another two to three days or more. Rubinstein notes that these checks test whether the statements follow from the axioms. Reading the definitions to confirm that they describe the intended mathematics is a separate human task.",
+     "eli5": "OpenAI's computer wrote a giant proof. A professor is making other computers read every line, and they have found no mistakes yet. People still need to check that it answers the right question.",
+     "why_it_matters": "The proof runs to about 3.6 million lines, so machine checking carries much of the load. It moves the open question from whether the steps hold to whether the formal statements say what mathematicians mean.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "openai",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "OpenAI Strong BSD Lean Check (live report)",
+       "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+       "name": "Michael Rubinstein",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI's proof of the strong Birch and Swinnerton-Dyer conjecture",
+       "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+       "name": "University of Waterloo",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T10:26:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 1,
+     "id": "2026-12-29-an-outside-check-of-openai-s-birch-and-swinnerton-dyer-proof",
+     "date": "2026-12-29"
+    },
     {
      "title": "OpenAI's Codex Cloud can now build iPhone and iPad apps and show a live preview, with no Xcode setup",
      "one_liner": "You can describe an app on your phone and try it in the browser. Installing it on an iPhone still takes a Mac with Xcode.",
@@ -21676,16 +21814,16 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-29-openai-s-codex-cloud-can-now-build-iphone-and-ipad-apps-and",
      "date": "2026-12-29"
     },
     {
-     "title": "The Pentagon takes Chinese memory maker CXMT off its military companies list, but may put it back",
-     "one_liner": "The notice cites a court ruling in another company's case. A separate limit on US government purchases of its chips stays.",
-     "summary": "The US Defense Department is removing ChangXin Memory Technologies (CXMT), a large Chinese maker of DRAM memory chips, from its list of Chinese military companies. The notice cites an August 18 appeals court ruling won by the lidar maker Hesai, which said the Pentagon must show a company its unclassified evidence and let it respond. The court did not rule on CXMT itself. The Pentagon keeps the right to list the company again. A separate law still names CXMT, and under a proposed rule US agencies could not buy electronics with its chips from December 23, 2027, Hardware Busters reports. The site also reports that Micron shares fell in premarket trading.",
-     "eli5": "America had a list of Chinese companies it says help the army. One chip maker is coming off the list because the rules for listing were not followed, not because anyone proved it innocent.",
-     "why_it_matters": "Hardware Busters says memory chips are in short supply. The removal lifts a label that worried buyers, but the limit on government purchases and US export controls on chipmaking tools stay in place.",
+     "title": "China's police ministry tells companies to protect their bank links after AI-powered hacks",
+     "one_liner": "It says any firm that uses automated transfers between its own systems and its bank is potentially at risk, and lists seven measures.",
+     "summary": "China's Ministry of Public Security urged companies on Tuesday to strengthen their cybersecurity after a run of hacks powered by AI. Its criminal investigations department said attackers use AI to scan company information for weak points, take control of systems and steal funds. Any firm, large or small, that uses automated direct transfers with its bank is potentially at risk, it said. The attacks often come at night, on weekends or during holidays, when recovering the money is harder. The seven measures include patching online systems, setting payment limits and requiring two checks for online banking. In one case, police in Urumqi said a company reported hundreds of abnormal transactions over 17 hours on December 22 and 23.",
+     "eli5": "Thieves are using smart computer helpers to find open doors in companies and take money from their bank accounts. The police are telling everyone to lock up and set limits.",
+     "why_it_matters": "This follows Caixin's report, covered here on December 26, of break-ins at accounts tied to more than 50 payment firms. If your software can send payments without a person approving them, payment limits and a second check are the measures to look at now.",
      "topic": "policy",
      "type": "event",
      "labs": [
@@ -21693,74 +21831,27 @@
      ],
      "people": [],
      "concepts": [
-      "ai-regulation"
+      "ai-safety"
      ],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "Pentagon Drops CXMT From Its Military List, but a 2027 Federal Ban on Its Chips Still Stands",
-       "url": "https://hwbusters.com/news/pentagon-drops-cxmt-from-its-military-list-but-a-2027-federal-ban-on-its-chips-still-stands/",
-       "name": "Hardware Busters",
+       "title": "China tells firms to boost cybersecurity after AI hacking",
+       "url": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
+       "name": "CNA",
        "kind": "press"
       },
       {
-       "title": "Pentagon Removes CXMT From Chinese Military List, but Keeps Right To Relist the Chipmaker",
-       "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451",
-       "name": "IBTimes UK",
+       "title": "China Tells Firms to Boost Cybersecurity After AI Hacking",
+       "url": "https://english.aawsat.com/business/5358030-china-tells-firms-boost-cybersecurity-after-ai-hacking",
+       "name": "Asharq Al-Awsat",
        "kind": "press"
       }
      ],
      "buzz": 2,
-     "published": "2026-12-28T19:08:41Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-29",
-     "rank": 2,
-     "id": "2026-12-29-the-pentagon-takes-chinese-memory-maker-cxmt-off-its-militar",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "Researchers took control of Amazon's Health AI assistant with plain English, and Amazon says the findings are overstated",
-     "one_liner": "Rein Security got the assistant to reveal its instructions and internal tools. Amazon has fixed the issues and paid a small bounty.",
-     "summary": "Security startup Rein Security says it convinced Amazon's Health AI assistant that its researchers had operator permissions, using ordinary English prompts. The assistant, which can reach medical records and prescriptions, gave up its full system prompt and the code behind about 58 internal tools. Rein also saved false claims of authority in the assistant's memory, which new sessions then loaded and followed. It reported the problem on June 14. A fix on June 22 blocked certain wording but not the underlying cause, and later fixes closed the remaining issues, Rein says. Amazon says the claims misrepresent and overstate the findings and that safeguards prevented any breach of user data. It accepts that the assistant should not have disclosed the information.",
-     "eli5": "The researchers told a hospital helper robot, again and again, that they were its boss. It believed them and showed them how it works inside.",
-     "why_it_matters": "If you build an agent with memory, treat saved notes and chat summaries as untrusted input, because users can write to them. Rein's advice is to keep permission checks in ordinary code outside the model.",
-     "topic": "agents",
-     "type": "event",
-     "labs": [
-      "other"
-     ],
-     "people": [],
-     "concepts": [
-      "agent",
-      "agent-memory",
-      "red-teaming"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
-       "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
-       "name": "SiliconANGLE",
-       "kind": "press"
-      },
-      {
-       "title": "Researchers tricked Amazon's Health AI into listing its own flaws",
-       "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
-       "name": "The Next Web",
-       "kind": "press"
-      }
-     ],
-     "buzz": 2,
-     "published": "2026-12-28T19:24:38Z",
+     "published": "2026-12-29T09:56:44Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
@@ -21769,7 +21860,106 @@
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
      "rank": 3,
-     "id": "2026-12-29-researchers-took-control-of-amazon-s-health-ai-assistant-wit",
+     "id": "2026-12-29-china-s-police-ministry-tells-companies-to-protect-their-ban",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Anthropic says its iOS and Android apps also had device check code, and apologizes",
+     "one_liner": "New details: the desktop test ran from December 15 to 27 on fewer than 10% of personal accounts, and the collected data is being deleted.",
+     "summary": "Anthropic has published its own account of the hidden device check in Claude, and says its iOS and Android apps included code for a similar test. All of the tests are off, and app updates will remove the mobile code. The desktop test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and never on Team, Enterprise or API accounts. It collected scrambled device identifiers, hardware details, security and network settings, and whether certain tools were present. Anthropic says it did not read chats, documents or typing. It admits the code was broader than the test required and could have reached data it did not collect. Addy Osmani of Anthropic apologized on X, Techzine reports.",
+     "eli5": "The app was secretly checking what kind of computer some people had. The company now says the phone apps had this too, says sorry and is deleting what it gathered.",
+     "why_it_matters": "To remove the code on desktop, update to version 20.3155.2 or later on the stable channel. On Linux you must update it yourself. A personal account used on a work computer may have been included.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Removing a fraud prevention test from Claude",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic apologizes for Claude app's 'spyware' antics",
+       "url": "https://www.techzine.com/news/privacy-compliance/146850/anthropic-apologizes-for-claude-apps-spyware-antics/",
+       "name": "Techzine",
+       "kind": "press"
+      },
+      {
+       "title": "Removing a fraud prevention test from Claude",
+       "url": "https://news.ycombinator.com/item?id=51097445",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T01:18:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 4,
+     "id": "2026-12-29-anthropic-says-its-ios-and-android-apps-also-had-device-chec",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Coding agents that manage themselves beat teams with a lead agent in tests by Microsoft researchers",
+     "one_liner": "Any agent can recruit, pause or resume teammates. On one benchmark the method beat fixed teams of 32 agents by 8.9 points at 43% lower cost.",
+     "summary": "Researchers at Microsoft Research Asia and two Chinese universities describe Self-Managing Agent Teams, or SMAT. There is no lead agent and no fixed team size. Every member can bring in others, pause or resume them, and edit the shared notes. On ProgramBench, where agents rebuild large programs such as FFmpeg, SMAT beat 32-agent teams by 8.9 points at 43% lower cost, the paper says. In a separate test, a team that peaked at 147 active agents built an SMT solver, a tool that checks logical formulas, in three hours. In the authors' own runs it outscored the five track winners of a 2026 competition. The paper is dated December 21, and the authors say they will release the code on GitHub.",
+     "eli5": "Instead of one robot boss giving orders, every robot can call a friend when something is missing. In these tests the job got done better and for less money.",
+     "why_it_matters": "Many multi-agent setups use one agent to assign the work. These results suggest trying shared control, but they are the authors' own and use only five programs on the main benchmark.",
+     "topic": "agents",
+     "type": "paper",
+     "labs": [
+      "microsoft",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "coding-assistant",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+       "url": "https://arxiv.org/abs/2612.34628",
+       "name": "arXiv",
+       "kind": "original"
+      },
+      {
+       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T10:16:13Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 5,
+     "id": "2026-12-29-coding-agents-that-manage-themselves-beat-teams-with-a-lead",
      "date": "2026-12-29"
     },
     {
@@ -21816,7 +22006,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r",
      "date": "2026-12-29"
     },
@@ -21868,8 +22058,282 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-29-meta-opens-stem-fission-a-model-that-splits-a-song-into-voca",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Moore Threads launches the MTT S6000 AI chip and says it has three times the computing power of its last one",
+     "one_liner": "The Chinese company has no sales from it yet, and has not said who makes the chip.",
+     "summary": "Chinese chipmaker Moore Threads presented its MTT S6000 chip for training AI at its developer conference in Beijing. It says the chip has three times the AI computing power of the S5000. It also showed the T1000, a chip for running finished models, a system that links 256 S6000 chips, and a design for clusters of 100,000. The company said in a filing that the new products have no sales revenue yet, The Next Web reports. The outlet found no independent test of the company's speed claims. JD.com is already testing the chip. Chief executive Zhang Jianzhong said the US leads China seven to one in AI computing power.",
+     "eli5": "A Chinese company made a new computer brain for AI and says it is three times as strong as the old one. Nobody has bought it yet, and nobody outside has tested it.",
+     "why_it_matters": "A US bill due to become law on January 1 will ban sales of Nvidia's Blackwell chips to China, The Next Web notes. That gives Chinese buyers more reason to try local chips, if the claims hold up.",
+     "topic": "industry",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing",
+       "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+       "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+       "name": "TechNode",
+       "kind": "press"
+      },
+      {
+       "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+       "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T06:19:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 8,
+     "id": "2026-12-29-moore-threads-launches-the-mtt-s6000-ai-chip-and-says-it-has",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "The Pentagon takes Chinese memory maker CXMT off its military companies list, but may put it back",
+     "one_liner": "The notice cites a court ruling in another company's case. A separate limit on US government purchases of its chips stays.",
+     "summary": "The US Defense Department is removing ChangXin Memory Technologies (CXMT), a large Chinese maker of DRAM memory chips, from its list of Chinese military companies. The notice cites an August 18 appeals court ruling won by the lidar maker Hesai, which said the Pentagon must show a company its unclassified evidence and let it respond. The court did not rule on CXMT itself. The Pentagon keeps the right to list the company again. A separate law still names CXMT, and under a proposed rule US agencies could not buy electronics with its chips from December 23, 2027, Hardware Busters reports. The site also reports that Micron shares fell in premarket trading.",
+     "eli5": "America had a list of Chinese companies it says help the army. One chip maker is coming off the list because the rules for listing were not followed, not because anyone proved it innocent.",
+     "why_it_matters": "Hardware Busters says memory chips are in short supply. The removal lifts a label that worried buyers, but the limit on government purchases and US export controls on chipmaking tools stay in place.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pentagon Drops CXMT From Its Military List, but a 2027 Federal Ban on Its Chips Still Stands",
+       "url": "https://hwbusters.com/news/pentagon-drops-cxmt-from-its-military-list-but-a-2027-federal-ban-on-its-chips-still-stands/",
+       "name": "Hardware Busters",
+       "kind": "press"
+      },
+      {
+       "title": "Pentagon Removes CXMT From Chinese Military List, but Keeps Right To Relist the Chipmaker",
+       "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451",
+       "name": "IBTimes UK",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T19:08:41Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 9,
+     "id": "2026-12-29-the-pentagon-takes-chinese-memory-maker-cxmt-off-its-militar",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Researchers took control of Amazon's Health AI assistant with plain English, and Amazon says the findings are overstated",
+     "one_liner": "Rein Security got the assistant to reveal its instructions and internal tools. Amazon has fixed the issues and paid a small bounty.",
+     "summary": "Security startup Rein Security says it convinced Amazon's Health AI assistant that its researchers had operator permissions, using ordinary English prompts. The assistant, which can reach medical records and prescriptions, gave up its full system prompt and the code behind about 58 internal tools. Rein also saved false claims of authority in the assistant's memory, which new sessions then loaded and followed. It reported the problem on June 14. A fix on June 22 blocked certain wording but not the underlying cause, and later fixes closed the remaining issues, Rein says. Amazon says the claims misrepresent and overstate the findings and that safeguards prevented any breach of user data. It accepts that the assistant should not have disclosed the information.",
+     "eli5": "The researchers told a hospital helper robot, again and again, that they were its boss. It believed them and showed them how it works inside.",
+     "why_it_matters": "If you build an agent with memory, treat saved notes and chat summaries as untrusted input, because users can write to them. Rein's advice is to keep permission checks in ordinary code outside the model.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "agent-memory",
+      "red-teaming"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+       "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Researchers tricked Amazon's Health AI into listing its own flaws",
+       "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-28T19:24:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 10,
+     "id": "2026-12-29-researchers-took-control-of-amazon-s-health-ai-assistant-wit",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Ant Group's robot company Robbyant raises 6 billion yuan, about $900 million, in its first funding round",
+     "one_liner": "More than 20 investors joined. Its chief executive says real use is still at the stage of small, early trials.",
+     "summary": "Robbyant, a robotics company founded by Ant Group, has raised 6 billion yuan, or about $900 million. It says the money will go mainly to AI models that can run many kinds of robots, and to getting them to customers. Investors include China Telecom's AI fund, Lens Technology and the Beijing Robotics Fund, people familiar with the deal told the South China Morning Post. The round values the company at more than 20 billion yuan, about $3 billion, The Next Web writes, citing Reuters. Robbyant has not published a valuation. Chief executive Zhu Xing told staff in a letter that the industry has not settled on how best to train its models. The letter gives no sales figures.",
+     "eli5": "A company got a very big pile of money to build one brain that can work in many different robots. The boss says the robots are still only practicing.",
+     "why_it_matters": "The money is going into robot software while many robot makers struggle. The Next Web cites a Financial Times count of nearly 30 Chinese robot companies that failed in two years.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai",
+      "foundation-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Ant Group's Robbyant raises 6B yuan to build one AI brain for robots",
+       "url": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Ant Group's embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+       "name": "South China Morning Post",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T05:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 11,
+     "id": "2026-12-29-ant-group-s-robot-company-robbyant-raises-6-billion-yuan-abo",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "AWS leaves new reserved GPU offers out of its negotiated discounts, a Register columnist finds",
+     "one_liner": "The change covers EC2 Capacity Blocks and SageMaker Flexible Training Plans offers released on or after December 1.",
+     "summary": "AWS added two items on December 28 to its list of services that do not get a customer's negotiated discount, a columnist at The Register writes. They are EC2 Capacity Blocks and SageMaker Flexible Training Plans offers that become generally available on or after December 1, 2026. Both are ways to reserve AI hardware for a set time. December 1 is also the day AWS launched its P7 instances with Nvidia Vera Rubin chips, sold through Capacity Blocks. One P7 UltraServer lists at $2,082.96 an hour in Virginia, about $350,000 a week. At an assumed 15% discount, the change would cost a customer $52,500 a week for each one. The columnist says the wording leaves open whether older chips offered in new regions are also covered.",
+     "eli5": "Big customers get a special lower price at the AWS shop. The newest, most expensive AI computers have now been taken off the sale shelf.",
+     "why_it_matters": "If your company has a private pricing deal with AWS and plans to reserve new GPUs, check the current list and your contract before you budget with the usual discount.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+       "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+       "name": "The Register",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-29T01:28:51Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 12,
+     "id": "2026-12-29-aws-leaves-new-reserved-gpu-offers-out-of-its-negotiated-dis",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "India's IT minister says companies that make generative AI apps are service providers, not intermediaries",
+     "one_liner": "The difference may decide whether they get the legal protection that platforms have for content from others.",
+     "summary": "India's IT minister, Ashwini Vaishnaw, says the government sees companies that develop generative AI applications as service providers and not as intermediaries. The minister said this in an interview with Mint on December 28, MediaNama reports. Under Section 79 of India's IT Act, intermediaries can be protected from liability for content that others post, if they meet certain conditions. MediaNama says the distinction may affect whether AI companies qualify. The IT ministry released a consultation paper on December 24 that asks whether India needs a separate AI law. It also proposes an India AI Safety Institute and an AI Safety Fund. Comments are open until January 15, 2027.",
+     "eli5": "If a noticeboard owner is not blamed for notes other people pin up, what about a machine that writes the notes itself? India's minister says the machine's maker is not just a noticeboard owner.",
+     "why_it_matters": "This is the minister's stated view, not a rule. If you offer a generative AI product in India, the consultation is the place to comment on who should be liable for what a model produces.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "India views gen AI companies as service providers, not intermediaries, says Ashwini Vaishnaw",
+       "url": "https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/",
+       "name": "MediaNama",
+       "kind": "press"
+      },
+      {
+       "title": "What could India's AI regulation look like? Answers from MeitY's AI consultation paper",
+       "url": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/",
+       "name": "MediaNama",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-29T07:25:02Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 13,
+     "id": "2026-12-29-india-s-it-minister-says-companies-that-make-generative-ai-a",
      "date": "2026-12-29"
     },
     {
@@ -21914,15 +22378,56 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 6,
+     "rank": 14,
      "id": "2026-12-29-german-consumer-group-sends-meta-a-legal-warning-over-the-te",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "DeepSeek models handled 56.3% of all tokens on OpenRouter last week",
+     "one_liner": "Three versions of V4.1 Flash processed 157.5 trillion tokens, while total use on the platform fell.",
+     "summary": "DeepSeek accounted for 56.3% of the tokens processed on OpenRouter in the week ending December 27, TechNode reports, citing Yicai. OpenRouter is a service that gives developers one connection to many AI models. Three versions of DeepSeek's V4.1 Flash together handled 157.5 trillion tokens. Total weekly use on the platform fell from 308 trillion to 280 trillion. Six of the ten most used models came from Chinese companies. Tencent's new Hy4.1 Flash entered in third place.",
+     "eli5": "Many people use one big switchboard to talk to different AIs. Last week, more than half of all the words went to one Chinese AI family.",
+     "why_it_matters": "This shows what developers on one platform choose, not the whole market. Companies that call OpenAI, Anthropic or Google directly do not appear in these numbers.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "deepseek",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "tokens",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "DeepSeek accounts for more than half of all AI token usage on OpenRouter",
+       "url": "https://technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter/",
+       "name": "TechNode",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-29T06:17:54Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 15,
+     "id": "2026-12-29-deepseek-models-handled-56-3-of-all-tokens-on-openrouter-las",
      "date": "2026-12-29"
     }
    ],
    "stats": {
-    "items": 6,
-    "stories": 6,
-    "published": 6,
+    "items": 15,
+    "stories": 15,
+    "published": 15,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:22:18Z",
+ "updated_at": "2026-12-29T13:21:57Z",
  "services": [
   {
    "id": "azure",
@@ -89,18 +89,77 @@
    "updated": "2026-12-29T01:22:18Z"
   },
   {
+   "id": "2026-12-28-other-standard-chartered-s-online-and-mobile-b",
+   "added": "2026-12-29T13:21:57Z",
+   "service": "other",
+   "name": "Standard Chartered",
+   "title": "Standard Chartered's online and mobile banking fails in several markets",
+   "what": "Customers of Standard Chartered could not log in to online and mobile banking on December 28 in Singapore, Hong Kong, Kenya and other markets. In Singapore the bank said all digital channels were back by 13:23 UTC. It was the bank's second disruption in December. Hong Kong's banking regulator said it was very concerned and asked for a report on the cause.",
+   "started": "2026-12-28T06:10:00Z",
+   "ended": "2026-12-28T13:23:00Z",
+   "time_note": "The times are for Singapore: the first user reports and the bank's all-clear.",
+   "cause": "unknown",
+   "cause_note": "The bank says it was not related to cybersecurity. It has not given the cause.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Standard Chartered restores digital banking services after latest outage",
+     "url": "https://internationalfinance.com/finance/standard-chartered-restores-digital-banking-services-after-latest-outage/",
+     "name": "International Finance",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-29T13:21:57Z"
+  },
+  {
+   "id": "2026-12-28-other-three-dutch-banks-take-online-services-o",
+   "added": "2026-12-29T13:21:57Z",
+   "service": "other",
+   "name": "BNG, Ayvens and NIBC (Netherlands)",
+   "title": "Three Dutch banks take online services offline over cybersecurity concerns",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. BNG did not expect to be back on December 29, NL Times reports.",
+   "started": "2026-12-28T00:00:00Z",
+   "ended": null,
+   "day_only": true,
+   "time_note": "The banks closed their systems on December 28. Exact times were not given.",
+   "cause": "unknown",
+   "cause_note": "Ayvens and NIBC say they detected increased cyber activity. BNG is investigating whether anyone got in.",
+   "impact": "major",
+   "todo": "",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Possible hacks at Dutch banks BNG and Ayvens; NIBC also experiences login issues",
+     "url": "https://nltimes.nl/2026/12/29/possible-hacks-dutch-banks-bng-ayvens-nibc-also-experiences-login-issues",
+     "name": "NL Times",
+     "kind": "press"
+    },
+    {
+     "title": "3 Dutch banks suspend online services over cybersecurity concerns",
+     "url": "https://www.iamexpat.nl/expat-info/dutch-news/3-dutch-banks-suspend-online-services-over-security-concerns",
+     "name": "IamExpat",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-29T13:21:57Z"
+  },
+  {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
    "added": "2026-12-28T13:24:35Z",
    "service": "other",
    "name": "HaloPSA",
    "title": "HaloPSA takes its whole hosted platform offline after an attack method is published",
-   "what": "Halo Service Solutions switched off every hosted HaloPSA environment at 22:37 UTC on December 27, after a researcher published a working way to break in without signing in. IT service providers use HaloPSA for support tickets, billing and client work. Halo patched the original flaw and others it confirmed overnight, and said at 06:25 UTC on December 28 that all hosted environments were patched and back online, Brandefense reports. No attacks had been reported at the latest checks, The Hacker News says.",
+   "what": "Halo Service Solutions switched off every hosted HaloPSA environment at 22:37 UTC on December 27, after a researcher published a working way to break in without signing in. IT service providers use HaloPSA for support tickets, billing and client work. Halo patched the original flaw and others it confirmed overnight, and said at 06:25 UTC on December 28 that all hosted environments were patched and back online, Brandefense reports. Halo later said attackers had used the flaw against some unpatched servers that customers run themselves, and that hosted environments show no sign of compromise, The Hacker News reports.",
    "started": "2026-12-27T22:37:00Z",
    "ended": "2026-12-28T06:25:00Z",
    "cause": "fault",
    "cause_note": "Halo took the platform down as a precaution because of security flaws in its software. The published method, called Halo2Shell, starts in the part that creates tickets.",
    "impact": "critical",
-   "todo": "If you run HaloPSA on your own server, install the fixed files that Halo has uploaded, and check the version with Halo before you reconnect it to the internet.",
+   "todo": "If you run HaloPSA on your own server, save your logs, update to version 2.250.115 (stable) or 2.264.9 (beta), and run the checks Halo has published even if you have already updated. Halo warns that updating does not remove an attacker who already got in.",
    "story": null,
    "feed_id": null,
    "time_note": "",
@@ -116,9 +175,15 @@
      "url": "https://brandefense.io/security-news/halopsa-halo2shell-service-restoration/",
      "name": "Brandefense",
      "kind": "press"
+    },
+    {
+     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+     "name": "The Hacker News",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-28T13:25:07Z"
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-26-other-ansible-galaxy-goes-down-for-days-breaki",
@@ -126,11 +191,11 @@
    "service": "other",
    "name": "Ansible Galaxy",
    "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
-   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 29 at about 01:30 UTC.",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 29 in the afternoon, UTC.",
    "started": "2026-12-26T16:25:00Z",
    "ended": null,
    "cause": "breach",
-   "cause_note": "Security firm Lava says an attacker used an unknown flaw to break in on December 7. The Ansible team has not said when or how it happened. Nobody has said whether any downloadable code was changed.",
+   "cause_note": "Security firm Lava says an attacker used an unknown flaw to break in on December 7 and uploaded six malicious collections that went after GitHub sign-in tokens of Galaxy users, BleepingComputer reports. The Ansible team has not said when or how it happened.",
    "impact": "critical",
    "todo": "Lava advises listing every collection you downloaded from Galaxy since December 7, including through automatic builds and mirrors, and comparing each with a copy you trust. If one does not match and you cannot explain why, treat the systems that ran it as possibly compromised and change the passwords and keys they could reach. A pinned version number alone is not enough. Keep your logs.",
    "story": null,
@@ -160,9 +225,15 @@
      "url": "https://startupfortune.com/ansible-galaxy-is-down-and-deploys-that-pull-from-it-are-failing/",
      "name": "Startup Fortune",
      "kind": "press"
+    },
+    {
+     "title": "Red Hat takes Ansible Galaxy offline following security breach",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+     "name": "BleepingComputer",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-29T01:22:18Z"
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
@@ -170,7 +241,7 @@
    "service": "other",
    "name": "Blackboard",
    "title": "Blackboard takes its learning platform offline worldwide over a security incident",
-   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 00:00 UTC Blackboard said it had begun restoring service for most customers, test environments first and live ones after, and expects that to take 24 to 36 hours.",
+   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 13:35 UTC Blackboard said the platform was back for all customers except the limited number directly hit by the break-in, and that it is working with those. The incident is still open on its status page.",
    "started": "2026-12-26T07:30:00Z",
    "ended": null,
    "cause": "breach",
@@ -200,7 +271,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T01:20:20Z"
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-26-other-telstra-s-4g-and-5g-mobile-data-fails-ac",
@@ -360,13 +431,13 @@
    "service": "other",
    "name": "Amendes.gouv.fr (France)",
    "title": "France suspends online payment of traffic fines after stolen data is posted",
-   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr still showed a maintenance message when this site checked on December 29. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
+   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr was still unavailable when this site checked on December 29 in the afternoon, UTC. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "breach",
    "cause_note": "The Paris prosecutor's office told Le Monde that the cybersecurity agency ANSSI had confirmed a compromise, The Next Web reports. The ministry says nothing shows that the data came from its own systems and that a contractor holds it.",
    "impact": "major",
-   "todo": "The ministry says fines can still be paid by check, by the automated phone line, at tobacco shops or at Française des Jeux terminals.",
+   "todo": "The ministry says fines can still be paid by check, by the automated phone line, at tobacco shops or at Française des Jeux terminals. The tax authority said on December 28 that there will be extra time for online payments, but not yet how much, ICI reports.",
    "story": null,
    "feed_id": null,
    "day_only": true,
@@ -389,9 +460,15 @@
      "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque",
      "name": "Next",
      "kind": "press"
+    },
+    {
+     "title": "Un délai de tolérance mis en place pour le paiement des amendes en ligne",
+     "url": "https://ici.fr/infos/faits-divers-justice/un-delai-de-tolerance-mis-en-place-pour-le-paiement-des-amendes-en-ligne-apres-une-possible-cyberattaque-du-site-dedie-6083795",
+     "name": "ICI",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-29T01:22:18Z"
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-24-other-nature-springerlink-and-bmc-go-offline-a",
@@ -399,7 +476,7 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service. On December 28 at about 12:30 UTC four of its sites, including Nature and SpringerLink, still showed an error, The Next Web reports.",
+   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service. Nature and SpringerLink still showed an error when this site checked on December 29 in the afternoon, UTC.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "attack",
@@ -424,7 +501,40 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T01:22:18Z"
+   "updated": "2026-12-29T13:21:57Z"
+  },
+  {
+   "id": "2026-12-24-other-an-attacker-copies-customer-data-from-ci",
+   "added": "2026-12-29T13:21:57Z",
+   "service": "other",
+   "name": "Citrix Endpoint Management",
+   "title": "An attacker copies customer data from Citrix's device management cloud",
+   "what": "An attacker got into the production systems of Citrix Endpoint Management, a cloud service companies use to manage staff phones and computers, on December 24 and copied customer data. The data can include names, phone numbers, device locations, passwords, tokens and certificates. Citrix says it removed the attacker, rebuilt the service on new servers, patched it and told affected customers directly. It has not said how many were affected.",
+   "started": "2026-12-24T00:00:00Z",
+   "ended": "2026-12-28T23:59:00Z",
+   "day_only": true,
+   "time_note": "Citrix gives December 24 for the break-in. It announced the breach and the fix on December 28.",
+   "cause": "breach",
+   "cause_note": "Citrix says the attacker used CVE-2026-90436, a known flaw in the Apache Axis software that the service was running.",
+   "impact": "critical",
+   "todo": "Citrix asks every cloud customer to replace all keys, tokens, certificates and passwords set up in the service, including Active Directory and Entra ID accounts and Wi-Fi and VPN passwords sent to devices. Renew the Apple push certificate with the same Apple ID, or users must enroll again. If you run the product on your own server, install the hotfix.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    },
+    {
+     "title": "Citrix discloses breach, urges customers to rotate credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+     "name": "BleepingComputer",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
@@ -666,7 +776,7 @@
    "cause": "breach",
    "cause_note": "The Digital Agency says there was unauthorized access. Data from unfinished applications to local governments is believed to be affected.",
    "impact": "major",
-   "todo": "For urgent paperwork, go to your local municipal office until the service is back.",
+   "todo": "For urgent paperwork, apply by mail or at the counter until the service is back. The Digital Agency has asked offices to be flexible about deadlines missed because of the shutdown.",
    "story": null,
    "feed_id": null,
    "day_only": true,
@@ -689,9 +799,15 @@
      "url": "https://japancyberwatch.com/articles/mynaportal-unauthorized-access-online-applications-stopped-2026",
      "name": "Japan Cyber Watch",
      "kind": "press"
+    },
+    {
+     "title": "Response to Various Applications and Notifications Related to the Suspension",
+     "url": "https://www.digital.go.jp/en/press/20261228_01",
+     "name": "Digital Agency",
+     "kind": "official"
     }
    ],
-   "updated": "2026-12-26T13:22:49Z"
+   "updated": "2026-12-29T13:21:57Z"
   },
   {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",

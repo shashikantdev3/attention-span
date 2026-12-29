@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:22:19Z",
+ "updated_at": "2026-12-29T13:22:14Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,53 @@
  ],
  "posts": [
   {
+   "id": "bsky-marcorus.bsky.social-3n5sjaxps5s23",
+   "person": "marco-russo",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/marcorus.bsky.social/post/3n5sjaxps5s23",
+   "posted_at": "2026-12-29T11:08:03Z",
+   "text": "2026 was the year AI became effective at writing DAX: a leading indicator for solving the Millennium Prize problems?\n\n2026 recap, why I'm still optimistic, and 2027 plans. Happy New Year!\nhttps://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/?aff=bsky\n#dax #powerbi",
+   "links": [
+    {
+     "text": "https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/?aff=bsky",
+     "url": "https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/?aff=bsky"
+    }
+   ],
+   "context": null,
+   "likes": 1,
+   "reposts": 0,
+   "via": "feed",
+   "meaning": "Russo says 2026 was the year AI became effective at writing DAX, the formula language of Power BI, and links to a recap of the year with plans for 2027 and reasons to stay optimistic.",
+   "concepts": [
+    "copilot-in-power-bi"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137782466043654191",
+   "platform": "x",
+   "url": "https://x.com/addyosmani/status/2137782466043654191",
+   "posted_at": "2026-12-29T05:27:12Z",
+   "date_only": false,
+   "text": "I want to say that we're sorry.\n\nThis system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.\n\nPeople have every right to be upset… https://t.co/ijcoJjHZPL",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I want to say that we&#39;re sorry.<br><br>This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn&#39;t okay at all, whatever our reasons were.<br><br>People have every right to be upset… <a href=\"https://t.co/ijcoJjHZPL\">https://t.co/ijcoJjHZPL</a></p>&mdash; Addy Osmani (@addyosmani) <a href=\"https://x.com/addyosmani/status/2137782466043654191?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "addy-osmani",
+   "note": "Osmani apologizes for the hidden device check in the Claude apps",
+   "meaning": "Osmani apologizes for the hidden device check in the Claude apps. The post says Anthropic should have been far more open about it, that the code was broader than needed, and that people have every right to be upset.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-29-anthropic-says-its-ios-and-android-apps-also-had-device-chec",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
    "id": "x-2137619257206976604",
    "platform": "x",
    "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
@@ -2027,13 +2074,32 @@
    "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
    "links": [],
    "context": null,
-   "likes": 58,
+   "likes": 64,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had the AI model Astra compare 32 Gartner Hype Cycle charts with Hacker News coverage and UK job ads. According to Mollick, the charts showed little sign of predicting either, and no complete cycle turned up.",
    "concepts": [
     "agent"
    ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137568257704165653",
+   "platform": "x",
+   "url": "https://x.com/emollick/status/2137568257704165653",
+   "posted_at": "2026-12-28T15:16:01Z",
+   "date_only": false,
+   "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern.\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Gartner put out this very weird Hype Cycle for AI.<br><br>So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) &amp; compared them to Hacker News coverage &amp; UK job ads. Little pattern.<br><br>And in 32 Hype Cycles, it couldn’t find a single complete cycle <a href=\"https://t.co/UZnT3KD19R\">pic.twitter.com/UZnT3KD19R</a></p>&mdash; Ethan Mollick (@emollick) <a href=\"https://x.com/emollick/status/2137568257704165653?ref_src=twsrc%5Etfw\">December 28, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "ethan-mollick",
+   "note": "Mollick post shared on Hacker News",
+   "meaning": "Mollick had an AI model compare 32 Gartner Hype Cycle charts with Hacker News coverage and UK job ads. It found little pattern and not one complete cycle, which puts the well-known curve in doubt.",
+   "concepts": [],
    "story": null,
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
@@ -2142,7 +2208,7 @@
     "title": "Worlds inside things",
     "text": "Open a stopped pocket watch and find a tiny town frozen among its wheels. Then go further in."
    },
-   "likes": 28,
+   "likes": 29,
    "reposts": 1,
    "via": "feed",
    "meaning": "Mollick asked Claude to come up with a new game or toy and build it. After some back and forth it made 'Worlds inside things', which he calls adorable, though he warns it may slow your computer down.",
