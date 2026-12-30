@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:22:14Z",
+ "updated_at": "2026-12-30T01:22:19Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,156 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5ttnvfiw22y",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y",
+   "posted_at": "2026-12-29T23:46:54Z",
+   "text": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions from the CEO of Microsoft AI.",
+   "links": [],
+   "context": null,
+   "likes": 32,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick points to a gap between what the rest of Microsoft says in public about the future of AI and the 15 predictions from the CEO of Microsoft AI.",
+   "concepts": [],
+   "story": "2026-12-29-microsoft-ai-chief-mustafa-suleyman-predicts-that-ai-will-be",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138041488231879045",
+   "platform": "x",
+   "url": "https://x.com/alexandr_wang/status/2138041488231879045",
+   "posted_at": "2026-12-29T22:36:28Z",
+   "date_only": false,
+   "text": "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore… https://t.co/9BbXRk72nF",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that&#39;s on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore… <a href=\"https://t.co/9BbXRk72nF\">https://t.co/9BbXRk72nF</a></p>&mdash; Alexandr Wang (@alexandr_wang) <a href=\"https://x.com/alexandr_wang/status/2138041488231879045?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "alexandr-wang",
+   "note": "Wang apologizes for language in the leaked recording (embedded by The Verge and Engadget)",
+   "meaning": "Meta's AI chief apologizes for the language he used at a private event last summer, calling it dumb and wrong. He says he had been specifically asked to explore a topic there; the post is cut off at that point.",
+   "concepts": [],
+   "story": "2026-12-30-meta-s-ai-chief-apologizes-after-a-leaked-recording-in-which",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138023659482833123",
+   "platform": "x",
+   "url": "https://x.com/GaryMarcus/status/2138023659482833123",
+   "posted_at": "2026-12-29T21:25:37Z",
+   "date_only": false,
+   "text": "Ever wonder why the public detests big tech companies?\n\nIt’s not just the spyware.\n\nIt’s their absolute contempt for humanity,",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Ever wonder why the public detests big tech companies?<br><br>It’s not just the spyware.<br><br>It’s their absolute contempt for humanity, <a href=\"https://t.co/jGJM1va5EE\">pic.twitter.com/jGJM1va5EE</a></p>&mdash; Gary Marcus (@GaryMarcus) <a href=\"https://x.com/GaryMarcus/status/2138023659482833123?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gary-marcus",
+   "note": "linked by Techmeme on the Meta recording",
+   "meaning": "Marcus argues that the public dislikes big tech companies not only because of spyware, but because of what he sees as their contempt for humanity.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "bsky-simonwillison.net-3n5tifu6ke22y",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y",
+   "posted_at": "2026-12-29T20:25:33Z",
+   "text": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6 for editing video simonwillison.net/2026/Dec/29/...",
+   "links": [
+    {
+     "text": "simonwillison.net/2026/Dec/29/...",
+     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "title": "Datasette video advent calendar retrospective",
+    "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …"
+   },
+   "likes": 25,
+   "reposts": 3,
+   "via": "feed",
+   "meaning": "Willison looks back on his daily video project about Datasette, his open-source data tool, and shares notes on using GPT-6.3 Astra and Claude Opus 5.6 to edit video.",
+   "concepts": [
+    "tool-use"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2137968048854249518",
+   "platform": "x",
+   "url": "https://x.com/peterwildeford/status/2137968048854249518",
+   "posted_at": "2026-12-29T17:44:39Z",
+   "date_only": false,
+   "text": "I sure hope the Trump administration and Congress are asking a lot of questions about this. There's not much point in having an AI lead if people can just steal it. https://t.co/q8QoHMKxgv",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">I sure hope the Trump administration and Congress are asking a lot of questions about this. There&#39;s not much point in having an AI lead if people can just steal it. <a href=\"https://t.co/q8QoHMKxgv\">https://t.co/q8QoHMKxgv</a></p>&mdash; Peter Wildeford🇺🇸🚀 (@peterwildeford) <a href=\"https://x.com/peterwildeford/status/2137968048854249518?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "peter-wildeford",
+   "note": "linked by Techmeme",
+   "meaning": "Wildeford hopes the Trump administration and Congress are asking hard questions about a theft. He argues that a lead in AI means little if others can simply steal it.",
+   "concepts": [
+    "ai-governance"
+   ],
+   "story": "2026-12-29-google-says-an-attacker-stole-code-from-two-gemini-4-models",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2137942334503370810",
+   "platform": "x",
+   "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "posted_at": "2026-12-29T16:02:28Z",
+   "date_only": false,
+   "text": "https://t.co/E1fDzsTa0q",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"zxx\" dir=\"ltr\"><a href=\"https://t.co/E1fDzsTa0q\">https://t.co/E1fDzsTa0q</a></p>&mdash; Mustafa Suleyman (@mustafasuleyman) <a href=\"https://x.com/mustafasuleyman/status/2137942334503370810?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "mustafa-suleyman",
+   "note": "Suleyman's 15 predictions for AI in 2027 (linked by Inven Global)",
+   "meaning": "The head of Microsoft AI shares his essay of predictions for AI next year. In it he says AI is on track to be smarter than any human, and calls for work on keeping it safe.",
+   "concepts": [
+    "agi",
+    "ai-safety"
+   ],
+   "story": "2026-12-29-microsoft-ai-chief-mustafa-suleyman-predicts-that-ai-will-be",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "bsky-emollick.bsky.social-3n5szj2ztyk2y",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y",
+   "posted_at": "2026-12-29T15:58:55Z",
+   "text": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car into space?\n\nIn 2023, I asked GPT-4 & it said 10.7 meters. Now, I asked Opus 5.6 and it created this movie entirely in code.\n\nAI has completed its true purpose.",
+   "links": [],
+   "context": null,
+   "likes": 197,
+   "reposts": 21,
+   "via": "feed",
+   "meaning": "Mollick repeats a playful question he put to GPT-4 in 2023: how big must a gorilla be to throw a car into space? This time Opus 5.6 answered with a movie made entirely in code.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
    "id": "bsky-marcorus.bsky.social-3n5sjaxps5s23",
    "person": "marco-russo",
    "platform": "bluesky",
@@ -1989,7 +2139,7 @@
     }
    ],
    "context": null,
-   "likes": 1,
+   "likes": 2,
    "reposts": 0,
    "via": "feed",
    "meaning": "Russo says 2026 was the year AI became effective at writing DAX, the formula language of Power BI, and links to a recap of the year with plans for 2027 and reasons to stay optimistic.",
@@ -2000,6 +2150,28 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-29"
+  },
+  {
+   "id": "x-2137809568381927756",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2137809568381927756",
+   "posted_at": "2026-12-29T07:14:54Z",
+   "date_only": false,
+   "text": "Ironic how the AI lab that has been all about safety and alignment is the one that secretly shipped spyware to all customers and feels like the most misaligned with its models (refusing to do everyday work on the grounds of… safety)\n\nAnt has soul searching to do",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Ironic how the AI lab that has been all about safety and alignment is the one that secretly shipped spyware to all customers and feels like the most misaligned with its models (refusing to do everyday work on the grounds of… safety)<br><br>Ant has soul searching to do</p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2137809568381927756?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "linked by Techmeme",
+   "meaning": "Orosz finds it ironic that the AI lab known for safety secretly shipped what he calls spyware to customers. He also argues that its models refuse everyday work on safety grounds, and that the company has soul searching to do.",
+   "concepts": [
+    "ai-safety",
+    "alignment"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
   },
   {
    "id": "x-2137782466043654191",
@@ -2074,7 +2246,7 @@
    "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
    "links": [],
    "context": null,
-   "likes": 64,
+   "likes": 66,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had the AI model Astra compare 32 Gartner Hype Cycle charts with Hacker News coverage and UK job ads. According to Mollick, the charts showed little sign of predicting either, and no complete cycle turned up.",
@@ -2208,7 +2380,7 @@
     "title": "Worlds inside things",
     "text": "Open a stopped pocket watch and find a tiny town frozen among its wheels. Then go further in."
    },
-   "likes": 29,
+   "likes": 31,
    "reposts": 1,
    "via": "feed",
    "meaning": "Mollick asked Claude to come up with a new game or toy and build it. After some back and forth it made 'Worlds inside things', which he calls adorable, though he warns it may slow your computer down.",
@@ -2229,7 +2401,7 @@
    "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens from time to time)",
    "links": [],
    "context": null,
-   "likes": 45,
+   "likes": 46,
    "reposts": 0,
    "via": "feed",
    "meaning": "Mollick asks for a name for the moment when an AI gets stuck in a loop, where fixing one thing breaks another and fixing that breaks the first. He says it happens less than it used to.",
@@ -2574,7 +2746,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
    },
-   "likes": 85,
+   "likes": 86,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",
@@ -3235,7 +3407,7 @@
    "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
    "links": [],
    "context": null,
-   "likes": 112,
+   "likes": 113,
    "reposts": 13,
    "via": "feed",
    "meaning": "Mollick points to a tension in the METR report on Anthropic: no new major safety incident and less blatant misbehavior, but real worry that misalignment is getting harder to detect as models improve.",

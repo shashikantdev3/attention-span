@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:21:57Z",
+ "updated_at": "2026-12-30T01:22:29Z",
  "services": [
   {
    "id": "azure",
@@ -120,7 +120,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. BNG did not expect to be back on December 29, NL Times reports.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. BNG says it does not expect to recover on December 30 and gives no date.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -143,9 +143,21 @@
      "url": "https://www.iamexpat.nl/expat-info/dutch-news/3-dutch-banks-suspend-online-services-over-security-concerns",
      "name": "IamExpat",
      "kind": "press"
+    },
+    {
+     "title": "Klanten Ayvens Bank kunnen weer inloggen in onlinebankomgeving",
+     "url": "https://rd.nl/artikel/klanten-ayvens-bank-kunnen-weer-inloggen-in-onlinebankomgeving",
+     "name": "Reformatorisch Dagblad",
+     "kind": "press"
+    },
+    {
+     "title": "Spaarders Ayvens Bank kunnen weer bij rekening, BNG-bank: problemen morgen niet opgelost",
+     "url": "https://nos.nl/liveblog/2645724-nibc-inloggen-kan-weer-problemen-met-uitkeringen-bij-diverse-gemeenten",
+     "name": "NOS",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
@@ -191,7 +203,7 @@
    "service": "other",
    "name": "Ansible Galaxy",
    "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
-   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 29 in the afternoon, UTC.",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 30 in the early morning, UTC.",
    "started": "2026-12-26T16:25:00Z",
    "ended": null,
    "cause": "breach",
@@ -233,7 +245,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
@@ -241,11 +253,11 @@
    "service": "other",
    "name": "Blackboard",
    "title": "Blackboard takes its learning platform offline worldwide over a security incident",
-   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 13:35 UTC Blackboard said the platform was back for all customers except the limited number directly hit by the break-in, and that it is working with those. The incident is still open on its status page.",
+   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 13:35 UTC Blackboard said the platform was back for all customers except the limited number directly hit by the break-in, and that it is working with those. It now says the attacker got into the environments of seven customers in six countries, and it has no evidence that other customers were affected. The incident is still open on its status page.",
    "started": "2026-12-26T07:30:00Z",
    "ended": null,
    "cause": "breach",
-   "cause_note": "Blackboard says someone got into a limited number of customer environments through a configuration issue in single sign-on. It says data access was limited to those customers and that it is working with them directly.",
+   "cause_note": "Blackboard says the attacker used several methods, including forged single sign-on, to enter the environments of seven customers. It says nothing points to ransomware so far.",
    "impact": "critical",
    "todo": "Some customers must change their sign-in configuration before access returns, and Blackboard says it is contacting them. Contact Blackboard Support for help with SAML settings, and be careful with unexpected messages about the incident that ask for passwords, codes or payment.",
    "story": null,
@@ -271,7 +283,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-26-other-telstra-s-4g-and-5g-mobile-data-fails-ac",
@@ -426,6 +438,38 @@
    "updated": "2026-12-28T01:20:20Z"
   },
   {
+   "id": "2026-12-24-other-kakaocloud-is-broken-into-and-customer-p",
+   "added": "2026-12-30T01:22:29Z",
+   "service": "other",
+   "name": "KakaoCloud",
+   "title": "KakaoCloud is broken into, and customer passwords and access keys leak",
+   "what": "An attacker took over an administrator account at KakaoCloud, the South Korean cloud service run by Kakao Enterprise, on December 24 and got into internal systems. Customers' email addresses, usernames and passwords were exposed, and some of the passwords appear to have been cracked. There are signs that access keys and secret keys leaked too. The company blocked the attacker's address, reset the cracked passwords and is replacing credentials that may have leaked. It has not said how many customers are affected.",
+   "started": "2026-12-24T11:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "Kakao Enterprise says an outside attacker took over an administrator account, Korea JoongAng Daily reports. How that happened has not been made public.",
+   "impact": "major",
+   "todo": "Change your password on any other service where you used the same one. Look for sign-in attempts you do not recognize and for personal data that was viewed or downloaded without your knowledge.",
+   "story": null,
+   "feed_id": null,
+   "time_note": "The attack came at about 8 p.m. Korean time on December 24. The reports do not mention a service outage.",
+   "sources": [
+    {
+     "title": "KakaoCloud hacked in third breach of major Korean cloud provider in a month",
+     "url": "https://www.koreajoongangdaily.com/business/kakaocloud-hacked-in-third-breach-of-major-korean-cloud-provider-in-a-month/13045006",
+     "name": "Korea JoongAng Daily",
+     "kind": "press"
+    },
+    {
+     "title": "Kakao Cloud Breached After NHN and NAVER, Prompting Urgent Government Meeting",
+     "url": "https://en.sedaily.com/business/2026/12/29/kakao-cloud-breached-after-nhn-and-naver-prompting-urgent",
+     "name": "Seoul Economic Daily",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-30T01:22:29Z"
+  },
+  {
    "id": "2026-12-24-other-france-suspends-online-payment-of-traffi",
    "added": "2026-12-26T01:21:31Z",
    "service": "other",
@@ -476,18 +520,24 @@
    "service": "other",
    "name": "Springer Nature",
    "title": "Nature, SpringerLink and BMC go offline as Springer Nature investigates a security incident",
-   "what": "The website of the journal Nature has been offline since December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down several systems itself to protect data. It says there is no evidence that research records were affected and expects access to return in phases, starting in the coming week, BleepingComputer reports. No date is given for full service. Nature and SpringerLink still showed an error when this site checked on December 29 in the afternoon, UTC.",
+   "what": "The website of the journal Nature went offline on December 24, along with SpringerLink, BMC and the system where authors submit papers. Springer Nature says it found evidence of a cybersecurity incident that day and shut down its systems itself to protect data. On December 29 at 20:12 UTC it said nature.com and Springer Nature Link are back, and that all published research can be read and downloaded again. Other functions are returning step by step. Publishing of papers resumes this week, and news on new submissions will follow in the coming days. It says there is no evidence that research records were affected.",
    "started": "2026-12-24T00:00:00Z",
    "ended": null,
    "cause": "attack",
    "cause_note": "BleepingComputer describes it as a cyberattack. Springer Nature calls it a cybersecurity incident and says attackers did not access customer data. It has not said how they got in or who they are.",
    "impact": "critical",
-   "todo": "Some papers can still be read on PubMed Central, which was working on December 26.",
+   "todo": "Read and download papers on the sites as usual. Wait for Springer Nature's update before you count on submitting a new manuscript.",
    "story": null,
    "feed_id": null,
    "day_only": true,
    "time_note": "The sites went down on December 24. The exact time was not given.",
    "sources": [
+    {
+     "title": "Springer Nature restores research content access following cybersecurity incident",
+     "url": "https://www.tradingview.com/news/eqs:b61b2c0bd094b:0-springer-nature-restores-research-content-access-following-cybersecurity-incident/",
+     "name": "Springer Nature press release (EQS)",
+     "kind": "official"
+    },
     {
      "title": "Nature's website is down as publisher probes a cybersecurity incident",
      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
@@ -501,7 +551,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-24-other-an-attacker-copies-customer-data-from-ci",
@@ -770,7 +820,7 @@
    "service": "other",
    "name": "Mynaportal (Japan)",
    "title": "Japan's Mynaportal suspends online applications after a break-in",
-   "what": "Japan's Digital Agency suspended some services on Mynaportal, the government website where residents file paperwork online, after it detected unauthorized access. Users could not file moving notices or register bank accounts for public payments. On December 25 the agency said names and addresses of about 300,000 people may have leaked, along with the My Number IDs of 9,000 people and the bank account numbers of 11,000. No misuse has been confirmed so far. The agency aims to bring the services back as early as possible in January 2027.",
+   "what": "Japan's Digital Agency suspended some services on Mynaportal, the government website where residents file paperwork online, after it detected unauthorized access. Users could not file moving notices or register bank accounts for public payments. On December 25 the agency said names and addresses of about 300,000 people may have leaked, along with the My Number IDs of 9,000 people and the bank account numbers of 11,000. No misuse has been confirmed so far. The whole portal is also closed for planned maintenance from December 29 until 8:30 on January 4, Japan time. The agency aims to bring the services back as early as possible in January 2027.",
    "started": "2026-12-19T00:00:00Z",
    "ended": null,
    "cause": "breach",
@@ -807,7 +857,7 @@
      "kind": "official"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-18-claude-errors-on-claude-fable-5-2-and-claude-my",
@@ -873,7 +923,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. On December 29 it brought reporting back with some limits, while analytics and scheduled reports were still missing. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -908,7 +958,51 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T01:22:18Z"
+   "updated": "2026-12-30T01:22:29Z"
+  },
+  {
+   "id": "2026-12-17-other-csg-forte-payments-go-down-across-the-us",
+   "added": "2026-12-30T01:22:29Z",
+   "service": "other",
+   "name": "CSG Forte",
+   "title": "CSG Forte payments go down across the US after a cyberattack",
+   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 30 in the early morning, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
+   "started": "2026-12-17T06:25:00Z",
+   "ended": null,
+   "cause": "attack",
+   "cause_note": "CSG calls it a security incident. Newsweek describes it as a cyberattack. CSG has not said how the attackers got in.",
+   "impact": "critical",
+   "todo": "If you are a Forte merchant, complete the access steps that Forte sent you separately, because payments through DEX, the REST API and AGI are declined until you do. If you pay bills through a company that uses Forte, check whether an earlier payment went through before you pay again.",
+   "story": null,
+   "feed_id": null,
+   "time_note": "The start is the time Forte's status page opened the incident.",
+   "sources": [
+    {
+     "title": "Forte Degraded Performance",
+     "url": "https://status.forte.net/incidents/wzjdg4q11kvh",
+     "name": "CSG Forte status",
+     "kind": "official"
+    },
+    {
+     "title": "CSG service update",
+     "url": "https://www.csgi.com/csg-service-update",
+     "name": "CSG",
+     "kind": "official"
+    },
+    {
+     "title": "Americans face bill payment disruption over Christmas after CSG Forte cyberattack",
+     "url": "https://newsweek.com/csg-forte-cyberattack-christmas-12868184",
+     "name": "Newsweek",
+     "kind": "press"
+    },
+    {
+     "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+     "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+     "name": "PYMNTS",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-30T01:22:29Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

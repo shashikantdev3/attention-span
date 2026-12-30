@@ -1,11 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-30",
+   "file": "2026-12.json",
+   "count": 4,
+   "spotlight": 0,
+   "lead": "AI agents find a 26-year-old flaw in Linux's core C library that gives a local user full control"
+  },
+  {
    "date": "2026-12-29",
    "file": "2026-12.json",
-   "count": 15,
-   "spotlight": 0,
-   "lead": "An outside check of OpenAI's Birch and Swinnerton-Dyer proof finds no errors so far, with some computer checks still running"
+   "count": 21,
+   "spotlight": 1,
+   "lead": "Google says an attacker stole code from two Gemini 4 models by breaking into a testing environment"
   },
   {
    "date": "2026-12-28",
@@ -582,6 +589,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-29",
- "updated": "2026-12-29T13:22:13Z"
+ "latest": "2026-12-30",
+ "updated": "2026-12-30T01:22:18Z"
 }

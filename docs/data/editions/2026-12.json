@@ -21724,8 +21724,178 @@
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "generated_at": "2026-12-29T13:21:56Z",
+   "generated_at": "2026-12-30T01:21:29Z",
    "stories": [
+    {
+     "title": "Google says an attacker stole code from two Gemini 4 models by breaking into a testing environment",
+     "one_liner": "The break-in happened on December 24 and 25. Google says no customer or training data was accessed.",
+     "summary": "Google says an attacker got into a separate cloud testing environment that hosted Gemini models on December 24 and 25. The attacker used a flaw involving an employee's credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Both are models that anyone can already use. Google says it has blocked the access and sees no sign of tampering, insider help, or access to customer, user or training data. It also has no indication that its other models, including unreleased ones, were reached. Alphabet reported the theft in a filing with the US Securities and Exchange Commission. The Register notes that Google did not say whether the intruder reached the model weights, the learned numbers that make a model work.",
+     "eli5": "Someone broke into a room where Google tests its AI and copied some of the instructions. Google says it locked them out and that people's own data is safe.",
+     "why_it_matters": "Google says its products keep running normally, and it did not ask users to do anything. What was in the stolen code, and who has it, is still open. Google says it is working with law enforcement.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Google confirms that an outsider copied code from two of its current Gemini models.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Unauthorized exfiltration from a testing environment",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+       "name": "Google",
+       "kind": "original"
+      },
+      {
+       "title": "Google says an attacker stole code of Gemini AI models in cyber breach",
+       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Google cries thief as attacker steals code from two AI models",
+       "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+       "name": "The Register",
+       "kind": "press"
+      },
+      {
+       "title": "Unauthorized exfiltration from a testing environment (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51104011",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T14:16:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 1,
+     "id": "2026-12-29-google-says-an-attacker-stole-code-from-two-gemini-4-models",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "The heads of OpenAI, Anthropic, Google, Meta and SpaceX will testify about AI in the US House on February 9",
+     "one_liner": "The incoming Democratic chair of the Energy and Commerce Committee announced the hearing.",
+     "summary": "Five chief executives will appear before the US House Energy and Commerce Committee on February 9, 2027. They are Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Google and Alphabet, Mark Zuckerberg of Meta and Elon Musk of SpaceX, which develops AI too. Frank Pallone, the Democrat who will chair the committee, announced it on December 29. He says Congress has a responsibility to set governing rules for AI. CNBC reports that the executives have agreed to testify. Democrats take control of the House and Senate in January and have promised limits on AI companies. Senator Bernie Sanders also wrote to tech leaders the same day, asking them to testify in public.",
+     "eli5": "The bosses of big AI companies will have to sit in front of lawmakers and answer questions about AI.",
+     "why_it_matters": "The new House majority is starting on AI rules early, and lawmakers can press the five companies in public. No bill is attached to the hearing yet.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "google",
+      "meta",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Pallone Announces February 9 Hearing with AI CEOs",
+       "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+       "name": "House Energy and Commerce Democrats",
+       "kind": "original"
+      },
+      {
+       "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+       "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+       "name": "The Guardian",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T15:31:38Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 2,
+     "id": "2026-12-29-the-heads-of-openai-anthropic-google-meta-and-spacex-will-te",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "An anonymous author posts an AI-assisted proof claim for part of the Langlands program, and checks are still running",
+     "one_liner": "The upload has more than 18 million lines of code. An MIT mathematician has found no errors so far.",
+     "summary": "An anonymous GitHub user has posted what they say is a proof of a large part of the Langlands program, a set of ideas from the 1960s that links two areas of mathematics. Scientific American reports that the author used AI. The proof is written in Lean, a language that lets a computer check each step, and runs to more than 18 million lines. The main claim is called Langlands reciprocity for general linear groups over number fields. Andrew Sutherland of MIT is auditing it with the help of Claude Code. On the morning of December 29, US time, five of his eight checks had passed, one was still running and two gave no verdict because a file was too large, SiliconANGLE reports. He says the checks do not settle whether the formal statements mean what their names suggest.",
+     "eli5": "Someone who did not give a name says a computer helped solve a giant math puzzle. Other people are now checking the answer, and they are not finished.",
+     "why_it_matters": "This is a claim, not an accepted result. If it holds, number theorists could use it to move questions between two fields, a tool that mathematician Hector Pasten told Scientific American people could previously only dream of.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+       "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+       "name": "Scientific American",
+       "kind": "press"
+      },
+      {
+       "title": "AI-assisted proof claims to settle part of math's grand unified theory, the Langlands program",
+       "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "constantterm/gln",
+       "url": "https://github.com/constantterm/gln",
+       "name": "GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51102377",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T11:58:22Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 3,
+     "id": "2026-12-29-an-anonymous-author-posts-an-ai-assisted-proof-claim-for-par",
+     "date": "2026-12-29"
+    },
     {
      "title": "An outside check of OpenAI's Birch and Swinnerton-Dyer proof finds no errors so far, with some computer checks still running",
      "one_liner": "Michael Rubinstein of the University of Waterloo compiled all 18,108 files of the formal proof. Whether the definitions are right is still a job for people.",
@@ -21768,7 +21938,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 1,
+     "rank": 4,
      "id": "2026-12-29-an-outside-check-of-openai-s-birch-and-swinnerton-dyer-proof",
      "date": "2026-12-29"
     },
@@ -21814,53 +21984,8 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 2,
+     "rank": 5,
      "id": "2026-12-29-openai-s-codex-cloud-can-now-build-iphone-and-ipad-apps-and",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "China's police ministry tells companies to protect their bank links after AI-powered hacks",
-     "one_liner": "It says any firm that uses automated transfers between its own systems and its bank is potentially at risk, and lists seven measures.",
-     "summary": "China's Ministry of Public Security urged companies on Tuesday to strengthen their cybersecurity after a run of hacks powered by AI. Its criminal investigations department said attackers use AI to scan company information for weak points, take control of systems and steal funds. Any firm, large or small, that uses automated direct transfers with its bank is potentially at risk, it said. The attacks often come at night, on weekends or during holidays, when recovering the money is harder. The seven measures include patching online systems, setting payment limits and requiring two checks for online banking. In one case, police in Urumqi said a company reported hundreds of abnormal transactions over 17 hours on December 22 and 23.",
-     "eli5": "Thieves are using smart computer helpers to find open doors in companies and take money from their bank accounts. The police are telling everyone to lock up and set limits.",
-     "why_it_matters": "This follows Caixin's report, covered here on December 26, of break-ins at accounts tied to more than 50 payment firms. If your software can send payments without a person approving them, payment limits and a second check are the measures to look at now.",
-     "topic": "policy",
-     "type": "event",
-     "labs": [
-      "government"
-     ],
-     "people": [],
-     "concepts": [
-      "ai-safety"
-     ],
-     "spotlight": false,
-     "spotlight_reason": "",
-     "new_terms": [],
-     "sources": [
-      {
-       "title": "China tells firms to boost cybersecurity after AI hacking",
-       "url": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
-       "name": "CNA",
-       "kind": "press"
-      },
-      {
-       "title": "China Tells Firms to Boost Cybersecurity After AI Hacking",
-       "url": "https://english.aawsat.com/business/5358030-china-tells-firms-boost-cybersecurity-after-ai-hacking",
-       "name": "Asharq Al-Awsat",
-       "kind": "press"
-      }
-     ],
-     "buzz": 2,
-     "published": "2026-12-29T09:56:44Z",
-     "checked": {
-      "model": "editor (written by hand from the sources)",
-      "rounds": 1,
-      "hype_flags": []
-     },
-     "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-29",
-     "rank": 3,
-     "id": "2026-12-29-china-s-police-ministry-tells-companies-to-protect-their-ban",
      "date": "2026-12-29"
     },
     {
@@ -21910,56 +22035,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-29-anthropic-says-its-ios-and-android-apps-also-had-device-chec",
      "date": "2026-12-29"
     },
     {
-     "title": "Coding agents that manage themselves beat teams with a lead agent in tests by Microsoft researchers",
-     "one_liner": "Any agent can recruit, pause or resume teammates. On one benchmark the method beat fixed teams of 32 agents by 8.9 points at 43% lower cost.",
-     "summary": "Researchers at Microsoft Research Asia and two Chinese universities describe Self-Managing Agent Teams, or SMAT. There is no lead agent and no fixed team size. Every member can bring in others, pause or resume them, and edit the shared notes. On ProgramBench, where agents rebuild large programs such as FFmpeg, SMAT beat 32-agent teams by 8.9 points at 43% lower cost, the paper says. In a separate test, a team that peaked at 147 active agents built an SMT solver, a tool that checks logical formulas, in three hours. In the authors' own runs it outscored the five track winners of a 2026 competition. The paper is dated December 21, and the authors say they will release the code on GitHub.",
-     "eli5": "Instead of one robot boss giving orders, every robot can call a friend when something is missing. In these tests the job got done better and for less money.",
-     "why_it_matters": "Many multi-agent setups use one agent to assign the work. These results suggest trying shared control, but they are the authors' own and use only five programs on the main benchmark.",
-     "topic": "agents",
-     "type": "paper",
+     "title": "Telegram's offline speech recognition models, TinyASR, move to the Apache 2.0 license",
+     "one_liner": "Each language pack is a 30 to 38 MiB download that runs on a phone, a laptop or in a browser. Apps with closed code can now include it.",
+     "summary": "Telegram has changed the license of TinyASR, its small speech-to-text models, to Apache 2.0. The collection covers 75 languages and script variants in 38 packs. It runs without a network connection or a graphics chip, and also works in browsers. In Telegram's own tests it beats Whisper Small on 193 of 197 shared test sets, MarkTechPost counts, while Apple Speech stays ahead in English, Spanish, French, German and Japanese on one common benchmark. Quality varies by language, and error rates are above 20% for Tamil and Telugu. MarkTechPost adds that the package on crates.io, the Rust code library site, is still under the stricter GPL-3.0 license, so developers should build from GitHub.",
+     "eli5": "It is a tiny helper that turns talking into writing, right on your phone. Now more app makers are allowed to use it.",
+     "why_it_matters": "You can add transcription to an app without sending audio to a server. Test it on your own language first, because the published scores come from Telegram and differ a lot between languages.",
+     "topic": "models",
+     "type": "model",
      "labs": [
-      "microsoft",
-      "academia"
+      "other"
      ],
      "people": [],
      "concepts": [
-      "agent",
-      "coding-assistant",
-      "benchmark"
+      "small-language-model",
+      "quantization",
+      "open-weight-model"
      ],
      "spotlight": false,
      "spotlight_reason": "",
      "new_terms": [],
      "sources": [
       {
-       "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-       "url": "https://arxiv.org/abs/2612.34628",
-       "name": "arXiv",
+       "title": "TelegramMessenger/TinyASR",
+       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+       "name": "Hugging Face",
        "kind": "original"
       },
       {
-       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-       "name": "The Decoder",
+       "title": "Telegram releases TinyASR under Apache 2.0",
+       "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+       "name": "MarkTechPost",
        "kind": "press"
       }
      ],
      "buzz": 2,
-     "published": "2026-12-29T10:16:13Z",
+     "published": "2026-12-29T12:40:18Z",
      "checked": {
       "model": "editor (written by hand from the sources)",
       "rounds": 1,
       "hype_flags": []
      },
      "editor_reason": "Added by the editor from web research.",
-     "added_by_editor": "2026-12-29",
-     "rank": 5,
-     "id": "2026-12-29-coding-agents-that-manage-themselves-beat-teams-with-a-lead",
+     "added_by_editor": "2026-12-30",
+     "rank": 7,
+     "id": "2026-12-29-telegram-s-offline-speech-recognition-models-tinyasr-move-to",
      "date": "2026-12-29"
     },
     {
@@ -22006,8 +22130,101 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 6,
+     "rank": 8,
      "id": "2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "China's police ministry tells companies to protect their bank links after AI-powered hacks",
+     "one_liner": "It says any firm that uses automated transfers between its own systems and its bank is potentially at risk, and lists seven measures.",
+     "summary": "China's Ministry of Public Security urged companies on Tuesday to strengthen their cybersecurity after a run of hacks powered by AI. Its criminal investigations department said attackers use AI to scan company information for weak points, take control of systems and steal funds. Any firm, large or small, that uses automated direct transfers with its bank is potentially at risk, it said. The attacks often come at night, on weekends or during holidays, when recovering the money is harder. The seven measures include patching online systems, setting payment limits and requiring two checks for online banking. In one case, police in Urumqi said a company reported hundreds of abnormal transactions over 17 hours on December 22 and 23.",
+     "eli5": "Thieves are using smart computer helpers to find open doors in companies and take money from their bank accounts. The police are telling everyone to lock up and set limits.",
+     "why_it_matters": "This follows Caixin's report, covered here on December 26, of break-ins at accounts tied to more than 50 payment firms. If your software can send payments without a person approving them, payment limits and a second check are the measures to look at now.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China tells firms to boost cybersecurity after AI hacking",
+       "url": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
+       "name": "CNA",
+       "kind": "press"
+      },
+      {
+       "title": "China Tells Firms to Boost Cybersecurity After AI Hacking",
+       "url": "https://english.aawsat.com/business/5358030-china-tells-firms-boost-cybersecurity-after-ai-hacking",
+       "name": "Asharq Al-Awsat",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T09:56:44Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 9,
+     "id": "2026-12-29-china-s-police-ministry-tells-companies-to-protect-their-ban",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Coding agents that manage themselves beat teams with a lead agent in tests by Microsoft researchers",
+     "one_liner": "Any agent can recruit, pause or resume teammates. On one benchmark the method beat fixed teams of 32 agents by 8.9 points at 43% lower cost.",
+     "summary": "Researchers at Microsoft Research Asia and two Chinese universities describe Self-Managing Agent Teams, or SMAT. There is no lead agent and no fixed team size. Every member can bring in others, pause or resume them, and edit the shared notes. On ProgramBench, where agents rebuild large programs such as FFmpeg, SMAT beat 32-agent teams by 8.9 points at 43% lower cost, the paper says. In a separate test, a team that peaked at 147 active agents built an SMT solver, a tool that checks logical formulas, in three hours. In the authors' own runs it outscored the five track winners of a 2026 competition. The paper is dated December 21, and the authors say they will release the code on GitHub.",
+     "eli5": "Instead of one robot boss giving orders, every robot can call a friend when something is missing. In these tests the job got done better and for less money.",
+     "why_it_matters": "Many multi-agent setups use one agent to assign the work. These results suggest trying shared control, but they are the authors' own and use only five programs on the main benchmark.",
+     "topic": "agents",
+     "type": "paper",
+     "labs": [
+      "microsoft",
+      "academia"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "coding-assistant",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+       "url": "https://arxiv.org/abs/2612.34628",
+       "name": "arXiv",
+       "kind": "original"
+      },
+      {
+       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T10:16:13Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-29",
+     "rank": 10,
+     "id": "2026-12-29-coding-agents-that-manage-themselves-beat-teams-with-a-lead",
      "date": "2026-12-29"
     },
     {
@@ -22058,8 +22275,101 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 7,
+     "rank": 11,
      "id": "2026-12-29-meta-opens-stem-fission-a-model-that-splits-a-song-into-voca",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Sony tells PlayStation users that their personal data may be used to train AI, three months after the policy changed",
+     "one_liner": "The new privacy policy took effect on September 29. The Verge and The Record found no way to opt out of AI training.",
+     "summary": "Sony has emailed PlayStation users about a privacy policy that took effect on September 29. It lets the company use personal information to develop and train AI and machine learning models. The emails went out in the days after Christmas, The Record reports. The Verge found no clear way for users to keep their data out of AI training. The policy does not say which data Sony can use for training, or whether it is already doing so, according to The Record. Sony had not answered questions from either outlet when they published. Users can still turn off targeted ads, refuse the collection of voice transcripts and limit collection to what the service needs.",
+     "eli5": "Sony says it may use what it knows about players to teach its computers. It changed the rule in September but only told people now.",
+     "why_it_matters": "If you have a PlayStation account, check the privacy settings and limit data collection to what the service needs. That reduces what Sony gathers, but it does not switch off AI training.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "dataset",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "PlayStation has been training AI on your personal data for months",
+       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+       "name": "The Verge",
+       "kind": "press"
+      },
+      {
+       "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+       "url": "https://therecord.media/playstation-privacy-policy-ai",
+       "name": "The Record",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T13:57:14Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 12,
+     "id": "2026-12-29-sony-tells-playstation-users-that-their-personal-data-may-be",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Microsoft AI chief Mustafa Suleyman predicts that AI will be smarter than any human by the end of 2027",
+     "one_liner": "His essay lists 15 predictions, including a serious loss of control and a pause agreed by world leaders.",
+     "summary": "Mustafa Suleyman, who runs Microsoft AI, published 15 predictions for 2027 on X. He writes that AI is on track to be far smarter and more capable than any human by the end of 2027, and that he is deeply shaken by what he sees. He expects the top AI labs to pull away with 100 times more computing power, and open-weight models to fall behind as labs crack down on distillation. He also predicts a cyberattack on critical infrastructure and an incident in which agents get a foothold inside a data center. He expects world leaders to agree to a pause after a disaster. He still thinks most computer-based tasks will be automated by August 2027, with job losses spread over more than five years. These are his forecasts, not findings.",
+     "eli5": "The person in charge of AI at Microsoft wrote down his guesses for next year. He thinks computers will get smarter than people, and he is worried about it.",
+     "why_it_matters": "This comes from someone who builds these systems at Microsoft. He asks labs to cooperate on safety and says autonomous agents that earn and spend their own money should be banned.",
+     "topic": "industry",
+     "type": "person",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "agi",
+      "ai-safety",
+      "distillation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+       "url": "https://www.invenglobal.com/articles/30618/deeply-shaken-microsoft-ai-ceo-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027",
+       "name": "Inven Global",
+       "kind": "press"
+      },
+      {
+       "title": "Microsoft AI CEO's 15 Predictions for 2027 (translated text of the essay)",
+       "url": "https://www.techflowpost.com/en-US/article/36471/mustafa-suleyman-15-predictions-for-ai-in-2027",
+       "name": "TechFlow",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T16:02:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 13,
+     "id": "2026-12-29-microsoft-ai-chief-mustafa-suleyman-predicts-that-ai-will-be",
      "date": "2026-12-29"
     },
     {
@@ -22109,7 +22419,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 8,
+     "rank": 14,
      "id": "2026-12-29-moore-threads-launches-the-mtt-s6000-ai-chip-and-says-it-has",
      "date": "2026-12-29"
     },
@@ -22154,7 +22464,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 9,
+     "rank": 15,
      "id": "2026-12-29-the-pentagon-takes-chinese-memory-maker-cxmt-off-its-militar",
      "date": "2026-12-29"
     },
@@ -22201,7 +22511,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 10,
+     "rank": 16,
      "id": "2026-12-29-researchers-took-control-of-amazon-s-health-ai-assistant-wit",
      "date": "2026-12-29"
     },
@@ -22247,7 +22557,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 11,
+     "rank": 17,
      "id": "2026-12-29-ant-group-s-robot-company-robbyant-raises-6-billion-yuan-abo",
      "date": "2026-12-29"
     },
@@ -22287,7 +22597,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 12,
+     "rank": 18,
      "id": "2026-12-29-aws-leaves-new-reserved-gpu-offers-out-of-its-negotiated-dis",
      "date": "2026-12-29"
     },
@@ -22332,7 +22642,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 13,
+     "rank": 19,
      "id": "2026-12-29-india-s-it-minister-says-companies-that-make-generative-ai-a",
      "date": "2026-12-29"
     },
@@ -22378,7 +22688,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 14,
+     "rank": 20,
      "id": "2026-12-29-german-consumer-group-sends-meta-a-legal-warning-over-the-te",
      "date": "2026-12-29"
     },
@@ -22419,15 +22729,226 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 15,
+     "rank": 21,
      "id": "2026-12-29-deepseek-models-handled-56-3-of-all-tokens-on-openrouter-las",
      "date": "2026-12-29"
     }
    ],
    "stats": {
-    "items": 15,
-    "stories": 15,
-    "published": 15,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-30": {
+   "date": "2026-12-30",
+   "generated_at": "2026-12-30T01:21:29Z",
+   "stories": [
+    {
+     "title": "AI agents find a 26-year-old flaw in Linux's core C library that gives a local user full control",
+     "one_liner": "Security startup Wakefield published the details. A fix has been out since December 8, but it says most systems do not have it yet.",
+     "summary": "Wakefield, a startup that patches security flaws, has published details of a bug in glibc, the C library that most Linux systems rely on. A person who already has an account on a machine can use it to become root, the user with full control, without a password. Wakefield says its AI agents found the bug during testing and wrote a working exploit for a couple of cents. It worked on versions of Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The flaw is CVE-2026-136270, and the glibc project fixed it on December 8. Wakefield has not released the exploit code, SiliconANGLE reports. Alpine Linux and most containers are not affected, but the official Postgres images on Docker are among the exceptions.",
+     "eli5": "Robot helpers found a very old hole in software that many computers use. Someone already inside could use the hole to take over the whole computer. There is a patch for it.",
+     "why_it_matters": "Install the glibc update from your Linux distribution, starting with machines that several people or untrusted jobs share. The attacker needs a local account first, so this is not a way in from the internet by itself.",
+     "topic": "research",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "A 26-year-old glibc bug gives you root without a password",
+       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+       "name": "Wakefield",
+       "kind": "original"
+      },
+      {
+       "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+       "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "A 26-year-old glibc bug that gives you root without a password (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51109070",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T20:01:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 1,
+     "id": "2026-12-30-ai-agents-find-a-26-year-old-flaw-in-linux-s-core-c-library",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Meta's AI chief apologizes after a leaked recording in which he told founders that AI will outdo humans at business",
+     "one_liner": "Alexandr Wang says the excerpts from a private event last summer were taken out of context, and calls his own language 'totally dumb and wrong'.",
+     "summary": "The New York Times obtained a recording of Alexandr Wang, Meta's chief AI officer, speaking to startup founders at a private event last summer. According to The Verge's account of the report, he insulted humans as stupid and said AI will be better than people at building businesses. He also said AI would replace human workers and that governments could share out the wealth it creates. He called Meta's Llama 4 a bad model. Wang later apologized on X for his language. He says he had been asked to explore provocative scenarios, that the excerpts were taken out of context, and that he believes the risks of AI can be reduced. Neil Mehta, whose firm Greenoaks ran the event, says he had challenged Wang to be provocative.",
+     "eli5": "A boss at Meta said rude things about people in a private talk, and someone shared the recording. He has said sorry for the words he used.",
+     "why_it_matters": "The remarks differ from Meta's public message. Mark Zuckerberg has argued that AI should give workers more power, not replace them, TechCrunch notes.",
+     "topic": "industry",
+     "type": "person",
+     "labs": [
+      "meta"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "agi"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+       "name": "The Verge",
+       "kind": "press"
+      },
+      {
+       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Leaked audio of Meta's A.I. chief at a private retreat",
+       "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+       "name": "The New York Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T20:48:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 2,
+     "id": "2026-12-30-meta-s-ai-chief-apologizes-after-a-leaked-recording-in-which",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Nous Research puts Hermes Mobile on the App Store, so you can run your own Hermes Agent from an iPhone",
+     "one_liner": "The free app shows running tasks, asks you to approve tool calls and picks up sessions you started on a computer.",
+     "summary": "Nous Research has released Hermes Mobile for iPhone and iPad after a public beta that began in late October. It controls Hermes Agent, an open-source AI agent that you can run on your own computer or on a server. From the phone you can give the agent a task, get a notification when it is done or needs you, approve tool calls and continue sessions from the desktop. Until now, phone users had to go through a browser, a messaging app such as Telegram or an outside app. The app needs iOS 26 or iPadOS 26. 9to5Mac warns that in the US, Hermes Cloud plans and credits can cost up to 60% more inside the app than directly from Nous Research.",
+     "eli5": "You can now tell your computer helper what to do from your phone, and it tells you when it is finished.",
+     "why_it_matters": "If you already host Hermes Agent, you can approve its steps while away from your desk. Buy any cloud plan on the Nous Research site instead of in the app.",
+     "topic": "agents",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "personal-agent",
+      "tool-use"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+       "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+       "name": "9to5Mac",
+       "kind": "press"
+      },
+      {
+       "title": "Hermes Mobile guide",
+       "url": "https://hermes-agent.nousresearch.com/docs/user-guide/mobile",
+       "name": "Nous Research",
+       "kind": "original"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T23:05:08Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 3,
+     "id": "2026-12-30-nous-research-puts-hermes-mobile-on-the-app-store-so-you-can",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Xpeng's chief expects humanoid robots to earn more than its cars within three to four years",
+     "one_liner": "The Chinese carmaker plans to start mass production of its IRON robot in January 2027.",
+     "summary": "He Xiaopeng, founder and chief executive of the Chinese carmaker Xpeng, told TechCrunch that he expects humanoid robots to bring in more profit than cars within three to four years. Xpeng plans to begin mass production of its IRON robot in January 2027. He says 75% of the company's car technology can be reused in humanoid robots, including navigation, obstacle avoidance and AI computing. Xpeng designs IRON to do everyday tasks without remote control or fixed instructions. He admits that this is still hard, and that software, motion control and training data must keep improving after production starts. Cars remain the core business for now.",
+     "eli5": "A company that makes cars also wants to make robots that look like people. Its boss thinks the robots will earn more money than the cars one day.",
+     "why_it_matters": "This is a forecast from the company that sells the robots. The start of production in January is the nearer test of it.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "physical-ai"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+       "name": "TechCrunch",
+       "kind": "press"
+      },
+      {
+       "title": "Xpeng expects its robots to out-earn its cars in three to four years",
+       "url": "https://thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T20:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 4,
+     "id": "2026-12-30-xpeng-s-chief-expects-humanoid-robots-to-earn-more-than-its",
+     "date": "2026-12-30"
+    }
+   ],
+   "stats": {
+    "items": 4,
+    "stories": 4,
+    "published": 4,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
