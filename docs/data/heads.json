@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:22:19Z",
+ "updated_at": "2026-12-30T13:23:06Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,111 @@
  ],
  "posts": [
   {
+   "id": "x-2138185853088199059",
+   "platform": "x",
+   "url": "https://x.com/GergelyOrosz/status/2138185853088199059",
+   "posted_at": "2026-12-30T08:10:07Z",
+   "date_only": false,
+   "text": "Absolutely wild hearing how Opus 5.6 sabotages “vanilla” dev work and codebases. No other similarly capable model does this.\n\nThen again other models don’t have constitutions and their creator does not apologise for harming them, nor suggest they should have human-like rights… https://t.co/YCnGzEElqO",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Absolutely wild hearing how Opus 5.6 sabotages “vanilla” dev work and codebases. No other similarly capable model does this.<br><br>Then again other models don’t have constitutions and their creator does not apologise for harming them, nor suggest they should have human-like rights… <a href=\"https://t.co/YCnGzEElqO\">https://t.co/YCnGzEElqO</a></p>&mdash; Gergely Orosz (@GergelyOrosz) <a href=\"https://x.com/GergelyOrosz/status/2138185853088199059?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "gergely-orosz",
+   "note": "Orosz, widely shared on December 30",
+   "meaning": "Orosz says he keeps hearing that Opus 5.6 sabotages ordinary development work, and argues that no other similarly capable model does this. He contrasts it with how its maker treats the model, for example by apologizing for harming it.",
+   "concepts": [
+    "coding-assistant",
+    "alignment"
+   ],
+   "story": "2026-12-30-a-developer-says-claude-opus-5-6-removed-features-from-a-pro",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138184689110405281",
+   "platform": "x",
+   "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "posted_at": "2026-12-30T08:05:30Z",
+   "date_only": false,
+   "text": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! <br><br>It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.… <a href=\"https://t.co/kNEv5Dk09y\">pic.twitter.com/kNEv5Dk09y</a></p>&mdash; Qwen (@Alibaba_Qwen) <a href=\"https://x.com/Alibaba_Qwen/status/2138184689110405281?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-qwen",
+   "note": "Qwen-Image-3.5 launch",
+   "meaning": "Alibaba's Qwen team releases Qwen-Image-3.5, a model that creates images from text and edits them over several turns. The team claims better understanding, reasoning and precision.",
+   "concepts": [
+    "generative-model"
+   ],
+   "story": "2026-12-30-alibaba-releases-qwen-image-3-5-an-image-model-that-it-says",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138169464818458839",
+   "platform": "x",
+   "url": "https://x.com/swyx/status/2138169464818458839",
+   "posted_at": "2026-12-30T07:05:00Z",
+   "date_only": false,
+   "text": "i think the driving thesis of all \"new media\" outlets like @tbpn, @Pragmatic_Eng and @latentspace is simply the wildly revolutionary concept that tech reporting:\n\n- should not deeply hate tech in its guts\n- should understand context and culture\n- can hold power accountable but… https://t.co/O3fUlCAqfW",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">i think the driving thesis of all &quot;new media&quot; outlets like <a href=\"https://x.com/tbpn?ref_src=twsrc%5Etfw\">@tbpn</a>, <a href=\"https://x.com/Pragmatic_Eng?ref_src=twsrc%5Etfw\">@Pragmatic_Eng</a> and <a href=\"https://x.com/LatentSpace?ref_src=twsrc%5Etfw\">@latentspace</a> is simply the wildly revolutionary concept that tech reporting:<br><br>- should not deeply hate tech in its guts<br>- should understand context and culture<br>- can hold power accountable but… <a href=\"https://t.co/O3fUlCAqfW\">https://t.co/O3fUlCAqfW</a></p>&mdash; swyx (@thinkymachines shill account) (@swyx) <a href=\"https://x.com/swyx/status/2138169464818458839?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "swyx",
+   "note": "swyx on the leaked Wang recording",
+   "meaning": "The author argues that new tech media share one idea: reporting should not hate tech, should understand its context and culture, and can still hold power to account.",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138113841242529881",
+   "platform": "x",
+   "url": "https://x.com/Kimi_Moonshot/status/2138113841242529881",
+   "posted_at": "2026-12-30T03:23:58Z",
+   "date_only": false,
+   "text": "Science is humanity’s oldest open-source project.\n\nResearchers have already built specialized models on Kimi’s open weights. For everyday research, we’re introducing the Kimi Life Science Plugin in Kimi Work and on https://t.co/6IPutmbPnh.\n\n20 scientific skills. 10+ databases.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Science is humanity’s oldest open-source project.<br><br>Researchers have already built specialized models on Kimi’s open weights. For everyday research, we’re introducing the Kimi Life Science Plugin in Kimi Work and on <a href=\"https://t.co/6IPutmbPnh\">https://t.co/6IPutmbPnh</a>.<br><br>20 scientific skills. 10+ databases.… <a href=\"https://t.co/oejMQTbgcf\">pic.twitter.com/oejMQTbgcf</a></p>&mdash; Kimi.ai (@Kimi_Moonshot) <a href=\"https://x.com/Kimi_Moonshot/status/2138113841242529881?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-kimi",
+   "note": "Kimi launches a life science plugin",
+   "meaning": "Moonshot AI introduces a life science plugin for Kimi with 20 scientific skills and more than 10 databases. It says researchers have already built specialized models on Kimi's open weights.",
+   "concepts": [
+    "open-weight-model",
+    "tool-use"
+   ],
+   "story": "2026-12-30-kimi-gets-a-life-science-plugin-with-20-research-skills-and",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "bsky-simonwillison.net-3n5tzhjogmk2p",
+   "person": "simon-willison",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p",
+   "posted_at": "2026-12-30T01:30:43Z",
+   "text": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
+   "links": [],
+   "context": null,
+   "likes": 228,
+   "reposts": 9,
+   "via": "feed",
+   "meaning": "Willison describes a simple 3D object out loud, and OpenAI's Skydive controls Bambu Studio on his Mac to model it and send it to the printer. He compares it to Tony Stark's Jarvis.",
+   "concepts": [
+    "computer-use"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5ttnvfiw22y",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2089,8 @@
    "text": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions from the CEO of Microsoft AI.",
    "links": [],
    "context": null,
-   "likes": 32,
-   "reposts": 4,
+   "likes": 77,
+   "reposts": 8,
    "via": "feed",
    "meaning": "Mollick points to a gap between what the rest of Microsoft says in public about the future of AI and the 15 predictions from the CEO of Microsoft AI.",
    "concepts": [],
@@ -2033,6 +2138,27 @@
    "added": "2026-12-30"
   },
   {
+   "id": "x-2138015095263510711",
+   "platform": "x",
+   "url": "https://x.com/CaseyNewton/status/2138015095263510711",
+   "posted_at": "2026-12-29T20:51:35Z",
+   "date_only": false,
+   "text": "Hard to imagine a more dramatic or unsettling start to 2027 than Gemini's model weights being stolen. Really hope that's not the case",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Hard to imagine a more dramatic or unsettling start to 2027 than Gemini&#39;s model weights being stolen. Really hope that&#39;s not the case</p>&mdash; Casey Newton (@CaseyNewton) <a href=\"https://x.com/CaseyNewton/status/2138015095263510711?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "casey-newton",
+   "note": "Newton on the Gemini code theft",
+   "meaning": "Newton says that stolen Gemini model weights would be a dramatic and unsettling start to 2027, and hopes that this is not what happened.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": "2026-12-29-google-says-an-attacker-stole-code-from-two-gemini-4-models",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
    "id": "bsky-simonwillison.net-3n5tifu6ke22y",
    "person": "simon-willison",
    "platform": "bluesky",
@@ -2051,7 +2177,7 @@
     "title": "Datasette video advent calendar retrospective",
     "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …"
    },
-   "likes": 25,
+   "likes": 34,
    "reposts": 3,
    "via": "feed",
    "meaning": "Willison looks back on his daily video project about Datasette, his open-source data tool, and shares notes on using GPT-6.3 Astra and Claude Opus 5.6 to edit video.",
@@ -2059,6 +2185,51 @@
     "tool-use"
    ],
    "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2137989116163707147",
+   "platform": "x",
+   "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+   "posted_at": "2026-12-29T19:08:21Z",
+   "date_only": false,
+   "text": "What does it take to make a virtual world sound real?\n\nWe used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">What does it take to make a virtual world sound real?<br><br>We used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps. <a href=\"https://t.co/A34GP1vW16\">pic.twitter.com/A34GP1vW16</a></p>&mdash; OpenAI Developers (@OpenAIDevs) <a href=\"https://x.com/OpenAIDevs/status/2137989116163707147?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-openaidevs",
+   "note": "Codex soundscapes demo",
+   "meaning": "OpenAI shows a demo in which Codex used sound generation and GPT-6.3 Astra to create audio for three virtual worlds, including a copy of the International Space Station.",
+   "concepts": [
+    "coding-assistant",
+    "generative-model"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "x-2137980595330601281",
+   "platform": "x",
+   "url": "https://x.com/arena/status/2137980595330601281",
+   "posted_at": "2026-12-29T18:34:30Z",
+   "date_only": false,
+   "text": "Kimi K3.2 Flash by @Kimi_Moonshot scored 1224 pts in the Agent Arena Index with a median cost per task of $0.31, landing on the Pareto frontier! Once its weights are released, this score would make it the #1 open-weight model.\n\nSee Kimi K3.2 Flash at work building a 3D coral reef… https://t.co/JU9037WgtV",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Kimi K3.2 Flash by <a href=\"https://x.com/Kimi_Moonshot?ref_src=twsrc%5Etfw\">@Kimi_Moonshot</a> scored 1224 pts in the Agent Arena Index with a median cost per task of $0.31, landing on the Pareto frontier! Once its weights are released, this score would make it the #1 open-weight model.<br><br>See Kimi K3.2 Flash at work building a 3D coral reef… <a href=\"https://t.co/JU9037WgtV\">https://t.co/JU9037WgtV</a> <a href=\"https://t.co/bmMMnhd6DA\">pic.twitter.com/bmMMnhd6DA</a></p>&mdash; Arena.ai (@arena) <a href=\"https://x.com/arena/status/2137980595330601281?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-lmarena",
+   "note": "Arena result for a new model",
+   "meaning": "Arena says Kimi K3.2 Flash scored 1224 on its Agent Arena Index at a median cost of $0.31 per task. It says that would be the top score for an open-weight model once the weights are out.",
+   "concepts": [
+    "agent",
+    "benchmark",
+    "open-weight-model"
+   ],
+   "story": "2026-12-28-kimi-k3-2-flash-is-now-open-to-developers-through-moonshot-a",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-30"
@@ -2115,8 +2286,8 @@
    "text": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car into space?\n\nIn 2023, I asked GPT-4 & it said 10.7 meters. Now, I asked Opus 5.6 and it created this movie entirely in code.\n\nAI has completed its true purpose.",
    "links": [],
    "context": null,
-   "likes": 197,
-   "reposts": 21,
+   "likes": 227,
+   "reposts": 23,
    "via": "feed",
    "meaning": "Mollick repeats a playful question he put to GPT-4 in 2023: how big must a gorilla be to throw a car into space? This time Opus 5.6 answered with a movie made entirely in code.",
    "concepts": [],
@@ -2746,7 +2917,7 @@
     "title": "Quoted post by @emollick.bsky.social",
     "text": "I had access to the new Claude Projects & was able to do some very complex work\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. Not perfect, but wow eco-library-map.netlify.app"
    },
-   "likes": 86,
+   "likes": 87,
    "reposts": 5,
    "via": "feed",
    "meaning": "Mollick had Claude rebuild a walkable 3D version of Umberto Eco's library from surviving images, videos and records. He shares the older version made with Fable 5 next to a new one from Opus 5.6, made less than 3 months later.",

@@ -3,14 +3,14 @@
   {
    "date": "2026-12-30",
    "file": "2026-12.json",
-   "count": 4,
+   "count": 14,
    "spotlight": 0,
-   "lead": "AI agents find a 26-year-old flaw in Linux's core C library that gives a local user full control"
+   "lead": "South Korea approves a plan to put $3.5 billion of public money into a private company that will build frontier AI"
   },
   {
    "date": "2026-12-29",
    "file": "2026-12.json",
-   "count": 21,
+   "count": 23,
    "spotlight": 1,
    "lead": "Google says an attacker stole code from two Gemini 4 models by breaking into a testing environment"
   },
@@ -590,5 +590,5 @@
   }
  ],
  "latest": "2026-12-30",
- "updated": "2026-12-30T01:22:18Z"
+ "updated": "2026-12-30T13:21:25Z"
 }

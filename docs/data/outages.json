@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:22:29Z",
+ "updated_at": "2026-12-30T13:21:52Z",
  "services": [
   {
    "id": "azure",
@@ -120,7 +120,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. BNG says it does not expect to recover on December 30 and gives no date.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. It is starting tests with individual clients that day and cannot say when the portal will be back for everyone.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -128,10 +128,16 @@
    "cause": "unknown",
    "cause_note": "Ayvens and NIBC say they detected increased cyber activity. BNG is investigating whether anyone got in.",
    "impact": "major",
-   "todo": "",
+   "todo": "If your organization banks with BNG and has urgent payments, contact the bank: it says it is working with clients on other ways to pay. BNG also warns about phishing.",
    "story": null,
    "feed_id": null,
    "sources": [
+    {
+     "title": "Verstoring bereikbaarheid Mijn BNG",
+     "url": "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank",
+     "name": "BNG",
+     "kind": "official"
+    },
     {
      "title": "Possible hacks at Dutch banks BNG and Ayvens; NIBC also experiences login issues",
      "url": "https://nltimes.nl/2026/12/29/possible-hacks-dutch-banks-bng-ayvens-nibc-also-experiences-login-issues",
@@ -157,7 +163,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T01:22:29Z"
+   "updated": "2026-12-30T13:21:52Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
@@ -203,7 +209,7 @@
    "service": "other",
    "name": "Ansible Galaxy",
    "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
-   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 30 in the early morning, UTC.",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 30 in the afternoon, UTC.",
    "started": "2026-12-26T16:25:00Z",
    "ended": null,
    "cause": "breach",
@@ -245,7 +251,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T01:22:29Z"
+   "updated": "2026-12-30T13:21:52Z"
   },
   {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
@@ -253,7 +259,7 @@
    "service": "other",
    "name": "Blackboard",
    "title": "Blackboard takes its learning platform offline worldwide over a security incident",
-   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 13:35 UTC Blackboard said the platform was back for all customers except the limited number directly hit by the break-in, and that it is working with those. It now says the attacker got into the environments of seven customers in six countries, and it has no evidence that other customers were affected. The incident is still open on its status page.",
+   "what": "Blackboard switched off its LMS, the platform universities use for course material, on December 26 after it found a security incident. Every region was affected. Students at several Belgian universities lost access to their notes shortly before exams, The Next Web reports. On December 28 at 13:35 UTC Blackboard said the platform was back for all customers except the limited number directly hit by the break-in, and that it is working with those. It now says the attacker got into the environments of seven customers in six countries, and it has no evidence that other customers were affected. It is still working through sign-in and integration changes with some customers, and the incident is still open on its status page.",
    "started": "2026-12-26T07:30:00Z",
    "ended": null,
    "cause": "breach",
@@ -283,7 +289,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T01:22:29Z"
+   "updated": "2026-12-30T13:21:52Z"
   },
   {
    "id": "2026-12-26-other-telstra-s-4g-and-5g-mobile-data-fails-ac",
@@ -475,17 +481,17 @@
    "service": "other",
    "name": "Amendes.gouv.fr (France)",
    "title": "France suspends online payment of traffic fines after stolen data is posted",
-   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr was still unavailable when this site checked on December 29 in the afternoon, UTC. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
+   "what": "France's Interior Ministry suspended online payment of traffic fines as a precaution on December 24, after a hacker published data on a cybercrime forum. The site amendes.gouv.fr came back on the morning of December 30, and fines can be paid online again, ICI reports. The site FrenchBreaches counted 2.7 million fine references in the data, and Le Monde saw fine numbers, dates and partly masked card numbers in a sample, The Next Web reports. The ministry says no personal data is involved.",
    "started": "2026-12-24T00:00:00Z",
-   "ended": null,
+   "ended": "2026-12-30T08:56:00Z",
    "cause": "breach",
    "cause_note": "The Paris prosecutor's office told Le Monde that the cybersecurity agency ANSSI had confirmed a compromise, The Next Web reports. The ministry says nothing shows that the data came from its own systems and that a contractor holds it.",
    "impact": "major",
-   "todo": "The ministry says fines can still be paid by check, by the automated phone line, at tobacco shops or at Française des Jeux terminals. The tax authority said on December 28 that there will be extra time for online payments, but not yet how much, ICI reports.",
+   "todo": "You can pay fines online again. A grace period was set up for the days when the site was down, ICI reports, but its report does not say how long it lasts.",
    "story": null,
    "feed_id": null,
    "day_only": true,
-   "time_note": "The suspension was announced on December 24. The exact time was not given.",
+   "time_note": "The suspension was announced on December 24 and the site was back on the morning of December 30. The exact times were not given.",
    "sources": [
     {
      "title": "Le paiement en ligne des contraventions suspendu à titre conservatoire",
@@ -510,9 +516,15 @@
      "url": "https://ici.fr/infos/faits-divers-justice/un-delai-de-tolerance-mis-en-place-pour-le-paiement-des-amendes-en-ligne-apres-une-possible-cyberattaque-du-site-dedie-6083795",
      "name": "ICI",
      "kind": "press"
+    },
+    {
+     "title": "Amendes : le site de télépaiement des contraventions de nouveau accessible",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/amendes-le-site-de-telepaiement-des-contraventions-de-nouveau-accessible-3293780",
+     "name": "ICI",
+     "kind": "press"
     }
    ],
-   "updated": "2026-12-29T13:21:57Z"
+   "updated": "2026-12-30T13:21:52Z"
   },
   {
    "id": "2026-12-24-other-nature-springerlink-and-bmc-go-offline-a",
@@ -966,7 +978,7 @@
    "service": "other",
    "name": "CSG Forte",
    "title": "CSG Forte payments go down across the US after a cyberattack",
-   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 30 in the early morning, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
+   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 30 in the afternoon, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
    "started": "2026-12-17T06:25:00Z",
    "ended": null,
    "cause": "attack",
@@ -1002,7 +1014,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T01:22:29Z"
+   "updated": "2026-12-30T13:21:52Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

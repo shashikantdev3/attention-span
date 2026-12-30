@@ -768,3 +768,12 @@
 2026-12-30  https://x.com/peterwildeford/status/2137968048854249518 | linked by Techmeme
 2026-12-30  https://x.com/mustafasuleyman/status/2137942334503370810 | Suleyman's 15 predictions for AI in 2027 (linked by Inven Global)
 2026-12-30  https://x.com/GergelyOrosz/status/2137809568381927756 | linked by Techmeme
+2026-12-30  https://x.com/GergelyOrosz/status/2138185853088199059 | Orosz, widely shared on December 30
+2026-12-30  https://x.com/Alibaba_Qwen/status/2138184689110405281 | Qwen-Image-3.5 launch
+2026-12-30  https://x.com/swyx/status/2138169464818458839 | swyx on the leaked Wang recording
+2026-12-30  https://x.com/Kimi_Moonshot/status/2138113841242529881 | Kimi launches a life science plugin
+2026-12-30  https://x.com/emollick/status/2138056263346880609 | Mollick on the Suleyman predictions
+2026-12-30  https://x.com/caseynewton/status/2138015095263510711 | Newton on the Gemini code theft
+2026-12-30  https://x.com/OpenAIDevs/status/2137989116163707147 | Codex soundscapes demo
+2026-12-30  https://x.com/AndrewCurran_/status/2137983950173913309 | Curran on claimed Gemini leaks
+2026-12-30  https://x.com/arena/status/2137980595330601281 | Arena result for a new model

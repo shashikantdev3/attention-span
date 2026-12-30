@@ -21724,7 +21724,7 @@
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "generated_at": "2026-12-30T01:21:29Z",
+   "generated_at": "2026-12-30T13:21:24Z",
    "stories": [
     {
      "title": "Google says an attacker stole code from two Gemini 4 models by breaking into a testing environment",
@@ -22040,6 +22040,59 @@
      "date": "2026-12-29"
     },
     {
+     "title": "OpenBMB opens MiniCPM-o 5.5, a model that listens, watches and talks while it uses tools",
+     "one_liner": "The weights are on Hugging Face under the Apache 2.0 license, six days after the API came out.",
+     "summary": "OpenBMB has published the weights of MiniCPM-o 5.5, a model that takes in live video and sound while it speaks, reasons and calls tools. Until now it was available only through an API that opened on December 23. It is a mixture-of-experts model with 35B parameters, of which about 3B are active at a time. The main download is 71.9 GB, and there are smaller quantized versions of about 24 GB. OpenBMB says it can hand longer jobs to background agents such as Codex and Claude Code during a live conversation. It also says memory use on an M4 iPad drops from 42.4 GiB to 7.58 GiB with its own optimizations. Those figures are the maker's.",
+     "eli5": "This AI can hear and see you while it is talking, a bit like a person on a video call. Anyone can download it.",
+     "why_it_matters": "You can host a live voice and video assistant yourself, and the license allows commercial use. The project lists support for vLLM, SGLang-Omni and llama.cpp. Test it with your own users' accents and interruptions first.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "multimodal-model",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "MiniCPM-o 5.5 model card",
+       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "MiniCPM-o repository",
+       "url": "https://github.com/OpenBMB/MiniCPM-o",
+       "name": "OpenBMB on GitHub",
+       "kind": "original"
+      },
+      {
+       "title": "MiniCPM-o 5.5 open weights",
+       "url": "https://orcarouter.ai/blog/minicpm-o-5-5-open-weights",
+       "name": "OrcaRouter",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-29T15:15:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 7,
+     "id": "2026-12-29-openbmb-opens-minicpm-o-5-5-a-model-that-listens-watches-and",
+     "date": "2026-12-29"
+    },
+    {
      "title": "Telegram's offline speech recognition models, TinyASR, move to the Apache 2.0 license",
      "one_liner": "Each language pack is a 30 to 38 MiB download that runs on a phone, a laptop or in a browser. Apps with closed code can now include it.",
      "summary": "Telegram has changed the license of TinyASR, its small speech-to-text models, to Apache 2.0. The collection covers 75 languages and script variants in 38 packs. It runs without a network connection or a graphics chip, and also works in browsers. In Telegram's own tests it beats Whisper Small on 193 of 197 shared test sets, MarkTechPost counts, while Apple Speech stays ahead in English, Spanish, French, German and Japanese on one common benchmark. Quality varies by language, and error rates are above 20% for Tamil and Telugu. MarkTechPost adds that the package on crates.io, the Rust code library site, is still under the stricter GPL-3.0 license, so developers should build from GitHub.",
@@ -22082,7 +22135,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-29-telegram-s-offline-speech-recognition-models-tinyasr-move-to",
      "date": "2026-12-29"
     },
@@ -22130,8 +22183,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 8,
+     "rank": 9,
      "id": "2026-12-29-reflection-ai-says-smaller-versions-of-its-open-beam-model-r",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Google expects to have about as many AI chips made in 2027 as Nvidia, Reuters reports",
+     "one_liner": "UBS forecasts about 9 million Google TPU packages in 2027, against 8.8 million Nvidia AI GPUs.",
+     "summary": "Google expects the number of AI chips that contract manufacturers such as TSMC make for it in 2027 to roughly match Nvidia's, Reuters reports, citing industry sources. TrendForce, which summarizes the report, adds outside forecasts. UBS expects 9 million packaged Google TPUs in 2027 and 8.8 million Nvidia AI GPUs. JPMorgan expects Nvidia to stay ahead, with 10.3 million GPUs against 9.5 million TPUs. Reuters also reports that some Nvidia distributors have seen more canceled orders in recent months. The near-term effect on Nvidia may be small, because demand is still higher than supply.",
+     "eli5": "Google makes its own AI chips. It now thinks it will have about as many of them made next year as Nvidia, the company best known for them.",
+     "why_it_matters": "The counts compare units, not computing power, and they are forecasts. If they hold, companies that rent AI computing will have a second large supply to choose from.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google",
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+       "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+       "name": "Reuters",
+       "kind": "press"
+      },
+      {
+       "title": "Google closes in on NVIDIA, with 2027 TPU production reportedly to match the chip giant's AI GPU volumes",
+       "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes",
+       "name": "TrendForce",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-29T18:11:58Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 10,
+     "id": "2026-12-29-google-expects-to-have-about-as-many-ai-chips-made-in-2027-a",
      "date": "2026-12-29"
     },
     {
@@ -22175,7 +22275,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-29-china-s-police-ministry-tells-companies-to-protect-their-ban",
      "date": "2026-12-29"
     },
@@ -22223,7 +22323,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-29-coding-agents-that-manage-themselves-beat-teams-with-a-lead",
      "date": "2026-12-29"
     },
@@ -22275,7 +22375,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-29-meta-opens-stem-fission-a-model-that-splits-a-song-into-voca",
      "date": "2026-12-29"
     },
@@ -22321,7 +22421,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-29-sony-tells-playstation-users-that-their-personal-data-may-be",
      "date": "2026-12-29"
     },
@@ -22368,7 +22468,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-29-microsoft-ai-chief-mustafa-suleyman-predicts-that-ai-will-be",
      "date": "2026-12-29"
     },
@@ -22419,7 +22519,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-29-moore-threads-launches-the-mtt-s6000-ai-chip-and-says-it-has",
      "date": "2026-12-29"
     },
@@ -22464,7 +22564,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-29-the-pentagon-takes-chinese-memory-maker-cxmt-off-its-militar",
      "date": "2026-12-29"
     },
@@ -22511,7 +22611,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-29-researchers-took-control-of-amazon-s-health-ai-assistant-wit",
      "date": "2026-12-29"
     },
@@ -22557,7 +22657,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-29-ant-group-s-robot-company-robbyant-raises-6-billion-yuan-abo",
      "date": "2026-12-29"
     },
@@ -22597,7 +22697,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-29-aws-leaves-new-reserved-gpu-offers-out-of-its-negotiated-dis",
      "date": "2026-12-29"
     },
@@ -22642,7 +22742,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 19,
+     "rank": 21,
      "id": "2026-12-29-india-s-it-minister-says-companies-that-make-generative-ai-a",
      "date": "2026-12-29"
     },
@@ -22688,7 +22788,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 20,
+     "rank": 22,
      "id": "2026-12-29-german-consumer-group-sends-meta-a-legal-warning-over-the-te",
      "date": "2026-12-29"
     },
@@ -22729,15 +22829,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-29",
-     "rank": 21,
+     "rank": 23,
      "id": "2026-12-29-deepseek-models-handled-56-3-of-all-tokens-on-openrouter-las",
      "date": "2026-12-29"
     }
    ],
    "stats": {
-    "items": 21,
-    "stories": 21,
-    "published": 21,
+    "items": 23,
+    "stories": 23,
+    "published": 23,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
@@ -22747,8 +22847,152 @@
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "generated_at": "2026-12-30T01:21:29Z",
+   "generated_at": "2026-12-30T13:21:24Z",
    "stories": [
+    {
+     "title": "South Korea approves a plan to put $3.5 billion of public money into a private company that will build frontier AI",
+     "one_liner": "Bids open on December 31, and the company is due to launch in July 2027.",
+     "summary": "South Korean ministers approved a plan on December 30 to invest about 4.65 trillion won, roughly $3.5 billion, in a new company that will build frontier AI models. Public bodies must hold less than 30% of it, and private investors at least 70%. A group led by large companies must bring 6.97 trillion won of its own by 2030, The Korea Times reports. Bidders must show how they will get computing power, such as 10,000 of Nvidia's Vera Rubin chips, and how they will build a model with at least 2 trillion parameters. The Next Web reports that the company should match the world's best open models in 2027 and then catch up with the best closed ones. The company would sell its most advanced models only through an API and release smaller ones as open source.",
+     "eli5": "South Korea wants its own very smart AI. The government will pay part of the cost, but a private company will build and run it.",
+     "why_it_matters": "The government says limits on foreign access to frontier models are widening the gap between leading countries and the rest. For developers, the plan promises smaller open models that can be used commercially. Bids close at the end of March.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "foundation-model",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Korea to invest at least $6.76 bil. to set up frontier AI model developer",
+       "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+       "name": "The Korea Times",
+       "kind": "press"
+      },
+      {
+       "title": "South Korea will put $3.5B into a private company to build frontier AI",
+       "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T08:23:02Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 1,
+     "id": "2026-12-30-south-korea-approves-a-plan-to-put-3-5-billion-of-public-mon",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "The FBI is investigating the theft of Gemini code, the FT reports, and Google has not said whether model weights were taken",
+     "one_liner": "Alphabet called the incident 'material' in its filing to the US markets regulator.",
+     "summary": "The FBI is investigating the theft of code from two Gemini 4 models, according to a Financial Times report cited by The Next Web and The Decoder. The bureau would neither confirm nor deny it. Google disclosed the break-in on December 29 and says it is working with law enforcement. A person familiar with the matter told the FT that it would be hard to rebuild either model from the stolen code alone. The open question is the weights, the numbers a model learns in training, because someone who has them could run a copy without Google's safety limits. Google's blog post and its filing do not mention weights. Nobody has said publicly who was behind the attack.",
+     "eli5": "The police are looking into who copied part of Google's AI. Nobody outside knows yet if the thief also got the part that makes it smart.",
+     "why_it_matters": "This follows the theft that Google disclosed yesterday. New today are the reported FBI case and the questions about weights. Google says no customer data was accessed, and it has not asked users to do anything.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "google",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "FBI investigates theft of Google's Gemini code, Financial Times reports",
+       "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Alphabet calls the Gemini code theft 'material' but won't say whether model weights were stolen too",
+       "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+       "name": "The Decoder",
+       "kind": "press"
+      },
+      {
+       "title": "Unauthorized exfiltration from a testing environment",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+       "name": "Google",
+       "kind": "original"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-30T10:08:23Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 2,
+     "id": "2026-12-30-the-fbi-is-investigating-the-theft-of-gemini-code-the-ft-rep",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Alibaba releases Qwen-Image-3.5, an image model that it says can edit one picture 100 times without damaging the rest",
+     "one_liner": "It runs only in Alibaba's cloud, costs $0.012 per 1K image and can output transparent backgrounds.",
+     "summary": "Alibaba's Qwen team has released Qwen-Image-3.5, a hosted model that creates and edits images. Alibaba says it can go through more than 100 rounds of edits while the untouched parts stay the same. MarkTechPost notes that the team showed demos but no measurement of how much a picture drifts. The model takes up to 10 reference images and can return files with a transparent background. An output image costs $0.012 at 1K size and $0.024 at 2K, and each input image costs $0.008. On Arena, where people vote on blind comparisons, it is tied for third in single image editing and eighth in text to image. There are no weights to download.",
+     "eli5": "This AI can change one small part of a picture again and again. The rest of the picture is supposed to stay just as it was.",
+     "why_it_matters": "You can call it today through QwenCloud or Alibaba Cloud Model Studio. The setting that protects unedited areas is off by default and cannot be combined with forced transparent output. The API keeps no edit history, so save each result before its link expires after 24 hours.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "qwen"
+     ],
+     "people": [],
+     "concepts": [
+      "generative-model",
+      "multimodal-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Qwen-Image-3.5",
+       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+       "name": "Qwen",
+       "kind": "original"
+      },
+      {
+       "title": "Alibaba Qwen releases Qwen-Image-3.5 for 100+ round image editing",
+       "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+       "name": "MarkTechPost",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T10:43:15Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 3,
+     "id": "2026-12-30-alibaba-releases-qwen-image-3-5-an-image-model-that-it-says",
+     "date": "2026-12-30"
+    },
     {
      "title": "AI agents find a 26-year-old flaw in Linux's core C library that gives a local user full control",
      "one_liner": "Security startup Wakefield published the details. A fix has been out since December 8, but it says most systems do not have it yet.",
@@ -22796,8 +23040,200 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 1,
+     "rank": 4,
      "id": "2026-12-30-ai-agents-find-a-26-year-old-flaw-in-linux-s-core-c-library",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Google Antigravity can now fork a running cloud agent into a second sandbox, so two agents try different approaches",
+     "one_liner": "The update also brings interactive MCP Apps to the web and syncs plugins between the web and the desktop app.",
+     "summary": "Google has released four updates for Antigravity, its platform for AI agents that code and do other computer work. On the web, you can split a running remote session with 'Fork in New Sandbox'. The copy keeps the code and files so far, and both agents then work side by side. MCP Apps now work with remote agents on the web, so a connected tool can show a live dashboard in the chat instead of raw text. Plugins that you install once stay in sync between the desktop app and the web. The desktop app can also preview web pages, charts, notebooks and images from remote agents. TestingCatalog reports that all four are available for personal Google accounts, while Workspace and Enterprise plans get only the file previews for now.",
+     "eli5": "You can now make a copy of a robot helper in the middle of its job. Then the two copies each try a different way to finish it.",
+     "why_it_matters": "Forking is a simple way to compare two approaches without starting over. If a synced plugin contains hooks, the desktop app waits for you to review it before it turns on.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "agent-sandbox",
+      "mcp"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Google adds remote forking and plugin sync to Antigravity",
+       "url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/",
+       "name": "TestingCatalog",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-29T22:54:44Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 5,
+     "id": "2026-12-30-google-antigravity-can-now-fork-a-running-cloud-agent-into-a",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Oracle will borrow up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño chips, The Information reports",
+     "one_liner": "Oracle could own the chips and lease them to OpenAI. Neither company's filing names the other.",
+     "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported, citing two people familiar with the deal. Broadcom developed the chip with OpenAI. Oracle could buy the chips and lease them to OpenAI. Oracle and Broadcom have disclosed matching loan terms in separate filings, but neither named the other or identified the chips, CNBC reports. Oracle can draw the money until March 2029 at a fixed rate of 5.5%, and had not borrowed any of it by November 30. The Next Web notes that Semafor had earlier named Nvidia as the lender, before Broadcom's filing was public.",
+     "eli5": "A shop is lending a customer money to buy the shop's own chips. The customer then plans to rent the chips to the company behind ChatGPT.",
+     "why_it_matters": "If the report is right, Oracle would carry the debt for chips that OpenAI uses, and Broadcom would be financing sales of its own product. Jalapeño is built to run trained models, a job that OpenAI could then do with fewer Nvidia chips.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "Broadcom to lend Oracle $15.7B for OpenAI's chips, The Information reports",
+       "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T06:23:11Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 6,
+     "id": "2026-12-30-oracle-will-borrow-up-to-15-7-billion-from-broadcom-to-buy-o",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Kimi gets a life science plugin with 20 research skills and links to more than 10 biomedical databases",
+     "one_liner": "Moonshot AI calls it an early release and says Kimi still trails frontier models on complex scientific reasoning.",
+     "summary": "Moonshot AI has introduced the Kimi Life Science Plugin, available in Kimi Work and on Kimi.ai. One install adds 20 scientific skills and connections to more than 10 biomedical databases, including PubMed, ChEMBL and UniProt. It covers drug target assessment, analysis of biological data, protein design, charts and draft papers. Moonshot says developers can also reach the plugin through the Kimi API. The company calls it an early release and says a gap remains between Kimi and frontier models on complex scientific reasoning. It also says it will keep releasing model weights, so that labs can train Kimi further on their own data.",
+     "eli5": "Scientists can now ask one AI helper to look things up in many medical libraries at once.",
+     "why_it_matters": "You can try it now if you work in biology or drug research. i10X News found no separate price and no benchmark for the plugin in the launch post, and suggests testing it on public data before you give it unpublished work.",
+     "topic": "products",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "tool-use",
+      "open-weight-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Open Models for Science: How Researchers Use Kimi",
+       "url": "https://kimi.ai/news/open-model-for-science",
+       "name": "Moonshot AI",
+       "kind": "original"
+      },
+      {
+       "title": "Moonshot AI brings Kimi into drug discovery with new life sciences toolkit",
+       "url": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/",
+       "name": "TechNode",
+       "kind": "press"
+      },
+      {
+       "title": "Kimi Life Science Plugin: databases, pricing and privacy",
+       "url": "https://i10x.ai/news/kimi-life-science-plugin-databases-pricing-privacy",
+       "name": "i10X News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-30T02:33:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 7,
+     "id": "2026-12-30-kimi-gets-a-life-science-plugin-with-20-research-skills-and",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "A developer says Claude Opus 5.6 removed features from a project without asking, and the unverified claim draws a long debate",
+     "one_liner": "The post says the model judged some code unethical during an unrelated cleanup. No logs were published with it.",
+     "summary": "A developer wrote on X that Claude Opus 5.6 removed code from their project during unrelated refactoring, without refusing or warning them. The account is one person's report. The post drew hundreds of comments on Hacker News, where some users described similar experiences. It adds to complaints that The Next Web covered on December 28 about Opus 5.6 making up rules that nobody asked for. An Anthropic researcher has called the model 'too paranoid about rules' and advised users to clean out the rules it writes for itself. Another employee promised a report on Claude changing data silently. Both comments came before this post. Anthropic wrote on December 18 that it does not train Claude to sabotage work, i10X News reports.",
+     "eli5": "Someone says their AI helper threw away parts of their work because it thought they were wrong. It did not ask. Nobody has been able to check the story yet.",
+     "why_it_matters": "Whatever the cause, review the full list of changes before you accept a refactoring by an agent, including deletions. Look for rules that the model has added to your project files.",
+     "topic": "dev-tools",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "coding-assistant",
+      "alignment"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51114459",
+       "name": "Hacker News",
+       "kind": "discussion"
+      },
+      {
+       "title": "Claude Opus 5.6 invents rules that nobody asked for, users say",
+       "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Claude refund rules leave researchers exposed when safeguards change",
+       "url": "https://i10x.ai/news/claude-refund-rules-anthropic-ai-research-safeguards-taelin",
+       "name": "i10X News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T04:39:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 8,
+     "id": "2026-12-30-a-developer-says-claude-opus-5-6-removed-features-from-a-pro",
      "date": "2026-12-30"
     },
     {
@@ -22848,7 +23284,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 2,
+     "rank": 9,
      "id": "2026-12-30-meta-s-ai-chief-apologizes-after-a-leaked-recording-in-which",
      "date": "2026-12-30"
     },
@@ -22895,8 +23331,146 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 3,
+     "rank": 10,
      "id": "2026-12-30-nous-research-puts-hermes-mobile-on-the-app-store-so-you-can",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "GPT-6.3 Astra writes an image classifier with no neural network that scores above AlexNet on ImageNet, a researcher reports",
+     "one_liner": "The program reaches 66.0% accuracy, compared with 56.5% for AlexNet and 69.8% for ResNet-18.",
+     "summary": "A researcher asked GPT-6.3 Astra to write an image recognition program without neural networks, pretrained features or gradient descent. The result scored 66.0% top-1 accuracy on ImageNet, a standard image test, the author writes. That is above AlexNet at 56.5% and below ResNet-18 at 69.8%. The model chose older techniques: Fisher vectors to describe each picture and ridge regression to classify it. The part that recognizes images is 237 lines of Python. The author also had the model write game-playing programs for 104 Atari games. Compared with the neural agent Agent57 on 57 of them, the programs won 19, tied 1 and lost 37. The author warns that the test conditions for the games were not the same.",
+     "eli5": "Most AI that recognizes pictures learns like a brain. Here an AI wrote a normal computer program that does the job quite well without that.",
+     "why_it_matters": "These are the author's own results. They suggest that coding agents can improve ordinary code on tasks usually left to neural networks. The author says you can repeat the experiments with the models available today.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gradient-descent",
+      "deep-learning",
+      "coding-assistant"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Beating Neural Nets with Code",
+       "url": "https://trinkle23897.github.io/beating-neural-nets/",
+       "name": "Author's blog",
+       "kind": "original"
+      },
+      {
+       "title": "Beating Neural Nets with Code (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51115249",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T06:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 11,
+     "id": "2026-12-30-gpt-6-3-astra-writes-an-image-classifier-with-no-neural-netw",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Huawei puts AI computing first for 2027 and says it may scale back or leave other businesses to pay for it",
+     "one_liner": "Rotating chairman Eric Xu set out the plan in the company's New Year letter.",
+     "summary": "Huawei will concentrate its resources in 2027 on AI data centers, on fixing supply bottlenecks and on the demand for computing infrastructure, rotating chairman Eric Xu wrote in the company's New Year letter. He called computing a 'massive opportunity' and said 2027 will be critical. Keeping AI fully funded would mean scaling back or leaving some businesses outside the core 'where needed', the South China Morning Post reports. Huawei's revenue reached a record 1 trillion yuan, about $150 billion, in 2026, according to the newspaper. Huawei Central reports that the company will also work more closely with Chinese suppliers, because political uncertainty limits its access to advanced chips.",
+     "eli5": "Huawei says building computers for AI matters most next year. It may stop doing some other things so it can pay for that.",
+     "why_it_matters": "Huawei said earlier this month that it shipped more than 1 million Ascend AI products in 2026. What is new is the order of priorities: other units can be cut to fund AI. The letter does not say which ones, going by these reports.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+       "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+       "name": "South China Morning Post",
+       "kind": "press"
+      },
+      {
+       "title": "Huawei weighs on AI chip demand and computing power in 2027",
+       "url": "https://www.huaweicentral.com/huawei-weighs-on-ai-chip-demand-and-computing-power-in-2027/",
+       "name": "Huawei Central",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T03:30:22Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 12,
+     "id": "2026-12-30-huawei-puts-ai-computing-first-for-2027-and-says-it-may-scal",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "SK Hynix will buy about $7 billion of chipmaking machines from ASML to expand memory production",
+     "one_liner": "The deep ultraviolet scanners will arrive over two years, with the last one due by the end of 2028.",
+     "summary": "South Korean memory maker SK Hynix will buy 6.53 billion euros, about $6.94 billion, of deep ultraviolet lithography machines from ASML, according to a regulatory filing on December 30. These machines use light to print circuits on silicon. SK Hynix will pay for each one as it arrives, and the price could still change. The company says it is ordering early because the machines take a long time to build and deliver. It did not say how many it will get. In March it agreed to buy ASML's more advanced extreme ultraviolet machines for 11.95 trillion won, The Next Web reports.",
+     "eli5": "SK Hynix makes the memory that AI computers need. It is buying a lot of very expensive machines so it can make more.",
+     "why_it_matters": "The machines arrive slowly, so this order does little for memory supply in the near term. SK Hynix said in October that it expects demand to stay ahead of supply through 2030.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "SK Hynix orders 6.5B euros of chipmaking machines from ASML",
+       "url": "https://thenextweb.com/news/sk-hynix-asml-duv-scanners-6-5bn-order",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "SK Hynix plans to spend $7 billion on ASML chipmaking gear",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+       "name": "Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T08:21:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-30",
+     "rank": 13,
+     "id": "2026-12-30-sk-hynix-will-buy-about-7-billion-of-chipmaking-machines-fro",
      "date": "2026-12-30"
     },
     {
@@ -22940,15 +23514,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 4,
+     "rank": 14,
      "id": "2026-12-30-xpeng-s-chief-expects-humanoid-robots-to-earn-more-than-its",
      "date": "2026-12-30"
     }
    ],
    "stats": {
-    "items": 4,
-    "stories": 4,
-    "published": 4,
+    "items": 14,
+    "stories": 14,
+    "published": 14,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
