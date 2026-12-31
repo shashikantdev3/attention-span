@@ -1,11 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "file": "2026-12.json",
+   "count": 7,
+   "spotlight": 1,
+   "lead": "The US names the encryption that AI discoveries put at risk, including P-256 and Ed25519, and wants it replaced faster"
+  },
+  {
    "date": "2026-12-30",
    "file": "2026-12.json",
-   "count": 14,
+   "count": 19,
    "spotlight": 0,
-   "lead": "South Korea approves a plan to put $3.5 billion of public money into a private company that will build frontier AI"
+   "lead": "SpaceX secretly trained Grok on Claude's answers for more than a year, the New York Times reports, and Musk calls the amount 'microscopic'"
   },
   {
    "date": "2026-12-29",
@@ -589,6 +596,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-30",
- "updated": "2026-12-30T13:21:25Z"
+ "latest": "2026-12-31",
+ "updated": "2026-12-31T01:19:21Z"
 }

@@ -777,3 +777,9 @@
 2026-12-30  https://x.com/OpenAIDevs/status/2137989116163707147 | Codex soundscapes demo
 2026-12-30  https://x.com/AndrewCurran_/status/2137983950173913309 | Curran on claimed Gemini leaks
 2026-12-30  https://x.com/arena/status/2137980595330601281 | Arena result for a new model
+2026-12-31  https://x.com/darioamodei/status/2138418069097906601 | Amodei on the hacking attempts
+2026-12-31  https://x.com/matthew_d_green/status/2138400135889727610 | Cryptographer on the NSA list
+2026-12-31  https://x.com/matthew_d_green/status/2138397600394997937 | Cryptographer on the NSA list
+2026-12-31  https://x.com/GavinSBaker/status/2138356558606024761 | SpaceX investor on the share of Claude data in Grok
+2026-12-31  https://x.com/elonmusk/status/2138338069463912780 | Musk answers the NYT report on Grok and Claude
+2026-12-31  https://x.com/elonmusk/status/2138327597641601030 | Musk on the dispute with Anthropic

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T13:21:52Z",
+ "updated_at": "2026-12-31T01:20:53Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,66 @@
  },
  "entries": [
   {
+   "id": "2026-12-30-other-37signals-exposes-details-of-about-76-00",
+   "added": "2026-12-31T01:19:31Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "37signals",
+   "title": "37signals exposes details of about 76,000 Basecamp, HEY and Fizzy accounts",
+   "what": "Someone used an internal 37signals key on December 30 to read the details of about 76,000 accounts across Basecamp, HEY, Fizzy and older products. The details include the plan, the card brand with its last four digits and expiration date, and invoice notes. The company says passwords, full card numbers and anything customers keep in the products were not taken. It shut off the key the same day.",
+   "started": "2026-12-30T00:00:00Z",
+   "ended": "2026-12-30T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "37signals says it had published the key in public code by mistake. The key had been public for over a year, and the logs go back only about a month, so the company cannot rule out earlier access.",
+   "todo": "You do not need to change anything in your account. Watch for fake emails about your account or bill: 37signals says it never asks for your password or card number by email. It is emailing the owners of affected accounts.",
+   "time_note": "37signals gives the date, not the time. The service itself did not go down.",
+   "sources": [
+    {
+     "title": "Some of our customers' account details were exposed",
+     "url": "https://37signals.com/notice/2026-12-30",
+     "name": "37signals",
+     "kind": "official"
+    },
+    {
+     "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+     "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+     "name": "9to5Mac",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-31T01:20:53Z"
+  },
+  {
+   "id": "2026-12-30-other-zoho-customer-records-are-copied-after-t",
+   "added": "2026-12-31T01:19:31Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "Zoho",
+   "title": "Zoho customer records are copied after two employees are tricked",
+   "what": "Zoho says someone took over the work accounts of two employees and used one of them to copy information from the system that holds its customer records. The records may include names, email addresses, phone numbers, company addresses, and details of subscriptions, invoices, payments and support contacts. Zoho says sign-in details and the data stored in its applications were not affected. It has shut off the access, and the investigation continues.",
+   "started": "2026-12-30T00:00:00Z",
+   "ended": "2026-12-30T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "Zoho says the two employees fell for a social engineering attack, meaning they were deceived into giving access.",
+   "todo": "Check before you pay: ignore any message or call that asks you to send money to a new bank account, even if it mentions a real invoice. Share the notice with your finance team. Zoho says it will never ask for your password or a one-time code.",
+   "time_note": "The date is that of Zoho's notice. It does not say when the attack happened. The service itself did not go down.",
+   "sources": [
+    {
+     "title": "Security incident involving some customers' information",
+     "url": "https://www.zoho.com/blog/general/security-notice.html",
+     "name": "Zoho",
+     "kind": "official"
+    }
+   ],
+   "updated": "2026-12-31T01:20:53Z"
+  },
+  {
    "id": "2026-12-28-other-cursor-s-agents-fail-for-more-than-five",
    "added": "2026-12-29T01:22:18Z",
    "service": "other",
@@ -120,7 +180,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. It is starting tests with individual clients that day and cannot say when the portal will be back for everyone.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. That evening it said the portal will stay closed at least through December 31 while it tests with individual clients. It cannot say when it will be back for everyone.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -163,7 +223,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T13:21:52Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
@@ -209,13 +269,13 @@
    "service": "other",
    "name": "Ansible Galaxy",
    "title": "Ansible Galaxy goes down for days, breaking builds that download from it",
-   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, has been down since December 26, and builds that fetch collections from it fail with a 503 error. The team first called it maintenance. On December 28 it confirmed a security incident and said it had closed the site, changed its credentials and ended all user sessions, The Next Web reports. The site stays offline during the investigation. It still returned the error when this site checked on December 30 in the afternoon, UTC.",
+   "what": "Galaxy.ansible.com, the public hub for Ansible roles and collections, went down on December 26, and builds that fetch collections from it failed. The team first called it maintenance and confirmed a security incident on December 28. On December 30 at 15:30 UTC it said the site is back with limited functionality: downloads of collections and roles work again, while uploads stay disabled. It says it checked all collections and roles in its database against copies and checksums and saw no evidence of tampering. The review is not finished.",
    "started": "2026-12-26T16:25:00Z",
    "ended": null,
    "cause": "breach",
    "cause_note": "Security firm Lava says an attacker used an unknown flaw to break in on December 7 and uploaded six malicious collections that went after GitHub sign-in tokens of Galaxy users, BleepingComputer reports. The Ansible team has not said when or how it happened.",
    "impact": "critical",
-   "todo": "Lava advises listing every collection you downloaded from Galaxy since December 7, including through automatic builds and mirrors, and comparing each with a copy you trust. If one does not match and you cannot explain why, treat the systems that ran it as possibly compromised and change the passwords and keys they could reach. A pinned version number alone is not enough. Keep your logs.",
+   "todo": "Downloads work again. The team ended all web sessions and cancelled all Galaxy tokens, so generate a new token and approve the GitHub app again before you log in. Security firm Lava still advises checking every collection you downloaded since December 7 against a copy you trust. If one does not match and you cannot explain why, change the passwords and keys that the affected systems could reach. Keep your logs.",
    "story": null,
    "feed_id": null,
    "time_note": "The start is the time of the first forum notice.",
@@ -251,7 +311,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T13:21:52Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-26-other-blackboard-takes-its-learning-platform-o",
@@ -381,7 +441,7 @@
    "feed_id": null,
    "name": "State of Wyoming",
    "title": "Wyoming takes state websites offline and declares an emergency after a run of cyberattacks",
-   "what": "Wyoming disconnected affected web servers after attacks on December 20 and 25, and several state websites are still down. They include the governor's site, some Secretary of State services such as WyoBiz and business filings, and parts of the health department. Personal information of some residents and state employees was taken, officials said on December 28. The governor declared a state of emergency that day and put the National Guard on call.",
+   "what": "Wyoming disconnected affected web servers after attacks on December 20 and 25, and several state websites went down. They include the governor's site, some Secretary of State services such as WyoBiz and business filings, and parts of the health department. Personal information of some residents and state employees was taken, officials said on December 28. The governor declared a state of emergency that day and put the National Guard on call. On December 30 the state said three applications for its transport and revenue departments are back, and that the phased restoration goes on.",
    "started": "2026-12-25T09:00:00Z",
    "ended": null,
    "cause": "breach",
@@ -409,7 +469,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-29T01:22:18Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-25-other-maybank-singapore-closes-web-banking-aft",
@@ -419,15 +479,21 @@
    "feed_id": null,
    "name": "Maybank Singapore",
    "title": "Maybank Singapore closes web banking after a cyberattack moves money out of 138 accounts",
-   "what": "Maybank Singapore has kept its Maybank2u SG web banking closed since December 25, after it noticed unusual activity on customer accounts on December 24. About 1,160 customers had unauthorized activity in their accounts, and S$227,000 was moved out of 138 of them. The mobile app, cards and cash machines still work. Transfers in the app are capped at S$800 each for now.",
+   "what": "Maybank Singapore has kept its Maybank2u SG web banking closed since December 25, after it noticed unusual activity on customer accounts on December 24. About 1,160 customers had unauthorized activity in their accounts, and S$227,000 was moved out of 138 of them. The mobile app, cards and cash machines still work. Transfers in the app are capped at S$800 each for now. On December 30 the authorities said the bank has fixed the weaknesses and paid back the affected customers, and is testing its systems before it reopens web banking.",
    "started": "2026-12-25T00:00:00Z",
    "ended": null,
    "cause": "attack",
    "impact": "major",
-   "cause_note": "Maybank says it was a cyberattack. It has not said how the attackers got in, Sulat reports.",
-   "todo": "Check your account for payments you did not make since December 24 and report them to the bank. Maybank says it will repay customers who lost money, and it warns about messages that offer to restore your access.",
+   "cause_note": "Singapore's central bank and cyber agency say the attacker used a weakness in the bank's own web banking sign-in process to start transactions, and a second weakness to get past the extra security check.",
+   "todo": "Affected customers must visit a branch to reset their digital banking credentials. Check your account for payments you did not make since December 24 and report them to the bank. Maybank also warns about messages that offer to restore your access.",
    "time_note": "Web banking was closed on December 25. The exact time was not given.",
    "sources": [
+    {
+     "title": "Maybank Incident due to Application-Specific Weaknesses",
+     "url": "https://www.csa.gov.sg/news-events/press-releases/maybank-incident-due-to-application-specific-weaknesses--mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences/",
+     "name": "Cyber Security Agency of Singapore",
+     "kind": "official"
+    },
     {
      "title": "S$227K transferred from 138 Maybank customers' accounts during cyberattack, web banking access restricted",
      "url": "https://mustsharenews.com/maybank-cyberattack/",
@@ -441,7 +507,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-28T01:20:20Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-24-other-kakaocloud-is-broken-into-and-customer-p",
@@ -930,12 +996,44 @@
    "updated": "2026-12-25T13:21:17Z"
   },
   {
+   "id": "2026-12-18-other-spain-s-traffic-authority-takes-its-webs",
+   "added": "2026-12-31T01:19:31Z",
+   "service": "other",
+   "story": "2026-12-30-spain-holds-a-21-year-old-over-the-hack-of-its-traffic-autho",
+   "feed_id": null,
+   "name": "Spain's DGT",
+   "title": "Spain's traffic authority takes its website and app offline after a cyberattack",
+   "what": "The website and app of Spain's traffic authority, the DGT, have been down for more than a week, so drivers cannot check licence points or pay fines online. Dealers could not register thousands of cars that were already sold. The DGT began to register new cars again on December 29, starting with those whose paperwork is complete. Other services will return in stages, with no dates yet. Driving tests continue as normal.",
+   "started": "2026-12-18T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "impact": "critical",
+   "cause_note": "Spanish police say they found signs that an AI hacking tool was used to automate the attack, The Next Web reports. A suspect is being held, and no court has found anyone guilty.",
+   "todo": "Deadlines for fines and other paperwork have been on hold since December 22. Be careful with text messages about fines, because you cannot check them in the app for now.",
+   "time_note": "The DGT detected the attack on December 18 and told the public three days later. The exact time was not given.",
+   "sources": [
+    {
+     "title": "Spain holds suspect over traffic authority hack linked to AI tool",
+     "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil",
+     "name": "The Next Web",
+     "kind": "press"
+    },
+    {
+     "title": "The DGT reactivates vehicle registrations following the cyberattack of December 18",
+     "url": "https://www.elconstitucional.es/en/national/the-dgt-reactivates-vehicle-registrations-after-the-december-18-cyberattack_13067_102.html",
+     "name": "El Constitucional",
+     "kind": "press"
+    }
+   ],
+   "updated": "2026-12-31T01:20:53Z"
+  },
+  {
    "id": "2026-12-17-other-advancedmd-takes-its-whole-medical-recor",
    "added": "2026-12-20T01:19:36Z",
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. On December 29 it brought reporting back with some limits, while analytics and scheduled reports were still missing. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. On December 29 it brought reporting back with some limits, while analytics and scheduled reports were still missing. On December 30 it said reporting is restored and patients can use the portal again after they reset their passwords, but some features are still missing. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -970,7 +1068,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T01:22:29Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-17-other-csg-forte-payments-go-down-across-the-us",
@@ -978,7 +1076,7 @@
    "service": "other",
    "name": "CSG Forte",
    "title": "CSG Forte payments go down across the US after a cyberattack",
-   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 30 in the afternoon, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
+   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 31 in the early morning, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
    "started": "2026-12-17T06:25:00Z",
    "ended": null,
    "cause": "attack",
@@ -1014,7 +1112,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-30T13:21:52Z"
+   "updated": "2026-12-31T01:20:53Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",

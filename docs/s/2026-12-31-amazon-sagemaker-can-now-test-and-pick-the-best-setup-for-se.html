@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon SageMaker can now test and pick the best setup for serving a language model on your own HyperPod cluster | Attention Span</title>
+<meta name="description" content="You give it a model, your traffic and one goal, and it returns a ranked list of setups that are ready to deploy.">
+<link rel="canonical" href="https://shashikantdev3.github.io/attention-span/s/2026-12-31-amazon-sagemaker-can-now-test-and-pick-the-best-setup-for-se.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Attention Span">
+<meta property="og:title" content="Amazon SageMaker can now test and pick the best setup for serving a language model on your own HyperPod cluster">
+<meta property="og:description" content="You give it a model, your traffic and one goal, and it returns a ranked list of setups that are ready to deploy.">
+<meta property="og:url" content="https://shashikantdev3.github.io/attention-span/s/2026-12-31-amazon-sagemaker-can-now-test-and-pick-the-best-setup-for-se.html">
+<meta property="og:image" content="https://shashikantdev3.github.io/attention-span/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDF0EA">
+<link rel="alternate" type="application/rss+xml" title="Attention Span" href="../feed.xml">
+<script>try{var t=localStorage.getItem("as-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"night":"day";if(t==="night")document.documentElement.setAttribute("data-theme","night")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Amazon SageMaker can now test and pick the best setup for serving a language model on your own HyperPod cluste", "description": "You give it a model, your traffic and one goal, and it returns a ranked list of setups that are ready to deploy.", "datePublished": "2026-12-30T23:30:18Z", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "publisher": {"@type": "Organization", "name": "Attention Span", "url": "https://shashikantdev3.github.io/attention-span/"}, "mainEntityOfPage": "https://shashikantdev3.github.io/attention-span/s/2026-12-31-amazon-sagemaker-can-now-test-and-pick-the-best-setup-for-se.html", "image": "https://shashikantdev3.github.io/attention-span/assets/og.png", "isBasedOn": ["https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"]}</script>
+</head>
+<body class="static">
+<header class="masthead static-head"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="static-name">Attention Span</span></a>
+  <span class="tagline">Today&#x27;s AI news, traced back to its roots.</span>
+</div></header>
+<main id="main"><div class="wrap static-body">
+<article class="static-story">
+<p class="static-kicker"><a href="../e/2026-12-31.html">Thursday, 31 December 2026</a>, Dev tools,
+1 source</p>
+<h1>Amazon SageMaker can now test and pick the best setup for serving a language model on your own HyperPod cluster</h1>
+<p class="one-liner">You give it a model, your traffic and one goal, and it returns a ranked list of setups that are ready to deploy.</p>
+<p>AWS has brought its inference recommendations to SageMaker HyperPod clusters that run on Amazon EKS. You bring a model, describe your traffic and choose one goal: more throughput, a faster first token or lower cost. The job tries different containers, GPU splits and batch sizes, and can apply speculative decoding or kernel tuning. It tests each option on a node that it adds to your cluster for a while, then saves the results and the Kubernetes files to Amazon S3. Before this, the tests ran only on machines that SageMaker provided, and teams had to write the Kubernetes files by hand. Setup takes one CloudFormation stack per cluster.</p>
+<div class="eli5"><h4>Like I am 5</h4><p>There are many ways to run an AI on big computers. This tool tries them for you and tells you which one works best.</p></div>
+<div class="why"><h4>Why it matters</h4><p>Teams that run models on HyperPod pay for every machine, whether or not it is fully used. The tool replaces rounds of manual tuning. In AWS&#x27;s own runs with a small Llama model, a new node took 12 minutes to be ready, and testing three setups took another 58 minutes.</p></div>
+<div class="sources"><h4>Sources, original first</h4><ol><li><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/" rel="noopener">AWS: Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</a> <span class="kind">original</span></li></ol></div>
+<div class="tags"><span class="chip">Others</span><a class="chip concept" href="../c/inference.html">Inference</a><a class="chip concept" href="../c/speculative-decoding.html">Speculative decoding</a></div>
+<p class="asof">Written from the sources above. This text has not been through our second AI model check.</p>
+</article>
+<p class="static-app"><a href="../index.html#/today/2026-12-31/2026-12-31-amazon-sagemaker-can-now-test-and-pick-the-best-setup-for-se">Open this in Attention Span</a>, where every story links to its history,
+concepts and the people behind it.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Attention Span is built by <a href="https://github.com/shashikantdev3">Shashikant</a>. Every entry links its source. New to AI? Start with the free <a href="https://devwithdata.com/">DevWithData AI engineering course</a>.</span>
+  <span>Data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Code under MIT.</span>
+</div></footer>
+</body>
+</html>

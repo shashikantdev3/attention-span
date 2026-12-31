@@ -22847,8 +22847,60 @@
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "generated_at": "2026-12-30T13:21:24Z",
+   "generated_at": "2026-12-31T01:19:20Z",
    "stories": [
+    {
+     "title": "SpaceX secretly trained Grok on Claude's answers for more than a year, the New York Times reports, and Musk calls the amount 'microscopic'",
+     "one_liner": "Anthropic complained and access was cut last month. Musk says he made the cut himself and restored access within days.",
+     "summary": "Engineers at SpaceX used Anthropic's Claude models to improve their own chatbot, Grok, for more than a year, The New York Times reported on December 30. Its report draws on more than a dozen current and former employees, The Next Web says. Anthropic's terms forbid using Claude to train competing models without its approval. When Anthropic blocked access, engineers turned to personal accounts and outside services that offer other companies' models. After Anthropic complained last month, SpaceX shut down the projects, which had involved hundreds of people. Elon Musk disputes the report: he wrote on X that he cut off Claude himself over a disagreement about data, and that a 'microscopic number' of coding examples is irrelevant next to about 130 trillion training tokens. The Times reports that the team training Grok has lost access for good and that Anthropic can now check how SpaceX uses its models.",
+     "eli5": "One company let its AI learn by copying answers from another company's AI. That is against the rules. The boss says it was only a tiny bit.",
+     "why_it_matters": "Training on a rival's answers is called distillation, and US labs have accused Chinese companies of it. SpaceX is also Anthropic's landlord: Anthropic rents computing power from it, for a bill due to reach about $3 billion a month. If you build on Claude, its terms bar you from training a competing model on its output without approval.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "distillation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "How Elon Musk Copied Anthropic's A.I. and Got Caught",
+       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+       "name": "The New York Times",
+       "kind": "press"
+      },
+      {
+       "title": "Musk disputes report on SpaceX's use of Claude to train Grok",
+       "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-30T15:45:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 1,
+     "id": "2026-12-30-spacex-secretly-trained-grok-on-claude-s-answers-for-more-th",
+     "date": "2026-12-30"
+    },
     {
      "title": "South Korea approves a plan to put $3.5 billion of public money into a private company that will build frontier AI",
      "one_liner": "Bids open on December 31, and the company is due to launch in July 2027.",
@@ -22891,7 +22943,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 1,
+     "rank": 2,
      "id": "2026-12-30-south-korea-approves-a-plan-to-put-3-5-billion-of-public-mon",
      "date": "2026-12-30"
     },
@@ -22943,7 +22995,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 2,
+     "rank": 3,
      "id": "2026-12-30-the-fbi-is-investigating-the-theft-of-gemini-code-the-ft-rep",
      "date": "2026-12-30"
     },
@@ -22989,8 +23041,54 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 3,
+     "rank": 4,
      "id": "2026-12-30-alibaba-releases-qwen-image-3-5-an-image-model-that-it-says",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Alibaba releases Qwen-Audio-4, three voice models for live talk, speech and transcription, partly trained on its own chips",
+     "one_liner": "The live model starts at 0.18 yuan a minute. There are no weights to download.",
+     "summary": "Alibaba released three voice models on December 30. Qwen-Audio-4-Live holds spoken conversations and listens while it talks, so you can interrupt it or change a task halfway through. Qwen-Audio-4-TTS turns text into speech in 138 languages and 24 dialects. Qwen-Audio-4-ASR writes down speech in 153 languages, tells speakers apart in real time and can read a shared screen to get technical terms right. All three are available through the Qwen API platform, with live conversation from 0.18 yuan a minute, about 2.7 US cents, Business Upturn reports. Alibaba says part of the later training ran on the Zhenwu 810 chip from its T-Head unit. Most of the performance figures come from Alibaba itself.",
+     "eli5": "These AIs can talk, listen and write down what people say. One of them can listen and speak at the same time, like a person on the phone.",
+     "why_it_matters": "Developers can call the models today. AI.info notes that the text to speech model tops a listener ranking by Artificial Analysis, but its score range overlaps with that of the model in second place. Alibaba's use of its own chips is a test of whether Chinese labs can train without Nvidia.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "qwen"
+     ],
+     "people": [],
+     "concepts": [
+      "multimodal-model",
+      "generative-model"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Alibaba releases Qwen-Audio-4 voice models and runs part of the training on its own chips",
+       "url": "https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/",
+       "name": "Business Upturn",
+       "kind": "press"
+      },
+      {
+       "title": "Alibaba releases three Qwen-Audio-4 voice models",
+       "url": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family",
+       "name": "AI.info",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T05:39:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 5,
+     "id": "2026-12-30-alibaba-releases-qwen-audio-4-three-voice-models-for-live-ta",
      "date": "2026-12-30"
     },
     {
@@ -23040,7 +23138,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 4,
+     "rank": 6,
      "id": "2026-12-30-ai-agents-find-a-26-year-old-flaw-in-linux-s-core-c-library",
      "date": "2026-12-30"
     },
@@ -23081,8 +23179,49 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 5,
+     "rank": 7,
      "id": "2026-12-30-google-antigravity-can-now-fork-a-running-cloud-agent-into-a",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Ant Group's inclusionAI opens LLaDA3.0-Air-Preview, a model of more than 100 billion parameters that drafts several tokens at once",
+     "one_liner": "The lab reports answers up to about three times as fast as normal decoding on the same model.",
+     "summary": "inclusionAI, the AI lab of Ant Group, has published the weights of LLaDA3.0-Air-Preview on Hugging Face. The model reads text and images and has more than 100 billion parameters. Instead of writing one token at a time, it drafts a block of tokens in parallel and then checks them in a single pass, so it needs no second draft model. The lab reports an end-to-end speedup of 3.27 times on general tasks and 2.58 times on tasks with images, compared with normal decoding on the same model. It also reports 86.11 on the GPQA Diamond science test and 73.03 on Terminal-Bench 2.1. These are the lab's own figures.",
+     "eli5": "Most AIs write one small piece at a time. This one guesses several pieces at once and then checks them, so it can answer faster.",
+     "why_it_matters": "You can run it on your own servers, but it needs four GPUs, a download of about 233 GiB and a special branch of the SGLang software. The model works with up to 262,144 tokens of text at a time. It is labelled a preview.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "speculative-decoding",
+      "open-weight-model",
+      "mixture-of-experts"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "LLaDA3.0-Air-Preview",
+       "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+       "name": "inclusionAI",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T14:13:19Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 8,
+     "id": "2026-12-30-ant-group-s-inclusionai-opens-llada3-0-air-preview-a-model-o",
      "date": "2026-12-30"
     },
     {
@@ -23128,7 +23267,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 6,
+     "rank": 9,
      "id": "2026-12-30-oracle-will-borrow-up-to-15-7-billion-from-broadcom-to-buy-o",
      "date": "2026-12-30"
     },
@@ -23180,7 +23319,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 7,
+     "rank": 10,
      "id": "2026-12-30-kimi-gets-a-life-science-plugin-with-20-research-skills-and",
      "date": "2026-12-30"
     },
@@ -23232,7 +23371,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 8,
+     "rank": 11,
      "id": "2026-12-30-a-developer-says-claude-opus-5-6-removed-features-from-a-pro",
      "date": "2026-12-30"
     },
@@ -23284,7 +23423,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 9,
+     "rank": 12,
      "id": "2026-12-30-meta-s-ai-chief-apologizes-after-a-leaked-recording-in-which",
      "date": "2026-12-30"
     },
@@ -23331,8 +23470,105 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 10,
+     "rank": 13,
      "id": "2026-12-30-nous-research-puts-hermes-mobile-on-the-app-store-so-you-can",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Spain holds a 21-year-old over the hack of its traffic authority, and police say an AI tool helped to automate it",
+     "one_liner": "The authority's website and app are still down, and nobody has been found guilty.",
+     "summary": "A Barcelona court has ordered a 21-year-old man to be held without bail over the cyberattack on Spain's traffic authority, the DGT. The Guardia Civil, the police force that arrested him on December 29, says it found signs that an AI hacking tool was used to automate the attack. It says the tool can run many operations at the same time, far faster than a person could. Police have not named the tool. The DGT detected the attack on December 18, and its website and app are still offline, The Next Web reports. Car dealers could not deliver thousands of cars that they had already sold. The case is at an early stage.",
+     "eli5": "Someone broke into the computers of the office that looks after cars in Spain. Police think an AI did much of the work, and they are holding a suspect.",
+     "why_it_matters": "Police say the tool allowed a speed and volume of operations that people alone could not reach. Drivers in Spain should be careful with text messages about fines, because they cannot check them in the app while it is down.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Spain holds suspect over traffic authority hack linked to AI tool",
+       "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+       "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+       "name": "Reuters",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T15:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 14,
+     "id": "2026-12-30-spain-holds-a-21-year-old-over-the-hack-of-its-traffic-autho",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "South Korea lets public call center staff hang up on AI agents that call too often or do not say they are AI",
+     "one_liner": "Emergency guidelines cover repeated, very long or abusive calls, as more people let AI phone for them.",
+     "summary": "South Korea's interior, labor and science ministries and other agencies issued emergency guidelines on December 30 for calls that AI agents make to public call centers. Staff may end a call if the agent does not say that it is AI, asks the same thing three or more times, goes on for too long or uses abusive language. They will not answer questions that need an identity check, such as those about personal data. Reports of danger to life or safety must still be accepted at once. Calls ended for good reason will not count against workers. Major personal AI agent services had about 1.17 million weekly users in December, roughly 50 times the October figure, Seoul Economic Daily reports.",
+     "eli5": "Some people ask an AI to phone an office for them. Now the office workers may hang up if the AI calls too much or is rude.",
+     "why_it_matters": "The guidelines do not ban AI calls. If you build a calling agent, they advise you to say clearly that it is AI and to hang up when asked. Broader rules on the legal status of AI agents and on who is liable are planned for next year, The Decoder reports.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "personal-agent",
+      "ai-regulation"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Korea crafts guidelines to protect public call center workers from disruptive AI callers",
+       "url": "https://www.koreatimes.co.kr/southkorea/others/20261230/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers",
+       "name": "The Korea Times",
+       "kind": "press"
+      },
+      {
+       "title": "Public Call Center Agents Can Hang Up on AI Callers Under New Rules",
+       "url": "https://en.sedaily.com/society/2026/12/30/public-call-center-agents-can-hang-up-on-ai-callers-under",
+       "name": "Seoul Economic Daily",
+       "kind": "press"
+      },
+      {
+       "title": "When AI agents call, South Korea says it's OK to hang up",
+       "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+       "name": "The Decoder",
+       "kind": "press"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-30T04:47:42Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 15,
+     "id": "2026-12-30-south-korea-lets-public-call-center-staff-hang-up-on-ai-agen",
      "date": "2026-12-30"
     },
     {
@@ -23379,7 +23615,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 11,
+     "rank": 16,
      "id": "2026-12-30-gpt-6-3-astra-writes-an-image-classifier-with-no-neural-netw",
      "date": "2026-12-30"
     },
@@ -23424,7 +23660,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 12,
+     "rank": 17,
      "id": "2026-12-30-huawei-puts-ai-computing-first-for-2027-and-says-it-may-scal",
      "date": "2026-12-30"
     },
@@ -23469,7 +23705,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 13,
+     "rank": 18,
      "id": "2026-12-30-sk-hynix-will-buy-about-7-billion-of-chipmaking-machines-fro",
      "date": "2026-12-30"
     },
@@ -23514,15 +23750,349 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 14,
+     "rank": 19,
      "id": "2026-12-30-xpeng-s-chief-expects-humanoid-robots-to-earn-more-than-its",
      "date": "2026-12-30"
     }
    ],
    "stats": {
-    "items": 14,
-    "stories": 14,
-    "published": 14,
+    "items": 19,
+    "stories": 19,
+    "published": 19,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  },
+  "2026-12-31": {
+   "date": "2026-12-31",
+   "generated_at": "2026-12-31T01:19:20Z",
+   "stories": [
+    {
+     "title": "The US names the encryption that AI discoveries put at risk, including P-256 and Ed25519, and wants it replaced faster",
+     "one_liner": "Five agencies say three older or niche methods need action immediately. NIST will disallow the smaller curves after 2027.",
+     "summary": "Five US agencies, among them the NSA, CISA and NIST, have named the types of encryption weakened by mathematical discoveries at US AI labs. They call three the most vulnerable and want them dealt with immediately: the Digital Signature Algorithm (DSA), outdated Diffie-Hellman groups and pairing-based cryptography. Elliptic curves other than P-384 and P-521 should also be replaced quickly. That group includes P-256, which protects many web connections, and Ed25519, which is common for SSH keys and for signing software. NIST changed its schedule on the same day and will disallow those curves after December 31, 2027, except for checking or reading data that is already protected. Officials did not say how practical an attack would be or whether rivals have repeated the findings. The agencies say their view of the risk has not changed since December 2, when they saw no immediate and widespread threat.",
+     "eli5": "Secret codes keep messages safe on the internet. AI found weak spots in some of them, so the US has published a list of which codes to swap first.",
+     "why_it_matters": "This is new: the warning of December 2 did not list the affected methods. Check where your systems use DSA, P-256 or Ed25519 keys, starting with important systems that face the internet. NIST says it remains confident in its replacements, ML-KEM, ML-DSA and SLH-DSA.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "openai",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "Five US agencies now say which widely used encryption is at risk from AI discoveries, and NIST has set an end date for P-256 and Ed25519.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Cryptographic Algorithm Transitions",
+       "url": "https://csrc.nist.gov/projects/crypto-transitions",
+       "name": "NIST",
+       "kind": "original"
+      },
+      {
+       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      },
+      {
+       "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+       "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "NSA names encryption at risk from AI, and much of the web relies on it",
+       "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-30T22:05:02Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 1,
+     "id": "2026-12-31-the-us-names-the-encryption-that-ai-discoveries-put-at-risk",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Hackers also tried to break into Anthropic around the time of the Google theft and failed, Reuters reports",
+     "one_liner": "An unnamed source says that nothing was stolen, including code, models and customer data.",
+     "summary": "Anthropic detected and blocked attempts to break into its systems, Reuters reported on December 30, citing one person familiar with the matter. The attempts were similar to the attack in which Google lost code from two Gemini models, and came at around the same time. The source says Anthropic's source code, models, model weights and customer and employee data were not affected. Reuters could not establish whether the same attacker was behind both. The Next Web found no public confirmation from Anthropic. Google has said that it has seen a number of attempts to get at the AI models of several companies.",
+     "eli5": "Someone tried to sneak into another AI company too. This time the door stayed shut, a person who knows about it says.",
+     "why_it_matters": "The report suggests that the Google theft was not an isolated attempt. It rests on a single unnamed source, and the exact dates and methods are not known. Anthropic said on December 10 that it doubts any frontier lab could stop the most sophisticated attackers from stealing model weights, SiliconANGLE notes.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "anthropic",
+      "google"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
+       "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+       "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T19:05:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 2,
+     "id": "2026-12-31-hackers-also-tried-to-break-into-anthropic-around-the-time-o",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Amazon SageMaker can now test and pick the best setup for serving a language model on your own HyperPod cluster",
+     "one_liner": "You give it a model, your traffic and one goal, and it returns a ranked list of setups that are ready to deploy.",
+     "summary": "AWS has brought its inference recommendations to SageMaker HyperPod clusters that run on Amazon EKS. You bring a model, describe your traffic and choose one goal: more throughput, a faster first token or lower cost. The job tries different containers, GPU splits and batch sizes, and can apply speculative decoding or kernel tuning. It tests each option on a node that it adds to your cluster for a while, then saves the results and the Kubernetes files to Amazon S3. Before this, the tests ran only on machines that SageMaker provided, and teams had to write the Kubernetes files by hand. Setup takes one CloudFormation stack per cluster.",
+     "eli5": "There are many ways to run an AI on big computers. This tool tries them for you and tells you which one works best.",
+     "why_it_matters": "Teams that run models on HyperPod pay for every machine, whether or not it is fully used. The tool replaces rounds of manual tuning. In AWS's own runs with a small Llama model, a new node took 12 minutes to be ready, and testing three setups took another 58 minutes.",
+     "topic": "dev-tools",
+     "type": "product",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "inference",
+      "speculative-decoding"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+       "name": "AWS",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T23:30:18Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 3,
+     "id": "2026-12-31-amazon-sagemaker-can-now-test-and-pick-the-best-setup-for-se",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Amazon, Alphabet, Meta, Microsoft and Oracle may invest $1.2 trillion in 2027, more than the rest of the S&P 500, the FT reports",
+     "one_liner": "The figure comes from analysts' estimates. None of the five has given its own number for calendar 2027.",
+     "summary": "Five tech companies may spend more on buildings, chips and equipment in 2027 than all other S&P 500 companies together, the Financial Times reported, according to The Next Web. The total of $1.2 trillion was compiled by the data firm Visible Alpha from analysts' estimates. In the first nine months of 2026 the five spent $610 billion, about 45% of all capital spending in the index, up from 34% in 2025. Much of the money goes into AI data centers. Visible Alpha's estimates also show their combined investment overtaking the cash that their businesses bring in during the 2026 to 2028 financial years. Morgan Stanley expects about $940 billion of AI-related debt deals in 2027, up from about $670 billion this year.",
+     "eli5": "Five giant companies plan to spend a huge pile of money on computers for AI. It could be more than hundreds of other big companies spend together.",
+     "why_it_matters": "The spending increasingly needs borrowed money. It also leans on two labs that do not make a profit yet: OpenAI and Anthropic account for 40% of the $2.5 trillion in signed orders at Alphabet, Microsoft, Oracle and Amazon, S&P Global says. The Next Web notes that such forecasts have missed before.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "microsoft",
+      "google",
+      "meta",
+      "openai",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Five tech giants may outspend the rest of the S&P 500 in 2027, FT reports",
+       "url": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Financial Times report on 2027 Big Tech spending (subscription)",
+       "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+       "name": "Financial Times",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T23:58:34Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 4,
+     "id": "2026-12-31-amazon-alphabet-meta-microsoft-and-oracle-may-invest-1-2-tri",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "China will probably answer the US chip law with small steps first, researchers and advisers in Beijing tell Bloomberg",
+     "one_liner": "The law takes effect this weekend. Harder measures would be held back for later.",
+     "summary": "China is likely to begin with mild measures when the new US chip law takes effect, Bloomberg reported, citing Chinese government researchers and advisers. The law blocks sales of top AI chips to China and limits its access to chipmaking machines. Wu Xinbo, who advises China's foreign ministry, expects an early warning first and tougher steps if Washington starts to apply the law. The milder options include buying less from US farmers, trade measures against US medicines and limits on exports of materials such as the rare earth yttrium. President Trump opposes the law but is letting it take effect without his signature. Bloomberg says it becomes law on January 2.",
+     "eli5": "The US is about to stop selling its best AI chips to China. China may answer with a small push first and keep the big push for later.",
+     "why_it_matters": "This adds detail to last week's report that Beijing was weighing a broad rare earth ban. Not all of the law applies at once: US officials get 150 days to seek agreement with allies on chipmaking machines, and the rules on tracking chips could take up to a year.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China may start small in its answer to US chip law, Bloomberg reports",
+       "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+       "name": "Bloomberg",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T23:39:58Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 5,
+     "id": "2026-12-31-china-will-probably-answer-the-us-chip-law-with-small-steps",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Investor lawsuit claims that an Nvidia inspector was paid to ignore chips being smuggled to China",
+     "one_liner": "The claim comes from an unnamed former sales director at Super Micro, and it has not been proven.",
+     "summary": "An Nvidia employee was 'paid off' to make sure that inspections of Asian data centers passed, a lawsuit by Super Micro investors alleges, CBS News reports. The claim comes from a former Super Micro sales director who is not named in the filing. The same person alleges that middlemen paid Super Micro staff about $50,000 to $100,000 to get restricted servers smuggled into China. Investors say the server maker hid the scheme, which kept its share price high. Super Micro has denied any wrongdoing and declined to comment to CBS, and Nvidia declined to comment on the lawsuit. US prosecutors brought a separate criminal case in March over about $2.5 billion worth of servers.",
+     "eli5": "A court paper says someone was paid to look away while special computer chips were sneaked into China. A judge has not decided if it is true.",
+     "why_it_matters": "US export rules rely partly on site checks to see where chips end up. The allegation, if proven, would mean that some of those checks failed from the inside. The amended complaint was filed on December 22 in a San Francisco federal court.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "nvidia"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Nvidia staff 'paid off' in smuggling scheme, investor lawsuit says",
+       "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+       "name": "CBS News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T19:42:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 6,
+     "id": "2026-12-31-investor-lawsuit-claims-that-an-nvidia-inspector-was-paid-to",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "The US orders six old coal plants to stay ready to run, and cites the power needs of AI data centers in some of the orders",
+     "one_liner": "The emergency orders cover plants in five states and end between March 11 and 31, unless they are renewed.",
+     "summary": "The US Energy Department has used emergency powers this month to keep six coal plants in five states available, The Next Web reports, citing a list kept by POWER magazine. One of them, a unit of the Sherco plant in Minnesota, was due to close for good on December 31 and must now stay ready until March 31. The Minnesota order says the Midwest faces an acute electricity shortage and lists new data centers among the causes. The order for the Schahfer plant in Indiana makes the same point. The Tennessee order does not mention data centers. In September a federal appeals court cancelled an earlier order of this kind for a plant in Michigan.",
+     "eli5": "Some old power stations were going to shut. The government says keep them ready, partly because AI computers need so much electricity.",
+     "why_it_matters": "Electricity customers may pay for the plants. The owner of the Michigan plant reported $303 million in net costs up to the end of September, and regulators have approved a way to share such costs across much of the Midwest.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "hyperscaler"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "US orders old coal plants to stay ready, citing demand from data centres",
+       "url": "https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-30T23:48:33Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 7,
+     "id": "2026-12-31-the-us-orders-six-old-coal-plants-to-stay-ready-to-run-and-c",
+     "date": "2026-12-31"
+    }
+   ],
+   "stats": {
+    "items": 7,
+    "stories": 7,
+    "published": 7,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
