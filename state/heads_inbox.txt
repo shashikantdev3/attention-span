@@ -1,8 +1,2 @@
 # Paste X or Bluesky post links here, one per line:  URL | optional note
 # Only posts by the people in seed/heads.py are used. Lines starting with # are ignored.
-https://x.com/elonmusk/status/2138440381725319215 | Musk names Grok 5 and opens a limited beta
-https://x.com/matthew_d_green/status/2138400670973657302 | cryptographer on money at risk from weak pairing cryptography
-https://x.com/bshlgrs/status/2138126751175967220 | on security of AI labs and model theft
-https://x.com/ClementDelangue/status/2137962226292031755 | open source view of the Google code theft
-https://x.com/SemiAnalysis_/status/2138304669646467260 | yttrium and chipmaking tools
-https://x.com/ValsAI/status/2138378832411525372 | year of model evaluations

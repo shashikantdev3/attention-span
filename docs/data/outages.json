@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:13:10Z",
+ "updated_at": "2026-12-31T13:22:57Z",
  "services": [
   {
    "id": "azure",
@@ -62,6 +62,43 @@
   "unknown": "Cause not disclosed"
  },
  "entries": [
+  {
+   "id": "2026-12-30-github-github-actions-slows-down-twice-in-one-d",
+   "added": "2026-12-31T13:22:57Z",
+   "service": "github",
+   "title": "GitHub Actions slows down twice in one day while GitHub fixes a security flaw",
+   "what": "On December 30 updates to Actions runner groups were delayed from 12:13 to 16:21 UTC. From 20:05 UTC jobs on standard, larger and self-hosted runners then waited longer than usual to start, until the backlog was cleared on December 31 at 00:19 UTC. GitHub's technology chief says that Actions had reduced availability while the company fixed a possible security flaw that could have let an attacker compromise certain workflows, The Hacker News reports. GitHub's status page rated both incidents as minor.",
+   "started": "2026-12-30T12:13:09Z",
+   "ended": "2026-12-31T00:19:06Z",
+   "cause": "change",
+   "cause_note": "GitHub says that part of the mitigation of the first incident produced more runner update events than its systems could process, which caused the second delay.",
+   "impact": "major",
+   "todo": "GitHub says that no user action is needed.",
+   "story": "2026-12-31-github-rushes-out-a-fix-for-a-flaw-that-could-have-let-attac",
+   "time_note": "Between 16:21 and 20:05 UTC no incident was open.",
+   "sources": [
+    {
+     "title": "Run start delays for Actions runners",
+     "url": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+     "name": "GitHub Status",
+     "kind": "official"
+    },
+    {
+     "title": "Delays in Actions runner group updates",
+     "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+     "name": "GitHub Status",
+     "kind": "official"
+    },
+    {
+     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+     "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    }
+   ],
+   "feed_id": null,
+   "updated": "2026-12-31T13:22:57Z"
+  },
   {
    "id": "2026-12-30-other-37signals-exposes-details-of-about-76-00",
    "added": "2026-12-31T01:19:31Z",
@@ -180,7 +217,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. That evening it said the portal will stay closed at least through December 31 while it tests with individual clients. It cannot say when it will be back for everyone.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. On December 31 at 12:00 local time the portal was still closed while BNG goes on testing with individual clients. Payments approved before December 28 go ahead. It cannot say when the portal will be back for everyone.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -188,7 +225,7 @@
    "cause": "unknown",
    "cause_note": "Ayvens and NIBC say they detected increased cyber activity. BNG is investigating whether anyone got in.",
    "impact": "major",
-   "todo": "If your organization banks with BNG and has urgent payments, contact the bank: it says it is working with clients on other ways to pay. BNG also warns about phishing.",
+   "todo": "If your organization banks with BNG and has urgent payments, use an existing account at another bank, which BNG calls the fastest way for now. It has also set up a quick procedure with ING to open a temporary account there. BNG also warns about phishing.",
    "story": null,
    "feed_id": null,
    "sources": [
@@ -223,7 +260,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-31T01:20:53Z"
+   "updated": "2026-12-31T13:22:57Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",

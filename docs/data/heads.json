@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:16:55Z",
+ "updated_at": "2026-12-31T13:22:49Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,48 @@
  ],
  "posts": [
   {
+   "id": "bsky-emollick.bsky.social-3n5xgbzzkn22l",
+   "person": "ethan-mollick",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5xgbzzkn22l",
+   "posted_at": "2026-12-31T09:58:17Z",
+   "text": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up\n\nHere is a map of every human who ever lived through all of deep time, based on the latest research. I dreamed it, Claude made it",
+   "links": [],
+   "context": null,
+   "likes": 37,
+   "reposts": 4,
+   "via": "feed",
+   "meaning": "Mollick no longer just writes down ideas he has at night. He asks the AI to build them before he wakes up, and shows a map of every human who ever lived that Claude made this way.",
+   "concepts": [
+    "agent"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "x-2138440381725319215",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2138440381725319215",
+   "posted_at": "2026-12-31T01:01:31Z",
+   "date_only": false,
+   "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. <br><br>Makes sense to call it Grok 5. <br><br>We have opened up usage of Grok 5 beta to a select number of users for feedback on what…</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2138440381725319215?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk names Grok 5 and opens a limited beta",
+   "meaning": "Musk names the next Grok model Grok 5 and says a select number of users can try a beta. He claims that it beats all publicly released frontier models on some Tesla and SpaceX engineering benchmarks.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2026-12-31-musk-names-the-next-grok-model-grok-5-and-opens-a-beta-to-a",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
+  },
+  {
    "id": "x-2138418069097906601",
    "platform": "x",
    "url": "https://x.com/DarioAmodei/status/2138418069097906601",
@@ -1992,6 +2034,25 @@
     "ai-safety"
    ],
    "story": "2026-12-31-hackers-also-tried-to-break-into-anthropic-around-the-time-o",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "x-2138400670973657302",
+   "platform": "x",
+   "url": "https://x.com/matthew_d_green/status/2138400670973657302",
+   "posted_at": "2026-12-30T22:23:44Z",
+   "date_only": false,
+   "text": "Who uses pairings? Unfortunately, a lot of the cryptocurrency space. Ethereum, Arbitrum, Base, Tornado Cash, Zcash, Railgun. Some of these rollup systems have other protections like TEEs or permissioned mechanisms. There are dozens of billions of dollars at risk in these systems.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Who uses pairings? Unfortunately, a lot of the cryptocurrency space. Ethereum, Arbitrum, Base, Tornado Cash, Zcash, Railgun. Some of these rollup systems have other protections like TEEs or permissioned mechanisms. There are dozens of billions of dollars at risk in these systems.</p>&mdash; Matthew Green (@matthew_d_green) <a href=\"https://x.com/matthew_d_green/status/2138400670973657302?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "matthew-green",
+   "note": "cryptographer on money at risk from weak pairing cryptography",
+   "meaning": "Green, a cryptographer, lists cryptocurrency systems that rely on pairings, a type of cryptography, such as Ethereum and Zcash. He says dozens of billions of dollars are at risk in them, though some have other protections.",
+   "concepts": [],
+   "story": "2026-12-31-the-us-names-the-encryption-that-ai-discoveries-put-at-risk",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-31"
@@ -2030,6 +2091,27 @@
    "meaning": "Green jokes that the NSA never sounds dramatic: even in a burning building, it would announce an orderly move. His point is that a calm statement from the agency can still be a serious warning.",
    "concepts": [],
    "story": "2026-12-31-the-us-names-the-encryption-that-ai-discoveries-put-at-risk",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "x-2138378832411525372",
+   "platform": "x",
+   "url": "https://x.com/ValsAI/status/2138378832411525372",
+   "posted_at": "2026-12-30T20:56:57Z",
+   "date_only": false,
+   "text": "Today we're releasing The 2026 AI Report: what 1.2 million evaluations taught us about the state of AI this year.\n\nFrom what we’ve seen in 2026, here are our 2027 predictions:\n\n- Full recursive self-improvement is reached by August.\n- AI begins discovering cures for major…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Today we&#39;re releasing The 2026 AI Report: what 1.2 million evaluations taught us about the state of AI this year.<br><br>From what we’ve seen in 2026, here are our 2027 predictions:<br><br>- Full recursive self-improvement is reached by August.<br>- AI begins discovering cures for major… <a href=\"https://t.co/nYeIxhili2\">pic.twitter.com/nYeIxhili2</a></p>&mdash; Vals AI (@ValsAI) <a href=\"https://x.com/ValsAI/status/2138378832411525372?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-valsai",
+   "note": "year of model evaluations",
+   "meaning": "Vals AI publishes a report on what 1.2 million evaluations showed about AI this year. Among its predictions for 2027 is that full recursive self-improvement, AI that improves itself, is reached by August.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": null,
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-31"
@@ -2122,6 +2204,27 @@
    "added": "2026-12-31"
   },
   {
+   "id": "x-2138304669646467260",
+   "platform": "x",
+   "url": "https://x.com/SemiAnalysis_/status/2138304669646467260",
+   "posted_at": "2026-12-30T16:02:15Z",
+   "date_only": false,
+   "text": "Yttrium coats the inside of the machines that etch chips, with China processing essentially all of it. Exports for Yttrium have required a Chinese license since April 2025, with renewals coming in January of next year. A revealing stat showing the stranglehold that China has on…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Yttrium coats the inside of the machines that etch chips, with China processing essentially all of it. Exports for Yttrium have required a Chinese license since April 2025, with renewals coming in January of next year. A revealing stat showing the stranglehold that China has on… <a href=\"https://t.co/EiF7YufBfv\">pic.twitter.com/EiF7YufBfv</a></p>&mdash; SemiAnalysis (@SemiAnalysis_) <a href=\"https://x.com/SemiAnalysis_/status/2138304669646467260?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-semianalysis",
+   "note": "yttrium and chipmaking tools",
+   "meaning": "SemiAnalysis points out that yttrium coats the inside of the machines that etch chips, and that China processes essentially all of it. Exports need a Chinese license, and renewals come up in January.",
+   "concepts": [
+    "gpu"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
+  },
+  {
    "id": "x-2138185853088199059",
    "platform": "x",
    "url": "https://x.com/GergelyOrosz/status/2138185853088199059",
@@ -2182,6 +2285,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-30"
+  },
+  {
+   "id": "x-2138126751175967220",
+   "platform": "x",
+   "url": "https://x.com/bshlgrs/status/2138126751175967220",
+   "posted_at": "2026-12-30T04:15:16Z",
+   "date_only": false,
+   "text": "New post: what would Chinese IP theft do to the US AI lead?\n\nMost security effort focuses on model weights. But even with secure weights, China could steal a lab's code, Slack, and research insights. US labs spend most compute on experiments, and only ~1–10% on frontier training…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">New post: what would Chinese IP theft do to the US AI lead?<br><br>Most security effort focuses on model weights. But even with secure weights, China could steal a lab&#39;s code, Slack, and research insights. US labs spend most compute on experiments, and only ~1–10% on frontier training…</p>&mdash; Buck Shlegeris (@bshlgrs) <a href=\"https://x.com/bshlgrs/status/2138126751175967220?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "buck-shlegeris",
+   "note": "on security of AI labs and model theft",
+   "meaning": "Shlegeris argues that protecting model weights is not enough, because China could still steal a lab's code, Slack messages and research insights. He says US labs spend only about 1 to 10% of their compute on frontier training.",
+   "concepts": [
+    "ai-safety"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
   },
   {
    "id": "x-2138113841242529881",
@@ -2400,6 +2524,27 @@
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2026-12-30"
+  },
+  {
+   "id": "x-2137962226292031755",
+   "platform": "x",
+   "url": "https://x.com/ClementDelangue/status/2137962226292031755",
+   "posted_at": "2026-12-29T17:21:30Z",
+   "date_only": false,
+   "text": "another reason why concentrating capabilities in a few labs isn't safe: weights can and will be stolen (and so if they're 10x more capable than everyone else, it will create massive risks!). \n\nWe need open-source to reduce asymmetry of capabilities, power and wealth! https://t.co/7sVgKmrbns",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">another reason why concentrating capabilities in a few labs isn&#39;t safe: weights can and will be stolen (and so if they&#39;re 10x more capable than everyone else, it will create massive risks!). <br><br>We need open-source to reduce asymmetry of capabilities, power and wealth! <a href=\"https://t.co/7sVgKmrbns\">https://t.co/7sVgKmrbns</a></p>&mdash; clem 🤗 (@ClementDelangue) <a href=\"https://x.com/ClementDelangue/status/2137962226292031755?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "clem-delangue",
+   "note": "open source view of the Google code theft",
+   "meaning": "Delangue argues that it is unsafe to concentrate capabilities in a few labs, because weights can and will be stolen. He says open source is needed to reduce the gap in capabilities, power and wealth.",
+   "concepts": [
+    "open-weight-model"
+   ],
+   "story": "2026-12-29-google-says-an-attacker-stole-code-from-two-gemini-4-models",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2026-12-31"
   },
   {
    "id": "x-2137942334503370810",

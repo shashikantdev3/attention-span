@@ -3,7 +3,7 @@
   {
    "date": "2026-12-31",
    "file": "2026-12.json",
-   "count": 7,
+   "count": 18,
    "spotlight": 1,
    "lead": "The US names the encryption that AI discoveries put at risk, including P-256 and Ed25519, and wants it replaced faster"
   },
@@ -597,5 +597,5 @@
   }
  ],
  "latest": "2026-12-31",
- "updated": "2026-12-31T13:20:55Z"
+ "updated": "2026-12-31T13:22:47Z"
 }
