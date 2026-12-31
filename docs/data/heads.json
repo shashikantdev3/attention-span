@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:19:22Z",
+ "updated_at": "2026-12-31T13:16:55Z",
  "window_days": 7,
  "groups": [
   {
@@ -2048,7 +2048,7 @@
     "title": "Quoted post by @shengokai.blacksky.app",
     "text": "This is a non-controversial opinion and absolutely one that I share. There is absolutely no reason, not from a UI or a UX perspective that AI should refer to itself in the first person."
    },
-   "likes": 111,
+   "likes": 133,
    "reposts": 5,
    "via": "feed",
    "meaning": "Willison says he hates it when ChatGPT and Claude write lines such as 'what surprised me most was'. The post he quotes argues that AI has no reason to speak of itself in the first person.",
@@ -2214,7 +2214,7 @@
    "text": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
    "links": [],
    "context": null,
-   "likes": 276,
+   "likes": 286,
    "reposts": 9,
    "via": "feed",
    "meaning": "Willison describes a simple 3D object out loud, and OpenAI's Skydive controls Bambu Studio on his Mac to model it and send it to the printer. He compares it to Tony Stark's Jarvis.",
@@ -2235,7 +2235,7 @@
    "text": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions from the CEO of Microsoft AI.",
    "links": [],
    "context": null,
-   "likes": 91,
+   "likes": 92,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick points to a gap between what the rest of Microsoft says in public about the future of AI and the 15 predictions from the CEO of Microsoft AI.",
@@ -2323,7 +2323,7 @@
     "title": "Datasette video advent calendar retrospective",
     "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …"
    },
-   "likes": 41,
+   "likes": 43,
    "reposts": 3,
    "via": "feed",
    "meaning": "Willison looks back on his daily video project about Datasette, his open-source data tool, and shares notes on using GPT-6.3 Astra and Claude Opus 5.6 to edit video.",
@@ -2432,7 +2432,7 @@
    "text": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car into space?\n\nIn 2023, I asked GPT-4 & it said 10.7 meters. Now, I asked Opus 5.6 and it created this movie entirely in code.\n\nAI has completed its true purpose.",
    "links": [],
    "context": null,
-   "likes": 236,
+   "likes": 237,
    "reposts": 23,
    "via": "feed",
    "meaning": "Mollick repeats a playful question he put to GPT-4 in 2023: how big must a gorilla be to throw a car into space? This time Opus 5.6 answered with a movie made entirely in code.",
@@ -2456,7 +2456,7 @@
     }
    ],
    "context": null,
-   "likes": 2,
+   "likes": 3,
    "reposts": 0,
    "via": "feed",
    "meaning": "Russo says 2026 was the year AI became effective at writing DAX, the formula language of Power BI, and links to a recap of the year with plans for 2027 and reasons to stay optimistic.",

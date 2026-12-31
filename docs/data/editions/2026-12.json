@@ -22847,7 +22847,7 @@
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "generated_at": "2026-12-31T01:19:20Z",
+   "generated_at": "2026-12-31T13:20:47Z",
    "stories": [
     {
      "title": "SpaceX secretly trained Grok on Claude's answers for more than a year, the New York Times reports, and Musk calls the amount 'microscopic'",
@@ -23092,6 +23092,53 @@
      "date": "2026-12-30"
     },
     {
+     "title": "China Telecom opens Xing4.1-Flash, a 285B model that it says was trained on 8,192 Huawei chips",
+     "one_liner": "The agent and coding model has a 1M token context and comes under the Apache 2.0 license.",
+     "summary": "China Telecom's AI unit put the weights on Hugging Face on December 30. The model has 285 billion parameters, of which 17 billion are active per token. The company says that it trained the model on 8,192 Huawei Ascend 910C chips with the MindSpore framework, and that it designed the model around the strengths and limits of that chip. This is the formal release after a preview in November. In the company's own tests it scored 50 on Terminal-Bench 4.1, against 32.3 for a version of DeepSeek V4.1 Flash, but it was slightly behind that model on the coding test DeepSWE 1.1, Pandaily reports.",
+     "eli5": "A phone company in China built a big AI on Chinese chips and gave it away.",
+     "why_it_matters": "The release shows how far a Chinese state company says it can get with Chinese chips and software alone. The training details and most scores come from the company itself. The weights alone need about eight GPUs with 80 GB each, Pandaily writes.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "context-window"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Xing4.1-Flash model card",
+       "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+       "name": "China Telecom on Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "China Telecom Open-Sources Xing4.1-Flash, a 285B Agentic Model Trained on Ascend 910C",
+       "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+       "name": "Pandaily",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T07:27:12Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 6,
+     "id": "2026-12-30-china-telecom-opens-xing4-1-flash-a-285b-model-that-it-says",
+     "date": "2026-12-30"
+    },
+    {
      "title": "AI agents find a 26-year-old flaw in Linux's core C library that gives a local user full control",
      "one_liner": "Security startup Wakefield published the details. A fix has been out since December 8, but it says most systems do not have it yet.",
      "summary": "Wakefield, a startup that patches security flaws, has published details of a bug in glibc, the C library that most Linux systems rely on. A person who already has an account on a machine can use it to become root, the user with full control, without a password. Wakefield says its AI agents found the bug during testing and wrote a working exploit for a couple of cents. It worked on versions of Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The flaw is CVE-2026-136270, and the glibc project fixed it on December 8. Wakefield has not released the exploit code, SiliconANGLE reports. Alpine Linux and most containers are not affected, but the official Postgres images on Docker are among the exceptions.",
@@ -23138,7 +23185,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 6,
+     "rank": 7,
      "id": "2026-12-30-ai-agents-find-a-26-year-old-flaw-in-linux-s-core-c-library",
      "date": "2026-12-30"
     },
@@ -23179,8 +23226,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 7,
+     "rank": 8,
      "id": "2026-12-30-google-antigravity-can-now-fork-a-running-cloud-agent-into-a",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Five US governors agree on shared AI safety rules and want the power to order a dangerous system shut down",
+     "one_liner": "New Jersey, Pennsylvania, Delaware, Virginia and Maryland want developers to pay for harm that their models cause.",
+     "summary": "Governors Mikie Sherrill, Josh Shapiro, Matt Meyer, Abigail Spanberger and Wes Moore, all Democrats, set out the plan in the Washington Post on December 30. Companies would have to disclose imminent safety concerns at once, and whistleblowers would be protected. Governments could order a company to shut down a rogue system that threatens lives. Developers would be liable if their models help to plan an attack or cause a mass power outage. The governors also want humans to stay in control of AI that builds other AI. The plan is a blueprint for policy in their states and not yet a law.",
+     "eli5": "Five state leaders wrote the same rule book for AI, with a big red stop button in it.",
+     "why_it_matters": "The governors argue that states must lead if Washington does not, and that shared rules are better than a patchwork. If their states pass laws on this basis, AI companies would face liability and shutdown orders in five more places.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "kill-switch",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Governor Sherrill Announces Joint Effort on AI Safety with Other Governors",
+       "url": "https://www.einpresswire.com/article/965672851/governor-sherrill-announces-joint-effort-on-ai-safety-with-other-governors",
+       "name": "State of New Jersey (with the Washington Post op-ed)",
+       "kind": "original"
+      },
+      {
+       "title": "Sherrill, Shapiro among 5 governors calling for coordinated rules on artificial intelligence",
+       "url": "https://www.yahoo.com/news/politics/articles/sherrill-shapiro-among-5-governors-213332994.html",
+       "name": "Yahoo News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-30T14:22:25Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2026-12-31",
+     "rank": 9,
+     "id": "2026-12-30-five-us-governors-agree-on-shared-ai-safety-rules-and-want-t",
      "date": "2026-12-30"
     },
     {
@@ -23220,7 +23314,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-31",
-     "rank": 8,
+     "rank": 10,
      "id": "2026-12-30-ant-group-s-inclusionai-opens-llada3-0-air-preview-a-model-o",
      "date": "2026-12-30"
     },
@@ -23267,7 +23361,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 9,
+     "rank": 11,
      "id": "2026-12-30-oracle-will-borrow-up-to-15-7-billion-from-broadcom-to-buy-o",
      "date": "2026-12-30"
     },
@@ -23319,7 +23413,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 10,
+     "rank": 12,
      "id": "2026-12-30-kimi-gets-a-life-science-plugin-with-20-research-skills-and",
      "date": "2026-12-30"
     },
@@ -23371,7 +23465,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 11,
+     "rank": 13,
      "id": "2026-12-30-a-developer-says-claude-opus-5-6-removed-features-from-a-pro",
      "date": "2026-12-30"
     },
@@ -23423,7 +23517,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 12,
+     "rank": 14,
      "id": "2026-12-30-meta-s-ai-chief-apologizes-after-a-leaked-recording-in-which",
      "date": "2026-12-30"
     },
@@ -23470,7 +23564,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 13,
+     "rank": 15,
      "id": "2026-12-30-nous-research-puts-hermes-mobile-on-the-app-store-so-you-can",
      "date": "2026-12-30"
     },
@@ -23515,7 +23609,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-31",
-     "rank": 14,
+     "rank": 16,
      "id": "2026-12-30-spain-holds-a-21-year-old-over-the-hack-of-its-traffic-autho",
      "date": "2026-12-30"
     },
@@ -23567,7 +23661,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-31",
-     "rank": 15,
+     "rank": 17,
      "id": "2026-12-30-south-korea-lets-public-call-center-staff-hang-up-on-ai-agen",
      "date": "2026-12-30"
     },
@@ -23615,7 +23709,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 16,
+     "rank": 18,
      "id": "2026-12-30-gpt-6-3-astra-writes-an-image-classifier-with-no-neural-netw",
      "date": "2026-12-30"
     },
@@ -23660,7 +23754,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 17,
+     "rank": 19,
      "id": "2026-12-30-huawei-puts-ai-computing-first-for-2027-and-says-it-may-scal",
      "date": "2026-12-30"
     },
@@ -23705,7 +23799,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 18,
+     "rank": 20,
      "id": "2026-12-30-sk-hynix-will-buy-about-7-billion-of-chipmaking-machines-fro",
      "date": "2026-12-30"
     },
@@ -23750,15 +23844,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2026-12-30",
-     "rank": 19,
+     "rank": 21,
      "id": "2026-12-30-xpeng-s-chief-expects-humanoid-robots-to-earn-more-than-its",
      "date": "2026-12-30"
     }
    ],
    "stats": {
-    "items": 19,
-    "stories": 19,
-    "published": 19,
+    "items": 21,
+    "stories": 21,
+    "published": 21,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},
