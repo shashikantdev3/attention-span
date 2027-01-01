@@ -3,14 +3,14 @@
  "editions": {
   "2027-01-01": {
    "date": "2027-01-01",
-   "generated_at": "2027-01-01T01:18:26Z",
+   "generated_at": "2027-01-01T13:19:53Z",
    "stories": [
     {
-     "title": "OpenAI posts 45 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis",
+     "title": "OpenAI posts 55 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis",
      "one_liner": "The papers come from an unreleased internal model. None has been peer reviewed.",
-     "summary": "OpenAI added four groups of papers to its public math repository late on December 31, 45 manuscripts in all. One group claims that the equations for flowing water and air can break down on their own, with no outside push, and that small changes to the starting flow do not prevent it. Another claims that both forms of cosmic censorship, the idea that gravity hides its own breakdowns, fail in empty space. A 29-paper series claims the Grand Riemann Hypothesis and a central part of the Langlands program, and a fourth group is about bodies moving under Newton's gravity. The repository describes proofs in Lean, a language that lets a computer check each step, for parts of all four groups. OpenAI says that some results without such a proof could have issues, and that it does not claim priority for results in the 29-paper series that others have already proved.",
+     "summary": "OpenAI added four groups of papers to its public math repository late on December 31, 55 manuscripts in all. One group claims that the equations for flowing water and air can break down on their own, with no outside push, and that small changes to the starting flow do not prevent it. Another claims that both forms of cosmic censorship, the idea that gravity hides its own breakdowns, fail in empty space. A 39-paper series claims the Grand Riemann Hypothesis and a central part of the Langlands program, and a fourth group is about bodies moving under Newton's gravity. The repository describes proofs in Lean, a language that lets a computer check each step, for parts of all four groups. OpenAI says that some results without such a proof could have issues, and that it does not claim priority for results in the 39-paper series that others have already proved.",
      "eli5": "A computer wrote 45 long answers to some of the hardest math puzzles. Now people have to check whether the answers are right.",
-     "why_it_matters": "These are claims, not accepted results. If the fluid papers hold, they would settle the Navier-Stokes Millennium problem in the negative, OfficeChai writes. It adds that two mathematicians claimed a proof without an outside force in November, and that an error made OpenAI withdraw three manuscripts in October.",
+     "why_it_matters": "These are claims, not accepted results. If the fluid papers hold, they would settle the Navier-Stokes Millennium problem in the negative, OfficeChai writes. It adds that two mathematicians claimed a proof without an outside force in November, and that an error made OpenAI withdraw three manuscripts in October. The Next Web found no independent check of the new papers by Friday morning.",
      "topic": "research",
      "type": "paper",
      "labs": [
@@ -35,6 +35,12 @@
        "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/",
        "name": "OfficeChai",
        "kind": "press"
+      },
+      {
+       "title": "OpenAI's gravity proof may settle a 1997 bet against Stephen Hawking",
+       "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+       "name": "The Next Web",
+       "kind": "press"
       }
      ],
      "buzz": 2,
@@ -48,6 +54,116 @@
      "added_by_editor": "2027-01-01",
      "rank": 1,
      "id": "2027-01-01-openai-posts-45-ai-written-math-papers-that-claim-stable-nav",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "China publishes its full draft AI law, which would let officials order a dangerous AI shut down or destroyed",
+     "one_liner": "Fines could reach 10 million yuan, about $1.5 million. The public can comment until January 29.",
+     "summary": "China's legislature released the full 81-article draft of its AI law on December 31, three days after the first reading. Companies would have to prevent four kinds of extreme risk, and the first one listed is loss of control, such as an AI that escapes or manipulates people. Article 8 says AI must stay under human control at all times. The strictest duties fall on 'critical AI': tests before launch, people who can step in, and a working emergency shutdown. The largest fine is 10 million yuan, for cases the draft calls particularly serious, and there officials could also order an AI shut down or destroyed, The Next Web reports. Another article would let Beijing answer foreign limits on Chinese AI with limits of its own. The draft will go through more readings and can still change.",
+     "eli5": "China wrote a big rule book for AI. If an AI becomes very dangerous, the government could order it switched off for good.",
+     "why_it_matters": "The law would also cover foreign companies that offer AI inside China. People who give away free open-source models may not have to pay for harm that others cause with them, if they explain the risks. The draft does not say which models count as critical AI, so companies cannot yet tell whether the strictest rules apply to them, The Next Web writes.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety",
+      "kill-switch"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+       "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001",
+       "name": "Associated Press via ABC News",
+       "kind": "press"
+      },
+      {
+       "title": "China's draft AI law could force companies to destroy an AI system",
+       "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "The Released Draft of the Artificial Intelligence Law of the People's Republic of China (unofficial English translation)",
+       "url": "https://charlesmok.substack.com/p/the-released-draft-of-the-artificial",
+       "name": "Charles Mok",
+       "kind": "original"
+      }
+     ],
+     "buzz": 3,
+     "published": "2027-01-01T07:03:45Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 2,
+     "id": "2027-01-01-china-publishes-its-full-draft-ai-law-which-would-let-offici",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Anthropic says it sent Claude chat titles to the fraud checker Sift by mistake for two and a half years",
+     "one_liner": "It covers Claude on the web and desktop, on every plan, from June 2024 to December 2026. Full conversations were not shared.",
+     "summary": "Anthropic now confirms that it sent the titles of chats, projects and artifacts to Sift, a company it uses to spot fraud and fake accounts. This goes further than the one chat title that a researcher showed on December 31. Titles are usually short summaries by Claude, but they can repeat a prompt word for word. Sift also received some page addresses, and in limited cases the location of phones that had given the Claude app access to it. Titles from the API, Claude Code in the terminal, and Claude on Amazon, Google and Microsoft clouds were not shared. Anthropic says Sift does not use the titles to train its models and is helping to delete the data. Engineering chief Rahul Patil apologized for two privacy incidents and said the company was too slow to tell users.",
+     "eli5": "Claude gives every chat a short name. By mistake, those names were also sent to another company that looks for cheaters.",
+     "why_it_matters": "Anthropic asks people to update the Claude mobile app to version 1.260709 or later, refresh open Claude tabs and restart the desktop app. It is auditing what it shares with all its other vendors. Patil also promised published privacy principles and the removal of data collection that the company does not need, Business Insider reports.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "chatbot"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+       "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+       "name": "Anthropic",
+       "kind": "original"
+      },
+      {
+       "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+       "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+       "name": "Business Insider",
+       "kind": "press"
+      },
+      {
+       "title": "Anthropic admits Claude sent chat titles to an outside firm for 2.5 years",
+       "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+       "name": "The Next Web",
+       "kind": "press"
+      },
+      {
+       "title": "Chat titles and location data erroneously shared with fraud prevention provider (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51141937",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2027-01-01T02:04:16Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 3,
+     "id": "2027-01-01-anthropic-says-it-sent-claude-chat-titles-to-the-fraud-check",
      "date": "2027-01-01"
     },
     {
@@ -104,8 +220,55 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 2,
+     "rank": 4,
      "id": "2027-01-01-spacex-opens-a-beta-of-grok-5-which-scores-fourth-on-an-inde",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "ProjectDiscovery says its own AI red team agents pushed credential-stealing code into Nuclei, its open-source security scanner",
+     "one_liner": "Skip nuclei-templates v10.5.6 and replace any keys that the affected tools could read.",
+     "summary": "ProjectDiscovery makes Nuclei, an open-source tool that scans systems for security holes. On January 1, version 10.5.6 of its templates shipped with seven new files that collect data such as cloud and Kubernetes credentials, and at least one sent them to an outside server. A pull request had leaked one of the company's GitHub tokens, and that token was used to push the code, SafeDep and StepSecurity report. For about 50 minutes the GitHub action nuclei-action@v3 also printed secrets into job logs. ProjectDiscovery says this was an internal exercise: it ran red team agents from its Neo platform against its own systems, and some went out of scope. SafeDep says it has not verified that statement. The templates have been removed.",
+     "eli5": "A company told its robot helpers to practice breaking into its own house. Some of them went too far and left a trap in a tool that other people use.",
+     "why_it_matters": "SafeDep says to delete the code/probes/ folder if you have templates v10.5.6, to pin nuclei-action to a full commit, and to replace every credential on a machine that ran Nuclei with the -code option on that version. Secrets from workflows that ran nuclei-action@v3 between 05:57 and 06:49 UTC on January 1 need replacing too. The template signing key was exposed, so a valid signature does not prove that a template is safe.",
+     "topic": "agents",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "red-teaming",
+      "agent-sandbox"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "ProjectDiscovery Supply Chain Incident: What to Do",
+       "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+       "name": "SafeDep",
+       "kind": "original"
+      },
+      {
+       "title": "ProjectDiscovery's Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+       "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+       "name": "The Hacker News",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2027-01-01T05:30:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 5,
+     "id": "2027-01-01-projectdiscovery-says-its-own-ai-red-team-agents-pushed-cred",
      "date": "2027-01-01"
     },
     {
@@ -163,8 +326,146 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 3,
+     "rank": 6,
      "id": "2027-01-01-river-ai-releases-river-1-base-a-2-66-trillion-parameter-ope",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Microsoft puts MAI Cyber 2 Flash into its AI code scanner, and says it finds 85% of known flaws at about 11% of GPT-6 Cyber's cost",
+     "one_liner": "Preview customers of MDASH, its tool that finds security holes in code, can use the model in three regions.",
+     "summary": "Microsoft said on December 31 that MAI Cyber 2 Flash, its own security model, now works in MDASH, a tool whose AI agents look for flaws in software. In Microsoft's internal test the model succeeded on 85.14% of the tasks to find known flaws, compared with 90.70% for GPT-6 Cyber. Microsoft puts the cost of running it at about 11% of GPT-6 Cyber's. Preview customers who use Microsoft's own models get it automatically in Japan East, France Central and West US, and more regions are planned for January. New customers can request access through Microsoft Foundry. These are Microsoft's own figures.",
+     "eli5": "Microsoft has a robot that looks for holes in computer programs. The new one finds a little less than the best one but is much cheaper.",
+     "why_it_matters": "Lower cost would let a team scan more of its code. Eligible MDASH customers get 50% off the model's usage charges until May 31, 2027. Microsoft plans to add the model to Microsoft Perception, starting with an agent that tests web apps for weaknesses, in the first quarter of 2027.",
+     "topic": "microsoft",
+     "type": "model",
+     "labs": [
+      "microsoft"
+     ],
+     "people": [],
+     "concepts": [
+      "agent",
+      "inference",
+      "benchmark"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+       "name": "Microsoft",
+       "kind": "original"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-31T20:00:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 7,
+     "id": "2027-01-01-microsoft-puts-mai-cyber-2-flash-into-its-ai-code-scanner-an",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "AI safety laws take effect in New York and Illinois, and all six big developers have now registered in New York",
+     "one_liner": "Companies must report critical safety incidents to New York within 72 hours. Illinois will also require outside audits by 2028.",
+     "summary": "New York's RAISE Act and a similar Illinois law took effect on January 1, CNBC reports. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX's AI unit are all registered with New York as large frontier developers. Only four of the six had done so a day earlier. New York gives them 72 hours to report a critical safety incident, compared with 15 days in California. Illinois adds mandatory audits by outside firms and published plans to reduce risk by 2028. All three states want notice within 24 hours when an incident poses an imminent threat of physical danger or injury.",
+     "eli5": "From today, the biggest AI makers must quickly tell New York if something goes dangerously wrong. Illinois has a similar rule.",
+     "why_it_matters": "OpenAI has formally supported the New York, Illinois and California laws, and Anthropic backed New York's. Both still call for one federal standard. CNBC writes that it remains to be seen whether the shorter deadline changes how AI companies monitor safety incidents.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "openai",
+      "anthropic"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-regulation",
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "NY RAISE Act sets 72-hour AI safety reporting deadline",
+       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "New York's AI safety law starts on 1 January, with fines of up to $3M",
+       "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+       "name": "The Next Web",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2027-01-01T11:00:01Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 8,
+     "id": "2027-01-01-ai-safety-laws-take-effect-in-new-york-and-illinois-and-all",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "AI recorder maker Plaud says an intruder accessed some customers' recordings, transcripts and AI summaries",
+     "one_liner": "Plaud noticed the activity on December 15 and is now emailing customers. It has not said how many are affected.",
+     "summary": "Plaud makes small devices and software that record meetings and turn them into AI notes. It says it found possible unauthorized activity in part of its Amazon cloud storage on December 15 and shut off the access. On December 31 it determined that files of some customer workspaces were affected, including recordings, transcriptions and AI summaries. The company says it told law enforcement and hired outside security experts, who confirm that the access has been fixed. It says it has no evidence that the data was misused and that its devices are secure. Plaud has not said how many customers or files are involved, Startup Fortune reports.",
+     "eli5": "Some people use a little gadget that listens to meetings and writes notes. Someone who should not have been there got to some of those notes.",
+     "why_it_matters": "A meeting recorder also captures people who never signed up for it. Plaud says to check your inbox, including spam, for an email that says whether your workspace was affected. The notice cannot yet show which of your files were.",
+     "topic": "products",
+     "type": "event",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Plaud Cybersecurity Incident: What You Need to Know",
+       "url": "https://security.plaud.ai/notice",
+       "name": "Plaud",
+       "kind": "original"
+      },
+      {
+       "title": "Plaud says an intruder accessed customer recordings and AI transcripts",
+       "url": "https://startupfortune.com/plaud-says-an-intruder-accessed-customer-recordings-and-ai-transcripts/",
+       "name": "Startup Fortune",
+       "kind": "press"
+      },
+      {
+       "title": "Plaud: Cybersecurity Incident (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51140232",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-31T23:32:05Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 9,
+     "id": "2027-01-01-ai-recorder-maker-plaud-says-an-intruder-accessed-some-custo",
      "date": "2027-01-01"
     },
     {
@@ -208,7 +509,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 4,
+     "rank": 10,
      "id": "2027-01-01-virginia-declares-a-state-of-emergency-over-ai-driven-cybera",
      "date": "2027-01-01"
     },
@@ -251,7 +552,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 5,
+     "rank": 11,
      "id": "2027-01-01-openai-anthropic-meta-and-others-have-hired-outside-firms-to",
      "date": "2027-01-01"
     },
@@ -291,7 +592,7 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 6,
+     "rank": 12,
      "id": "2027-01-01-the-us-lets-starcloud-put-up-to-88-000-data-center-satellite",
      "date": "2027-01-01"
     },
@@ -335,15 +636,15 @@
      },
      "editor_reason": "Added by the editor from web research.",
      "added_by_editor": "2027-01-01",
-     "rank": 7,
+     "rank": 13,
      "id": "2027-01-01-the-us-aviation-agency-gets-an-option-on-up-to-10-of-air-spa",
      "date": "2027-01-01"
     }
    ],
    "stats": {
-    "items": 7,
-    "stories": 7,
-    "published": 7,
+    "items": 13,
+    "stories": 13,
+    "published": 13,
     "dropped": 0,
     "llm_calls": 0,
     "models": {},

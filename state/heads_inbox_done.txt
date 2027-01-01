@@ -795,3 +795,9 @@
 2027-01-01  https://x.com/SpaceXSI/status/2138737888007487986 | SpaceXSI announces the Grok 5 beta, embedded by TestingCatalog
 2027-01-01  https://x.com/thsottiaux/status/2138708920264990785 | OpenAI's Codex lead, second post on the uploads, cited by enjoy.dev
 2027-01-01  https://x.com/thsottiaux/status/2138705110570336332 | OpenAI's Codex lead on the local code uploads, cited by enjoy.dev
+2027-01-01  https://x.com/thsottiaux/status/2138880492208574536 | Deleting the code that the Codex app sent will take about five days
+2027-01-01  https://x.com/AnthropicAI/status/2138823724597948788 | Anthropic's head of engineering apologizes for two privacy incidents
+2027-01-01  https://x.com/_jasonwei/status/2138787021212496346 | How fast the cost of AI capability fell in 2026
+2027-01-01  https://x.com/ArtificialAnlys/status/2138783687521235232 | How Claude Opus 5.6 and Sonnet 5.6 changed in style
+2027-01-01  https://x.com/SemiAnalysis_/status/2138666613092044998 | Micron moves a milestone for its second Idaho fab
+2027-01-01  https://x.com/natolambert/status/2138661255640416536 | Xing4.1-Flash, trained on Huawei chips

@@ -3,9 +3,9 @@
   {
    "date": "2027-01-01",
    "file": "2027-01.json",
-   "count": 7,
+   "count": 13,
    "spotlight": 1,
-   "lead": "OpenAI posts 45 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis"
+   "lead": "OpenAI posts 55 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis"
   },
   {
    "date": "2026-12-31",
@@ -604,5 +604,5 @@
   }
  ],
  "latest": "2027-01-01",
- "updated": "2027-01-01T01:18:26Z"
+ "updated": "2027-01-01T13:19:53Z"
 }

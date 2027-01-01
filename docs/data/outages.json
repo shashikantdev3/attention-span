@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T01:18:34Z",
+ "updated_at": "2027-01-01T13:21:01Z",
  "services": [
   {
    "id": "azure",
@@ -63,6 +63,38 @@
  },
  "entries": [
   {
+   "id": "2026-12-31-other-italian-bank-it-provider-cse-suspends-ap",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "CSE (Italian banks)",
+   "title": "Italian bank IT provider CSE suspends apps and online banking until January 4 after a Christmas cyberattack",
+   "what": "CSE, which runs IT systems for 223 Italian banks, has suspended online banking and apps for the banks covered by extra maintenance. The pause runs for 85 hours, from 18:00 on December 31 to 07:00 on January 4, Italian time. It follows a cyberattack in Christmas week that kept about five million customers out of online banking, Security Affairs reports. CSE's chief executive says no money or customer data was stolen.",
+   "started": "2026-12-31T17:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "cause_note": "The pause is for extra maintenance after the earlier attack. CSE's chief executive says that attack used AI and came from infrastructure in Singapore and the Far East.",
+   "impact": "critical",
+   "todo": "",
+   "time_note": "This is the start of the announced pause. The earlier attack came in Christmas week.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Cyberattacks Disrupt Services of European Banks",
+     "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+     "name": "Security Affairs",
+     "kind": "press"
+    },
+    {
+     "title": "Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber",
+     "url": "https://www.cybersecurity360.it/nuove-minacce/fine-anno-da-brividi-per-la-finanza-italiana-tre-fronti-di-rischio-cyber/",
+     "name": "Cyber Security 360",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
+  },
+  {
    "id": "2026-12-31-other-france-s-tax-office-closes-its-website-u",
    "added": "2027-01-01T01:18:34Z",
    "service": "other",
@@ -93,6 +125,66 @@
     }
    ],
    "updated": "2027-01-01T01:18:34Z"
+  },
+  {
+   "id": "2026-12-31-other-zapier-says-an-intruder-searched-custome",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "Zapier",
+   "title": "Zapier says an intruder searched customer records for four months, and keys typed into Zap steps may be exposed",
+   "what": "Someone used a Zapier team member's account to get into Looker, the company's internal analytics tool, and searched customer records and Zap settings between March 30 and July 27, 2026. Zapier says to treat any API key, token or password that you typed directly into a Zap step as exposed. It has no evidence that credentials stored in App Connections were affected, or that the intruder logged in to customer accounts. Names, email addresses, hashed passwords and some support tickets were also searched. Zapier itself did not go down.",
+   "started": "2026-12-31T00:00:00Z",
+   "ended": "2026-12-31T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "cause_note": "Zapier says an unauthorized person used a team member's account. It has not said how they got it.",
+   "impact": "major",
+   "todo": "Open Zapier's Credential Cleanup Tool, replace every key or password typed directly into a Zap step, and cancel the old ones at the service they belong to. Pausing or deleting a Zap is not enough.",
+   "time_note": "December 31 is the date of Zapier's bulletin. The access ran from March 30 to July 27, 2026.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool",
+     "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+     "name": "Zapier",
+     "kind": "official"
+    },
+    {
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
+  },
+  {
+   "id": "2026-12-31-other-plaud-says-an-intruder-accessed-some-cus",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "Plaud",
+   "title": "Plaud says an intruder accessed some customers' meeting recordings and transcripts",
+   "what": "Plaud, which makes AI voice recorders, found possible unauthorized activity in part of its Amazon cloud storage on December 15. On December 31 it determined that recordings, transcriptions and AI summaries of some customers were accessed. It says the access has been shut off and that it has no evidence of misuse. It has not said how many customers are affected. Plaud's service did not go down.",
+   "started": "2026-12-31T00:00:00Z",
+   "ended": "2026-12-31T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "cause_note": "Plaud reports unauthorized access to its cloud storage. Its notice does not say how the intruder got in.",
+   "impact": "major",
+   "todo": "Check your inbox and spam folder for an email from Plaud that says whether your workspace was affected. Team users should ask their workspace administrator.",
+   "time_note": "December 31 is the date of Plaud's notice. It detected the activity on December 15.",
+   "story": "2027-01-01-ai-recorder-maker-plaud-says-an-intruder-accessed-some-custo",
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Plaud Cybersecurity Incident: What You Need to Know",
+     "url": "https://security.plaud.ai/notice",
+     "name": "Plaud",
+     "kind": "official"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
   },
   {
    "id": "2026-12-30-github-github-actions-slows-down-twice-in-one-d",
@@ -251,6 +343,32 @@
    "updated": "2027-01-01T01:18:34Z"
   },
   {
+   "id": "2026-12-29-other-foxit-s-admin-console-is-broken-into-and",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "Foxit",
+   "title": "Foxit's Admin Console is broken into, and stolen secrets are used to sign in to customers' Microsoft Entra apps",
+   "what": "Attackers used a flaw in Foxit Admin Console to reach some customers' integration settings and credentials. Foxit, which makes PDF software, also saw unauthorized sign-ins to Microsoft Entra ID applications. Security firm Huntress says one address signed in to Foxit apps in 100 different organizations within 16 minutes on December 31. Foxit has released a hotfix, but it does not cancel credentials that were already taken. The investigation continues, and the number of affected customers is not known.",
+   "started": "2026-12-29T22:52:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "Foxit says attackers exploited a flaw that let them cross from one customer's area into another's.",
+   "impact": "major",
+   "todo": "If you use Foxit single sign-on or directory sync, revoke the client secret on its Entra app registration, pause directory sync, and do not add a new secret until Foxit says so. Check sign-in logs for the address 149.88.98.71 and save them.",
+   "time_note": "The start is when Foxit detected unusual activity. It links the attack to earlier activity on November 24.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "name": "The Hacker News",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
+  },
+  {
    "id": "2026-12-28-other-cursor-s-agents-fail-for-more-than-five",
    "added": "2026-12-29T01:22:18Z",
    "service": "other",
@@ -308,7 +426,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. On December 31 at 15:00 local time BNG said the portal stays closed at least until Monday, January 4, when it will post its next update at 12:00. It says all clients known to have urgent payment problems have found another way to pay. It cannot say when the portal will be back.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. On December 31 at 15:00 local time BNG said the portal stays closed at least until Monday, January 4, when it will post its next update at 12:00. It says all clients known to have urgent payment problems have found another way to pay. It cannot say when the portal will be back. Security Affairs reported on January 1 that NIBC had closed its savings platform for the second time in a week.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -349,9 +467,15 @@
      "url": "https://nos.nl/liveblog/2645724-nibc-inloggen-kan-weer-problemen-met-uitkeringen-bij-diverse-gemeenten",
      "name": "NOS",
      "kind": "press"
+    },
+    {
+     "title": "Cyberattacks Disrupt Services of European Banks",
+     "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+     "name": "Security Affairs",
+     "kind": "press"
     }
    ],
-   "updated": "2027-01-01T01:18:34Z"
+   "updated": "2027-01-01T13:21:01Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
@@ -522,6 +646,38 @@
     }
    ],
    "updated": "2026-12-28T13:25:07Z"
+  },
+  {
+   "id": "2026-12-26-other-uk-hospital-group-circle-health-shuts-do",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "Circle Health Group",
+   "title": "UK hospital group Circle Health shuts down some IT systems after a cyberattack",
+   "what": "Circle Health Group, which runs 54 private hospitals in Britain, took parts of its IT offline after it detected a threat on December 26. It told the public on December 31. Patients and doctors have had trouble phoning hospitals and reaching bookings and medical records from outside. The hospitals stay open. Circle has given no date for a full return and does not know yet whether data was taken.",
+   "started": "2026-12-26T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "cause_note": "Circle says it detected a cyber threat and shut the systems down itself. It has not named an attacker.",
+   "impact": "major",
+   "todo": "Go to your appointment as planned unless the hospital contacts you directly.",
+   "time_note": "Circle detected the threat on December 26. The exact time was not given.",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Circle Health Cyberattack Disrupts Phones and Patient Records",
+     "url": "https://insight.tmcnet.com/insight/circle-health-cyberattack-disrupts-phones-and-patient-records-514613",
+     "name": "TMC Insight",
+     "kind": "press"
+    },
+    {
+     "title": "Circle Health cyber attack forces hospital IT shutdown as gang claims it will publish data",
+     "url": "https://dailytuesday.co.uk/circle-health-cyber-attack/",
+     "name": "Daily Tuesday",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
   },
   {
    "id": "2026-12-25-other-pointclickcare-takes-its-senior-care-rec",
@@ -1186,6 +1342,44 @@
     }
    ],
    "updated": "2026-12-31T01:20:53Z"
+  },
+  {
+   "id": "2026-12-17-other-icims-takes-its-hiring-software-offline",
+   "added": "2027-01-01T13:21:01Z",
+   "service": "other",
+   "name": "iCIMS",
+   "title": "iCIMS takes its hiring software offline for weeks after a break-in, and 190,000 job ads go dark",
+   "what": "iCIMS, whose software runs the careers pages and job applications of thousands of companies, took its products offline on December 17. It later confirmed that someone broke into its network. The sites that went dark listed more than 190,000 open jobs, The Next Web reports, citing the job search site RoleWeek. The company expects the first customers back around the middle of the week of January 4, and says all groups could take 7 to 14 days. It does not know yet whether personal data was reached.",
+   "started": "2026-12-17T16:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "cause_note": "iCIMS confirmed unauthorized access to its network. It has not said who got in, or how.",
+   "impact": "critical",
+   "todo": "Employers: administrators should get an email with their expected date by the end of January 5. Data will be restored as it stood on December 16. Applicants who applied on December 16 or 17 should check with the employer once its site is back.",
+   "time_note": "",
+   "story": null,
+   "feed_id": null,
+   "sources": [
+    {
+     "title": "Break-in at hiring platform iCIMS takes 190,000 job ads offline",
+     "url": "https://thenextweb.com/news/icims-outage-break-in-190000-job-ads-offline",
+     "name": "The Next Web",
+     "kind": "press"
+    },
+    {
+     "title": "iCIMS Sets Jan. 4 Week for First Restorations, Data Rolled Back to Dec. 16",
+     "url": "https://immigration-analytics.com/2026/12/30/icims-restoration-waves-january-i-9/",
+     "name": "Immigration Analytics",
+     "kind": "press"
+    },
+    {
+     "title": "Thousand of companies impacted by applicant tracking system outage",
+     "url": "https://www.yahoo.com/news/us/articles/thousand-companies-impacted-applicant-tracking-193405114.html",
+     "name": "NewsNation via Yahoo",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T13:21:01Z"
   },
   {
    "id": "2026-12-17-other-advancedmd-takes-its-whole-medical-recor",
