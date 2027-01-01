@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:22:49Z",
+ "updated_at": "2027-01-01T01:18:26Z",
  "window_days": 7,
  "groups": [
   {
@@ -1976,6 +1976,162 @@
  ],
  "posts": [
   {
+   "id": "x-2138766014485864878",
+   "platform": "x",
+   "url": "https://x.com/danintheory/status/2138766014485864878",
+   "posted_at": "2026-12-31T22:35:28Z",
+   "date_only": false,
+   "text": "We made a singular update to our math repo.https://t.co/2pYdAhyiXM",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">We made a singular update to our math repo.<a href=\"https://t.co/2pYdAhyiXM\">https://t.co/2pYdAhyiXM</a></p>&mdash; Dan Roberts (@danintheory) <a href=\"https://x.com/danintheory/status/2138766014485864878?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "dan-roberts",
+   "note": "OpenAI researcher on an update to the math repo, linked from Hacker News",
+   "meaning": "Roberts, a researcher at OpenAI, points to a new update of the company's public collection of AI-written math papers. He calls it 'singular', and much of the new batch is about singularities.",
+   "concepts": [
+    "reasoning-model"
+   ],
+   "story": "2027-01-01-openai-posts-45-ai-written-math-papers-that-claim-stable-nav",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "x-2138751939575746665",
+   "platform": "x",
+   "url": "https://x.com/elonmusk/status/2138751939575746665",
+   "posted_at": "2026-12-31T21:39:33Z",
+   "date_only": false,
+   "text": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. <br><br>As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.…</p>&mdash; Elon Musk (@elonmusk) <a href=\"https://x.com/elonmusk/status/2138751939575746665?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "elon-musk",
+   "note": "Musk on Grok 5 helping with AI research, embedded by TestingCatalog",
+   "meaning": "Musk says that Grok 5 is not held back when people ask it for help with their own AI work, and claims that it is the best in the world at that.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2027-01-01-spacex-opens-a-beta-of-grok-5-which-scores-fourth-on-an-inde",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "x-2138740972381184323",
+   "platform": "x",
+   "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+   "posted_at": "2026-12-31T20:55:58Z",
+   "date_only": false,
+   "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models<br><br>Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and… <a href=\"https://t.co/FyYRLmCvvg\">pic.twitter.com/FyYRLmCvvg</a></p>&mdash; Artificial Analysis (@ArtificialAnlys) <a href=\"https://x.com/ArtificialAnlys/status/2138740972381184323?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-artificialanalysis",
+   "note": "Artificial Analysis on the Grok 5 score, embedded by TestingCatalog",
+   "meaning": "Artificial Analysis gives Grok 5 a score of 60 on its index, 25 points above Grok 4.7. That is in line with Gemini 4 Neon and behind only models from Anthropic and OpenAI.",
+   "concepts": [
+    "benchmark"
+   ],
+   "story": "2027-01-01-spacex-opens-a-beta-of-grok-5-which-scores-fourth-on-an-inde",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "x-2138737888007487986",
+   "platform": "x",
+   "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+   "posted_at": "2026-12-31T20:43:42Z",
+   "date_only": false,
+   "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.<br><br>This brings SpaceX into the top three Super Intelligence companies. <a href=\"https://t.co/bLqXJYMtf9\">pic.twitter.com/bLqXJYMtf9</a></p>&mdash; SpaceX Super Intelligence (@SpaceXSI) <a href=\"https://x.com/SpaceXSI/status/2138737888007487986?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "x-spacexsi",
+   "note": "SpaceXSI announces the Grok 5 beta, embedded by TestingCatalog",
+   "meaning": "",
+   "concepts": [],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "x-2138708920264990785",
+   "platform": "x",
+   "url": "https://x.com/thsottiaux/status/2138708920264990785",
+   "posted_at": "2026-12-31T18:48:36Z",
+   "date_only": false,
+   "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Great questions. Let me go through them one by one<br><br>&gt; You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?<br><br>Data was stored without processing. All data…</p>&mdash; Tibo (@thsottiaux) <a href=\"https://x.com/thsottiaux/status/2138708920264990785?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "tibo-sottiaux",
+   "note": "OpenAI's Codex lead, second post on the uploads, cited by enjoy.dev",
+   "meaning": "Sottiaux answers questions about the code that the Codex app uploaded by mistake. He says the data was stored but not processed.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": "2026-12-31-chatgpt-s-desktop-app-sent-openai-users-uncommitted-code-eve",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "x-2138705110570336332",
+   "platform": "x",
+   "url": "https://x.com/thsottiaux/status/2138705110570336332",
+   "posted_at": "2026-12-31T18:33:28Z",
+   "date_only": false,
+   "text": "On https://t.co/RE7nu6uPwL\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just…",
+   "context": null,
+   "embed_html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">On <a href=\"https://t.co/RE7nu6uPwL\">https://t.co/RE7nu6uPwL</a><br><br>First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.<br><br>Now, about the Git diffs. I just…</p>&mdash; Tibo (@thsottiaux) <a href=\"https://x.com/thsottiaux/status/2138705110570336332?ref_src=twsrc%5Etfw\">December 31, 2026</a></blockquote>",
+   "via": "inbox",
+   "person": "tibo-sottiaux",
+   "note": "OpenAI's Codex lead on the local code uploads, cited by enjoy.dev",
+   "meaning": "Sottiaux, who leads Codex, says OpenAI does not train on your data if you have turned training off. He says the servers enforce this whatever the app sends, and that it was respected in this case too.",
+   "concepts": [
+    "coding-assistant"
+   ],
+   "story": "2026-12-31-chatgpt-s-desktop-app-sent-openai-users-uncommitted-code-eve",
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "bsky-natolambert.bsky.social-3n5xzdocmah23",
+   "person": "nathan-lambert",
+   "platform": "bluesky",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5xzdocmah23",
+   "posted_at": "2026-12-31T15:39:11Z",
+   "text": "New top 10 open model on Artificial Analysis Intelligence Index is only 286B parameters, trained on Ascend chips, and from an org none of us have been following -- China Telecom, XingChen-AGI. Always expect to be surprised in the LLM space!\nhuggingface.co/XingChen-AGI...",
+   "links": [
+    {
+     "text": "huggingface.co/XingChen-AGI...",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    }
+   ],
+   "context": {
+    "kind": "link",
+    "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+    "title": "XingChen-AGI/Xing4.1-Flash · Hugging Face",
+    "text": "Text Generation model with 286B parameters. Download, explore files and run it on Hugging Face."
+   },
+   "likes": 66,
+   "reposts": 6,
+   "via": "feed",
+   "meaning": "Lambert is surprised by a new top 10 open model on the Artificial Analysis index. It has only 286B parameters, was trained on Ascend chips and comes from China Telecom, a lab he says nobody was following.",
+   "concepts": [
+    "open-weight-model",
+    "benchmark"
+   ],
+   "story": null,
+   "model": "editor (written by hand from the post)",
+   "checked": "editor (written by hand from the post)",
+   "added": "2027-01-01"
+  },
+  {
    "id": "bsky-emollick.bsky.social-3n5xgbzzkn22l",
    "person": "ethan-mollick",
    "platform": "bluesky",
@@ -1984,8 +2140,8 @@
    "text": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up\n\nHere is a map of every human who ever lived through all of deep time, based on the latest research. I dreamed it, Claude made it",
    "links": [],
    "context": null,
-   "likes": 37,
-   "reposts": 4,
+   "likes": 69,
+   "reposts": 5,
    "via": "feed",
    "meaning": "Mollick no longer just writes down ideas he has at night. He asks the AI to build them before he wakes up, and shows a map of every human who ever lived that Claude made this way.",
    "concepts": [
@@ -2130,7 +2286,7 @@
     "title": "Quoted post by @shengokai.blacksky.app",
     "text": "This is a non-controversial opinion and absolutely one that I share. There is absolutely no reason, not from a UI or a UX perspective that AI should refer to itself in the first person."
    },
-   "likes": 133,
+   "likes": 147,
    "reposts": 5,
    "via": "feed",
    "meaning": "Willison says he hates it when ChatGPT and Claude write lines such as 'what surprised me most was'. The post he quotes argues that AI has no reason to speak of itself in the first person.",
@@ -2338,7 +2494,7 @@
    "text": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
    "links": [],
    "context": null,
-   "likes": 286,
+   "likes": 309,
    "reposts": 9,
    "via": "feed",
    "meaning": "Willison describes a simple 3D object out loud, and OpenAI's Skydive controls Bambu Studio on his Mac to model it and send it to the printer. He compares it to Tony Stark's Jarvis.",
@@ -2447,7 +2603,7 @@
     "title": "Datasette video advent calendar retrospective",
     "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …"
    },
-   "likes": 43,
+   "likes": 44,
    "reposts": 3,
    "via": "feed",
    "meaning": "Willison looks back on his daily video project about Datasette, his open-source data tool, and shares notes on using GPT-6.3 Astra and Claude Opus 5.6 to edit video.",
@@ -2708,7 +2864,7 @@
    "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
    "links": [],
    "context": null,
-   "likes": 67,
+   "likes": 68,
    "reposts": 4,
    "via": "feed",
    "meaning": "Mollick had the AI model Astra compare 32 Gartner Hype Cycle charts with Hacker News coverage and UK job ads. According to Mollick, the charts showed little sign of predicting either, and no complete cycle turned up.",
@@ -2863,7 +3019,7 @@
    "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens from time to time)",
    "links": [],
    "context": null,
-   "likes": 46,
+   "likes": 48,
    "reposts": 0,
    "via": "feed",
    "meaning": "Mollick asks for a name for the moment when an AI gets stuck in a loop, where fixing one thing breaks another and fixing that breaks the first. He says it happens less than it used to.",
@@ -3086,7 +3242,7 @@
     "title": "Could Napoleon see the Prussians coming?",
     "text": "A marching column could have been easier to see eight kilometres away than seven. Explore the disputed sighting at Waterloo in 3D."
    },
-   "likes": 60,
+   "likes": 61,
    "reposts": 9,
    "via": "feed",
    "meaning": "Mollick had OpenAI's Astra model rebuild what Napoleon could see at Waterloo, to test a point historians dispute. The result: he could not see the Prussians just before their attack, but might have spotted them earlier.",
@@ -3154,7 +3310,7 @@
     }
    ],
    "context": null,
-   "likes": 139,
+   "likes": 140,
    "reposts": 17,
    "via": "feed",
    "meaning": "Mollick shares economist Josh Gans's thoughts on writing many papers with AI. One problem is the 'Frankenpaper', where AI tries to answer every possible concern, which is not what human reviewers want to read.",

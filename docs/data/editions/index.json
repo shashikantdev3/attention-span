@@ -1,9 +1,16 @@
 {
  "editions": [
   {
+   "date": "2027-01-01",
+   "file": "2027-01.json",
+   "count": 7,
+   "spotlight": 1,
+   "lead": "OpenAI posts 45 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis"
+  },
+  {
    "date": "2026-12-31",
    "file": "2026-12.json",
-   "count": 18,
+   "count": 20,
    "spotlight": 1,
    "lead": "The US names the encryption that AI discoveries put at risk, including P-256 and Ed25519, and wants it replaced faster"
   },
@@ -596,6 +603,6 @@
    "lead": "Anthropic Releases Claude Haiku 5.5 and AWS Integration"
   }
  ],
- "latest": "2026-12-31",
- "updated": "2026-12-31T13:22:47Z"
+ "latest": "2027-01-01",
+ "updated": "2027-01-01T01:18:26Z"
 }

@@ -1,0 +1,355 @@
+{
+ "month": "2027-01",
+ "editions": {
+  "2027-01-01": {
+   "date": "2027-01-01",
+   "generated_at": "2027-01-01T01:18:26Z",
+   "stories": [
+    {
+     "title": "OpenAI posts 45 AI-written math papers that claim stable Navier-Stokes blowup, a failure of cosmic censorship and the Grand Riemann Hypothesis",
+     "one_liner": "The papers come from an unreleased internal model. None has been peer reviewed.",
+     "summary": "OpenAI added four groups of papers to its public math repository late on December 31, 45 manuscripts in all. One group claims that the equations for flowing water and air can break down on their own, with no outside push, and that small changes to the starting flow do not prevent it. Another claims that both forms of cosmic censorship, the idea that gravity hides its own breakdowns, fail in empty space. A 29-paper series claims the Grand Riemann Hypothesis and a central part of the Langlands program, and a fourth group is about bodies moving under Newton's gravity. The repository describes proofs in Lean, a language that lets a computer check each step, for parts of all four groups. OpenAI says that some results without such a proof could have issues, and that it does not claim priority for results in the 29-paper series that others have already proved.",
+     "eli5": "A computer wrote 45 long answers to some of the hardest math puzzles. Now people have to check whether the answers are right.",
+     "why_it_matters": "These are claims, not accepted results. If the fluid papers hold, they would settle the Navier-Stokes Millennium problem in the negative, OfficeChai writes. It adds that two mathematicians claimed a proof without an outside force in November, and that an error made OpenAI withdraw three manuscripts in October.",
+     "topic": "research",
+     "type": "paper",
+     "labs": [
+      "openai"
+     ],
+     "people": [],
+     "concepts": [
+      "reasoning-model"
+     ],
+     "spotlight": true,
+     "spotlight_reason": "An AI model's papers claim answers to several famous open problems in math and physics at once, and the checking starts now.",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "History of the openai/math repository: December 31, 2026",
+       "url": "https://github.com/openai/math/blob/main/history.md",
+       "name": "OpenAI",
+       "kind": "original"
+      },
+      {
+       "title": "OpenAI Ends 2026 With Claims On Navier-Stokes Blowup, Cosmic Censorship And The Grand Riemann Hypothesis",
+       "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/",
+       "name": "OfficeChai",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-31T22:34:17Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 1,
+     "id": "2027-01-01-openai-posts-45-ai-written-math-papers-that-claim-stable-nav",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "SpaceX opens a beta of Grok 5, which scores fourth on an independent index at $2 per million input tokens",
+     "one_liner": "It gains 25 points on Grok 4.7 in the Artificial Analysis index. Ultra subscribers and invited testers can use it now.",
+     "summary": "SpaceX's AI unit, SpaceXSI, launched Grok 5 in beta on December 31 for coding, engineering and knowledge work. Artificial Analysis, which tests models independently, gives it 60 points, behind Claude Opus 5.6 at 65, Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61, SiliconANGLE reports. SpaceXSI says Grok 5 beats all public models on engineering tests that it built from SpaceX and Tesla work. Its own table also shows Claude Opus 5.6 ahead on some others, such as Terminal-Bench 4.1. The company says the model has 1.8 trillion parameters and was trained in 11 days on 220,000 Nvidia GPUs. The API costs $2 per million input tokens and $6 per million output tokens, half that during the beta.",
+     "eli5": "There is a new robot brain called Grok 5. A tester says it is almost as smart as the smartest ones, and it costs less to use.",
+     "why_it_matters": "SpaceXSI says one task on the CodeBench 4.1 coding test costs $4.27 with Grok 5 and $15.62 with Claude Opus 5.6. For now API access is limited to selected enterprise teams, TestingCatalog reports, with up to 576,000 tokens of context. Others can apply to join the beta.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "benchmark",
+      "llm"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing Grok 5",
+       "url": "https://spacexsi.com/news/grok-5",
+       "name": "SpaceX Super Intelligence",
+       "kind": "original"
+      },
+      {
+       "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+       "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "SpaceXSI launches Grok 5 in beta for coding and engineering",
+       "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/",
+       "name": "TestingCatalog",
+       "kind": "press"
+      },
+      {
+       "title": "Grok 5 (discussion)",
+       "url": "https://news.ycombinator.com/item?id=51138528",
+       "name": "Hacker News",
+       "kind": "discussion"
+      }
+     ],
+     "buzz": 3,
+     "published": "2026-12-31T20:43:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 2,
+     "id": "2027-01-01-spacex-opens-a-beta-of-grok-5-which-scores-fourth-on-an-inde",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "River AI releases River-1-Base, a 2.66 trillion parameter open-weight model that it says four people trained for about $7.5 million",
+     "one_liner": "It uses only 52.8 billion parameters per token and handles 1M tokens of context. It is a base model, not a chatbot.",
+     "summary": "River AI, a startup led by xAI co-founder Igor Babuschkin, released the weights of River-1-Base on December 31. The model has 2.66 trillion parameters but uses 52.8 billion for each token, and takes up to 1M tokens of context. River says a team of four built it in about 60 days on Nvidia GB300 chips. It puts the training run at 1.38 million GPU hours, or about $7.5 million at an example market price. The company says the model beats DeepSeek-V4-Pro-Base on 18 benchmarks, SiliconANGLE reports. These are River's own figures. The license asks that models built on it keep 'River' in their name.",
+     "eli5": "A tiny team made a huge AI brain and lets everyone download it. It still needs lessons before it can chat with you.",
+     "why_it_matters": "A base model is a starting point: companies can train it further on their own data, and River sells a service for that. Running it takes serious hardware, because the files come to about 5 TB. Simon Willison welcomes that both River and SpaceX disclosed how much computing power their training used.",
+     "topic": "models",
+     "type": "model",
+     "labs": [
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "open-weight-model",
+      "mixture-of-experts",
+      "pretraining"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Introducing River-1-Base: Beyond Frontier Efficiency",
+       "url": "https://river.ai/river-1-base",
+       "name": "River AI",
+       "kind": "original"
+      },
+      {
+       "title": "riverai-org/River-1-Base",
+       "url": "https://huggingface.co/riverai-org/River-1-Base",
+       "name": "Hugging Face",
+       "kind": "original"
+      },
+      {
+       "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+       "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+       "name": "SiliconANGLE",
+       "kind": "press"
+      },
+      {
+       "title": "Grok 5 and River-1-Base",
+       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+       "name": "Simon Willison",
+       "kind": "press"
+      }
+     ],
+     "buzz": 4,
+     "published": "2026-12-31T18:35:00Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 3,
+     "id": "2027-01-01-river-ai-releases-river-1-base-a-2-66-trillion-parameter-ope",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Virginia declares a state of emergency over AI-driven cyberattacks and calls up its National Guard",
+     "one_liner": "BleepingComputer counts at least five US states that did so in December. Food benefit card data was accessed.",
+     "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on December 31 after cyberattacks on state agencies. Her order allows up to $12 million in emergency spending, activates the Virginia National Guard and lasts 45 days. It says that AI makes attacks faster and more effective than the state can handle with its current means. Attacks on December 24 and 25 hit the Department of Social Services, which confirmed that attackers accessed data of food benefit cards and personal information of some residents, DysruptionHub reports. January cash assistance will arrive one day late. Maryland, Missouri, Kansas and Wyoming made similar declarations earlier in December, BleepingComputer reports.",
+     "eli5": "Bad people used computers to break into a state's offices. The state is now calling in soldiers who know computers to help.",
+     "why_it_matters": "The order lets agencies buy security tools faster and makes them report incidents to one central team. Cardholders should check their balance and ignore unexpected requests for a card number or PIN, the department says.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+       "name": "BleepingComputer",
+       "kind": "press"
+      },
+      {
+       "title": "Virginia declares cyber emergency after attacks disrupt benefits systems",
+       "url": "https://dysruptionhub.com/virginia-cyber-state-of-emergency-social-services/",
+       "name": "DysruptionHub",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-31T20:56:54Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 4,
+     "id": "2027-01-01-virginia-declares-a-state-of-emergency-over-ai-driven-cybera",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "OpenAI, Anthropic, Meta and others have hired outside firms to watch their AI safety, the US intelligence chief tells Semafor",
+     "one_liner": "The White House accord they signed set a December 31 deadline. It is not binding.",
+     "summary": "Major AI companies have chosen independent firms to monitor their safety work, Director of National Intelligence Jay Clayton told Semafor on December 31. OpenAI, Anthropic and Meta are among them. The step is part of the White House Accord on Super Intelligence, a voluntary agreement from 2026. They have also named internal assurance teams and set up independent committees at board level, which met the accord's December 31 deadline. Google, SpaceX, Nvidia, Amazon and Microsoft have signed the accord too. The report does not name the outside firms.",
+     "eli5": "The companies that make powerful AI promised to let outsiders check that it is safe. Now they have picked who will do the checking.",
+     "why_it_matters": "Semafor writes that the companies must now define what makes a model 'safe', and that outside AI audits have been criticized as paid for by the industry or unable to look closely enough. It expects louder calls for binding rules when the new Congress starts in January.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "openai",
+      "anthropic",
+      "meta",
+      "government"
+     ],
+     "people": [],
+     "concepts": [
+      "ai-safety",
+      "ai-governance"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "AI labs hire outside safety auditors under White House accord",
+       "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+       "name": "Semafor",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-31T22:19:49Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 5,
+     "id": "2027-01-01-openai-anthropic-meta-and-others-have-hired-outside-firms-to",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "The US lets Starcloud put up to 88,000 data center satellites in orbit for AI",
+     "one_liner": "SpaceX got approval for up to a million in November. Starcloud aims for a launch of its large satellites in 2028.",
+     "summary": "The US Federal Communications Commission on December 31 authorized Starcloud, a startup near Seattle, to launch up to 88,000 satellites that process AI data in space. They would run on solar power and offer more than 20 gigawatts of computing power, GeekWire reports. The agency turned down petitions that asked for environmental conditions, which it says its rules do not allow. Starcloud must begin deployment by December 30, 2033 and finish by December 30, 2040. It has launched one test satellite so far, in November 2025, with an Nvidia H100 chip on board. A second is due in January.",
+     "eli5": "A company may put thousands of computers in space, where the sun gives them power. So far it has sent up just one.",
+     "why_it_matters": "Data centers in orbit are meant to avoid concerns about power, land and water on the ground. GeekWire notes open problems: cooling hardware in a vacuum, crowded orbits and the effect on astronomy.",
+     "topic": "industry",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [
+      "gpu"
+     ],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "FCC approves Starcloud's plan for 88,000 data center satellites",
+       "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+       "name": "GeekWire",
+       "kind": "press"
+      }
+     ],
+     "buzz": 1,
+     "published": "2026-12-31T19:45:43Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 6,
+     "id": "2027-01-01-the-us-lets-starcloud-put-up-to-88-000-data-center-satellite",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "The US aviation agency gets an option on up to 10% of Air Space Intelligence, the startup that supplies its AI for air traffic",
+     "one_liner": "The option costs nothing up front. The agency is already a major customer, with a contract worth about $875 million.",
+     "summary": "The Federal Aviation Administration said on December 31 that it can buy a stake in Air Space Intelligence, a Boston company whose AI software helps to manage air traffic. The agreement covers up to 10% of the company, and the agency does not have to use it. In June it gave the company a 12-year contract worth roughly $875 million for two systems, TechCrunch reports. One of them, SMART, looks for problems ahead of time to reduce delays. Investors valued the company at $3 billion in October. In December an air traffic controller said in a whistleblower complaint that SMART was rolled out too quickly and created safety risks; the agency says it does not replace controllers.",
+     "eli5": "The people who run the skies use a smart computer program to avoid plane jams. Now they may also own a piece of the company that makes it.",
+     "why_it_matters": "The agency would be customer and shareholder of the same company. An independent tracker puts the US government's positions in private companies at roughly 30, including unfinished deals, TechCrunch reports. An investor told the site that a purchase order helps a startup more than a shareholder who is also a regulator.",
+     "topic": "policy",
+     "type": "event",
+     "labs": [
+      "government",
+      "other"
+     ],
+     "people": [],
+     "concepts": [],
+     "spotlight": false,
+     "spotlight_reason": "",
+     "new_terms": [],
+     "sources": [
+      {
+       "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+       "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+       "name": "CNBC",
+       "kind": "press"
+      },
+      {
+       "title": "The government squeezes in one more startup stake before 2027",
+       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+       "name": "TechCrunch",
+       "kind": "press"
+      }
+     ],
+     "buzz": 2,
+     "published": "2026-12-31T21:14:28Z",
+     "checked": {
+      "model": "editor (written by hand from the sources)",
+      "rounds": 1,
+      "hype_flags": []
+     },
+     "editor_reason": "Added by the editor from web research.",
+     "added_by_editor": "2027-01-01",
+     "rank": 7,
+     "id": "2027-01-01-the-us-aviation-agency-gets-an-option-on-up-to-10-of-air-spa",
+     "date": "2027-01-01"
+    }
+   ],
+   "stats": {
+    "items": 7,
+    "stories": 7,
+    "published": 7,
+    "dropped": 0,
+    "llm_calls": 0,
+    "models": {},
+    "fallbacks": [],
+    "editor": "written by hand from web research"
+   }
+  }
+ }
+}

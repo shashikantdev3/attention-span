@@ -789,3 +789,9 @@
 2026-12-31  https://x.com/SemiAnalysis_/status/2138304669646467260 | yttrium and chipmaking tools
 2026-12-31  https://x.com/bshlgrs/status/2138126751175967220 | on security of AI labs and model theft
 2026-12-31  https://x.com/ClementDelangue/status/2137962226292031755 | open source view of the Google code theft
+2027-01-01  https://x.com/danintheory/status/2138766014485864878 | OpenAI researcher on an update to the math repo, linked from Hacker News
+2027-01-01  https://x.com/elonmusk/status/2138751939575746665 | Musk on Grok 5 helping with AI research, embedded by TestingCatalog
+2027-01-01  https://x.com/ArtificialAnlys/status/2138740972381184323 | Artificial Analysis on the Grok 5 score, embedded by TestingCatalog
+2027-01-01  https://x.com/SpaceXSI/status/2138737888007487986 | SpaceXSI announces the Grok 5 beta, embedded by TestingCatalog
+2027-01-01  https://x.com/thsottiaux/status/2138708920264990785 | OpenAI's Codex lead, second post on the uploads, cited by enjoy.dev
+2027-01-01  https://x.com/thsottiaux/status/2138705110570336332 | OpenAI's Codex lead on the local code uploads, cited by enjoy.dev

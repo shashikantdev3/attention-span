@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:22:57Z",
+ "updated_at": "2027-01-01T01:18:34Z",
  "services": [
   {
    "id": "azure",
@@ -62,6 +62,38 @@
   "unknown": "Cause not disclosed"
  },
  "entries": [
+  {
+   "id": "2026-12-31-other-france-s-tax-office-closes-its-website-u",
+   "added": "2027-01-01T01:18:34Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "France's tax office",
+   "title": "France's tax office closes its website until January 4 as a precaution against cyberattacks",
+   "what": "The French tax authority, the DGFiP, has closed impots.gouv.fr and its other online services until the morning of January 4. People and companies cannot reach their tax accounts or download forms. The authority says it acted because of a rise in cyberattacks on public and private websites. It also confirmed an earlier break-in at the land registry website, detected on December 23, in which user data was compromised, and says tax accounts were not affected by that, The Record reports.",
+   "started": "2026-12-31T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "impact": "critical",
+   "cause_note": "The authority calls the closure a precaution while attacks on other sites increase. It does not report an attack on the tax website itself.",
+   "todo": "The authority says it will be lenient about paperwork and payments that are late because of the closure. Wait for the site to reopen.",
+   "time_note": "The Record reports the closure on December 31. The exact time was not given.",
+   "sources": [
+    {
+     "title": "Impots.gouv.fr: site en maintenance",
+     "url": "https://www.impots.gouv.fr/accueil",
+     "name": "DGFiP",
+     "kind": "official"
+    },
+    {
+     "title": "France pulls the plug on state websites amid 'unprecedented' hacks",
+     "url": "https://therecord.media/france-cyberattacks-website-offline",
+     "name": "The Record",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T01:18:34Z"
+  },
   {
    "id": "2026-12-30-github-github-actions-slows-down-twice-in-one-d",
    "added": "2026-12-31T13:22:57Z",
@@ -160,6 +192,65 @@
    "updated": "2026-12-31T01:20:53Z"
   },
   {
+   "id": "2026-12-30-other-france-closes-its-website-for-passports",
+   "added": "2027-01-01T01:18:34Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "France Titres",
+   "title": "France closes its website for passports, ID cards and driving licences after a data breach",
+   "what": "France shut the website that people use to apply for passports, identity cards and driving licences on December 31. The service for licence applications had already closed the evening before. The interior ministry says personal data from France Titres, the agency behind the site, appears to be compromised. A hacker claims to hold data on millions of people, including copies of 70,000 identity documents. The ministry has not confirmed any numbers and has not said when the site will reopen.",
+   "started": "2026-12-30T00:00:00Z",
+   "ended": null,
+   "cause": "breach",
+   "impact": "critical",
+   "cause_note": "The interior ministry says it established a data breach on December 31. It has not said how the attackers got in.",
+   "todo": "The ministry says you do not need to do anything for now. Be very careful with texts, calls and emails that seem to come from France Titres.",
+   "time_note": "The licence service closed on the evening of December 30 and the rest of the site on December 31. Exact times were not given.",
+   "sources": [
+    {
+     "title": "France shuts its passport and ID website after a data breach",
+     "url": "https://thenextweb.com/news/france-titres-data-breach-passport-id-website",
+     "name": "The Next Web",
+     "kind": "press"
+    },
+    {
+     "title": "France pulls the plug on state websites amid 'unprecedented' hacks",
+     "url": "https://therecord.media/france-cyberattacks-website-offline",
+     "name": "The Record",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T01:18:34Z"
+  },
+  {
+   "id": "2026-12-30-other-datadog-says-leaked-employee-credentials",
+   "added": "2027-01-01T01:18:34Z",
+   "service": "other",
+   "story": null,
+   "feed_id": null,
+   "name": "Datadog",
+   "title": "Datadog says leaked employee credentials gave an intruder access to some partner accounts",
+   "what": "Datadog, which companies use to monitor their systems, says accounts linked to its partner network were accessed after an employee's credentials leaked. A notice to one partner says the intruder could see API keys, organization settings, and names and email addresses of users. Datadog says it has fixed the problem and that no other systems or customers were affected. It has not said how many partners got a notice. Datadog itself did not go down.",
+   "started": "2026-12-30T00:00:00Z",
+   "ended": "2026-12-31T23:59:00Z",
+   "day_only": true,
+   "cause": "breach",
+   "impact": "major",
+   "cause_note": "Datadog blames the leak of an employee's credentials. It has not said how they leaked.",
+   "todo": "",
+   "time_note": "December 30 is the date of the notice to a partner. The date of the break-in was not given.",
+   "sources": [
+    {
+     "title": "Datadog confirms leaked employee credentials gave hackers access to partner accounts",
+     "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/",
+     "name": "SiliconANGLE",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T01:18:34Z"
+  },
+  {
    "id": "2026-12-28-other-cursor-s-agents-fail-for-more-than-five",
    "added": "2026-12-29T01:22:18Z",
    "service": "other",
@@ -217,7 +308,7 @@
    "service": "other",
    "name": "BNG, Ayvens and NIBC (Netherlands)",
    "title": "Three Dutch banks take online services offline over cybersecurity concerns",
-   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. On December 31 at 12:00 local time the portal was still closed while BNG goes on testing with individual clients. Payments approved before December 28 go ahead. It cannot say when the portal will be back for everyone.",
+   "what": "BNG, which banks for Dutch public bodies, reported a security incident on December 28 and took several systems offline, so clients cannot create or approve payments. Some towns, including Oss and Raalte, cannot pay out benefits on time. Ayvens Bank and NIBC closed access to savings accounts as a precaution. On December 29 savers at both could log in again, but Ayvens transfers were due back only from December 30 and its app was still down. On December 30 at 12:00 local time BNG said its client portal was still unavailable, while its other banking services, such as incoming payments and loans, keep working. On December 31 at 15:00 local time BNG said the portal stays closed at least until Monday, January 4, when it will post its next update at 12:00. It says all clients known to have urgent payment problems have found another way to pay. It cannot say when the portal will be back.",
    "started": "2026-12-28T00:00:00Z",
    "ended": null,
    "day_only": true,
@@ -260,7 +351,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-31T13:22:57Z"
+   "updated": "2027-01-01T01:18:34Z"
   },
   {
    "id": "2026-12-27-other-halopsa-takes-its-whole-hosted-platform",
@@ -702,6 +793,38 @@
    "updated": "2026-12-29T13:21:57Z"
   },
   {
+   "id": "2026-12-24-other-virginia-s-benefits-systems-are-attacked",
+   "added": "2027-01-01T01:18:34Z",
+   "service": "other",
+   "story": "2027-01-01-virginia-declares-a-state-of-emergency-over-ai-driven-cybera",
+   "feed_id": null,
+   "name": "Virginia",
+   "title": "Virginia's benefits systems are attacked, and the state declares an emergency",
+   "what": "Attacks on December 24 and 25 hit Virginia's Department of Social Services, including CommonHelp, the website where residents apply for public benefits. The department says attackers accessed food benefit card data and personal information of some residents, and that January cash assistance will be one day late. CommonHelp is back, but other online services were still unavailable on December 31. The governor declared a state of emergency that day. The vendor that hosts the state's hunting and fishing licence site was attacked too.",
+   "started": "2026-12-24T00:00:00Z",
+   "ended": null,
+   "cause": "attack",
+   "impact": "critical",
+   "cause_note": "The governor's order speaks of cyberattacks fueled by AI. It is not known who is behind them.",
+   "todo": "Check the balance on your benefit card, and do not share your card number or PIN in reply to unexpected messages. Some CommonHelp users need to reset their password.",
+   "time_note": "The order dates the attacks to December 24 and 25. Exact times were not given.",
+   "sources": [
+    {
+     "title": "Virginia declares cyber emergency after attacks disrupt benefits systems",
+     "url": "https://dysruptionhub.com/virginia-cyber-state-of-emergency-social-services/",
+     "name": "DysruptionHub",
+     "kind": "press"
+    },
+    {
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "name": "BleepingComputer",
+     "kind": "press"
+    }
+   ],
+   "updated": "2027-01-01T01:18:34Z"
+  },
+  {
    "id": "2026-12-22-other-xbox-sign-in-fails-locking-players-out-o",
    "added": "2026-12-22T13:19:44Z",
    "service": "other",
@@ -1070,7 +1193,7 @@
    "service": "other",
    "name": "AdvancedMD",
    "title": "AdvancedMD takes its whole medical records platform offline over a security concern",
-   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. On December 29 it brought reporting back with some limits, while analytics and scheduled reports were still missing. On December 30 it said reporting is restored and patients can use the portal again after they reset their passwords, but some features are still missing. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
+   "what": "AdvancedMD, whose software is used by about 65,000 practitioners at more than 14,000 US medical practices, took its entire platform offline and paused sign-ins. Health records, e-prescribing, telehealth, patient portals, scheduling and interfaces to other systems all went down. On December 22 the company began a phased return, and by the evening of December 23 scheduling, telehealth, claims, card payments, electronic prescribing and connections for outside software were listed as available again. On December 24 AdvancedMD said the patient portal was unavailable again and gave no reason. On December 27 it said older and imported documents were back in the health records system, while the patient portal and some connections to other systems were still down. On December 28 it listed the patient kiosk as working again. On December 29 it brought reporting back with some limits, while analytics and scheduled reports were still missing. On December 30 it said reporting is restored and patients can use the portal again after they reset their passwords, but some features are still missing. On December 31 it added telehealth in its mobile app and the import and export of claim and payment files. There is no date yet for full service. The company says that, based on its investigation so far, it does not believe patient or customer personal data was involved.",
    "started": "2026-12-17T14:08:30Z",
    "ended": null,
    "cause": "breach",
@@ -1105,7 +1228,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-31T01:20:53Z"
+   "updated": "2027-01-01T01:18:34Z"
   },
   {
    "id": "2026-12-17-other-csg-forte-payments-go-down-across-the-us",
@@ -1113,7 +1236,7 @@
    "service": "other",
    "name": "CSG Forte",
    "title": "CSG Forte payments go down across the US after a cyberattack",
-   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 31 in the early morning, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG says timing varies by customer and platform, and gives no end date.",
+   "what": "Forte, the payments platform of billing company CSG, stopped working for many customers on December 17. Card payments, bank transfers and online bill payments failed for landlords, utilities, telecom companies and local governments across the US, Newsweek reports. CSG has brought services back in stages since December 21. On December 31 in the early morning, UTC, its status page listed 23 of 30 services as working and seven as degraded. CSG said that evening, US time, that more customers return each day. It says timing varies by customer and platform, and gives no end date.",
    "started": "2026-12-17T06:25:00Z",
    "ended": null,
    "cause": "attack",
@@ -1149,7 +1272,7 @@
      "kind": "press"
     }
    ],
-   "updated": "2026-12-31T01:20:53Z"
+   "updated": "2027-01-01T01:18:34Z"
   },
   {
    "id": "2026-12-14-m365-teams-sharepoint-onedrive-and-office-on",
