@@ -2050,9 +2050,9 @@
    "via": "inbox",
    "person": "x-spacexsi",
    "note": "SpaceXSI announces the Grok 5 beta, embedded by TestingCatalog",
-   "meaning": "",
+   "meaning": "SpaceXSI says Grok 5 beats all other frontier models on engineering benchmarks built from SpaceX and Tesla work. It argues that the score of 60 on Artificial Analysis puts it among the top three AI companies.",
    "concepts": [],
-   "story": null,
+   "story": "2027-01-01-spacex-opens-a-beta-of-grok-5-which-scores-fourth-on-an-inde",
    "model": "editor (written by hand from the post)",
    "checked": "editor (written by hand from the post)",
    "added": "2027-01-01"
